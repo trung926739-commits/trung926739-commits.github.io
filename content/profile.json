@@ -2,12 +2,12 @@
   "name": "Nguyễn Minh Trung",
   "initials": "MT",
   "status": {
-    "vi": "Đang tìm cơ hội học hỏi, làm thêm và thực tập",
-    "en": "Open to learning opportunities, part-time work and internships"
+    "vi": "Đang tìm cơ hội thực tập và làm thêm",
+    "en": "Open to internships and part-time work"
   },
   "tagline": {
-    "vi": "Sinh viên năm nhất Kỹ thuật Điện tử - Viễn thông tại PTIT, đang xây dựng nền tảng để trở thành kỹ sư AI cho mạng viễn thông.",
-    "en": "First-year Electronics and Telecommunications Engineering student at PTIT, building the foundation to become an AI engineer for telecom networks."
+    "vi": "Sinh viên Điện tử - Viễn thông tại PTIT. Đang xây nền tảng để làm AI cho mạng di động.",
+    "en": "Electronics and Telecommunications student at PTIT, building the foundation to work on AI for mobile networks."
   },
   "school": {
     "short": "PTIT",
@@ -23,20 +23,21 @@
   "focus": { "vi": "AI cho mạng viễn thông", "en": "AI for telecom networks" },
   "about": {
     "vi": [
-      "Tôi là Trung, sinh viên năm nhất ngành Kỹ thuật Điện tử - Viễn thông tại Học viện Công nghệ Bưu chính Viễn thông (PTIT).",
-      "Tôi chọn kết hợp AI với viễn thông vì mạng di động tạo ra lượng dữ liệu rất lớn mỗi phút, và AI có thể dùng dữ liệu đó để dự báo lưu lượng, phát hiện sự cố sớm và tiết kiệm năng lượng cho trạm phát sóng.",
-      "Hiện tôi đang học Python ở mức cơ bản cùng các môn nền tảng của năm nhất. Trang này ghi lại quá trình học và các dự án của tôi, được cập nhật dần trong 4 năm đại học."
+      "Mạng di động tạo ra rất nhiều dữ liệu mỗi phút. Tôi muốn dùng AI để biến dữ liệu đó thành mạng ổn định hơn và tiết kiệm năng lượng hơn.",
+      "Năm nhất, tôi đang học Python và các môn nền tảng. Trang này ghi lại từng bước, cập nhật trong 4 năm đại học."
     ],
     "en": [
-      "I'm Trung, a first-year Electronics and Telecommunications Engineering student at the Posts and Telecommunications Institute of Technology (PTIT).",
-      "I chose to combine AI with telecommunications because mobile networks generate huge amounts of data every minute, and AI can use that data to forecast traffic, detect faults early and save energy at base stations.",
-      "I'm currently learning Python at a basic level alongside my first-year foundation courses. This site records my learning and projects, and will grow over my four years at university."
+      "Mobile networks produce huge amounts of data every minute. I want to use AI to turn that data into more reliable, more energy-efficient networks.",
+      "In my first year, I'm learning Python and the core courses. This site records each step and grows over four years of university."
     ]
   },
-  "interests": {
-    "vi": ["Dự báo lưu lượng mạng", "Phát hiện sự cố sớm", "Tối ưu năng lượng trạm phát sóng", "Trợ lý AI cho vận hành mạng"],
-    "en": ["Network traffic forecasting", "Early fault detection", "Base station energy optimisation", "AI assistants for network operations"]
-  },
+  "_ghi_chu_interests": "icon chỉ dùng 1 trong 4: forecast, alert, energy, assistant",
+  "interests": [
+    { "icon": "forecast", "vi": "Dự báo lưu lượng mạng", "en": "Traffic forecasting" },
+    { "icon": "alert", "vi": "Phát hiện sự cố sớm", "en": "Early fault detection" },
+    { "icon": "energy", "vi": "Tiết kiệm năng lượng trạm", "en": "Base station energy saving" },
+    { "icon": "assistant", "vi": "Trợ lý AI vận hành mạng", "en": "AI assistants for network ops" }
+  ],
   "email": "trung926739@gmail.com",
   "github": "https://github.com/trung926739-commits",
   "linkedin": "",

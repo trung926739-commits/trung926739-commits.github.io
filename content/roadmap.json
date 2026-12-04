@@ -1,9 +1,10 @@
 {
-  "_ghi_chu": "status: done (Đã hoàn thành), doing (Đang làm), planned (Dự định)",
+  "_ghi_chu": "status: done (Đã hoàn thành), doing (Đang làm), planned (Dự định). from/to: năm học bắt đầu và kết thúc (1 đến 4), dùng để vẽ thanh trên biểu đồ lộ trình.",
   "stages": [
     {
-      "when": { "vi": "Năm 1", "en": "Year 1" },
+      "from": 1, "to": 1,
       "status": "doing",
+      "title": { "vi": "Nền tảng", "en": "Foundations" },
       "goal": {
         "vi": "Python, SQL, xác suất thống kê, đại số tuyến tính, Git, mạng máy tính cơ bản, tiếng Anh kỹ thuật",
         "en": "Python, SQL, probability and statistics, linear algebra, Git, networking basics, technical English"
@@ -11,8 +12,9 @@
       "proof": { "vi": "Repo GitHub, bài tập tự làm", "en": "GitHub repos, self-made exercises" }
     },
     {
-      "when": { "vi": "Năm 2", "en": "Year 2" },
+      "from": 2, "to": 2,
       "status": "planned",
+      "title": { "vi": "Machine learning + dự án đầu tay", "en": "Machine learning + first project" },
       "goal": {
         "vi": "Machine learning, chuỗi thời gian, phát hiện bất thường, 4G/5G cơ bản; hoàn thành dự án dự báo lưu lượng; thử Verilog/FPGA",
         "en": "Machine learning, time series, anomaly detection, 4G/5G basics; finish the traffic forecasting project; try Verilog/FPGA"
@@ -20,8 +22,9 @@
       "proof": { "vi": "Dự án hoàn chỉnh có README", "en": "A complete project with a README" }
     },
     {
-      "when": { "vi": "Năm 2–3", "en": "Years 2–3" },
+      "from": 2, "to": 3,
       "status": "planned",
+      "title": { "vi": "Thi đấu với dữ liệu thật", "en": "Real-data competitions" },
       "goal": {
         "vi": "Thi đấu với dữ liệu thật (ví dụ Viettel AI Race)",
         "en": "Compete on real data (e.g. Viettel AI Race)"
@@ -29,8 +32,9 @@
       "proof": { "vi": "Thứ hạng hoặc bài nộp", "en": "Ranking or submission" }
     },
     {
-      "when": { "vi": "Năm 3", "en": "Year 3" },
+      "from": 3, "to": 3,
       "status": "planned",
+      "title": { "vi": "Thực tập", "en": "Internship" },
       "goal": {
         "vi": "Thực tập ở nhà mạng, hãng thiết bị hoặc công ty dữ liệu",
         "en": "Internship at a network operator, equipment vendor or data company"
@@ -38,17 +42,19 @@
       "proof": { "vi": "Mô tả công việc kèm số liệu", "en": "Job description with figures" }
     },
     {
-      "when": { "vi": "Năm 3–4", "en": "Years 3–4" },
+      "from": 3, "to": 4,
       "status": "planned",
+      "title": { "vi": "Dự án end-to-end", "en": "End-to-end project" },
       "goal": {
-        "vi": "Dự án end-to-end: dữ liệu → mô hình → triển khai → đánh giá",
-        "en": "End-to-end project: data → model → deployment → evaluation"
+        "vi": "Dữ liệu → mô hình → triển khai → đánh giá",
+        "en": "Data → model → deployment → evaluation"
       },
       "proof": { "vi": "Ứng dụng chạy được, video demo", "en": "Working app, demo video" }
     },
     {
-      "when": { "vi": "Song song", "en": "Throughout" },
+      "from": 1, "to": 4,
       "status": "planned",
+      "title": { "vi": "Tiếng Anh, báo cáo, thuyết trình", "en": "English, writing, presenting" },
       "goal": {
         "vi": "Tiếng Anh (IELTS/TOEIC), viết báo cáo, thuyết trình",
         "en": "English (IELTS/TOEIC), report writing, presenting"

@@ -82,6 +82,12 @@ Trong `content/projects.json`, thêm một khối vào mảng `projects`, cách 
 {
   "title": { "vi": "Tên dự án", "en": "Project name" },
   "status": "doing",
+  "visual": "",
+  "summary": { "vi": "Một câu tóm tắt, hiện ngay trên thẻ", "en": "One-line summary shown on the card" },
+  "facts": [
+    { "k": { "vi": "Dữ liệu", "en": "Data" }, "v": { "vi": "Ngắn gọn", "en": "Short" } },
+    { "k": { "vi": "Mô hình", "en": "Models" }, "v": { "vi": "Ngắn gọn", "en": "Short" } }
+  ],
   "problem": { "vi": "Dự án giải quyết bài toán gì?", "en": "What problem does it solve?" },
   "data": { "vi": "Dùng dữ liệu nào, lấy ở đâu?", "en": "Which data, from where?" },
   "method": { "vi": "Làm bằng cách nào, đánh giá ra sao?", "en": "How was it done and evaluated?" },
@@ -92,11 +98,23 @@ Trong `content/projects.json`, thêm một khối vào mảng `projects`, cách 
 }
 ```
 
-Chưa có kết quả thì để `"result": ""`. Khi có số liệu, viết cụ thể, ví dụ "MAE giảm 18% so với mô hình mốc".
+- `summary` và `facts` hiện ngay trên thẻ, nên viết **thật ngắn**. `problem`, `data`, `method`, `result` nằm trong mục "Chi tiết kỹ thuật" thu gọn, có thể viết dài.
+- `visual`: để `"forecast"` thì vẽ biểu đồ dự báo lưu lượng, để `""` thì vẽ hình lưới ô mạng mặc định.
+- Chưa có kết quả thì để `"result": ""`. Khi có số liệu, viết cụ thể, ví dụ "MAE giảm 18% so với mô hình mốc".
 
-### Đánh dấu xong một mốc lộ trình
+### Lộ trình (biểu đồ Gantt)
 
-Trong `content/roadmap.json`, đổi `"status"` của mốc đó thành `"done"`. Chấm tròn sẽ chuyển màu xanh lá.
+Mỗi mốc trong `content/roadmap.json` có:
+
+- `from`, `to`: năm học bắt đầu và kết thúc, từ 1 đến 4. Ví dụ `"from": 2, "to": 3` vẽ thanh trải từ năm 2 đến hết năm 3.
+- `title`: tên ngắn hiện trên biểu đồ. `goal` và `proof` hiện khi bấm vào mốc.
+- Xong một mốc thì đổi `"status"` thành `"done"`: thanh chuyển sang màu đen đặc.
+
+Vạch đỏ "Hôm nay" tự tính theo ngày hiện tại, coi khoá học bắt đầu từ tháng 9 năm `years.start` trong `profile.json`.
+
+### Bài toán quan tâm và icon
+
+Trong `profile.json`, mỗi mục của `interests` có `icon` là một trong: `forecast`, `alert`, `energy`, `assistant`. Trong `skills.json`, mỗi nhóm có `icon` là một trong: `ai`, `telecom`, `deploy`.
 
 ### Thêm thành tích, chứng chỉ, thực tập
 

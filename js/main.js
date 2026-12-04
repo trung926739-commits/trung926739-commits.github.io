@@ -1,75 +1,63 @@
 /* ============================================================
    main.js: đọc nội dung từ thư mục content/ rồi "vẽ" ra trang
-   Ý tưởng: nội dung (JSON) tách khỏi giao diện (HTML/CSS),
-   nên muốn sửa thông tin chỉ cần sửa file JSON, không đụng code.
+   Nội dung (JSON) tách khỏi giao diện (HTML/CSS): muốn sửa thông tin
+   chỉ cần sửa file JSON, không đụng vào code.
    ============================================================ */
 {
-  // Ngôn ngữ hiện tại. Bước sau sẽ thêm nút chuyển Tiếng Việt / English.
   let lang = "vi";
 
-  // Chữ cố định của giao diện (không phải nội dung cá nhân)
+  /* ---------- Chữ cố định của giao diện ---------- */
   const UI = {
     vi: {
-      navAbout: "Giới thiệu", navSkills: "Kỹ năng", navProjects: "Dự án", navRoadmap: "Lộ trình", navContact: "Liên hệ",
+      navAbout: "Giới thiệu", navSkills: "Kỹ năng", navProjects: "Dự án", navRoadmap: "Lộ trình", navAch: "Thành tích", navContact: "Liên hệ",
       ctaProjects: "Xem dự án", ctaContact: "Liên hệ",
-      chartCap: "Minh hoạ bài toán: dự báo lưu lượng mạng và phát hiện bất thường (dữ liệu giả lập)",
-      aboutTitle: "Giới thiệu", profileTitle: "Hồ sơ nhanh", interestsTitle: "Bài toán tôi quan tâm",
       fSchool: "Trường", fProgram: "Ngành", fYears: "Khoá", fFocus: "Định hướng",
-      pName: "Họ tên", pSchool: "Trường", pProgram: "Ngành", pYears: "Khoá học", pPlace: "Khu vực", pEmail: "Email", pGithub: "GitHub", pLinkedin: "LinkedIn",
-      todo: "Chưa cập nhật",
-      cHistory: "Lưu lượng đã đo", cForecast: "Dự báo", cNow: "Hiện tại", cAnomaly: "Bất thường",
-      skillsTitle: "Kỹ năng", skillsIntro: "Ba mảng tôi cần để làm AI cho mạng viễn thông. Mỗi kỹ năng ghi rõ trạng thái thật.",
-      projectsTitle: "Dự án", projectsIntro: "Mỗi dự án ghi bài toán, dữ liệu, phương pháp và kết quả đo được khi hoàn thành.",
-      roadmapTitle: "Lộ trình 4 năm", roadmapIntro: "Mục tiêu từng giai đoạn và bằng chứng tôi sẽ dùng để chứng minh. Mốc nào xong sẽ được đánh dấu.",
-      // Trạng thái: kỹ năng dùng "Đã học/Đang học", dự án và lộ trình dùng "Đã hoàn thành/Đang làm"
+      aboutTitle: "Giới thiệu", interestsTitle: "Bài toán tôi quan tâm",
+      skillsTitle: "Kỹ năng", projectsTitle: "Dự án", roadmapTitle: "Lộ trình 4 năm",
+      roadmapIntro: "Bấm vào từng mốc để xem mục tiêu và bằng chứng.",
+      achTitle: "Thành tích và hoạt động", contactTitle: "Liên hệ",
+      contactIntro: "Rất vui được trao đổi về thực tập, làm thêm hoặc học hỏi từ anh chị trong ngành.",
       sk_done: "Đã học", sk_doing: "Đang học", sk_planned: "Dự định",
       st_done: "Đã hoàn thành", st_doing: "Đang làm", st_planned: "Dự định",
-      count: n => `${n} kỹ năng`,
-      pProblem: "Bài toán", pData: "Dữ liệu", pMethod: "Phương pháp", pResult: "Kết quả",
-      noResult: "Sẽ cập nhật số liệu cụ thể khi dự án hoàn thành.",
-      pCode: "Mã nguồn", pDemo: "Demo", noLink: "Chưa có link",
-      proof: "Bằng chứng",
-      navAch: "Thành tích", achTitle: "Thành tích và hoạt động",
-      achIntro: "Cuộc thi, chứng chỉ và kinh nghiệm thực tập. Chỉ ghi những gì đã có thật.",
+      skCount: (a, n) => `${a}/${n} đã bắt đầu`,
+      details: "Chi tiết kỹ thuật", pProblem: "Bài toán", pData: "Dữ liệu", pMethod: "Phương pháp", pResult: "Kết quả",
+      noResult: "Sẽ cập nhật số liệu khi dự án hoàn thành.",
+      pCode: "Mã nguồn", pDemo: "Demo", noLink: "chưa có",
+      illus: "Minh hoạ · dữ liệu giả lập",
+      cHistory: "Lưu lượng đã đo", cForecast: "Dự báo", cNow: "Hiện tại", cAnomaly: "Bất thường",
+      year: n => `Năm ${n}`, today: "Hôm nay", goal: "Mục tiêu", proof: "Bằng chứng",
       achEmptyTitle: "Chưa có mục nào",
-      achEmpty: "Tôi mới bắt đầu năm nhất. Mục này sẽ được cập nhật khi tôi tham gia cuộc thi, nhận chứng chỉ hoặc đi thực tập.",
+      achEmpty: "Sẽ cập nhật khi có cuộc thi, chứng chỉ hoặc kỳ thực tập đầu tiên.",
       achTypes: { competition: "Cuộc thi", certificate: "Chứng chỉ", internship: "Thực tập", activity: "Hoạt động" },
-      contactTitle: "Liên hệ",
-      contactIntro: "Tôi rất vui được trao đổi về cơ hội thực tập, làm thêm, dự án học tập hoặc đơn giản là học hỏi từ anh chị đi trước trong ngành.",
       sendMail: "Gửi email", copyMail: "Chép địa chỉ email", copied: "Đã chép địa chỉ email.", copyFail: "Không chép được, bạn hãy bôi đen địa chỉ email để chép.",
-      cv: "Tải CV (PDF)", cvSoon: "CV đang được chuẩn bị",
+      cv: "Tải CV (PDF)", cvSoon: "CV đang được chuẩn bị", todo: "Chưa cập nhật",
       toTop: "Lên đầu trang ↑", menuOpen: "Mở menu",
       theme: { auto: "Giao diện: tự động theo máy", light: "Giao diện: sáng", dark: "Giao diện: tối" },
       loadErr: "Không đọc được file trong thư mục content/. Hãy chạy trang qua một server nhỏ, ví dụ: python -m http.server, rồi mở http://localhost:8000"
     },
     en: {
-      navAbout: "About", navSkills: "Skills", navProjects: "Projects", navRoadmap: "Roadmap", navContact: "Contact",
+      navAbout: "About", navSkills: "Skills", navProjects: "Projects", navRoadmap: "Roadmap", navAch: "Achievements", navContact: "Contact",
       ctaProjects: "See projects", ctaContact: "Contact",
-      chartCap: "Illustration of the problem: network traffic forecasting and anomaly detection (simulated data)",
-      aboutTitle: "About", profileTitle: "Quick profile", interestsTitle: "Problems I care about",
       fSchool: "School", fProgram: "Programme", fYears: "Class of", fFocus: "Focus",
-      pName: "Name", pSchool: "School", pProgram: "Programme", pYears: "Years", pPlace: "Location", pEmail: "Email", pGithub: "GitHub", pLinkedin: "LinkedIn",
-      todo: "Not yet added",
-      cHistory: "Measured traffic", cForecast: "Forecast", cNow: "Now", cAnomaly: "Anomaly",
-      skillsTitle: "Skills", skillsIntro: "The three areas I need for AI in telecom networks. Each skill shows its real status.",
-      projectsTitle: "Projects", projectsIntro: "Each project lists the problem, data, method and measured results once finished.",
-      roadmapTitle: "Four-year roadmap", roadmapIntro: "Goals for each stage and the evidence I will use to show them. Finished milestones get marked.",
+      aboutTitle: "About", interestsTitle: "Problems I care about",
+      skillsTitle: "Skills", projectsTitle: "Projects", roadmapTitle: "Four-year roadmap",
+      roadmapIntro: "Tap a milestone to see its goal and evidence.",
+      achTitle: "Achievements and activities", contactTitle: "Contact",
+      contactIntro: "Happy to talk about internships, part-time work, or learning from people in the field.",
       sk_done: "Learned", sk_doing: "Learning", sk_planned: "Planned",
       st_done: "Completed", st_doing: "In progress", st_planned: "Planned",
-      count: n => `${n} skills`,
-      pProblem: "Problem", pData: "Data", pMethod: "Method", pResult: "Result",
-      noResult: "Concrete figures will be added when the project is finished.",
-      pCode: "Source code", pDemo: "Demo", noLink: "No link yet",
-      proof: "Evidence",
-      navAch: "Achievements", achTitle: "Achievements and activities",
-      achIntro: "Competitions, certificates and internships. Only things that actually happened.",
+      skCount: (a, n) => `${a}/${n} started`,
+      details: "Technical details", pProblem: "Problem", pData: "Data", pMethod: "Method", pResult: "Result",
+      noResult: "Figures will be added when the project is finished.",
+      pCode: "Source code", pDemo: "Demo", noLink: "not yet",
+      illus: "Illustration · simulated data",
+      cHistory: "Measured traffic", cForecast: "Forecast", cNow: "Now", cAnomaly: "Anomaly",
+      year: n => `Year ${n}`, today: "Today", goal: "Goal", proof: "Evidence",
       achEmptyTitle: "Nothing here yet",
-      achEmpty: "I'm just starting my first year. This section will be updated when I join competitions, earn certificates or do internships.",
+      achEmpty: "Will be updated after my first competition, certificate or internship.",
       achTypes: { competition: "Competition", certificate: "Certificate", internship: "Internship", activity: "Activity" },
-      contactTitle: "Contact",
-      contactIntro: "I'm happy to talk about internships, part-time work, study projects, or simply to learn from people already working in the field.",
       sendMail: "Send an email", copyMail: "Copy email address", copied: "Email address copied.", copyFail: "Couldn't copy. Please select the email address to copy it.",
-      cv: "Download CV (PDF)", cvSoon: "CV in preparation",
+      cv: "Download CV (PDF)", cvSoon: "CV in preparation", todo: "Not yet added",
       toTop: "Back to top ↑", menuOpen: "Open menu",
       theme: { auto: "Theme: follow device", light: "Theme: light", dark: "Theme: dark" },
       loadErr: "Could not read the files in content/. Run the site through a small server, e.g. python -m http.server, then open http://localhost:8000"
@@ -83,17 +71,36 @@
   const tr = v => (v && typeof v === "object" && !Array.isArray(v)) ? (v[lang] ?? v.vi) : v;
   const t = key => UI[lang][key];
 
-  // Đọc một file JSON.
-  // cache: "no-cache" = mỗi lần mở trang đều hỏi lại máy chủ xem file có đổi không,
-  // nên sửa JSON xong là người xem thấy ngay, không cần tăng số phiên bản.
+  // Đọc một file JSON. cache: "no-cache" = luôn hỏi lại máy chủ, sửa JSON là thấy ngay.
   const load = name => fetch(`content/${name}.json`, { cache: "no-cache" }).then(r => {
     if (!r.ok) throw new Error(name);
     return r.json();
   });
 
-  let C = {}; // toàn bộ nội dung sau khi đọc
+  let C = {};
 
-  /* ---------- Điền chữ giao diện cho các thẻ có data-ui ---------- */
+  /* ---------- Bộ biểu tượng (icon) vẽ bằng đường nét SVG ---------- */
+  const ICONS = {
+    forecast: '<path d="M3 20h18"/><path d="M4 16l4-5 4 3 4-6"/><path d="M16 8l4-3" stroke-dasharray="2 2.5"/>',
+    alert: '<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.01"/>',
+    energy: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+    assistant: '<path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/>',
+    ai: '<circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 7l3 3.5M7 17l3-3.5M14 10.5L17 7M14 13.5l3 3.5"/>',
+    telecom: '<path d="M12 9v12M8 21h8M9.5 21L12 9l2.5 12"/><path d="M8 7a5 5 0 0 1 8 0M5.5 4.5a9 9 0 0 1 13 0"/>',
+    deploy: '<rect x="3" y="4" width="18" height="5" rx="1"/><rect x="3" y="11" width="18" height="5" rx="1"/><path d="M7 6.5h.01M7 13.5h.01M8 20h8M12 16v4"/>',
+    competition: '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8"/>',
+    certificate: '<rect x="3" y="4" width="18" height="13" rx="1"/><path d="M7 9h10M7 12h6"/><circle cx="17" cy="17" r="2.5"/><path d="M16 19l-1 3M18 19l1 3"/>',
+    internship: '<rect x="3" y="7" width="18" height="13" rx="1"/><path d="M9 7V4h6v3M3 12h18"/>',
+    activity: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>'
+  };
+  const icon = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[k] || ICONS.forecast}</svg>`;
+
+  /* ---------- Nhãn trạng thái ---------- */
+  const STATUSES = ["done", "doing", "planned"];
+  const okStatus = s => STATUSES.includes(s) ? s : "planned";
+  const badge = (s, kind = "st") => `<span class="st ${okStatus(s)}">${esc(t(`${kind}_${okStatus(s)}`))}</span>`;
+
+  /* ---------- Chữ giao diện cho các thẻ có data-ui ---------- */
   function renderUI() {
     document.documentElement.lang = lang;
     document.querySelectorAll("[data-ui]").forEach(el => { el.textContent = t(el.dataset.ui); });
@@ -105,63 +112,107 @@
   function renderHero() {
     const p = C.profile;
     const parts = p.name.split(" ");
-    const last = parts.splice(-2).join(" ");      // "Minh Trung" tô màu, phần đầu giữ màu trắng
-    $("name").innerHTML = `${esc(parts.join(" "))}<br><span>${esc(last)}</span>`;
+    const last = parts.splice(-2).join(" ");
+    $("name").innerHTML = `${esc(parts.join(" "))}<br>${esc(last)}`;
     $("mono").textContent = p.initials;
     $("brandName").textContent = p.name;
     $("status").textContent = tr(p.status);
     $("tagline").textContent = tr(p.tagline);
-    const facts = [
-      [t("fSchool"), p.school.short],
-      [t("fProgram"), tr(p.program)],
-      [t("fYears"), `${p.years.start} – ${p.years.end}`],
-      [t("fFocus"), tr(p.focus)]
-    ];
+    const facts = [[t("fSchool"), p.school.short], [t("fProgram"), tr(p.program)], [t("fYears"), `${p.years.start} – ${p.years.end}`], [t("fFocus"), tr(p.focus)]];
     $("facts").innerHTML = facts.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("");
-    drawChart();
+  }
+
+  /* Hình trạm phát sóng (BTS): cột thép, 3 tấm anten, chảo vi ba,
+     các vòng sóng vô tuyến và lưới ô mạng hình lục giác phía sau.
+     Vẽ một lần vì hình không có chữ, không phụ thuộc ngôn ngữ. */
+  function drawTower() {
+    const W = 520, H = 520, cx = 250, gy = 508;
+    let g = "";
+    // Lưới ô mạng lục giác: mỗi ô là vùng phủ sóng của một trạm
+    const R = 30, hw = Math.sqrt(3) * R;
+    const hex = (x, y) => Array.from({ length: 6 }, (_, i) => {
+      const a = Math.PI / 180 * (60 * i - 30);
+      return `${(x + R * Math.cos(a)).toFixed(1)},${(y + R * Math.sin(a)).toFixed(1)}`;
+    }).join(" ");
+    for (let row = 0; row < 12; row++) {
+      for (let col = 0; col < 11; col++) {
+        const x = col * hw + (row % 2 ? hw / 2 : 0), y = row * R * 1.5;
+        const hot = row === 6 && col === 8;
+        g += `<polygon points="${hex(x, y)}" fill="${hot ? "#e10600" : "#fff"}" fill-opacity="${hot ? .55 : ((row * 7 + col * 3) % 9 === 0 ? .05 : 0)}" stroke="#fff" stroke-opacity=".08"/>`;
+      }
+    }
+    // Sóng vô tuyến phát ra từ anten, sang phải và sang trái
+    const ay = 118;
+    const arc = (r, side, op, color = "#fff", w = 2) => {
+      const a = 38 * Math.PI / 180, s = side;
+      const x1 = cx + s * r * Math.cos(a), y1 = ay - r * Math.sin(a), x2 = cx + s * r * Math.cos(a), y2 = ay + r * Math.sin(a);
+      return `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} A${r} ${r} 0 0 ${s > 0 ? 1 : 0} ${x2.toFixed(1)} ${y2.toFixed(1)}" fill="none" stroke="${color}" stroke-opacity="${op}" stroke-width="${w}" stroke-linecap="round"/>`;
+    };
+    [60, 105, 150, 195, 240].forEach((r, i) => {
+      g += arc(r, 1, .55 - i * .1, i === 2 ? "#e10600" : "#fff", i === 2 ? 3 : 2);
+      g += arc(r, -1, .3 - i * .05);
+    });
+    // Mặt đất và bóng đổ
+    g += `<line x1="0" y1="${gy}" x2="${W}" y2="${gy}" stroke="#fff" stroke-opacity=".25"/>`;
+    g += `<ellipse cx="${cx + 14}" cy="${gy + 2}" rx="90" ry="6" fill="#000" opacity=".6"/>`;
+    // Cột thép dạng giàn: 2 chân thu hẹp dần, giằng chéo hình chữ X
+    const top = 150, lb = cx - 62, rb = cx + 62, lt = cx - 16, rt = cx + 16, N = 9;
+    const at = (k) => { const f = k / N; return { y: gy - (gy - top) * f, l: lb + (lt - lb) * f, r: rb + (rt - rb) * f }; };
+    for (let k = 0; k < N; k++) {
+      const a = at(k), b = at(k + 1);
+      g += `<line x1="${a.l}" y1="${a.y}" x2="${b.r}" y2="${b.y}" stroke="#a1a1aa" stroke-width="1.3"/>`;
+      g += `<line x1="${a.r}" y1="${a.y}" x2="${b.l}" y2="${b.y}" stroke="#71717a" stroke-width="1.3"/>`;
+      g += `<line x1="${b.l}" y1="${b.y}" x2="${b.r}" y2="${b.y}" stroke="#a1a1aa" stroke-width="1.3"/>`;
+    }
+    g += `<line x1="${lb}" y1="${gy}" x2="${lt}" y2="${top}" stroke="#e4e4e7" stroke-width="4" stroke-linecap="round"/>`;
+    g += `<line x1="${rb}" y1="${gy}" x2="${rt}" y2="${top}" stroke="#a1a1aa" stroke-width="4" stroke-linecap="round"/>`;
+    // Cột đỉnh và đèn báo không đỏ
+    g += `<line x1="${cx}" y1="${top}" x2="${cx}" y2="46" stroke="#e4e4e7" stroke-width="3"/>`;
+    g += `<circle cx="${cx}" cy="42" r="9" fill="#e10600" opacity=".3"/><circle cx="${cx}" cy="42" r="4.5" fill="#e10600"/>`;
+    // Sàn đặt anten
+    g += `<rect x="${cx - 40}" y="${top - 4}" width="80" height="6" fill="#d4d4d8"/>`;
+    // 3 tấm anten: mặt sáng bên trái, mặt tối bên phải
+    [[cx - 38, 0], [cx - 7, -6], [cx + 24, 0]].forEach(([x, dy]) => {
+      g += `<rect x="${x}" y="${88 + dy}" width="14" height="${58 - dy}" rx="2" fill="#f4f4f5"/>`;
+      g += `<rect x="${x + 8}" y="${88 + dy}" width="6" height="${58 - dy}" rx="2" fill="#a1a1aa"/>`;
+    });
+    // Chảo vi ba (truyền dẫn về mạng lõi)
+    const dy0 = 250, dx0 = cx + 52;
+    g += `<line x1="${cx + 24}" y1="${dy0}" x2="${dx0 - 10}" y2="${dy0}" stroke="#a1a1aa" stroke-width="3"/>`;
+    g += `<ellipse cx="${dx0}" cy="${dy0}" rx="10" ry="20" fill="#e4e4e7"/><ellipse cx="${dx0 + 3}" cy="${dy0}" rx="5" ry="12" fill="#a1a1aa"/>`;
+    // Gói dữ liệu đi dọc vòng sóng
+    [[150, -20], [195, 12], [240, -6], [105, 25]].forEach(([r, deg]) => {
+      const a = deg * Math.PI / 180;
+      g += `<rect x="${(cx + r * Math.cos(a) - 4).toFixed(1)}" y="${(ay + r * Math.sin(a) - 4).toFixed(1)}" width="8" height="8" fill="#fff"/>`;
+    });
+    $("towerArt").innerHTML = g;
   }
 
   /* ---------- 2. Giới thiệu ---------- */
   function renderAbout() {
     const p = C.profile;
     $("aboutText").innerHTML = tr(p.about).map(s => `<p>${esc(s)}</p>`).join("");
-    const link = (url, label) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>` : `<span class="todo">${esc(t("todo"))}</span>`;
-    const rows = [
-      [t("pName"), esc(p.name)],
-      [t("pSchool"), `${esc(tr(p.school))} (${esc(p.school.short)})`],
-      [t("pProgram"), esc(tr(p.program))],
-      [t("pYears"), `${p.years.start} – ${p.years.end}`],
-      [t("pPlace"), esc(tr(p.location))],
-      [t("pEmail"), p.email ? esc(p.email) : `<span class="todo">${esc(t("todo"))}</span>`],
-      [t("pGithub"), link(p.github, p.github.replace(/^https?:\/\//, ""))],
-      [t("pLinkedin"), link(p.linkedin, p.linkedin.replace(/^https?:\/\//, ""))]
-    ];
-    $("profile").innerHTML = rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${v}</dd>`).join("");
-    $("interests").innerHTML = tr(p.interests).map(s => `<li>${esc(s)}</li>`).join("");
+    $("interests").innerHTML = p.interests.map(i => `<div class="tile"><span class="ico">${icon(i.icon)}</span><b>${esc(tr(i))}</b></div>`).join("");
   }
 
-  /* ---------- Nhãn trạng thái ----------
-     kind = "sk" cho kỹ năng (Đã học / Đang học / Dự định)
-     kind = "st" cho dự án, lộ trình (Đã hoàn thành / Đang làm / Dự định)
-     Nếu gõ sai giá trị trong JSON, coi như "planned" để không hiển thị sai. */
-  const STATUSES = ["done", "doing", "planned"];
-  const okStatus = s => STATUSES.includes(s) ? s : "planned";
-  const badge = (s, kind = "st") => `<span class="st ${okStatus(s)}">${esc(t(`${kind}_${okStatus(s)}`))}</span>`;
-
-  /* ---------- 3. Kỹ năng ---------- */
+  /* ---------- 3. Kỹ năng: mỗi kỹ năng là một chấm tròn ---------- */
   function renderSkills() {
     const groups = C.skills.groups;
-    // Đếm số kỹ năng theo từng trạng thái để làm chú thích phía trên
     const all = groups.flatMap(g => g.items);
     $("skillsLegend").innerHTML = STATUSES
       .map(s => [s, all.filter(i => okStatus(i.status) === s).length])
       .filter(([, n]) => n > 0)
-      .map(([s, n]) => `${badge(s, "sk")}<span>${n}</span>`).join("");
-    $("skillGroups").innerHTML = groups.map(g => `
-      <div class="panel sgroup">
-        <h3>${esc(tr(g.title))}<small>${esc(t("count")(g.items.length))}</small></h3>
-        ${g.items.map(i => `<div class="skill"><span>${esc(tr(i.name))}</span>${badge(i.status, "sk")}</div>`).join("")}
-      </div>`).join("");
+      .map(([s, n]) => `<span><i class="dot ${s}"></i>${esc(t("sk_" + s))} · ${n}</span>`).join("");
+    $("skillGroups").innerHTML = groups.map(g => {
+      const started = g.items.filter(i => okStatus(i.status) !== "planned").length;
+      return `
+      <div class="sgroup">
+        <span class="ico">${icon(g.icon)}</span>
+        <div><h3>${esc(tr(g.title))}</h3><p class="count">${esc(t("skCount")(started, g.items.length))}</p></div>
+        <div class="dots">${g.items.map(i => `<i class="dot ${okStatus(i.status)}" title="${esc(tr(i.name))}"></i>`).join("")}</div>
+        <div class="snames">${g.items.map(i => `<span class="${okStatus(i.status)}">${esc(tr(i.name))}</span>`).join("")}</div>
+      </div>`;
+    }).join("");
   }
 
   /* ---------- 4. Dự án ---------- */
@@ -169,50 +220,126 @@
     const link = (url, label) => url
       ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>`
       : `<span class="todo">${esc(label)}: ${esc(t("noLink"))}</span>`;
-    $("projectList").innerHTML = C.projects.projects.map(p => `
+    $("projectList").innerHTML = C.projects.projects.map((p, i) => `
       <article class="proj">
-        <div class="ptop">${badge(p.status)}</div>
-        <h3>${esc(tr(p.title))}</h3>
-        <div class="pgrid">
-          <div><h4>${esc(t("pProblem"))}</h4><p>${esc(tr(p.problem))}</p></div>
-          <div><h4>${esc(t("pData"))}</h4><p>${esc(tr(p.data))}</p></div>
-          <div><h4>${esc(t("pMethod"))}</h4><p>${esc(tr(p.method))}</p></div>
-        </div>
-        <div class="result"><b>${esc(t("pResult"))}:</b> ${tr(p.result) ? esc(tr(p.result)) : `<span class="todo">${esc(t("noResult"))}</span>`}</div>
-        <div class="pfoot">
+        <div class="pvis"><svg data-visual="${esc(p.visual || "")}" data-i="${i}" aria-hidden="true"></svg><span class="cap">${esc(t("illus"))}</span></div>
+        <div class="pbody">
+          <div>${badge(p.status)}</div>
+          <h3>${esc(tr(p.title))}</h3>
+          <p>${esc(tr(p.summary))}</p>
+          <dl class="pfacts">${(p.facts || []).map(f => `<div><dt>${esc(tr(f.k))}</dt><dd>${esc(tr(f.v))}</dd></div>`).join("")}</dl>
           <div class="chips">${p.stack.map(s => `<span>${esc(s)}</span>`).join("")}</div>
           <div class="plinks">${link(p.github, t("pCode"))}${link(p.demo, t("pDemo"))}</div>
+          <details>
+            <summary>${esc(t("details"))}</summary>
+            <div class="pdetail">
+              <p><b>${esc(t("pProblem"))}</b>${esc(tr(p.problem))}</p>
+              <p><b>${esc(t("pData"))}</b>${esc(tr(p.data))}</p>
+              <p><b>${esc(t("pMethod"))}</b>${esc(tr(p.method))}</p>
+              <p><b>${esc(t("pResult"))}</b>${tr(p.result) ? esc(tr(p.result)) : `<span class="todo">${esc(t("noResult"))}</span>`}</p>
+            </div>
+          </details>
         </div>
       </article>`).join("");
+    document.querySelectorAll(".pvis svg").forEach(s => visRO.observe(s));
   }
 
-  /* ---------- 5. Lộ trình ---------- */
+  /* Biểu đồ minh hoạ dự báo lưu lượng (dữ liệu giả lập, KHÔNG phải kết quả).
+     Vẽ theo đúng kích thước thật của khung để chữ không bị méo. */
+  const HOURS = 24 * 5, NOW = 24 * 4, ANOM = 24 * 2 + 15;
+  // Nhịp một ngày: thấp lúc rạng sáng, cao vào buổi tối (đường cong mượt)
+  const traffic = h => { const a = (h % 24 - 10) / 24 * Math.PI * 2; return 0.48 + 0.26 * Math.sin(a) + 0.08 * Math.sin(2 * a - 0.6); };
+  const series = Array.from({ length: HOURS + 1 }, (_, h) => traffic(h) + (h === ANOM ? 0.42 : 0));
+
+  function drawForecast(s) {
+    const W = s.clientWidth, H = s.clientHeight;
+    if (!W || !H) return;
+    const small = W < 460;
+    const m = { l: 20, r: small ? 20 : 78, t: 44, b: 44 };
+    const x = h => m.l + h / HOURS * (W - m.l - m.r);
+    const y = v => m.t + (1 - v / 1.2) * (H - m.t - m.b);
+    const path = (a, b, f) => Array.from({ length: b - a + 1 }, (_, i) => `${i ? "L" : "M"}${x(a + i).toFixed(1)} ${y(f(a + i)).toFixed(1)}`).join(" ");
+    let up = "", lo = "";
+    for (let h = NOW; h <= HOURS; h++) {
+      const w = 0.04 + (h - NOW) / 24 * 0.12, v = traffic(h);
+      up += `${h === NOW ? "M" : "L"}${x(h).toFixed(1)} ${y(v + w).toFixed(1)} `;
+      lo = `L${x(h).toFixed(1)} ${y(v - w).toFixed(1)} ` + lo;
+    }
+    const txt = (tx, ty, str, col = "#a1a1aa", anchor = "start") => `<text x="${tx}" y="${ty}" font-size="13" font-family="Inter,sans-serif" fill="${col}" text-anchor="${anchor}">${esc(str)}</text>`;
+    let g = "";
+    for (let d = 1; d <= 4; d++) g += `<line x1="${x(d * 24)}" x2="${x(d * 24)}" y1="${m.t}" y2="${H - m.b}" stroke="#fff" stroke-opacity=".07"/>`;
+    g += `<path d="${path(0, NOW, h => series[h])} L${x(NOW)} ${y(0)} L${x(0)} ${y(0)}Z" fill="#fff" fill-opacity=".08"/>`;
+    g += `<path d="${path(0, NOW, h => series[h])}" fill="none" stroke="#e4e4e7" stroke-width="2"/>`;
+    g += `<path d="${up}${lo}Z" fill="#fff" fill-opacity=".1"/>`;
+    g += `<path d="${path(NOW, HOURS, traffic)}" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 5"/>`;
+    g += `<line x1="${x(NOW)}" x2="${x(NOW)}" y1="${m.t - 14}" y2="${H - m.b}" stroke="#fff" stroke-opacity=".5"/>`;
+    const ax = x(ANOM), ay = y(series[ANOM]);
+    g += `<circle cx="${ax}" cy="${ay}" r="12" fill="none" stroke="#e10600" stroke-width="2"/><circle cx="${ax}" cy="${ay}" r="4.5" fill="#e10600"/>`;
+    g += txt(m.l, 26, t("cHistory"));
+    g += txt(x(NOW) + 8, 26, t("cNow"), "#fff");
+    g += txt(ax + 18, ay + 4, t("cAnomaly"), "#ff4d45");
+    if (!small) g += txt(W - m.r + 8, y(traffic(HOURS)) + 4, t("cForecast"), "#fff");
+    s.innerHTML = g;
+  }
+  // Hình mặc định cho dự án không có visual riêng: lưới ô mạng
+  function drawGrid(s) {
+    const W = s.clientWidth, H = s.clientHeight, n = 16, c = Math.min(W, H) / (n + 4);
+    let g = "";
+    for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+      const v = (Math.sin(i * 1.3) + Math.cos(j * 0.9) + 2) / 4;
+      g += `<rect x="${W / 2 - n * c / 2 + i * c}" y="${H / 2 - n * c / 2 + j * c}" width="${c - 2}" height="${c - 2}" fill="#fff" fill-opacity="${(v * .5).toFixed(2)}"/>`;
+    }
+    s.innerHTML = g;
+  }
+  const drawVisual = s => s.dataset.visual === "forecast" ? drawForecast(s) : drawGrid(s);
+  const visRO = new ResizeObserver(es => es.forEach(e => drawVisual(e.target)));
+
+  /* ---------- 5. Lộ trình dạng biểu đồ Gantt ----------
+     Mỗi mốc là một thanh trải từ năm "from" tới năm "to".
+     Vạch đỏ "Hôm nay" tính theo ngày hiện tại so với khoá học (bắt đầu tháng 9). */
+  let selected = -1;
   function renderRoadmap() {
-    $("roadmapList").innerHTML = C.roadmap.stages.map(s => `
-      <li class="${okStatus(s.status)}">
-        <div class="when">${esc(tr(s.when))}<br>${badge(s.status)}</div>
-        <p class="goal">${esc(tr(s.goal))}</p>
-        <p class="proof"><b>${esc(t("proof"))}</b>${esc(tr(s.proof))}</p>
-      </li>`).join("");
+    const stages = C.roadmap.stages, y0 = C.profile.years.start;
+    if (selected < 0) selected = Math.max(0, stages.findIndex(s => okStatus(s.status) === "doing"));
+    const years = [1, 2, 3, 4].map(n => `<span><b>${esc(t("year")(n))}</b><small>${y0 + n - 1}–${String(y0 + n).slice(2)}</small></span>`).join("");
+    const start = new Date(y0, 8, 1), end = new Date(y0 + 4, 8, 1);
+    const now = (Date.now() - start) / (end - start);
+    const nowLine = now > 0 && now < 1 ? `<div class="gnow" style="--now:${now.toFixed(4)}"><span>${esc(t("today"))}</span></div>` : "";
+    $("gantt").innerHTML = `
+      <div class="ghead"><span></span><div class="gyears">${years}</div></div>
+      ${stages.map((s, i) => {
+        const from = Math.min(4, Math.max(1, s.from || 1)), to = Math.min(4, Math.max(from, s.to || from));
+        const st = okStatus(s.status);
+        return `<button type="button" class="grow" data-i="${i}" aria-pressed="${i === selected}">
+          <span class="glabel"><i class="${st}"></i>${esc(tr(s.title))}</span>
+          <span class="gtrack"><span class="gbar ${st}" style="left:calc(${(from - 1) * 25}% + 4px);width:calc(${(to - from + 1) * 25}% - 8px)"></span></span>
+        </button>`;
+      }).join("")}
+      ${nowLine}`;
+    const s = stages[selected];
+    $("gdetail").innerHTML = s ? `
+      <div><h3>${esc(tr(s.title))} ${badge(s.status)}</h3><p><b>${esc(t("goal"))}</b>${esc(tr(s.goal))}</p></div>
+      <p><b>${esc(t("proof"))}</b>${esc(tr(s.proof))}</p>` : "";
   }
+  $("gantt").addEventListener("click", e => {
+    const row = e.target.closest(".grow");
+    if (!row) return;
+    selected = +row.dataset.i;
+    renderRoadmap();
+  });
 
-  /* ---------- 6. Thành tích ----------
-     Danh sách rỗng thì hiện một ô "chưa có" thay vì để trống trơn. */
+  /* ---------- 6. Thành tích ---------- */
   function renderAchievements() {
     const items = C.achievements.items;
     if (!items.length) {
       $("achList").innerHTML = `
         <div class="empty">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8"/></svg></div>
-          <div>
-            <h3>${esc(t("achEmptyTitle"))}</h3>
-            <p>${esc(t("achEmpty"))}</p>
-            <div class="chips">${Object.values(t("achTypes")).map(s => `<span>${esc(s)}</span>`).join("")}</div>
-          </div>
+          <span class="ico">${icon("competition")}</span>
+          <div><h3>${esc(t("achEmptyTitle"))}</h3><p>${esc(t("achEmpty"))}</p></div>
+          <div class="etypes">${Object.entries(t("achTypes")).map(([k, v]) => `<span title="${esc(v)}">${icon(k)}</span>`).join("")}</div>
         </div>`;
       return;
     }
-    // Mới nhất lên đầu: so sánh chuỗi ngày dạng "2027-05"
     const sorted = [...items].sort((a, b) => String(b.date).localeCompare(String(a.date)));
     $("achList").innerHTML = sorted.map(a => `
       <div class="ach">
@@ -234,13 +361,11 @@
       cta.push(`<a class="btn pri" href="mailto:${esc(p.email)}">${esc(t("sendMail"))}</a>`);
       cta.push(`<button class="btn sec" type="button" id="copyBtn">${esc(t("copyMail"))}</button>`);
     }
-    // Có file CV thì hiện nút tải, chưa có thì hiện nhãn "đang chuẩn bị" (không bấm được)
     cta.push(p.cv
       ? `<a class="btn sec" href="${esc(p.cv)}" target="_blank" rel="noopener">${esc(t("cv"))}</a>`
       : `<span class="btn off">${esc(t("cvSoon"))}</span>`);
     $("contactCta").innerHTML = cta.join("");
     $("copied").textContent = "";
-
     const row = (label, url, text) => url
       ? `<a href="${esc(url)}" target="_blank" rel="noopener"><b>${esc(label)}</b><span>${esc(text)} ↗</span></a>`
       : `<div><b>${esc(label)}</b><span class="todo">${esc(t("todo"))}</span></div>`;
@@ -248,23 +373,18 @@
       (p.email ? `<div><b>Email</b><span>${esc(p.email)}</span></div>` : row("Email", "", "")) +
       row("GitHub", p.github, p.github.replace(/^https?:\/\//, "")) +
       row("LinkedIn", p.linkedin, p.linkedin.replace(/^https?:\/\//, ""));
-
     $("copyright").textContent = `© ${new Date().getFullYear()} ${p.name} · ${tr(p.location)}`;
   }
-
-  // Nút "Chép địa chỉ email": nút được tạo lại mỗi lần vẽ, nên bắt sự kiện ở khung cha
+  // Nút được tạo lại mỗi lần vẽ, nên bắt sự kiện ở khung cha (event delegation)
   $("contactCta").addEventListener("click", async e => {
     if (!e.target.closest("#copyBtn")) return;
     try { await navigator.clipboard.writeText(C.profile.email); $("copied").textContent = t("copied"); }
     catch { $("copied").textContent = t("copyFail"); }
   });
 
-  /* ---------- Chuyển ngôn ngữ ----------
-     Lưu lựa chọn vào localStorage để lần sau mở lại vẫn đúng ngôn ngữ.
-     Dùng try/catch vì một số trình duyệt chặn localStorage. */
+  /* ---------- Chuyển ngôn ngữ (lưu vào localStorage) ---------- */
   const saved = (() => { try { return localStorage.getItem("lang"); } catch { return null; } })();
   if (saved === "vi" || saved === "en") lang = saved;
-
   function setLang(next) {
     lang = next;
     try { localStorage.setItem("lang", next); } catch { /* bỏ qua */ }
@@ -272,19 +392,15 @@
   }
   document.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
 
-  /* ---------- Chế độ sáng / tối ----------
-     CSS đã có sẵn màu cho cả hai chế độ (hàm light-dark trong style.css).
-     JS chỉ cần đặt thuộc tính data-theme="light" hoặc "dark" lên thẻ <html>.
-     "auto" = bỏ thuộc tính đi, để trình duyệt tự theo cài đặt của máy. */
+  /* ---------- Chế độ sáng / tối ---------- */
   const THEMES = ["auto", "light", "dark"];
   const THEME_ICON = {
-    auto: "M12 3a9 9 0 1 0 0 18zM12 3a9 9 0 0 1 0 18",                                   // nửa sáng nửa tối
-    light: "M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4", // mặt trời
-    dark: "M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"                               // mặt trăng
+    auto: "M12 3a9 9 0 1 0 0 18zM12 3a9 9 0 0 1 0 18",
+    light: "M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4",
+    dark: "M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"
   };
   let theme = (() => { try { return localStorage.getItem("theme"); } catch { return null; } })();
   if (!THEMES.includes(theme)) theme = "auto";
-
   function applyTheme() {
     if (theme === "auto") document.documentElement.removeAttribute("data-theme");
     else document.documentElement.setAttribute("data-theme", theme);
@@ -297,59 +413,7 @@
     try { localStorage.setItem("theme", theme); } catch { /* bỏ qua */ }
     applyTheme();
   });
-  applyTheme(); // áp dụng ngay khi mở trang, trước cả khi đọc xong JSON
-
-  /* ---------- Biểu đồ minh hoạ trong hero ----------
-     Lưu lượng giả lập theo nhịp ngày (cao buổi tối, thấp lúc rạng sáng).
-     Đây chỉ là hình minh hoạ, KHÔNG phải kết quả dự án. */
-  const HOURS = 24 * 5, NOW = 24 * 4;            // 5 ngày, "hiện tại" ở cuối ngày thứ 4
-  const traffic = h => {
-    const d = h % 24;
-    return 0.25 + 0.5 * Math.max(0, Math.sin((d - 6) / 24 * Math.PI * 2 - 0.4)) + 0.18 * Math.sin(d / 24 * Math.PI * 4) ** 2;
-  };
-  const ANOM = 24 * 2 + 15;                       // một điểm bất thường giả lập
-  const series = Array.from({ length: HOURS + 1 }, (_, h) => traffic(h) + (h === ANOM ? 0.45 : 0) + 0.03 * Math.sin(h * 2.7));
-
-  function drawChart() {
-    const s = $("chart"), W = s.clientWidth, H = s.clientHeight;
-    if (!W || !H) return;
-    const small = W < 560;
-    const m = { l: 4, r: small ? 8 : 70, t: 34, b: 28 };
-    const x = h => m.l + h / HOURS * (W - m.l - m.r);
-    const y = v => m.t + (1 - v / 1.25) * (H - m.t - m.b);
-    const line = (a, b) => series.slice(a, b + 1).map((v, i) => `${i ? "L" : "M"}${x(a + i).toFixed(1)} ${y(v).toFixed(1)}`).join(" ");
-    // Dải dự báo: trên/dưới đường dự báo một khoảng nới rộng dần
-    let up = "", lo = "";
-    for (let h = NOW; h <= HOURS; h++) {
-      const w = 0.04 + (h - NOW) / 24 * 0.12, v = traffic(h);
-      up += `${h === NOW ? "M" : "L"}${x(h).toFixed(1)} ${y(v + w).toFixed(1)} `;
-      lo = `L${x(h).toFixed(1)} ${y(v - w).toFixed(1)} ` + lo;
-    }
-    let g = "";
-    // lưới ngang và vạch ngày
-    for (let i = 0; i <= 4; i++) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(i * 0.3)}" y2="${y(i * 0.3)}" stroke="#fff" stroke-opacity=".06"/>`;
-    for (let d = 1; d <= 4; d++) g += `<line x1="${x(d * 24)}" x2="${x(d * 24)}" y1="${m.t}" y2="${H - m.b}" stroke="#fff" stroke-opacity=".06"/>`;
-    // vùng dưới đường đã đo
-    g += `<path d="${line(0, NOW)} L${x(NOW)} ${y(0)} L${x(0)} ${y(0)}Z" fill="#ffffff" fill-opacity=".07"/>`;
-    g += `<path d="${line(0, NOW)}" fill="none" stroke="#d4d4d8" stroke-width="2" stroke-linejoin="round"/>`;
-    // dự báo
-    g += `<path d="${up}${lo}Z" fill="#fff" fill-opacity=".08"/>`;
-    const fc = Array.from({ length: HOURS - NOW + 1 }, (_, i) => `${i ? "L" : "M"}${x(NOW + i).toFixed(1)} ${y(traffic(NOW + i)).toFixed(1)}`).join(" ");
-    g += `<path d="${fc}" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 5"/>`;
-    // vạch "hiện tại"
-    g += `<line x1="${x(NOW)}" x2="${x(NOW)}" y1="${m.t - 10}" y2="${H - m.b}" stroke="#fff" stroke-opacity=".45"/>`;
-    // điểm bất thường
-    const ax = x(ANOM), ay = y(series[ANOM]);
-    g += `<circle cx="${ax}" cy="${ay}" r="11" fill="none" stroke="#e10600" stroke-width="2"/><circle cx="${ax}" cy="${ay}" r="4" fill="#e10600"/>`;
-    // nhãn chữ
-    const txt = (tx, ty, s2, anchor = "start", col = "#a1a1aa") => `<text x="${tx}" y="${ty}" font-size="13" font-family="Inter,sans-serif" fill="${col}" text-anchor="${anchor}">${esc(s2)}</text>`;
-    g += txt(m.l, 16, t("cHistory"));
-    g += txt(x(NOW) + 8, 16, t("cNow"), "start", "#fff");
-    g += txt(ax + 16, ay + 4, t("cAnomaly"), "start", "#ff4d45");
-    if (!small) g += txt(W - m.r + 8, y(traffic(HOURS)) + 4, t("cForecast"), "start", "#fff");
-    s.innerHTML = g;
-  }
-  const ro = new ResizeObserver(drawChart);
+  applyTheme();
 
   /* ---------- Menu trên điện thoại ---------- */
   const menu = $("menu"), burger = $("burger");
@@ -361,14 +425,16 @@
     if (e.target.closest("a")) { menu.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); }
   });
 
-  /* ---------- Khởi động: đọc tất cả JSON rồi vẽ trang ---------- */
-  function renderAll() { renderUI(); applyTheme(); renderHero(); renderAbout(); renderSkills(); renderProjects(); renderRoadmap(); renderAchievements(); renderContact(); }
-
+  /* ---------- Khởi động ---------- */
+  drawTower();
+  function renderAll() {
+    renderUI(); applyTheme(); renderHero(); renderAbout(); renderSkills();
+    renderProjects(); renderRoadmap(); renderAchievements(); renderContact();
+  }
   Promise.all(["profile", "skills", "projects", "roadmap", "achievements"].map(load))
     .then(([profile, skills, projects, roadmap, achievements]) => {
       C = { profile, skills, projects, roadmap, achievements };
       renderAll();
-      ro.observe($("chart"));
     })
     .catch(() => {
       const e = $("loadErr");
