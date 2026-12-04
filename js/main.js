@@ -328,8 +328,8 @@
     for (let i = 0; i <= 4; i++) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(i * 0.3)}" y2="${y(i * 0.3)}" stroke="#fff" stroke-opacity=".06"/>`;
     for (let d = 1; d <= 4; d++) g += `<line x1="${x(d * 24)}" x2="${x(d * 24)}" y1="${m.t}" y2="${H - m.b}" stroke="#fff" stroke-opacity=".06"/>`;
     // vùng dưới đường đã đo
-    g += `<path d="${line(0, NOW)} L${x(NOW)} ${y(0)} L${x(0)} ${y(0)}Z" fill="#3d5afe" fill-opacity=".18"/>`;
-    g += `<path d="${line(0, NOW)}" fill="none" stroke="#8a9dff" stroke-width="2.2" stroke-linejoin="round"/>`;
+    g += `<path d="${line(0, NOW)} L${x(NOW)} ${y(0)} L${x(0)} ${y(0)}Z" fill="#ffffff" fill-opacity=".07"/>`;
+    g += `<path d="${line(0, NOW)}" fill="none" stroke="#d4d4d8" stroke-width="2" stroke-linejoin="round"/>`;
     // dự báo
     g += `<path d="${up}${lo}Z" fill="#fff" fill-opacity=".08"/>`;
     const fc = Array.from({ length: HOURS - NOW + 1 }, (_, i) => `${i ? "L" : "M"}${x(NOW + i).toFixed(1)} ${y(traffic(NOW + i)).toFixed(1)}`).join(" ");
@@ -338,12 +338,12 @@
     g += `<line x1="${x(NOW)}" x2="${x(NOW)}" y1="${m.t - 10}" y2="${H - m.b}" stroke="#fff" stroke-opacity=".45"/>`;
     // điểm bất thường
     const ax = x(ANOM), ay = y(series[ANOM]);
-    g += `<circle cx="${ax}" cy="${ay}" r="11" fill="none" stroke="#ff4d5a" stroke-width="2"/><circle cx="${ax}" cy="${ay}" r="4" fill="#ff4d5a"/>`;
+    g += `<circle cx="${ax}" cy="${ay}" r="11" fill="none" stroke="#e10600" stroke-width="2"/><circle cx="${ax}" cy="${ay}" r="4" fill="#e10600"/>`;
     // nhãn chữ
-    const txt = (tx, ty, s2, anchor = "start", col = "#c3c9ea") => `<text x="${tx}" y="${ty}" font-size="13" font-family="Inter,sans-serif" fill="${col}" text-anchor="${anchor}">${esc(s2)}</text>`;
+    const txt = (tx, ty, s2, anchor = "start", col = "#a1a1aa") => `<text x="${tx}" y="${ty}" font-size="13" font-family="Inter,sans-serif" fill="${col}" text-anchor="${anchor}">${esc(s2)}</text>`;
     g += txt(m.l, 16, t("cHistory"));
     g += txt(x(NOW) + 8, 16, t("cNow"), "start", "#fff");
-    g += txt(ax + 16, ay + 4, t("cAnomaly"), "start", "#ff8a93");
+    g += txt(ax + 16, ay + 4, t("cAnomaly"), "start", "#ff4d45");
     if (!small) g += txt(W - m.r + 8, y(traffic(HOURS)) + 4, t("cForecast"), "start", "#fff");
     s.innerHTML = g;
   }
