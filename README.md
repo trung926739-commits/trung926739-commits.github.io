@@ -137,7 +137,20 @@ git commit -m "Thêm dự án ABC"
 git push
 ```
 
-Khoảng 1–2 phút sau, trang trên GitHub Pages sẽ cập nhật. Nếu vẫn thấy bản cũ, bấm `Ctrl + F5` để trình duyệt tải lại hẳn.
+Khoảng 1–2 phút sau, trang trên GitHub Pages sẽ cập nhật. Nếu vẫn thấy bản cũ, bấm `Ctrl + Shift + R` để trình duyệt tải lại hẳn, hoặc mở bằng cửa sổ ẩn danh.
+
+### Khi sửa `style.css` hoặc `main.js`: tăng số phiên bản
+
+Trình duyệt giữ lại file CSS và JS khoảng 10 phút để trang tải nhanh, nên người xem có thể vẫn thấy giao diện cũ. Để tránh việc này, trong `index.html` có hai chỗ ghi `?v=2`:
+
+```html
+<link rel="stylesheet" href="css/style.css?v=2">
+<script src="js/main.js?v=2"></script>
+```
+
+Mỗi lần sửa `style.css` hoặc `main.js`, hãy tăng số ở **cả hai chỗ** lên `?v=3`, `?v=4`... Trình duyệt thấy địa chỉ mới nên sẽ tải file mới.
+
+Chỉ sửa file JSON trong `content/` thì **không cần** tăng số, vì `main.js` luôn hỏi lại máy chủ khi đọc JSON.
 
 ---
 

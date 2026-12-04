@@ -83,8 +83,10 @@
   const tr = v => (v && typeof v === "object" && !Array.isArray(v)) ? (v[lang] ?? v.vi) : v;
   const t = key => UI[lang][key];
 
-  // Đọc một file JSON
-  const load = name => fetch(`content/${name}.json`).then(r => {
+  // Đọc một file JSON.
+  // cache: "no-cache" = mỗi lần mở trang đều hỏi lại máy chủ xem file có đổi không,
+  // nên sửa JSON xong là người xem thấy ngay, không cần tăng số phiên bản.
+  const load = name => fetch(`content/${name}.json`, { cache: "no-cache" }).then(r => {
     if (!r.ok) throw new Error(name);
     return r.json();
   });
