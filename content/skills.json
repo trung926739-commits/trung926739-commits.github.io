@@ -1,0 +1,37 @@
+{
+  "_ghi_chu": "status chỉ dùng 1 trong 3 giá trị: done (Đã học), doing (Đang học), planned (Dự định)",
+  "groups": [
+    {
+      "title": { "vi": "AI và dữ liệu", "en": "AI and data" },
+      "items": [
+        { "name": { "vi": "Python (cơ bản)", "en": "Python (basics)" }, "status": "doing" },
+        { "name": { "vi": "SQL", "en": "SQL" }, "status": "planned" },
+        { "name": { "vi": "Xác suất thống kê", "en": "Probability and statistics" }, "status": "planned" },
+        { "name": { "vi": "Đại số tuyến tính", "en": "Linear algebra" }, "status": "planned" },
+        { "name": { "vi": "Machine learning", "en": "Machine learning" }, "status": "planned" },
+        { "name": { "vi": "Chuỗi thời gian", "en": "Time series" }, "status": "planned" },
+        { "name": { "vi": "Phát hiện bất thường", "en": "Anomaly detection" }, "status": "planned" }
+      ]
+    },
+    {
+      "title": { "vi": "Viễn thông", "en": "Telecommunications" },
+      "items": [
+        { "name": { "vi": "Mạng máy tính cơ bản", "en": "Computer networking basics" }, "status": "planned" },
+        { "name": { "vi": "Kiến trúc mạng di động (RAN, mạng lõi, truyền dẫn)", "en": "Mobile network architecture (RAN, core, transport)" }, "status": "planned" },
+        { "name": { "vi": "KPI mạng", "en": "Network KPIs" }, "status": "planned" },
+        { "name": { "vi": "5G NR cơ bản", "en": "5G NR basics" }, "status": "planned" },
+        { "name": { "vi": "O-RAN", "en": "O-RAN" }, "status": "planned" }
+      ]
+    },
+    {
+      "title": { "vi": "Triển khai hệ thống", "en": "Deployment" },
+      "items": [
+        { "name": { "vi": "Git và GitHub", "en": "Git and GitHub" }, "status": "planned" },
+        { "name": { "vi": "Linux", "en": "Linux" }, "status": "planned" },
+        { "name": { "vi": "C++", "en": "C++" }, "status": "planned" },
+        { "name": { "vi": "API (FastAPI)", "en": "APIs (FastAPI)" }, "status": "planned" },
+        { "name": { "vi": "Docker", "en": "Docker" }, "status": "planned" }
+      ]
+    }
+  ]
+}

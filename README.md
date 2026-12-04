@@ -1,0 +1,161 @@
+# Portfolio – Nguyễn Minh Trung
+
+Trang portfolio cá nhân: sinh viên Kỹ thuật Điện tử - Viễn thông tại PTIT, định hướng AI cho mạng viễn thông.
+
+- Trang web: https://trung926739-commits.github.io
+- Công nghệ: HTML, CSS, JavaScript thuần. Không cần cài thư viện, không có bước build.
+- Song ngữ Tiếng Việt / English, có chế độ sáng / tối.
+
+---
+
+## 1. Cấu trúc thư mục
+
+```
+index.html          Bộ khung của trang: các phần Hero, Giới thiệu, Kỹ năng...
+css/style.css       Giao diện: màu, font, bố cục, khổ điện thoại
+js/main.js          Đọc file JSON rồi điền nội dung vào trang
+content/            ← NỘI DUNG. Muốn cập nhật thông tin thì chỉ sửa ở đây
+  profile.json        Tên, trường, giới thiệu, email, GitHub, LinkedIn, CV
+  skills.json         Kỹ năng theo 3 nhóm
+  projects.json       Dự án
+  roadmap.json        Lộ trình 4 năm
+  achievements.json   Thành tích, chứng chỉ, thực tập
+```
+
+**Nguyên tắc:** nội dung tách khỏi giao diện. Cập nhật thông tin thì sửa file trong `content/`, không cần đụng vào `index.html`, `style.css` hay `main.js`.
+
+---
+
+## 2. Chạy thử trên máy
+
+Mở thẳng file `index.html` sẽ báo lỗi, vì trình duyệt chặn đọc file JSON từ ổ đĩa. Hãy chạy một server nhỏ:
+
+```powershell
+cd đường\dẫn\tới\thư-mục-portfolio
+python -m http.server 8000
+```
+
+Rồi mở http://localhost:8000. Sửa file xong thì tải lại trang (F5) để xem. Bấm `Ctrl + C` trong cửa sổ PowerShell để tắt server.
+
+---
+
+## 3. Quy tắc chung khi sửa JSON
+
+- Mỗi đoạn chữ có hai bản: `{ "vi": "Tiếng Việt", "en": "English" }`. Nhớ sửa cả hai.
+- Trạng thái chỉ dùng 1 trong 3 giá trị:
+
+  | Giá trị | Kỹ năng hiển thị | Dự án, lộ trình hiển thị |
+  |---|---|---|
+  | `"done"` | Đã học | Đã hoàn thành |
+  | `"doing"` | Đang học | Đang làm |
+  | `"planned"` | Dự định | Dự định |
+
+- Chưa có thông tin thì để chuỗi rỗng `""`. Trang sẽ tự hiện "Chưa cập nhật" hoặc "Chưa có link".
+- **Lỗi hay gặp:** thiếu dấu phẩy giữa hai mục, thừa dấu phẩy sau mục cuối cùng, hoặc dùng dấu nháy cong “ ” thay cho nháy thẳng `"`. Khi JSON sai, trang sẽ hiện ô báo lỗi màu đỏ. Dán nội dung file vào https://jsonlint.com để tìm dòng sai.
+- **Trung thực:** chỉ ghi những gì đã có thật. Nhà tuyển dụng đánh giá cao dự án thật và lộ trình rõ ràng hơn danh sách kỹ năng dài.
+
+---
+
+## 4. Các việc cập nhật thường gặp
+
+### Đổi trạng thái một kỹ năng
+
+Trong `content/skills.json`, tìm kỹ năng rồi đổi `status`. Ví dụ khi bắt đầu học Git:
+
+```json
+{ "name": { "vi": "Git và GitHub", "en": "Git and GitHub" }, "status": "doing" }
+```
+
+### Thêm một kỹ năng mới
+
+Thêm một dòng vào `items` của nhóm phù hợp. Nhớ dấu phẩy ở cuối dòng phía trên:
+
+```json
+{ "name": { "vi": "Pandas", "en": "Pandas" }, "status": "doing" }
+```
+
+### Thêm một dự án mới
+
+Trong `content/projects.json`, thêm một khối vào mảng `projects`, cách khối trước bằng dấu phẩy:
+
+```json
+{
+  "title": { "vi": "Tên dự án", "en": "Project name" },
+  "status": "doing",
+  "problem": { "vi": "Dự án giải quyết bài toán gì?", "en": "What problem does it solve?" },
+  "data": { "vi": "Dùng dữ liệu nào, lấy ở đâu?", "en": "Which data, from where?" },
+  "method": { "vi": "Làm bằng cách nào, đánh giá ra sao?", "en": "How was it done and evaluated?" },
+  "stack": ["Python", "Pandas"],
+  "result": { "vi": "Kết quả có số liệu cụ thể", "en": "Result with concrete figures" },
+  "github": "https://github.com/trung926739-commits/ten-repo",
+  "demo": ""
+}
+```
+
+Chưa có kết quả thì để `"result": ""`. Khi có số liệu, viết cụ thể, ví dụ "MAE giảm 18% so với mô hình mốc".
+
+### Đánh dấu xong một mốc lộ trình
+
+Trong `content/roadmap.json`, đổi `"status"` của mốc đó thành `"done"`. Chấm tròn sẽ chuyển màu xanh lá.
+
+### Thêm thành tích, chứng chỉ, thực tập
+
+Trong `content/achievements.json`, thêm vào mảng `items`:
+
+```json
+{
+  "title": { "vi": "Chứng chỉ Python cơ bản", "en": "Python basics certificate" },
+  "type": "certificate",
+  "date": "2027-05",
+  "desc": { "vi": "Mô tả ngắn", "en": "Short description" },
+  "link": "https://link-xac-minh-chung-chi"
+}
+```
+
+`type` là một trong: `competition` (cuộc thi), `certificate` (chứng chỉ), `internship` (thực tập), `activity` (hoạt động). `date` viết dạng `năm-tháng` để trang tự xếp mục mới nhất lên đầu.
+
+### Thêm LinkedIn hoặc CV
+
+Trong `content/profile.json`:
+
+```json
+"linkedin": "https://www.linkedin.com/in/ten-cua-ban",
+"cv": "cv.pdf"
+```
+
+Với CV, đặt file `cv.pdf` vào cùng thư mục với `index.html`. Nút "Tải CV" sẽ tự xuất hiện.
+
+---
+
+## 5. Đưa thay đổi lên mạng
+
+Sau khi sửa và chạy thử trên máy thấy ổn:
+
+```powershell
+git add .
+git commit -m "Thêm dự án ABC"
+git push
+```
+
+Khoảng 1–2 phút sau, trang trên GitHub Pages sẽ cập nhật. Nếu vẫn thấy bản cũ, bấm `Ctrl + F5` để trình duyệt tải lại hẳn.
+
+---
+
+## 6. Lần đầu đưa lên GitHub Pages
+
+Chỉ làm một lần:
+
+1. Đăng nhập GitHub, bấm **New repository**.
+2. Đặt tên repository **đúng chính xác** là `trung926739-commits.github.io`. Chọn **Public**. **Không** tick "Add a README", vì thư mục này đã có sẵn README.
+3. Trong PowerShell, tại thư mục portfolio, chạy:
+
+   ```powershell
+   git remote add origin https://github.com/trung926739-commits/trung926739-commits.github.io.git
+   git push -u origin main
+   ```
+
+   Lần đầu push, Windows sẽ mở cửa sổ đăng nhập GitHub. Bạn tự đăng nhập trong cửa sổ đó.
+4. Trên GitHub, vào **Settings → Pages**. Ở mục **Build and deployment**, chọn Source là **Deploy from a branch**, Branch là **main**, thư mục **/ (root)**, rồi bấm **Save**.
+5. Đợi 1–2 phút, mở https://trung926739-commits.github.io
+
+Vì tên repository có dạng `tên-tài-khoản.github.io`, trang sẽ nằm ngay ở địa chỉ gốc, không có đuôi phía sau.

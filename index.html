@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nguyễn Minh Trung</title>
+  <meta name="description" content="Nguyễn Minh Trung, sinh viên Kỹ thuật Điện tử - Viễn thông tại PTIT, định hướng AI cho mạng viễn thông.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Thanh điều hướng: chữ trong các thẻ có data-ui sẽ được JS điền theo ngôn ngữ -->
+  <nav aria-label="Chính">
+    <div class="wrap">
+      <a class="brand" href="#top"><span class="mono" id="mono">MT</span><span id="brandName">Nguyễn Minh Trung</span></a>
+      <ul class="menu" id="menu">
+        <li><a href="#about" data-ui="navAbout">Giới thiệu</a></li>
+        <li><a href="#skills" data-ui="navSkills">Kỹ năng</a></li>
+        <li><a href="#projects" data-ui="navProjects">Dự án</a></li>
+        <li><a href="#roadmap" data-ui="navRoadmap">Lộ trình</a></li>
+        <li><a href="#achievements" data-ui="navAch">Thành tích</a></li>
+        <li><a href="#contact" data-ui="navContact">Liên hệ</a></li>
+      </ul>
+      <div class="tools">
+        <!-- Nút chuyển ngôn ngữ: aria-pressed cho biết ngôn ngữ nào đang chọn -->
+        <div class="lang" role="group" aria-label="Ngôn ngữ / Language">
+          <button type="button" data-lang="vi" aria-pressed="true">VI</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <!-- Nút giao diện: bấm để đổi Tự động → Sáng → Tối -->
+        <button class="theme" id="themeBtn" type="button" aria-label="Giao diện: tự động">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path id="themeIcon" d=""/></svg>
+        </button>
+        <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. HERO -->
+  <header class="hero band" id="top">
+    <div class="wrap">
+      <span class="status"><i></i><span id="status"></span></span>
+      <div class="htop">
+        <h1 id="name"></h1>
+        <div>
+          <p class="tagline" id="tagline"></p>
+          <div class="cta">
+            <a class="btn pri" href="#projects" data-ui="ctaProjects">Xem dự án</a>
+            <a class="btn sec" href="#contact" data-ui="ctaContact">Liên hệ</a>
+          </div>
+        </div>
+      </div>
+      <figure class="fig">
+        <svg id="chart" role="img" aria-labelledby="chartCap"></svg>
+        <figcaption id="chartCap" data-ui="chartCap">Minh hoạ bài toán: dự báo lưu lượng mạng và phát hiện bất thường (dữ liệu giả lập)</figcaption>
+      </figure>
+      <div class="facts" id="facts"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. GIỚI THIỆU -->
+    <section class="band" id="about">
+      <div class="wrap cols">
+        <div>
+          <h2 data-ui="aboutTitle">Giới thiệu</h2>
+          <div class="prose" id="aboutText"></div>
+        </div>
+        <aside>
+          <div class="panel">
+            <h3 data-ui="profileTitle">Hồ sơ nhanh</h3>
+            <dl id="profile"></dl>
+          </div>
+          <div class="panel">
+            <h3 data-ui="interestsTitle">Bài toán tôi quan tâm</h3>
+            <ul class="ticks" id="interests"></ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. KỸ NĂNG: đọc từ content/skills.json -->
+    <section class="band alt" id="skills">
+      <div class="wrap">
+        <div class="head">
+          <h2 data-ui="skillsTitle">Kỹ năng</h2>
+          <p data-ui="skillsIntro">Ba mảng tôi cần để làm AI cho mạng viễn thông. Mỗi kỹ năng ghi rõ trạng thái thật.</p>
+        </div>
+        <div class="legend" id="skillsLegend"></div>
+        <div class="sgroups" id="skillGroups"></div>
+      </div>
+    </section>
+
+    <!-- 4. DỰ ÁN: đọc từ content/projects.json -->
+    <section class="band" id="projects">
+      <div class="wrap">
+        <div class="head">
+          <h2 data-ui="projectsTitle">Dự án</h2>
+          <p data-ui="projectsIntro">Mỗi dự án ghi bài toán, dữ liệu, phương pháp và kết quả đo được khi hoàn thành.</p>
+        </div>
+        <div id="projectList"></div>
+      </div>
+    </section>
+
+    <!-- 5. LỘ TRÌNH: đọc từ content/roadmap.json -->
+    <section class="band alt" id="roadmap">
+      <div class="wrap">
+        <div class="head">
+          <h2 data-ui="roadmapTitle">Lộ trình 4 năm</h2>
+          <p data-ui="roadmapIntro">Mục tiêu từng giai đoạn và bằng chứng tôi sẽ dùng để chứng minh. Mốc nào xong sẽ được đánh dấu.</p>
+        </div>
+        <ol class="tl" id="roadmapList"></ol>
+      </div>
+    </section>
+
+    <!-- 6. THÀNH TÍCH VÀ HOẠT ĐỘNG: đọc từ content/achievements.json -->
+    <section class="band" id="achievements">
+      <div class="wrap">
+        <div class="head">
+          <h2 data-ui="achTitle">Thành tích và hoạt động</h2>
+          <p data-ui="achIntro">Cuộc thi, chứng chỉ và kinh nghiệm thực tập. Chỉ ghi những gì đã có thật.</p>
+        </div>
+        <div id="achList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. LIÊN HỆ: email, GitHub, LinkedIn, CV lấy từ content/profile.json -->
+  <section class="band contact" id="contact">
+    <div class="wrap cols">
+      <div>
+        <h2 data-ui="contactTitle">Liên hệ</h2>
+        <p class="clead" data-ui="contactIntro">Tôi rất vui được trao đổi về cơ hội thực tập, làm thêm, dự án học tập hoặc đơn giản là học hỏi từ anh chị đi trước trong ngành.</p>
+        <div class="cta" id="contactCta"></div>
+        <p class="copied" id="copied" aria-live="polite"></p>
+      </div>
+      <div class="links" id="links"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap"><span id="copyright"></span><a href="#top" data-ui="toTop">Lên đầu trang ↑</a></div>
+  </footer>
+
+  <p class="loaderr" id="loadErr" hidden></p>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

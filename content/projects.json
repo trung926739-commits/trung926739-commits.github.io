@@ -1,0 +1,28 @@
+{
+  "_ghi_chu": "status: done (Đã hoàn thành), doing (Đang làm), planned (Dự định). Để trống \"\" nếu chưa có.",
+  "projects": [
+    {
+      "title": {
+        "vi": "Dự báo lưu lượng và phát hiện bất thường cho mạng di động",
+        "en": "Traffic forecasting and anomaly detection for a mobile network"
+      },
+      "status": "planned",
+      "problem": {
+        "vi": "Dự báo lưu lượng Internet của từng ô mạng trong 1–24 giờ tới, tự động đánh dấu thời điểm lệch bất thường và trình bày bằng dashboard.",
+        "en": "Forecast Internet traffic for each network cell 1–24 hours ahead, automatically flag abnormal deviations, and present the results in a dashboard."
+      },
+      "data": {
+        "vi": "Telecom Italia Big Data Challenge (Milan), công khai trên Harvard Dataverse: lưới 10.000 ô, mỗi 10 phút, 11/2013 – 01/2014, gồm SMS, cuộc gọi, Internet. Giá trị đã được chia cho một hằng số bí mật nên chỉ là mức tương đối.",
+        "en": "Telecom Italia Big Data Challenge (Milan), public on Harvard Dataverse: a 10,000-cell grid at 10-minute intervals, Nov 2013 – Jan 2014, covering SMS, calls and Internet. Values are divided by a secret constant, so they are relative levels."
+      },
+      "method": {
+        "vi": "Mô hình mốc (“giờ này tuần trước”), LightGBM/XGBoost, LSTM/GRU. Phát hiện bất thường bằng phần dư + ngưỡng và Isolation Forest. Đánh giá bằng MAE, RMSE, MAPE, chia dữ liệu theo thời gian.",
+        "en": "Baseline (“same hour last week”), LightGBM/XGBoost, LSTM/GRU. Anomaly detection with residuals + thresholds and Isolation Forest. Evaluated with MAE, RMSE and MAPE on a time-based split."
+      },
+      "stack": ["Python", "LightGBM", "PyTorch", "FastAPI", "Docker", "Streamlit"],
+      "result": "",
+      "github": "",
+      "demo": ""
+    }
+  ]
+}
