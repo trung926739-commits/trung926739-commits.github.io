@@ -468,7 +468,6 @@
       (p.email ? `<div><b>Email</b><span>${esc(p.email)}</span></div>` : row("Email", "", "")) +
       row("Facebook", p.facebook || "", (p.facebook || "").replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")) +
       row("Instagram", p.instagram || "", (p.instagram || "").replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")) +
-      row("Website", p.website || "", (p.website || "").replace(/^https?:\/\//, "")) +
       row("GitHub", p.github, p.github.replace(/^https?:\/\//, "")) +
       row("LinkedIn", p.linkedin, p.linkedin.replace(/^https?:\/\//, ""));
     $("copyright").textContent = `© ${new Date().getFullYear()} ${p.name} · ${tr(p.location)}`;
