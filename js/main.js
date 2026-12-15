@@ -10,7 +10,11 @@
   const UI = {
     vi: {
       navAbout: "Giới thiệu", navSkills: "Kỹ năng", navProjects: "Dự án", navRoadmap: "Lộ trình", navAch: "Thành tích", navContact: "Liên hệ",
-      ctaProjects: "Xem dự án", ctaContact: "Liên hệ",
+      ctaProjects: "Xem dự án", ctaContact: "Liên hệ", ctaHandbook: "Tải cẩm nang",
+      noticeTitle: "Cẩm nang 200 Prompt AI", noticeText: "Tải miễn phí bản PDF",
+      heroLead: "Điện tử – Viễn thông & AI",
+      projectsIntro: "Những thứ tôi đã làm và đang làm, từ cẩm nang, ứng dụng đến dự án dữ liệu.",
+      quick: { camnang: ["Cẩm nang 200 Prompt AI", "Tải bản PDF miễn phí"], mam: ["App Mâm", "Chụp món ăn, AI đếm calo"], roadmap: ["Lộ trình 4 năm", "Tôi đang ở đâu, sắp làm gì"], github: ["GitHub", "Mã nguồn các dự án"], facebook: ["Facebook", "Theo dõi và nhắn tin"], email: ["Gửi email", "Hẹn trao đổi, thực tập"] },
       fSchool: "Trường", fProgram: "Ngành", fYears: "Khoá", fFocus: "Định hướng",
       aboutTitle: "Giới thiệu", interestsTitle: "Bài toán tôi quan tâm",
       skillsTitle: "Kỹ năng", projectsTitle: "Dự án", roadmapTitle: "Lộ trình 4 năm",
@@ -37,7 +41,11 @@
     },
     en: {
       navAbout: "About", navSkills: "Skills", navProjects: "Projects", navRoadmap: "Roadmap", navAch: "Achievements", navContact: "Contact",
-      ctaProjects: "See projects", ctaContact: "Contact",
+      ctaProjects: "See projects", ctaContact: "Contact", ctaHandbook: "Get the handbook",
+      noticeTitle: "200 practical AI prompts", noticeText: "Free PDF handbook",
+      heroLead: "Electronics, telecom & AI",
+      projectsIntro: "What I have built and what I am building: a handbook, an app and a data project.",
+      quick: { camnang: ["200 AI prompts handbook", "Free PDF download"], mam: ["Mâm app", "Snap a meal, AI counts calories"], roadmap: ["Four-year roadmap", "Where I am and what is next"], github: ["GitHub", "Source code"], facebook: ["Facebook", "Follow and message me"], email: ["Email me", "Internships and chats"] },
       fSchool: "School", fProgram: "Programme", fYears: "Class of", fFocus: "Focus",
       aboutTitle: "About", interestsTitle: "Problems I care about",
       skillsTitle: "Skills", projectsTitle: "Projects", roadmapTitle: "Four-year roadmap",
@@ -111,80 +119,84 @@
   /* ---------- 1. Hero ---------- */
   function renderHero() {
     const p = C.profile;
-    const parts = p.name.split(" ");
-    const last = parts.splice(-2).join(" ");
-    $("name").innerHTML = `${esc(parts.join(" "))}<br>${esc(last)}`;
+    $("heroLead").textContent = t("heroLead");
+    $("name").textContent = p.name;
     $("brandName").textContent = p.name;
     $("status").textContent = tr(p.status);
     $("tagline").textContent = tr(p.tagline);
     const facts = [[t("fSchool"), p.school.short], [t("fProgram"), tr(p.program)], [t("fYears"), `${p.years.start} – ${p.years.end}`], [t("fFocus"), tr(p.focus)]];
-    $("facts").innerHTML = facts.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("");
+    $("facts").innerHTML = facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
+    renderQuick(); renderMarquee();
   }
 
-  /* Hình trạm phát sóng (BTS): cột thép, 3 tấm anten, chảo vi ba,
-     các vòng sóng vô tuyến và lưới ô mạng hình lục giác phía sau.
-     Vẽ một lần vì hình không có chữ, không phụ thuộc ngôn ngữ. */
-  function drawTower() {
-    const W = 520, H = 520, cx = 250, gy = 508;
-    let g = "";
-    // Lưới ô mạng lục giác: mỗi ô là vùng phủ sóng của một trạm
-    const R = 30, hw = Math.sqrt(3) * R;
-    const hex = (x, y) => Array.from({ length: 6 }, (_, i) => {
-      const a = Math.PI / 180 * (60 * i - 30);
-      return `${(x + R * Math.cos(a)).toFixed(1)},${(y + R * Math.sin(a)).toFixed(1)}`;
-    }).join(" ");
-    for (let row = 0; row < 12; row++) {
-      for (let col = 0; col < 11; col++) {
-        const x = col * hw + (row % 2 ? hw / 2 : 0), y = row * R * 1.5;
-        const hot = row === 6 && col === 8;
-        g += `<polygon points="${hex(x, y)}" fill="${hot ? "#e10600" : "#fff"}" fill-opacity="${hot ? .55 : ((row * 7 + col * 3) % 9 === 0 ? .05 : 0)}" stroke="#fff" stroke-opacity=".08"/>`;
-      }
-    }
-    // Sóng vô tuyến phát ra từ anten, sang phải và sang trái
-    const ay = 118;
-    const arc = (r, side, op, color = "#fff", w = 2) => {
-      const a = 38 * Math.PI / 180, s = side;
-      const x1 = cx + s * r * Math.cos(a), y1 = ay - r * Math.sin(a), x2 = cx + s * r * Math.cos(a), y2 = ay + r * Math.sin(a);
-      return `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} A${r} ${r} 0 0 ${s > 0 ? 1 : 0} ${x2.toFixed(1)} ${y2.toFixed(1)}" fill="none" stroke="${color}" stroke-opacity="${op}" stroke-width="${w}" stroke-linecap="round"/>`;
+  /* Lối tắt dưới tiêu đề: 6 ô dẫn tới những thứ người xem hay tìm */
+  const QICON = {
+    camnang: '<path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M9 7h6M9 11h4"/>',
+    mam: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M4 21l3-3M20 21l-3-3"/>',
+    roadmap: '<path d="M4 18h4l3-12h2l3 12h4"/><path d="M9 12h6"/>',
+    github: '<path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.4 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/>',
+    facebook: '<path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z"/>',
+    email: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'
+  };
+  function renderQuick() {
+    const p = C.profile, Q = t("quick");
+    const mam = (C.projects.projects.find(x => x.visual === "app") || {}).demo;
+    const items = [
+      ["camnang", "camnang/"], ["mam", mam], ["roadmap", "#roadmap"],
+      ["github", p.github], ["facebook", p.facebook], ["email", p.email ? `mailto:${p.email}` : ""]
+    ].filter(([, url]) => url);
+    $("quick").innerHTML = items.map(([k, url]) => {
+      const ext = /^https?:/.test(url);
+      return `<a href="${esc(url)}"${ext ? ' target="_blank" rel="noopener"' : ""}><span class="qi"><svg viewBox="0 0 24 24" aria-hidden="true">${QICON[k]}</svg></span><span><b>${esc(Q[k][0])}</b><small>${esc(Q[k][1])}</small></span></a>`;
+    }).join("");
+  }
+  /* Dải chạy ngang: kỹ năng + công cụ trong các dự án, không trùng lặp */
+  function renderMarquee() {
+    const names = [...new Set([
+      ...C.skills.groups.flatMap(g => g.items.map(i => tr(i.name))),
+      ...C.projects.projects.flatMap(p => p.stack || [])
+    ])];
+    const row = names.map(n => `<span>${esc(n)}</span>`).join("");
+    $("marquee").innerHTML = row + row;
+  }
+
+  /* Sóng dao động ký phía sau tiêu đề: một tín hiệu cyan và một tín hiệu tím chạy chậm.
+     Người dùng bật "giảm chuyển động" thì chỉ vẽ một khung hình đứng yên. */
+  function startScope() {
+    const cv = $("scope"), ctx = cv.getContext("2d");
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let W = 0, H = 0, dpr = 1, raf = 0, visible = true;
+    const size = () => {
+      dpr = Math.min(2, window.devicePixelRatio || 1);
+      W = cv.clientWidth; H = cv.clientHeight;
+      cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     };
-    [60, 105, 150, 195, 240].forEach((r, i) => {
-      g += arc(r, 1, .55 - i * .1, i === 2 ? "#e10600" : "#fff", i === 2 ? 3 : 2);
-      g += arc(r, -1, .3 - i * .05);
-    });
-    // Mặt đất và bóng đổ
-    g += `<line x1="0" y1="${gy}" x2="${W}" y2="${gy}" stroke="#fff" stroke-opacity=".25"/>`;
-    g += `<ellipse cx="${cx + 14}" cy="${gy + 2}" rx="90" ry="6" fill="#000" opacity=".6"/>`;
-    // Cột thép dạng giàn: 2 chân thu hẹp dần, giằng chéo hình chữ X
-    const top = 150, lb = cx - 62, rb = cx + 62, lt = cx - 16, rt = cx + 16, N = 9;
-    const at = (k) => { const f = k / N; return { y: gy - (gy - top) * f, l: lb + (lt - lb) * f, r: rb + (rt - rb) * f }; };
-    for (let k = 0; k < N; k++) {
-      const a = at(k), b = at(k + 1);
-      g += `<line x1="${a.l}" y1="${a.y}" x2="${b.r}" y2="${b.y}" stroke="#a1a1aa" stroke-width="1.3"/>`;
-      g += `<line x1="${a.r}" y1="${a.y}" x2="${b.l}" y2="${b.y}" stroke="#71717a" stroke-width="1.3"/>`;
-      g += `<line x1="${b.l}" y1="${b.y}" x2="${b.r}" y2="${b.y}" stroke="#a1a1aa" stroke-width="1.3"/>`;
+    const trace = (time, amp, freq, speed, color, width, yOff) => {
+      ctx.beginPath();
+      for (let x = 0; x <= W; x += 3) {
+        const u = x / W, env = Math.sin(Math.PI * u) ** 1.5;
+        const y = H * yOff + env * amp * (Math.sin(u * freq + time * speed) + .35 * Math.sin(u * freq * 2.7 - time * speed * 1.3));
+        x ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+      }
+      ctx.strokeStyle = color; ctx.lineWidth = width; ctx.shadowColor = color; ctx.shadowBlur = 14; ctx.stroke();
+    };
+    const frame = ms => {
+      const time = ms / 1000;
+      ctx.clearRect(0, 0, W, H); ctx.shadowBlur = 0;
+      ctx.strokeStyle = "rgba(120,200,240,.07)"; ctx.lineWidth = 1; ctx.beginPath();
+      const step = 56;
+      for (let x = (W / 2) % step; x < W; x += step) { ctx.moveTo(x, 0); ctx.lineTo(x, H); }
+      for (let y = (H / 2) % step; y < H; y += step) { ctx.moveTo(0, y); ctx.lineTo(W, y); }
+      ctx.stroke();
+      trace(time, H * .16, 9, .55, "rgba(95,212,245,.55)", 2, .46);
+      trace(time + 3, H * .10, 6, -.4, "rgba(169,139,255,.35)", 1.5, .52);
+      if (!still && visible) raf = requestAnimationFrame(frame);
+    };
+    size(); frame(4000);
+    new ResizeObserver(() => { size(); if (still) frame(4000); }).observe(cv);
+    if (!still) {
+      new IntersectionObserver(([e]) => { visible = e.isIntersecting; cancelAnimationFrame(raf); if (visible) raf = requestAnimationFrame(frame); }).observe(cv);
     }
-    g += `<line x1="${lb}" y1="${gy}" x2="${lt}" y2="${top}" stroke="#e4e4e7" stroke-width="4" stroke-linecap="round"/>`;
-    g += `<line x1="${rb}" y1="${gy}" x2="${rt}" y2="${top}" stroke="#a1a1aa" stroke-width="4" stroke-linecap="round"/>`;
-    // Cột đỉnh và đèn báo không đỏ
-    g += `<line x1="${cx}" y1="${top}" x2="${cx}" y2="46" stroke="#e4e4e7" stroke-width="3"/>`;
-    g += `<circle cx="${cx}" cy="42" r="9" fill="#e10600" opacity=".3"/><circle cx="${cx}" cy="42" r="4.5" fill="#e10600"/>`;
-    // Sàn đặt anten
-    g += `<rect x="${cx - 40}" y="${top - 4}" width="80" height="6" fill="#d4d4d8"/>`;
-    // 3 tấm anten: mặt sáng bên trái, mặt tối bên phải
-    [[cx - 38, 0], [cx - 7, -6], [cx + 24, 0]].forEach(([x, dy]) => {
-      g += `<rect x="${x}" y="${88 + dy}" width="14" height="${58 - dy}" rx="2" fill="#f4f4f5"/>`;
-      g += `<rect x="${x + 8}" y="${88 + dy}" width="6" height="${58 - dy}" rx="2" fill="#a1a1aa"/>`;
-    });
-    // Chảo vi ba (truyền dẫn về mạng lõi)
-    const dy0 = 250, dx0 = cx + 52;
-    g += `<line x1="${cx + 24}" y1="${dy0}" x2="${dx0 - 10}" y2="${dy0}" stroke="#a1a1aa" stroke-width="3"/>`;
-    g += `<ellipse cx="${dx0}" cy="${dy0}" rx="10" ry="20" fill="#e4e4e7"/><ellipse cx="${dx0 + 3}" cy="${dy0}" rx="5" ry="12" fill="#a1a1aa"/>`;
-    // Gói dữ liệu đi dọc vòng sóng
-    [[150, -20], [195, 12], [240, -6], [105, 25]].forEach(([r, deg]) => {
-      const a = deg * Math.PI / 180;
-      g += `<rect x="${(cx + r * Math.cos(a) - 4).toFixed(1)}" y="${(ay + r * Math.sin(a) - 4).toFixed(1)}" width="8" height="8" fill="#fff"/>`;
-    });
-    $("towerArt").innerHTML = g;
   }
 
   /* ---------- 2. Giới thiệu ---------- */
@@ -264,7 +276,7 @@
       up += `${h === NOW ? "M" : "L"}${x(h).toFixed(1)} ${y(v + w).toFixed(1)} `;
       lo = `L${x(h).toFixed(1)} ${y(v - w).toFixed(1)} ` + lo;
     }
-    const txt = (tx, ty, str, col = "#8fb3c7", anchor = "start") => `<text x="${tx}" y="${ty}" font-size="13" font-family="Inter,sans-serif" fill="${col}" text-anchor="${anchor}">${esc(str)}</text>`;
+    const txt = (tx, ty, str, col = "#8fb3c7", anchor = "start") => `<text x="${tx}" y="${ty}" font-size="13" font-family="Be Vietnam Pro,sans-serif" fill="${col}" text-anchor="${anchor}">${esc(str)}</text>`;
     let g = "";
     for (let d = 1; d <= 4; d++) g += `<line x1="${x(d * 24)}" x2="${x(d * 24)}" y1="${m.t}" y2="${H - m.b}" stroke="#fff" stroke-opacity=".07"/>`;
     g += `<path d="${path(0, NOW, h => series[h])} L${x(NOW)} ${y(0)} L${x(0)} ${y(0)}Z" fill="#5fd4f5" fill-opacity=".1"/>`;
@@ -333,7 +345,7 @@
   function drawWeb(s) {
     let g = `<rect x="50" y="50" width="300" height="200" rx="12" fill="#0d2234" stroke="#6aa8ff" stroke-opacity=".6"/><line x1="50" y1="76" x2="350" y2="76" stroke="#6aa8ff" stroke-opacity=".4"/>`;
     ["#5fd4f5", "#6aa8ff", "#a98bff"].forEach((c, i) => { g += `<circle cx="${68 + i * 14}" cy="63" r="4" fill="${c}"/>`; });
-    g += `<rect x="120" y="56" width="170" height="14" rx="7" fill="#fff" fill-opacity=".06"/><text x="205" y="67" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#9fdcf2">trungbuilds.id.vn</text>`;
+    g += `<rect x="120" y="56" width="170" height="14" rx="7" fill="#fff" fill-opacity=".06"/><text x="205" y="67" text-anchor="middle" font-family="Be Vietnam Pro,sans-serif" font-size="10" fill="#9fdcf2">trungbuilds.id.vn</text>`;
     g += `<g filter="url(#gl)" stroke-linecap="round"><path d="M120 120H280" stroke="#5fd4f5" stroke-width="8"/><path d="M200 120V215" stroke="#8f9bff" stroke-width="8"/></g>`;
     g += `<rect x="184" y="106" width="32" height="28" rx="6" fill="#0d2234" stroke="#5fd4f5" stroke-width="2"/><text x="200" y="125" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="800" font-size="11" fill="#fff">AI</text>`;
     [120, 280].forEach(x => { g += `<circle cx="${x}" cy="120" r="8" fill="#07111c" stroke="#5fd4f5" stroke-width="3"/>`; });
@@ -480,6 +492,7 @@
   });
 
   /* ---------- Khởi động ---------- */
+  startScope();
   function renderAll() {
     renderUI(); applyTheme(); renderHero(); renderAbout(); renderSkills();
     renderProjects(); renderRoadmap(); renderAchievements(); renderContact();

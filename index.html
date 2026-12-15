@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nguyễn Minh Trung</title>
+  <title>Nguyễn Minh Trung · Điện tử – Viễn thông & AI</title>
   <meta name="description" content="Nguyễn Minh Trung, sinh viên Kỹ thuật Điện tử - Viễn thông tại PTIT, định hướng AI cho mạng viễn thông.">
-  <meta name="theme-color" content="#07111c">
+  <meta name="theme-color" content="#050a12">
   <link rel="canonical" href="https://trungbuilds.id.vn/">
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -20,31 +20,33 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
-  <!-- ?v=5 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- ?v=6 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
        (ở cả 2 chỗ) để trình duyệt của người xem tải file mới thay vì dùng bản cũ -->
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=6">
 </head>
 <body>
-  <!-- Thanh điều hướng: chữ trong các thẻ có data-ui sẽ được JS điền theo ngôn ngữ -->
+  <!-- Thanh thông báo trên cùng: chữ do JS điền theo ngôn ngữ -->
+  <a class="notice" href="camnang/" id="notice"><b data-ui="noticeTitle">Cẩm nang 200 Prompt AI</b><span data-ui="noticeText">Tải miễn phí bản PDF</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+
   <nav aria-label="Chính">
     <div class="wrap">
-      <a class="brand" href="#top"><img class="mono" id="mono" src="img/logo.png" width="36" height="36" alt=""><span id="brandName">Nguyễn Minh Trung</span></a>
+      <a class="brand" href="#top"><img class="mono" id="mono" src="img/logo.png" width="34" height="34" alt=""><span id="brandName">Nguyễn Minh Trung</span></a>
       <ul class="menu" id="menu">
         <li><a href="#about" data-ui="navAbout">Giới thiệu</a></li>
-        <li><a href="#skills" data-ui="navSkills">Kỹ năng</a></li>
         <li><a href="#projects" data-ui="navProjects">Dự án</a></li>
+        <li><a href="#skills" data-ui="navSkills">Kỹ năng</a></li>
         <li><a href="#roadmap" data-ui="navRoadmap">Lộ trình</a></li>
         <li><a href="#achievements" data-ui="navAch">Thành tích</a></li>
-        <li><a href="#contact" data-ui="navContact">Liên hệ</a></li>
       </ul>
       <div class="tools">
         <div class="lang" role="group" aria-label="Ngôn ngữ / Language">
           <button type="button" data-lang="vi" aria-pressed="true">VI</button>
           <button type="button" data-lang="en" aria-pressed="false">EN</button>
         </div>
-        <button class="theme" id="themeBtn" type="button" aria-label="Giao diện: tự động">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path id="themeIcon" d=""/></svg>
+        <a class="btn pri sm navcta" href="#contact" data-ui="navContact">Liên hệ</a>
+        <button class="theme" id="themeBtn" type="button" aria-label="Giao diện" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path id="themeIcon" d=""/></svg>
         </button>
         <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -53,73 +55,66 @@
     </div>
   </nav>
 
-  <!-- 1. HERO: chữ bên trái, ảnh đại diện bên phải -->
+  <!-- 1. HERO: tiêu đề căn giữa, sóng dao động ký phía sau, khung lối tắt bên dưới -->
   <header class="hero" id="top">
-    <div class="wrap hgrid">
-      <div class="htext">
-        <span class="status"><i></i><span id="status"></span></span>
-        <h1 id="name"></h1>
-        <p class="tagline" id="tagline"></p>
-        <div class="cta">
-          <a class="btn pri" href="#projects" data-ui="ctaProjects">Xem dự án</a>
-          <a class="btn sec" href="#contact" data-ui="ctaContact">Liên hệ</a>
-        </div>
+    <canvas id="scope" aria-hidden="true"></canvas>
+    <div class="wrap hero-in">
+      <span class="status"><i></i><span id="status"></span></span>
+      <h1><span class="h1a" id="heroLead"></span><span class="h1b" id="name"></span></h1>
+      <p class="tagline" id="tagline"></p>
+      <div class="cta">
+        <a class="btn pri" href="#projects" data-ui="ctaProjects">Xem dự án</a>
+        <a class="btn sec" href="camnang/" data-ui="ctaHandbook">Tải cẩm nang</a>
       </div>
-      <!-- Ảnh đại diện Facebook "Circuit T" -->
-      <figure class="avatar">
-        <img src="img/avatar.jpg" width="720" height="720" alt="Ảnh đại diện Circuit T của Nguyễn Minh Trung: chữ T dạng mạch điện với chip AI">
-      </figure>
+      <!-- Lối tắt: 6 ô dẫn tới những thứ người xem hay tìm -->
+      <div class="quick" id="quick"></div>
     </div>
-    <div class="wrap facts" id="facts"></div>
   </header>
 
+  <!-- Dải kỹ năng và công cụ chạy ngang -->
+  <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
+
   <main>
-    <!-- 2. GIỚI THIỆU: 2 câu + 4 ô bài toán quan tâm -->
+    <!-- 2. GIỚI THIỆU -->
     <section class="band" id="about">
-      <div class="wrap">
-        <div class="head"><h2 data-ui="aboutTitle">Giới thiệu</h2></div>
-        <div class="cols">
+      <div class="wrap about">
+        <figure class="portrait"><img src="img/avatar.jpg" width="720" height="720" alt="Ảnh đại diện Circuit T của Nguyễn Minh Trung" loading="lazy"></figure>
+        <div>
+          <div class="head"><h2 data-ui="aboutTitle">Giới thiệu</h2></div>
           <div class="prose" id="aboutText"></div>
-          <div>
-            <p class="kicker" data-ui="interestsTitle">Bài toán tôi quan tâm</p>
-            <div class="tiles" id="interests"></div>
-          </div>
+          <dl class="facts" id="facts"></dl>
+          <p class="kicker" data-ui="interestsTitle">Bài toán tôi quan tâm</p>
+          <div class="tiles" id="interests"></div>
         </div>
       </div>
     </section>
 
-    <!-- 3. KỸ NĂNG: 3 thẻ, mỗi kỹ năng là 1 chấm tròn -->
-    <section class="band alt" id="skills">
-      <div class="wrap">
-        <div class="head">
-          <h2 data-ui="skillsTitle">Kỹ năng</h2>
-          <div class="legend" id="skillsLegend"></div>
-        </div>
-        <div class="sgroups" id="skillGroups"></div>
-      </div>
-    </section>
-
-    <!-- 4. DỰ ÁN: hình bên trái, tóm tắt bên phải, chi tiết kỹ thuật thu gọn -->
+    <!-- 3. DỰ ÁN -->
     <section class="band" id="projects">
       <div class="wrap">
-        <div class="head"><h2 data-ui="projectsTitle">Dự án</h2></div>
+        <div class="head"><h2 data-ui="projectsTitle">Dự án</h2><p data-ui="projectsIntro"></p></div>
         <div id="projectList"></div>
       </div>
     </section>
 
-    <!-- 5. LỘ TRÌNH: biểu đồ Gantt 4 năm, bấm vào từng dòng để xem chi tiết -->
-    <section class="band alt" id="roadmap">
+    <!-- 4. KỸ NĂNG -->
+    <section class="band" id="skills">
       <div class="wrap">
-        <div class="head">
-          <h2 data-ui="roadmapTitle">Lộ trình 4 năm</h2>
-          <p data-ui="roadmapIntro">Bấm vào từng mốc để xem mục tiêu và bằng chứng.</p>
-        </div>
+        <div class="head"><h2 data-ui="skillsTitle">Kỹ năng</h2><div class="legend" id="skillsLegend"></div></div>
+        <div class="sgroups" id="skillGroups"></div>
+      </div>
+    </section>
+
+    <!-- 5. LỘ TRÌNH -->
+    <section class="band" id="roadmap">
+      <div class="wrap">
+        <div class="head"><h2 data-ui="roadmapTitle">Lộ trình 4 năm</h2><p data-ui="roadmapIntro">Bấm vào từng mốc để xem mục tiêu và bằng chứng.</p></div>
         <div class="gantt" id="gantt"></div>
         <div class="gdetail" id="gdetail" aria-live="polite"></div>
       </div>
     </section>
 
-    <!-- 6. THÀNH TÍCH VÀ HOẠT ĐỘNG -->
+    <!-- 6. THÀNH TÍCH -->
     <section class="band" id="achievements">
       <div class="wrap">
         <div class="head"><h2 data-ui="achTitle">Thành tích và hoạt động</h2></div>
@@ -147,6 +142,6 @@
 
   <p class="loaderr" id="loadErr" hidden></p>
 
-  <script src="js/main.js?v=5"></script>
+  <script src="js/main.js?v=6"></script>
 </body>
 </html>
