@@ -11,10 +11,10 @@
     vi: {
       navAbout: "Giới thiệu", navSkills: "Kỹ năng", navProjects: "Dự án", navRoadmap: "Lộ trình", navAch: "Thành tích", navContact: "Liên hệ",
       ctaProjects: "Xem dự án", ctaContact: "Liên hệ", ctaHandbook: "Tải cẩm nang",
-      noticeTag: "Mới", noticeTitle: "Cẩm nang 200 Prompt AI", noticeText: "Tải miễn phí bản PDF",
+      noticeTag: "Mới", navSkillsFree: "Skill miễn phí", noticeTitle: "Cẩm nang 200 Prompt AI", noticeText: "Tải miễn phí bản PDF",
       heroLead: "Học [Điện tử – Viễn thông],", heroLine2: "làm sản phẩm với AI.",
       projectsIntro: "Những thứ tôi đã làm và đang làm, từ cẩm nang đến ứng dụng.",
-      quick: { camnang: ["Cẩm nang 200 Prompt AI", "Tải bản PDF miễn phí"], mam: ["App Mâm", "Chụp món ăn, AI đếm calo"], roadmap: ["Lộ trình 4 năm", "Tôi đang ở đâu, sắp làm gì"], github: ["GitHub", "Mã nguồn các dự án"], facebook: ["Facebook", "Theo dõi và nhắn tin"], email: ["Gửi email", "Hẹn trao đổi, thực tập"] },
+      quick: { camnang: ["Cẩm nang 200 Prompt AI", "Tải bản PDF miễn phí"], mam: ["App Mâm", "Chụp món ăn, AI đếm calo"], roadmap: ["Lộ trình 4 năm", "Tôi đang ở đâu, sắp làm gì"], skills: ["Skill AI miễn phí", "77 skill cho Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Theo dõi và nhắn tin"], email: ["Gửi email", "Hẹn trao đổi, thực tập"] },
       fSchool: "Trường", fProgram: "Ngành", fYears: "Khoá", fFocus: "Định hướng",
       aboutTitle: "Giới thiệu", interestsTitle: "Bài toán tôi quan tâm",
       skillsTitle: "Kỹ năng", projectsTitle: "Dự án", roadmapTitle: "Lộ trình 4 năm",
@@ -42,10 +42,10 @@
     en: {
       navAbout: "About", navSkills: "Skills", navProjects: "Projects", navRoadmap: "Roadmap", navAch: "Achievements", navContact: "Contact",
       ctaProjects: "See projects", ctaContact: "Contact", ctaHandbook: "Get the handbook",
-      noticeTag: "New", noticeTitle: "200 practical AI prompts", noticeText: "Free PDF handbook",
+      noticeTag: "New", navSkillsFree: "Free skills", noticeTitle: "200 practical AI prompts", noticeText: "Free PDF handbook",
       heroLead: "Studying [electronics & telecom],", heroLine2: "building products with AI.",
       projectsIntro: "What I have built and what I am building, from a handbook to an app.",
-      quick: { camnang: ["200 AI prompts handbook", "Free PDF download"], mam: ["Mâm app", "Snap a meal, AI counts calories"], roadmap: ["Four-year roadmap", "Where I am and what is next"], github: ["GitHub", "Source code"], facebook: ["Facebook", "Follow and message me"], email: ["Email me", "Internships and chats"] },
+      quick: { camnang: ["200 AI prompts handbook", "Free PDF download"], mam: ["Mâm app", "Snap a meal, AI counts calories"], roadmap: ["Four-year roadmap", "Where I am and what is next"], skills: ["Free AI skills", "77 skills for Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Follow and message me"], email: ["Email me", "Internships and chats"] },
       fSchool: "School", fProgram: "Programme", fYears: "Class of", fFocus: "Focus",
       aboutTitle: "About", interestsTitle: "Problems I care about",
       skillsTitle: "Skills", projectsTitle: "Projects", roadmapTitle: "Four-year roadmap",
@@ -136,6 +136,7 @@
     camnang: '<path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M9 7h6M9 11h4"/>',
     mam: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M4 21l3-3M20 21l-3-3"/>',
     roadmap: '<path d="M4 18h4l3-12h2l3 12h4"/><path d="M9 12h6"/>',
+    skills: '<path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/>',
     github: '<path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.4 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/>',
     facebook: '<path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z"/>',
     email: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'
@@ -146,7 +147,7 @@
     const mam = mamP.demo, mamLogo = mamP.logo;
     const items = [
       ["camnang", "camnang/"], ["mam", mam], ["roadmap", "#roadmap"],
-      ["github", p.github], ["facebook", p.facebook], ["email", p.email ? `mailto:${p.email}` : ""]
+      ["skills", "skills/"], ["facebook", p.facebook], ["email", p.email ? `mailto:${p.email}` : ""]
     ].filter(([, url]) => url);
     $("quick").innerHTML = items.map(([k, url]) => {
       const ext = /^https?:/.test(url);
@@ -162,74 +163,6 @@
     ])];
     const row = names.map(n => `<span>${esc(n)}</span>`).join("");
     $("marquee").innerHTML = row + row;
-  }
-
-  /* Nền chuyển động cho cả trang: các điểm (trạm) trôi rất chậm, nối nhau khi ở gần,
-     thỉnh thoảng một "gói dữ liệu" sáng chạy dọc một đường nối.
-     - Bật "giảm chuyển động" trên máy: chỉ vẽ một khung hình đứng yên
-     - Chuyển sang tab khác: tạm dừng để đỡ tốn pin */
-  function startNet() {
-    const cv = $("bg"), ctx = cv.getContext("2d");
-    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const LINK = 170, CYAN = "95,212,245", VIOLET = "169,139,255";
-    let W = 0, H = 0, nodes = [], packets = [], last = 0, nextPacket = 0, raf = 0;
-    const rnd = (a, b) => a + Math.random() * (b - a);
-    function size() {
-      const dpr = Math.min(1.5, window.devicePixelRatio || 1);
-      W = innerWidth; H = innerHeight;
-      cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const n = Math.min(70, Math.round(W * H / 24000));
-      while (nodes.length < n) nodes.push({ x: rnd(0, W), y: rnd(0, H), vx: rnd(-.12, .12), vy: rnd(-.12, .12), r: rnd(1, 2.2), hub: Math.random() < .12 });
-      nodes.length = n;
-    }
-    function links() {
-      const out = [];
-      for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++) {
-        const a = nodes[i], b = nodes[j], d = Math.hypot(a.x - b.x, a.y - b.y);
-        if (d < LINK) out.push([a, b, d]);
-      }
-      return out;
-    }
-    function draw(now) {
-      const dt = Math.min(50, now - last || 16); last = now;
-      ctx.clearRect(0, 0, W, H);
-      if (!still) for (const p of nodes) {
-        p.x += p.vx * dt / 16; p.y += p.vy * dt / 16;
-        if (p.x < -20) p.x = W + 20; if (p.x > W + 20) p.x = -20;
-        if (p.y < -20) p.y = H + 20; if (p.y > H + 20) p.y = -20;
-      }
-      const L = links();
-      ctx.lineWidth = 1;
-      for (const [a, b, d] of L) {
-        ctx.strokeStyle = `rgba(${CYAN},${(1 - d / LINK) * .13})`;
-        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
-      }
-      for (const p of nodes) {
-        ctx.fillStyle = p.hub ? `rgba(${VIOLET},.55)` : `rgba(${CYAN},.35)`;
-        ctx.beginPath(); ctx.arc(p.x, p.y, p.hub ? p.r + 1 : p.r, 0, 7); ctx.fill();
-      }
-      if (still) return;
-      // gói dữ liệu: tối đa 5 gói cùng lúc, mỗi gói chạy hết một đường nối trong ~1,6 giây
-      if (now > nextPacket && packets.length < 5 && L.length) {
-        const [a, b] = L[(Math.random() * L.length) | 0];
-        packets.push({ a, b, t: 0, c: Math.random() < .25 ? VIOLET : CYAN });
-        nextPacket = now + rnd(350, 900);
-      }
-      packets = packets.filter(k => (k.t += dt / 1600) < 1 && Math.hypot(k.a.x - k.b.x, k.a.y - k.b.y) < LINK * 1.2);
-      for (const k of packets) {
-        const x = k.a.x + (k.b.x - k.a.x) * k.t, y = k.a.y + (k.b.y - k.a.y) * k.t, f = Math.sin(Math.PI * k.t);
-        const g = ctx.createRadialGradient(x, y, 0, x, y, 10);
-        g.addColorStop(0, `rgba(${k.c},${.9 * f})`); g.addColorStop(1, `rgba(${k.c},0)`);
-        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, 10, 0, 7); ctx.fill();
-      }
-      raf = requestAnimationFrame(draw);
-    }
-    size(); last = performance.now(); draw(last);
-    addEventListener("resize", () => { size(); if (still) draw(performance.now()); });
-    if (!still) document.addEventListener("visibilitychange", () => {
-      cancelAnimationFrame(raf);
-      if (!document.hidden) { last = performance.now(); raf = requestAnimationFrame(draw); }
-    });
   }
 
   /* ---------- 2. Giới thiệu ---------- */
@@ -523,7 +456,6 @@
   });
 
   /* ---------- Khởi động ---------- */
-  startNet();
   function renderAll() {
     renderUI(); applyTheme(); renderHero(); renderAbout(); renderSkills();
     renderProjects(); renderRoadmap(); renderAchievements(); renderContact();

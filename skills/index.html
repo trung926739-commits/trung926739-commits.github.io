@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skill AI miễn phí · Nguyễn Minh Trung</title>
+  <meta name="description" content="Kho skill AI miễn phí, mã nguồn mở cho Claude, ChatGPT Codex và Gemini. Ghi rõ tác giả, giấy phép, số sao GitHub và prompt cài sẵn.">
+  <meta name="theme-color" content="#050a12">
+  <link rel="canonical" href="https://trungbuilds.id.vn/skills/">
+  <link rel="icon" type="image/png" sizes="48x48" href="../img/favicon.png">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trungbuilds.id.vn/skills/">
+  <meta property="og:title" content="Skill AI miễn phí cho Claude, ChatGPT, Gemini">
+  <meta property="og:description" content="Chọn lọc từ Anthropic, OpenAI, Google và cộng đồng. Có tác giả, giấy phép, số sao GitHub và prompt cài sẵn.">
+  <meta property="og:image" content="https://trungbuilds.id.vn/img/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=17">
+</head>
+<body class="skills-page">
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <nav aria-label="Chính">
+    <div class="wrap">
+      <a class="brand" href="../"><img class="mono" src="../img/logo.png" width="34" height="34" alt=""><span id="brandName">Nguyễn Minh Trung</span></a>
+      <ul class="menu" id="menu">
+        <li><a href="../#about">Giới thiệu</a></li>
+        <li><a href="../#projects">Dự án</a></li>
+        <li><a href="./" aria-current="page">Skill miễn phí</a></li>
+        <li><a href="../camnang/">Cẩm nang</a></li>
+      </ul>
+      <div class="tools">
+        <a class="btn pri sm navcta" href="../#contact">Liên hệ</a>
+        <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="sk-hero">
+    <div class="wrap">
+      <h1>Skill AI miễn phí, cài là dùng.</h1>
+      <p class="tagline">Mình chọn lọc từ kho mã nguồn mở của Anthropic (Claude), OpenAI (ChatGPT Codex), Google (Gemini) và các tác giả cộng đồng. Mỗi skill ghi rõ tác giả, giấy phép, số sao GitHub và có sẵn câu lệnh cài: chép, dán cho Claude Code hoặc Codex là xong.</p>
+      <div class="sk-stats" id="skStats"></div>
+    </div>
+  </header>
+
+  <main class="band sk-main">
+    <div class="wrap">
+      <!-- Bộ lọc -->
+      <div class="sk-tools">
+        <label class="sk-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="skQ" type="search" placeholder="Tìm skill: excel, slide, video, SEO…" aria-label="Tìm skill"></label>
+        <div class="sk-row" role="group" aria-label="Nguồn">
+          <span class="sk-lab">Nguồn</span><div class="chips2" id="fVendor"></div>
+        </div>
+        <div class="sk-row" role="group" aria-label="Chủ đề">
+          <span class="sk-lab">Chủ đề</span><div class="chips2" id="fCat"></div>
+        </div>
+        <div class="sk-row">
+          <span class="sk-lab">Cài cho</span><div class="chips2" id="fTarget"></div>
+          <label class="sk-sort">Sắp xếp
+            <select id="skSort"><option value="pick">Gợi ý</option><option value="stars">Nhiều sao nhất</option><option value="name">Tên A–Z</option></select>
+          </label>
+        </div>
+      </div>
+      <p class="sk-count" id="skCount" aria-live="polite"></p>
+      <div class="sk-grid" id="skGrid"></div>
+      <p class="sk-note">Số sao là số sao GitHub của repo chứa skill, lấy từ GitHub API ngày <span id="skDate"></span>. Đây là skill của bên thứ ba: nên mở file SKILL.md đọc trước khi cài, nhất là skill chạy lệnh trên máy hoặc cần khoá API.</p>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer>
+    <div class="wrap"><span>© 2026 Nguyễn Minh Trung · TP. Hồ Chí Minh</span><a href="../">Về trang chủ</a></div>
+  </footer>
+
+  <script src="../js/bg.js?v=17"></script>
+  <script src="../js/skills.js?v=17"></script>
+</body>
+</html>

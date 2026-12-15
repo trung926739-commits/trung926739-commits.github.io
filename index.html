@@ -23,12 +23,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- ?v=16 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
+  <!-- ?v=17 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
        (ở cả 2 chỗ) để trình duyệt của người xem tải file mới thay vì dùng bản cũ -->
-  <link rel="stylesheet" href="css/style.css?v=16">
+  <link rel="stylesheet" href="css/style.css?v=17">
 </head>
 <body>
-  <!-- Nền chuyển động: mạng lưới điểm nối và gói dữ liệu chạy dọc đường nối (vẽ trong main.js) -->
+  <!-- Nền chuyển động: mạng lưới điểm nối và gói dữ liệu chạy dọc đường nối (vẽ trong js/bg.js) -->
   <canvas id="bg" aria-hidden="true"></canvas>
   <!-- Thanh thông báo trên cùng: chữ do JS điền theo ngôn ngữ -->
   <a class="notice" href="camnang/" id="notice"><em data-ui="noticeTag">Mới</em><b data-ui="noticeTitle">Cẩm nang 200 Prompt AI</b><span data-ui="noticeText">Tải miễn phí bản PDF</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -42,6 +42,7 @@
         <li><a href="#skills" data-ui="navSkills">Kỹ năng</a></li>
         <li><a href="#roadmap" data-ui="navRoadmap">Lộ trình</a></li>
         <li><a href="#achievements" data-ui="navAch">Thành tích</a></li>
+        <li><a href="skills/" data-ui="navSkillsFree">Skill miễn phí</a></li>
       </ul>
       <div class="tools">
         <div class="lang" role="group" aria-label="Ngôn ngữ / Language">
@@ -144,6 +145,7 @@
 
   <p class="loaderr" id="loadErr" hidden></p>
 
-  <script src="js/main.js?v=16"></script>
+  <script src="js/bg.js?v=17"></script>
+  <script src="js/main.js?v=17"></script>
 </body>
 </html>

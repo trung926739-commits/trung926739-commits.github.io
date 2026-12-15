@@ -206,3 +206,12 @@ Vì tên repository có dạng `tên-tài-khoản.github.io`, trang sẽ nằm n
 - **Tên miền**: file `CNAME` chứa `trungbuilds.id.vn`. DNS ở Tenten:
   - 4 bản ghi A cho `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
   - CNAME cho `www` → `trung926739-commits.github.io`
+
+## Trang Skill miễn phí (`/skills/`)
+
+- Dữ liệu: `content/free-skills.json`. Mỗi skill có `cat` (chủ đề), `title`, `desc` (mô tả tiếng Việt), `repo`, `author`,
+  `vendor` (`anthropic` | `openai` | `google` | `community`), `stars`, `license`, `url` (link thư mục skill trên GitHub).
+- `stars` là số sao GitHub của **repo** chứa skill, lấy từ `https://api.github.com/repos/<repo>` (trường `stargazers_count`).
+  Khi cập nhật số sao, sửa luôn trường `updated` để trang hiện đúng ngày.
+- Thứ tự mặc định ("Gợi ý") là thứ tự trong file JSON.
+- Nền chuyển động dùng chung: `js/bg.js`.
