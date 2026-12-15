@@ -34,6 +34,8 @@
 .ait-hero { position: relative; overflow: hidden; border: 1px solid var(--line2); border-radius: 18px; padding: clamp(26px, 4vw, 44px); background: radial-gradient(120% 140% at 100% 0, rgba(169, 139, 255, .16), transparent 55%), radial-gradient(90% 120% at 0 100%, rgba(95, 212, 245, .12), transparent 60%), rgba(10, 21, 34, .86); }
 .ait-hero h1 { font-size: clamp(40px, 6vw, 68px); letter-spacing: -.04em; line-height: 1; }
 .ait-hero > p { margin-top: 14px; max-width: 62ch; color: var(--soft); font-size: 16.5px; }
+.ait-credit { margin-top: 10px; max-width: 70ch; color: var(--mute); font-size: 14px; }
+.ait-credit a { color: var(--soft); }
 .ait-stats { display: flex; flex-wrap: wrap; gap: 10px 34px; margin: 26px 0 0; }
 .ait-stats div { display: flex; align-items: baseline; gap: 8px; }
 .ait-stats dt { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }

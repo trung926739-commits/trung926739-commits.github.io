@@ -24,7 +24,7 @@
       sk_done: "Đã học", sk_doing: "Đang học", sk_planned: "Dự định",
       st_done: "Đã hoàn thành", st_doing: "Đang làm", st_planned: "Dự định",
       skCount: (a, n) => `${a}/${n} đã bắt đầu`,
-      details: "Chi tiết kỹ thuật", pProblem: "Bài toán", pData: "Dữ liệu", pMethod: "Phương pháp", pResult: "Kết quả",
+      selfMade: "Trang này do tôi tự làm, nội dung lưu trong file JSON.", source: "Mã nguồn ↗", details: "Chi tiết kỹ thuật", pProblem: "Bài toán", pData: "Dữ liệu", pMethod: "Phương pháp", pResult: "Kết quả",
       noResult: "Sẽ cập nhật số liệu khi dự án hoàn thành.",
       pCode: "Mã nguồn", pDemo: "Demo", noLink: "chưa có",
       illus: "Minh hoạ · dữ liệu giả lập", shotAlt: "Ảnh chụp màn hình",
@@ -55,7 +55,7 @@
       sk_done: "Learned", sk_doing: "Learning", sk_planned: "Planned",
       st_done: "Completed", st_doing: "In progress", st_planned: "Planned",
       skCount: (a, n) => `${a}/${n} started`,
-      details: "Technical details", pProblem: "Problem", pData: "Data", pMethod: "Method", pResult: "Result",
+      selfMade: "I built this site; its content lives in JSON files.", source: "Source ↗", details: "Technical details", pProblem: "Problem", pData: "Data", pMethod: "Method", pResult: "Result",
       noResult: "Figures will be added when the project is finished.",
       pCode: "Source code", pDemo: "Demo", noLink: "not yet",
       illus: "Illustration · simulated data", shotAlt: "Screenshot of",
@@ -360,6 +360,11 @@
 
   /* ---------- 6. Thành tích ---------- */
   function renderAchievements() {
+    // Ẩn cả mục lẫn liên kết trên menu khi profile.showAchievements = false (bật lại khi có giải thưởng, chứng chỉ, thực tập)
+    const show = C.profile.showAchievements !== false;
+    $("achievements").hidden = !show;
+    document.querySelectorAll('a[href="#achievements"]').forEach(a => { (a.closest("li") || a).hidden = !show; });
+    if (!show) return;
     const items = C.achievements.items;
     if (!items.length) {
       $("achList").innerHTML = `
@@ -403,7 +408,7 @@
       row("Instagram", p.instagram || "", (p.instagram || "").replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")) +
       row("GitHub", p.github, p.github.replace(/^https?:\/\//, "")) +
       row("LinkedIn", p.linkedin, p.linkedin.replace(/^https?:\/\//, ""));
-    $("copyright").textContent = `© ${new Date().getFullYear()} ${p.name} · ${tr(p.location)}`;
+    $("copyright").innerHTML = `© ${new Date().getFullYear()} ${esc(p.name)} · ${esc(tr(p.location))} · ${esc(t("selfMade"))} <a href="https://github.com/trung926739-commits/trung926739-commits.github.io" target="_blank" rel="noopener">${esc(t("source"))}</a>`;
   }
   // Nút được tạo lại mỗi lần vẽ, nên bắt sự kiện ở khung cha (event delegation)
   $("contactCta").addEventListener("click", async e => {
