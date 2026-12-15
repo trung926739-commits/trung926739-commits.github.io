@@ -47,12 +47,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .btn.sec:hover { border-color: var(--signal); }
 .btn.off { border: 1px dashed var(--line2); color: var(--mute); cursor: default; }
 
-/* ---------- Thanh thông báo ---------- */
-.notice { display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; padding: 9px 16px; background: var(--signal); color: var(--signal-ink); font-size: 14px; text-decoration: none; }
-.notice b { font-weight: 700; }
-.notice span { opacity: .8; }
-.notice svg { width: 14px; height: 14px; }
-.notice:hover span { opacity: 1; }
+/* ---------- Thanh thông báo: nền tối trong suốt, cùng tông với trang ---------- */
+.notice { display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; padding: 9px 16px; background: rgba(10, 21, 34, .9); border-bottom: 1px solid var(--line); color: var(--soft); font-size: 14px; text-decoration: none; }
+.notice em { font-style: normal; font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: rgba(95, 212, 245, .14); color: var(--signal); border: 1px solid rgba(95, 212, 245, .35); }
+.notice b { font-weight: 600; color: var(--text); }
+.notice svg { width: 14px; height: 14px; color: var(--signal); transition: transform .15s; }
+.notice:hover b { color: var(--signal); }
+.notice:hover svg { transform: translateX(3px); }
 
 /* ---------- Menu ---------- */
 nav { position: sticky; top: 0; z-index: 20; background: rgba(5, 10, 18, .82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); padding: 0 max(5vw, 18px); }

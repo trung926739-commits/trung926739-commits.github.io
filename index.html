@@ -7,7 +7,9 @@
   <meta name="description" content="Nguyễn Minh Trung, sinh viên Kỹ thuật Điện tử - Viễn thông tại PTIT, định hướng AI cho mạng viễn thông.">
   <meta name="theme-color" content="#050a12">
   <link rel="canonical" href="https://trungbuilds.id.vn/">
-  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="img/favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <!-- Ảnh và chữ hiện ra khi chia sẻ link lên Facebook / Zalo -->
   <meta property="og:type" content="website">
@@ -21,15 +23,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- ?v=10 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
+  <!-- ?v=11 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
        (ở cả 2 chỗ) để trình duyệt của người xem tải file mới thay vì dùng bản cũ -->
-  <link rel="stylesheet" href="css/style.css?v=10">
+  <link rel="stylesheet" href="css/style.css?v=11">
 </head>
 <body>
   <!-- Nền chuyển động: mạng lưới điểm nối và gói dữ liệu chạy dọc đường nối (vẽ trong main.js) -->
   <canvas id="bg" aria-hidden="true"></canvas>
   <!-- Thanh thông báo trên cùng: chữ do JS điền theo ngôn ngữ -->
-  <a class="notice" href="camnang/" id="notice"><b data-ui="noticeTitle">Cẩm nang 200 Prompt AI</b><span data-ui="noticeText">Tải miễn phí bản PDF</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a class="notice" href="camnang/" id="notice"><em data-ui="noticeTag">Mới</em><b data-ui="noticeTitle">Cẩm nang 200 Prompt AI</b><span data-ui="noticeText">Tải miễn phí bản PDF</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 
   <nav aria-label="Chính">
     <div class="wrap">
@@ -65,7 +67,7 @@
       <p class="tagline" id="tagline"></p>
       <div class="cta">
         <a class="btn pri" href="#projects" data-ui="ctaProjects">Xem dự án</a>
-        <a class="btn sec" href="camnang/" data-ui="ctaHandbook">Tải cẩm nang</a>
+        <a class="btn sec" href="#contact" data-ui="ctaContact">Liên hệ</a>
       </div>
       <!-- Lối tắt: 6 ô dẫn tới những thứ người xem hay tìm -->
       <div class="quick" id="quick"></div>
@@ -143,6 +145,6 @@
 
   <p class="loaderr" id="loadErr" hidden></p>
 
-  <script src="js/main.js?v=10"></script>
+  <script src="js/main.js?v=11"></script>
 </body>
 </html>

@@ -11,7 +11,7 @@
     vi: {
       navAbout: "Giới thiệu", navSkills: "Kỹ năng", navProjects: "Dự án", navRoadmap: "Lộ trình", navAch: "Thành tích", navContact: "Liên hệ",
       ctaProjects: "Xem dự án", ctaContact: "Liên hệ", ctaHandbook: "Tải cẩm nang",
-      noticeTitle: "Cẩm nang 200 Prompt AI", noticeText: "Tải miễn phí bản PDF",
+      noticeTag: "Mới", noticeTitle: "Cẩm nang 200 Prompt AI", noticeText: "Tải miễn phí bản PDF",
       heroLead: "Học [Điện tử – Viễn thông],", heroLine2: "làm sản phẩm với AI.",
       projectsIntro: "Những thứ tôi đã làm và đang làm, từ cẩm nang đến ứng dụng.",
       quick: { camnang: ["Cẩm nang 200 Prompt AI", "Tải bản PDF miễn phí"], mam: ["App Mâm", "Chụp món ăn, AI đếm calo"], roadmap: ["Lộ trình 4 năm", "Tôi đang ở đâu, sắp làm gì"], github: ["GitHub", "Mã nguồn các dự án"], facebook: ["Facebook", "Theo dõi và nhắn tin"], email: ["Gửi email", "Hẹn trao đổi, thực tập"] },
@@ -42,7 +42,7 @@
     en: {
       navAbout: "About", navSkills: "Skills", navProjects: "Projects", navRoadmap: "Roadmap", navAch: "Achievements", navContact: "Contact",
       ctaProjects: "See projects", ctaContact: "Contact", ctaHandbook: "Get the handbook",
-      noticeTitle: "200 practical AI prompts", noticeText: "Free PDF handbook",
+      noticeTag: "New", noticeTitle: "200 practical AI prompts", noticeText: "Free PDF handbook",
       heroLead: "Studying [electronics & telecom],", heroLine2: "building products with AI.",
       projectsIntro: "What I have built and what I am building, from a handbook to an app.",
       quick: { camnang: ["200 AI prompts handbook", "Free PDF download"], mam: ["Mâm app", "Snap a meal, AI counts calories"], roadmap: ["Four-year roadmap", "Where I am and what is next"], github: ["GitHub", "Source code"], facebook: ["Facebook", "Follow and message me"], email: ["Email me", "Internships and chats"] },
