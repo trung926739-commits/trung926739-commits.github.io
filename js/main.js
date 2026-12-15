@@ -140,14 +140,16 @@
   };
   function renderQuick() {
     const p = C.profile, Q = t("quick");
-    const mam = (C.projects.projects.find(x => x.visual === "app") || {}).demo;
+    const mamP = C.projects.projects.find(x => x.visual === "app") || {};
+    const mam = mamP.demo, mamLogo = mamP.logo;
     const items = [
       ["camnang", "camnang/"], ["mam", mam], ["roadmap", "#roadmap"],
       ["github", p.github], ["facebook", p.facebook], ["email", p.email ? `mailto:${p.email}` : ""]
     ].filter(([, url]) => url);
     $("quick").innerHTML = items.map(([k, url]) => {
       const ext = /^https?:/.test(url);
-      return `<a href="${esc(url)}"${ext ? ' target="_blank" rel="noopener"' : ""}><span class="qi"><svg viewBox="0 0 24 24" aria-hidden="true">${QICON[k]}</svg></span><span><b>${esc(Q[k][0])}</b><small>${esc(Q[k][1])}</small></span></a>`;
+      const ic = k === "mam" && mamLogo ? `<img src="${esc(mamLogo)}" alt="">` : `<svg viewBox="0 0 24 24" aria-hidden="true">${QICON[k]}</svg>`;
+      return `<a href="${esc(url)}"${ext ? ' target="_blank" rel="noopener"' : ""}><span class="qi${k === "mam" && mamLogo ? " logo" : ""}">${ic}</span><span><b>${esc(Q[k][0])}</b><small>${esc(Q[k][1])}</small></span></a>`;
     }).join("");
   }
   /* Dải chạy ngang: kỹ năng + công cụ trong các dự án, không trùng lặp */
@@ -233,7 +235,7 @@
       : `<span class="todo">${esc(label)}: ${esc(t("noLink"))}</span>`;
     $("projectList").innerHTML = C.projects.projects.map((p, i) => `
       <article class="proj">
-        <div class="pvis${p.image ? " has-img" : ""}">${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy">` : ""}<svg data-visual="${esc(p.visual || "")}" data-i="${i}" aria-hidden="true"></svg>${p.visual === "forecast" ? `<span class="cap">${esc(t("illus"))}</span>` : ""}</div>
+        <div class="pvis${p.image ? " has-img" : ""}${p.logo ? " has-logo" : ""}">${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy">` : ""}${p.logo ? `<img class="plogo" src="${esc(p.logo)}" alt="Logo ${esc(tr(p.title).split(":")[0])}" loading="lazy">` : ""}<svg data-visual="${esc(p.visual || "")}" data-i="${i}" aria-hidden="true"></svg>${p.visual === "forecast" ? `<span class="cap">${esc(t("illus"))}</span>` : ""}</div>
         <div class="pbody">
           <div>${badge(p.status)}</div>
           <h3>${esc(tr(p.title))}</h3>

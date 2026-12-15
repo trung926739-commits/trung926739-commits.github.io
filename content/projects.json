@@ -1,5 +1,5 @@
 {
-  "_ghi_chu": "status: done (Đã hoàn thành), doing (Đang làm), planned (Dự định). visual: forecast | handbook | app | game | web, hoặc \"\" để vẽ lưới mặc định. image: đường dẫn ảnh thật (ví dụ img/bia-camnang.jpg) để thay hình vẽ. links: danh sách nút riêng [{\"label\":{\"vi\":\"\",\"en\":\"\"},\"url\":\"\"}]; nếu không có thì dùng github/demo. problem/data/method/result: để trống hoặc bỏ đi thì phần Chi tiết kỹ thuật sẽ ẩn.",
+  "_ghi_chu": "status: done (Đã hoàn thành), doing (Đang làm), planned (Dự định). visual: forecast | handbook | app | game | web, hoặc \"\" để vẽ lưới mặc định. image: đường dẫn ảnh thật (ví dụ img/bia-camnang.jpg) để thay hình vẽ. links: danh sách nút riêng [{\"label\":{\"vi\":\"\",\"en\":\"\"},\"url\":\"\"}]; nếu không có thì dùng github/demo. problem/data/method/result: để trống hoặc bỏ đi thì phần Chi tiết kỹ thuật sẽ ẩn. logo: đường dẫn logo (ví dụ img/mam-logo.svg) để hiện logo ở giữa khung hình.",
   "projects": [
     {
       "title": {
@@ -104,7 +104,8 @@
           },
           "url": "https://mam-calo.web.app/#today"
         }
-      ]
+      ],
+      "logo": "img/mam-logo.svg"
     },
     {
       "title": {
