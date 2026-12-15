@@ -58,50 +58,53 @@
       "status": "doing",
       "visual": "app",
       "summary": {
-        "vi": "Ứng dụng giúp ghi lại bữa ăn và theo dõi lượng calo mỗi ngày. Đang xây dựng.",
-        "en": "An app for logging meals and tracking daily calories. In progress."
-      },
-      "facts": [],
-      "stack": [],
-      "github": "",
-      "demo": ""
-    },
-    {
-      "title": {
-        "vi": "Trò chơi ôn tập tiếng Anh tiểu học",
-        "en": "English review games for primary pupils"
-      },
-      "status": "doing",
-      "visual": "game",
-      "summary": {
-        "vi": "Các trò chơi ôn bài cho học sinh lớp 2 và lớp 4, làm từ giáo án theo bộ sách Let's Smile.",
-        "en": "Review games for grade 2 and grade 4 pupils, built from lesson plans that follow the Let's Smile textbooks."
+        "vi": "Chụp bữa ăn để ghi calo, theo dõi đạm – tinh bột – béo, nước uống và cân nặng. Có trợ lý AI gợi ý thực đơn, thử thách hằng ngày và “mâm cơm” đầy dần theo bữa.",
+        "en": "Snap a meal to log calories, track protein, carbs, fat, water and weight. Includes an AI assistant for meal ideas, daily challenges and a rice tray that fills up as you eat."
       },
       "facts": [
         {
           "k": {
-            "vi": "Đối tượng",
-            "en": "Audience"
+            "vi": "Tính năng",
+            "en": "Features"
           },
           "v": {
-            "vi": "Lớp 2 · Lớp 4",
-            "en": "Grade 2 · Grade 4"
+            "vi": "Chụp món · Trợ lý AI · Thử thách XP",
+            "en": "Photo logging · AI assistant · XP challenges"
           }
         },
         {
           "k": {
-            "vi": "Giáo trình",
-            "en": "Textbook"
+            "vi": "Dữ liệu",
+            "en": "Data"
           },
           "v": {
-            "vi": "Let's Smile 2, 4",
-            "en": "Let's Smile 2, 4"
+            "vi": "Đối chiếu USDA và Viện Dinh dưỡng",
+            "en": "Checked against USDA and Vietnam's National Institute of Nutrition"
+          }
+        },
+        {
+          "k": {
+            "vi": "Nền tảng",
+            "en": "Platform"
+          },
+          "v": {
+            "vi": "Web app · Firebase Hosting",
+            "en": "Web app · Firebase Hosting"
           }
         }
       ],
       "stack": [],
       "github": "",
-      "demo": ""
+      "demo": "https://mam-calo.web.app/#today",
+      "links": [
+        {
+          "label": {
+            "vi": "Dùng thử Mâm",
+            "en": "Try Mâm"
+          },
+          "url": "https://mam-calo.web.app/#today"
+        }
+      ]
     },
     {
       "title": {
