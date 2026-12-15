@@ -3,37 +3,113 @@
   "groups": [
     {
       "icon": "ai",
-      "title": { "vi": "AI và dữ liệu", "en": "AI and data" },
+      "title": {
+        "vi": "AI và dữ liệu",
+        "en": "AI and data"
+      },
       "items": [
-        { "name": { "vi": "Python", "en": "Python" }, "status": "doing" },
-        { "name": { "vi": "SQL", "en": "SQL" }, "status": "planned" },
-        { "name": { "vi": "Xác suất thống kê", "en": "Probability & statistics" }, "status": "planned" },
-        { "name": { "vi": "Đại số tuyến tính", "en": "Linear algebra" }, "status": "planned" },
-        { "name": { "vi": "Machine learning", "en": "Machine learning" }, "status": "planned" },
-        { "name": { "vi": "Chuỗi thời gian", "en": "Time series" }, "status": "planned" },
-        { "name": { "vi": "Phát hiện bất thường", "en": "Anomaly detection" }, "status": "planned" }
+        {
+          "name": {
+            "vi": "Python",
+            "en": "Python"
+          },
+          "status": "doing"
+        },
+        {
+          "name": {
+            "vi": "Prompt engineering",
+            "en": "Prompt engineering"
+          },
+          "status": "done"
+        },
+        {
+          "name": {
+            "vi": "Xác suất thống kê",
+            "en": "Probability & statistics"
+          },
+          "status": "planned"
+        },
+        {
+          "name": {
+            "vi": "Machine learning",
+            "en": "Machine learning"
+          },
+          "status": "planned"
+        }
       ]
     },
     {
       "icon": "telecom",
-      "title": { "vi": "Viễn thông", "en": "Telecommunications" },
+      "title": {
+        "vi": "Viễn thông",
+        "en": "Telecommunications"
+      },
       "items": [
-        { "name": { "vi": "Mạng máy tính", "en": "Computer networking" }, "status": "planned" },
-        { "name": { "vi": "RAN, mạng lõi, truyền dẫn", "en": "RAN, core, transport" }, "status": "planned" },
-        { "name": { "vi": "KPI mạng", "en": "Network KPIs" }, "status": "planned" },
-        { "name": { "vi": "5G NR", "en": "5G NR" }, "status": "planned" },
-        { "name": { "vi": "O-RAN", "en": "O-RAN" }, "status": "planned" }
+        {
+          "name": {
+            "vi": "Mạng máy tính",
+            "en": "Computer networking"
+          },
+          "status": "planned"
+        },
+        {
+          "name": {
+            "vi": "KPI mạng di động",
+            "en": "Mobile network KPIs"
+          },
+          "status": "planned"
+        },
+        {
+          "name": {
+            "vi": "4G/5G cơ bản",
+            "en": "4G/5G basics"
+          },
+          "status": "planned"
+        }
       ]
     },
     {
       "icon": "deploy",
-      "title": { "vi": "Triển khai hệ thống", "en": "Deployment" },
+      "title": {
+        "vi": "Làm sản phẩm",
+        "en": "Building products"
+      },
       "items": [
-        { "name": { "vi": "Git và GitHub", "en": "Git & GitHub" }, "status": "planned" },
-        { "name": { "vi": "Linux", "en": "Linux" }, "status": "planned" },
-        { "name": { "vi": "C++", "en": "C++" }, "status": "planned" },
-        { "name": { "vi": "FastAPI", "en": "FastAPI" }, "status": "planned" },
-        { "name": { "vi": "Docker", "en": "Docker" }, "status": "planned" }
+        {
+          "name": {
+            "vi": "HTML và CSS",
+            "en": "HTML & CSS"
+          },
+          "status": "doing"
+        },
+        {
+          "name": {
+            "vi": "JavaScript",
+            "en": "JavaScript"
+          },
+          "status": "doing"
+        },
+        {
+          "name": {
+            "vi": "Firebase",
+            "en": "Firebase"
+          },
+          "status": "doing"
+        },
+        {
+          "name": {
+            "vi": "Git và GitHub",
+            "en": "Git & GitHub"
+          },
+          "status": "doing"
+        },
+        {
+          "name": {
+            "vi": "Linux",
+            "en": "Linux"
+          },
+          "status": "planned"
+        }
       ]
     }
   ]

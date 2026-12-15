@@ -23,9 +23,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- ?v=12 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
+  <!-- ?v=14 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
        (ở cả 2 chỗ) để trình duyệt của người xem tải file mới thay vì dùng bản cũ -->
-  <link rel="stylesheet" href="css/style.css?v=12">
+  <link rel="stylesheet" href="css/style.css?v=14">
 </head>
 <body>
   <!-- Nền chuyển động: mạng lưới điểm nối và gói dữ liệu chạy dọc đường nối (vẽ trong main.js) -->
@@ -62,7 +62,7 @@
   <!-- 1. HERO: tên và trạng thái ở dòng nhỏ, tiêu đề nói về việc tôi làm, khung lối tắt bên dưới -->
   <header class="hero" id="top">
     <div class="wrap hero-in">
-      <p class="who"><img src="img/logo.png" width="28" height="28" alt=""><b id="name"></b><span class="sep" aria-hidden="true"></span><span class="status"><i></i><span id="status"></span></span></p>
+      <p class="who"><b id="name"></b><span class="sep" aria-hidden="true"></span><span class="status"><i></i><span id="status"></span></span></p>
       <h1><span class="h1a" id="heroLead"></span><span class="h1b" id="heroLine2"></span></h1>
       <p class="tagline" id="tagline"></p>
       <div class="cta">
@@ -86,8 +86,7 @@
           <div class="head"><h2 data-ui="aboutTitle">Giới thiệu</h2></div>
           <div class="prose" id="aboutText"></div>
           <dl class="facts" id="facts"></dl>
-          <p class="kicker" data-ui="interestsTitle">Bài toán tôi quan tâm</p>
-          <div class="tiles" id="interests"></div>
+          <div id="interestBox" hidden><p class="kicker" data-ui="interestsTitle">Bài toán tôi quan tâm</p><div class="tiles" id="interests"></div></div>
         </div>
       </div>
     </section>
@@ -145,6 +144,6 @@
 
   <p class="loaderr" id="loadErr" hidden></p>
 
-  <script src="js/main.js?v=12"></script>
+  <script src="js/main.js?v=14"></script>
 </body>
 </html>

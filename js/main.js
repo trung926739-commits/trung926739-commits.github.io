@@ -27,7 +27,7 @@
       details: "Chi tiết kỹ thuật", pProblem: "Bài toán", pData: "Dữ liệu", pMethod: "Phương pháp", pResult: "Kết quả",
       noResult: "Sẽ cập nhật số liệu khi dự án hoàn thành.",
       pCode: "Mã nguồn", pDemo: "Demo", noLink: "chưa có",
-      illus: "Minh hoạ · dữ liệu giả lập",
+      illus: "Minh hoạ · dữ liệu giả lập", shotAlt: "Ảnh chụp màn hình",
       cHistory: "Lưu lượng đã đo", cForecast: "Dự báo", cNow: "Hiện tại", cAnomaly: "Bất thường",
       year: n => `Năm ${n}`, today: "Hôm nay", goal: "Mục tiêu", proof: "Bằng chứng",
       achEmptyTitle: "Chưa có mục nào",
@@ -58,7 +58,7 @@
       details: "Technical details", pProblem: "Problem", pData: "Data", pMethod: "Method", pResult: "Result",
       noResult: "Figures will be added when the project is finished.",
       pCode: "Source code", pDemo: "Demo", noLink: "not yet",
-      illus: "Illustration · simulated data",
+      illus: "Illustration · simulated data", shotAlt: "Screenshot of",
       cHistory: "Measured traffic", cForecast: "Forecast", cNow: "Now", cAnomaly: "Anomaly",
       year: n => `Year ${n}`, today: "Today", goal: "Goal", proof: "Evidence",
       achEmptyTitle: "Nothing here yet",
@@ -236,6 +236,7 @@
   function renderAbout() {
     const p = C.profile;
     $("aboutText").innerHTML = tr(p.about).map(s => `<p>${esc(s)}</p>`).join("");
+    $("interestBox").hidden = !p.showInterests;
     $("interests").innerHTML = p.interests.map(i => `<div class="tile"><span class="ico">${icon(i.icon)}</span><b>${esc(tr(i))}</b></div>`).join("");
   }
 
@@ -266,7 +267,7 @@
       : `<span class="todo">${esc(label)}: ${esc(t("noLink"))}</span>`;
     $("projectList").innerHTML = C.projects.projects.map((p, i) => `
       <article class="proj">
-        <div class="pvis${p.image ? " has-img" : ""}${p.logo ? " has-logo" : ""}">${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy">` : ""}${p.logo ? `<img class="plogo" src="${esc(p.logo)}" alt="Logo ${esc(tr(p.title).split(":")[0])}" loading="lazy">` : ""}<svg data-visual="${esc(p.visual || "")}" data-i="${i}" aria-hidden="true"></svg>${p.visual === "forecast" ? `<span class="cap">${esc(t("illus"))}</span>` : ""}</div>
+        <div class="pvis${p.image ? " has-img" : ""}${p.logo ? " has-logo" : ""}${p.shot ? " has-shot" : ""}">${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy">` : ""}${p.shot ? `<img class="pshot" src="${esc(p.shot)}" alt="${esc(t("shotAlt"))} ${esc(tr(p.title).split(":")[0])}" loading="lazy">` : ""}${p.logo ? `<img class="plogo" src="${esc(p.logo)}" alt="Logo ${esc(tr(p.title).split(":")[0])}" loading="lazy">` : ""}<svg data-visual="${esc(p.visual || "")}" data-i="${i}" aria-hidden="true"></svg>${p.visual === "forecast" ? `<span class="cap">${esc(t("illus"))}</span>` : ""}</div>
         <div class="pbody">
           <div>${badge(p.status)}</div>
           <h3>${esc(tr(p.title))}</h3>
@@ -456,14 +457,12 @@
       cta.push(`<a class="btn pri" href="mailto:${esc(p.email)}">${esc(t("sendMail"))}</a>`);
       cta.push(`<button class="btn sec" type="button" id="copyBtn">${esc(t("copyMail"))}</button>`);
     }
-    cta.push(p.cv
-      ? `<a class="btn sec" href="${esc(p.cv)}" target="_blank" rel="noopener">${esc(t("cv"))}</a>`
-      : `<span class="btn off">${esc(t("cvSoon"))}</span>`);
+    if (p.cv) cta.push(`<a class="btn sec" href="${esc(p.cv)}" target="_blank" rel="noopener">${esc(t("cv"))}</a>`);
     $("contactCta").innerHTML = cta.join("");
     $("copied").textContent = "";
     const row = (label, url, text) => url
       ? `<a href="${esc(url)}" target="_blank" rel="noopener"><b>${esc(label)}</b><span>${esc(text)} ↗</span></a>`
-      : `<div><b>${esc(label)}</b><span class="todo">${esc(t("todo"))}</span></div>`;
+      : "";
     $("links").innerHTML =
       (p.email ? `<div><b>Email</b><span>${esc(p.email)}</span></div>` : row("Email", "", "")) +
       row("Facebook", p.facebook || "", (p.facebook || "").replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")) +

@@ -33,14 +33,14 @@
   "about": {
     "vi": [
       "Mạng di động tạo ra rất nhiều dữ liệu mỗi phút. Tôi muốn dùng AI để biến dữ liệu đó thành mạng ổn định hơn và tiết kiệm năng lượng hơn.",
-      "Năm nhất, tôi đang học Python và các môn nền tảng. Trang này ghi lại từng bước, cập nhật trong 4 năm đại học."
+      "Năm nhất, tôi học Python và các môn nền tảng, đồng thời tự làm sản phẩm thật: app đếm calo Mâm và cuốn cẩm nang 200 prompt AI. Hướng tôi muốn theo đuổi là dự báo lưu lượng, phát hiện sự cố sớm và tiết kiệm năng lượng cho trạm phát sóng."
     ],
     "en": [
       "Mobile networks produce huge amounts of data every minute. I want to use AI to turn that data into more reliable, more energy-efficient networks.",
-      "In my first year, I'm learning Python and the core courses. This site records each step and grows over four years of university."
+      "In my first year I am learning Python and the core courses while building real products: the Mâm calorie app and a 200-prompt AI handbook. The problems I want to work on are traffic forecasting, early fault detection and energy saving for base stations."
     ]
   },
-  "_ghi_chu_interests": "icon chỉ dùng 1 trong 4: forecast, alert, energy, assistant",
+  "_ghi_chu_interests": "showInterests: true để hiện lại 4 ô bài toán quan tâm. icon chỉ dùng 1 trong 4: forecast, alert, energy, assistant",
   "interests": [
     {
       "icon": "forecast",
@@ -66,9 +66,10 @@
   "email": "trungbuilds@gmail.com",
   "github": "https://github.com/trung926739-commits",
   "linkedin": "",
-  "cv": "",
+  "cv": "cv/Nguyen-Minh-Trung-CV.pdf",
   "website": "https://trungbuilds.id.vn",
   "facebook": "https://www.facebook.com/NguyenMingTyson/",
   "instagram": "https://www.instagram.com/ngynmngtson/",
-  "_ghi_chu_mxh": "facebook, instagram: dán link đầy đủ; để \"\" nếu muốn ẩn"
+  "_ghi_chu_mxh": "facebook, instagram: dán link đầy đủ; để \"\" nếu muốn ẩn",
+  "showInterests": false
 }
