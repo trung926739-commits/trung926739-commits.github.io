@@ -2,7 +2,7 @@
 
 Trang portfolio cá nhân: sinh viên Kỹ thuật Điện tử - Viễn thông tại PTIT, định hướng AI cho mạng viễn thông.
 
-- Trang web: https://trungbuilds.github.io
+- Trang web: https://trung926739-commits.github.io
 - Công nghệ: HTML, CSS, JavaScript thuần. Không cần cài thư viện, không có bước build.
 - Song ngữ Tiếng Việt / English, có chế độ sáng / tối.
 
@@ -93,7 +93,7 @@ Trong `content/projects.json`, thêm một khối vào mảng `projects`, cách 
   "method": { "vi": "Làm bằng cách nào, đánh giá ra sao?", "en": "How was it done and evaluated?" },
   "stack": ["Python", "Pandas"],
   "result": { "vi": "Kết quả có số liệu cụ thể", "en": "Result with concrete figures" },
-  "github": "https://github.com/trungbuilds/ten-repo",
+  "github": "https://github.com/trung926739-commits/ten-repo",
   "demo": ""
 }
 ```
@@ -177,17 +177,17 @@ Chỉ sửa file JSON trong `content/` thì **không cần** tăng số, vì `ma
 Chỉ làm một lần:
 
 1. Đăng nhập GitHub, bấm **New repository**.
-2. Đặt tên repository **đúng chính xác** là `trungbuilds.github.io`. Chọn **Public**. **Không** tick "Add a README", vì thư mục này đã có sẵn README.
+2. Đặt tên repository **đúng chính xác** là `trung926739-commits.github.io`. Chọn **Public**. **Không** tick "Add a README", vì thư mục này đã có sẵn README.
 3. Trong PowerShell, tại thư mục portfolio, chạy:
 
    ```powershell
-   git remote add origin https://github.com/trungbuilds/trungbuilds.github.io.git
+   git remote add origin https://github.com/trung926739-commits/trung926739-commits.github.io.git
    git push -u origin main
    ```
 
    Lần đầu push, Windows sẽ mở cửa sổ đăng nhập GitHub. Bạn tự đăng nhập trong cửa sổ đó.
 4. Trên GitHub, vào **Settings → Pages**. Ở mục **Build and deployment**, chọn Source là **Deploy from a branch**, Branch là **main**, thư mục **/ (root)**, rồi bấm **Save**.
-5. Đợi 1–2 phút, mở https://trungbuilds.github.io
+5. Đợi 1–2 phút, mở https://trung926739-commits.github.io
 
 Vì tên repository có dạng `tên-tài-khoản.github.io`, trang sẽ nằm ngay ở địa chỉ gốc, không có đuôi phía sau.
 
@@ -205,4 +205,4 @@ Vì tên repository có dạng `tên-tài-khoản.github.io`, trang sẽ nằm n
 - **Link ngắn** `trungbuilds.id.vn/camnang`: sửa link Drive trong `camnang/index.html` (2 chỗ).
 - **Tên miền**: file `CNAME` chứa `trungbuilds.id.vn`. DNS ở Tenten:
   - 4 bản ghi A cho `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
-  - CNAME cho `www` → `trungbuilds.github.io`
+  - CNAME cho `www` → `trung926739-commits.github.io`
