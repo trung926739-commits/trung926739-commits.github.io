@@ -130,6 +130,11 @@ body.dr-open { overflow: hidden; }
 .dr-title h2 { font: 700 22px var(--mono); letter-spacing: -.02em; word-break: break-word; }
 .dr-sub { color: var(--mute); font-size: 13.5px; margin-top: 3px; }
 .dr-desc, .dr-vi { color: var(--soft); font-size: 15px; line-height: 1.65; white-space: pre-line; }
+.vi-ex { display: block; margin-top: 12px; font-weight: 600; color: var(--text); font-size: 14px; }
+.vi-ul { margin: 6px 0 0; padding-left: 20px; display: grid; gap: 4px; white-space: normal; }
+.ex-tag { display: table; margin: 10px 0 4px; padding: 1px 8px; border-radius: 5px; background: rgba(169, 139, 255, .14); color: var(--violet); font-size: 12px; font-weight: 700; }
+.ex-com { display: block; color: var(--mute); font-size: 13.5px; font-style: italic; }
+.dr-desc b { color: var(--text); font-weight: 600; }
 .dr-vi small { display: block; margin-top: 8px; font-size: 12.5px; color: var(--mute); }
 .dr-vi a { color: var(--signal); }
 .dr-tags { display: flex; flex-wrap: wrap; gap: 6px; }

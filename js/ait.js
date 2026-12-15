@@ -66,7 +66,7 @@
     if (st.cat) list = list.filter(i => i.c === st.cat);
     if (st.safe) list = list.filter(i => i.s && i.s[1] === st.safe);
     if (words.length) list = list.filter(i => {
-      const hay = norm([i.n, i.p, i.c, catVi(i.c), i.d, (i.k || []).join(" "), i.a].join(" "));
+      const hay = norm([i.n, i.p, i.c, catVi(i.c), i.d, i.v, (i.k || []).join(" "), i.a].join(" "));
       return words.every(w => hay.includes(w));
     });
     if (st.sort === "name") list = list.slice().sort((a, b) => a.n.localeCompare(b.n));
@@ -93,7 +93,7 @@
     return `<article class="ait-card">
       <div class="ac-top"><span class="tag">${esc(catVi(i.c))}</span><span class="dl" title="${nf.format(i.dl)} lượt cài"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>${nf.format(i.dl)}</span></div>
       <h3><a href="?${new URLSearchParams({ ...(st.type !== "skill" ? { loai: st.type } : {}), id })}" data-id="${esc(id)}">${esc(i.n)}</a></h3>
-      <p>${esc(i.d || "Chưa có mô tả.")}</p>
+      <p${i.v ? "" : ' lang="en"'}>${esc(i.v || i.d || "Chưa có mô tả.")}</p>
       <div class="ac-foot">${icon(i.t)}<span>${esc(typeInfo[i.t].label.replace(/s$/, ""))}</span>${i.x ? '<span class="ext" title="Skill lấy từ repo của chính tác giả, ghim theo commit đã kiểm">Repo tác giả</span>' : ""}${badge(i.s)}</div>
     </article>`;
   }
@@ -246,9 +246,10 @@
 
     const term = (USE[d.type] || USE.skill)(d.name);
     const h = [];
-    h.push(`<div class="dr-lang" role="group" aria-label="Ngôn ngữ mô tả"><button type="button" data-lang="en" aria-pressed="true">Tiếng Anh</button><button type="button" data-lang="vi" aria-pressed="false">Tiếng Việt</button></div>`);
+    const hasVi = !!d.descriptionVi;
+    h.push(`<div class="dr-lang" role="group" aria-label="Ngôn ngữ mô tả"><button type="button" data-lang="en" aria-pressed="${!hasVi}">Tiếng Anh</button><button type="button" data-lang="vi" aria-pressed="${hasVi}">Tiếng Việt</button></div>`);
     h.push(`<div class="dr-title"><span class="dr-ic">${icon(d.type)}</span><div><h2 id="dName">${esc(d.name)}</h2><p class="dr-sub">${nf.format(d.downloads || 0)} lượt cài${sec ? ` · <span class="sbadge ${sec[1]}">${sec[0]}</span>` : ""}</p></div></div>`);
-    h.push(`<p class="dr-desc" id="dDesc" lang="en">${esc(d.description || "Chưa có mô tả.")}</p><p class="dr-vi" id="dVi" hidden></p>`);
+    h.push(`<p class="dr-desc" id="dDesc" lang="en">${fmtDesc(d.description || "Chưa có mô tả.")}</p><p class="dr-vi" id="dVi" hidden></p>`);
     h.push(`<div class="dr-tags">${tags.map(t => `<span>${esc(t)}</span>`).join("")}${(d.keywords || []).slice(0, 8).map(k => `<span class="kw">#${esc(k)}</span>`).join("")}</div>`);
     if (d.removed) h.push(`<p class="dr-warn">${esc(d.removed)}</p>`);
 
@@ -317,6 +318,17 @@
       renderCode();
     });
     $("dBody").querySelectorAll("[data-lang]").forEach(b => b.onclick = () => setLang(b.dataset.lang, d));
+    if (d.descriptionVi) setLang("vi", d);
+  }
+
+  /* Mô tả gốc của agent hay có khối <example>: hiển thị gọn thành nhãn thay vì thẻ thô */
+  function fmtDesc(t) {
+    return esc(t.replace(/\n{3,}/g, "\n\n"))
+      .replace(/&lt;example&gt;\s*/g, '<span class="ex-tag">Ví dụ</span>')
+      .replace(/\s*&lt;\/example&gt;/g, "")
+      .replace(/&lt;commentary&gt;\s*/g, '<span class="ex-com">')
+      .replace(/\s*&lt;\/commentary&gt;/g, "</span>")
+      .replace(/^(Context|user|assistant):/gim, "<b>$1:</b>");
   }
 
   /* Nội dung file: mã gốc hoặc dạng đọc (markdown đơn giản) */
@@ -378,7 +390,12 @@
     if (lang === "en") { en.hidden = false; vi.hidden = true; return; }
     en.hidden = true; vi.hidden = false;
     const text = d.description || "";
-    if (d.descriptionVi) { vi.innerHTML = `${esc(d.descriptionVi)}<small>Bản dịch của trang này.</small>`; return; }
+    if (d.descriptionVi) {
+      const v = d.descriptionVi;
+      if (typeof v === "string") { vi.innerHTML = `${esc(v)}<small>Bản dịch của trang này.</small>`; return; }
+      vi.innerHTML = `${esc(v.lead)}${v.ctx && v.ctx.length ? `<span class="vi-ex">Tình huống nên dùng (theo ví dụ của tác giả):</span><ul class="vi-ul">${v.ctx.map(c => `<li>${esc(c)}</li>`).join("")}</ul>` : ""}<small>Bản dịch tiếng Việt của trang này${v.ctx && v.ctx.length ? ". Bản gốc có thêm các đoạn hội thoại mẫu bằng tiếng Anh, bấm “Tiếng Anh” để xem đủ" : ""}.</small>`;
+      return;
+    }
     const key = d.type + "/" + d.path;
     if (viCache[key]) { vi.innerHTML = viCache[key]; return; }
     const gUrl = "https://translate.google.com/?sl=en&tl=vi&op=translate&text=" + encodeURIComponent(text.slice(0, 4800));
@@ -395,7 +412,7 @@
       viCache[key] = html;
       if (cur === d) vi.innerHTML = html;
     } catch (e) {
-      vi.innerHTML = `Trình duyệt này chưa có bộ dịch tích hợp. <a href="${gUrl}" target="_blank" rel="noopener">Mở bản dịch trên Google Dịch</a><small>Chrome bản 138 trở lên trên máy tính sẽ tự dịch ngay tại đây.</small>`;
+      vi.innerHTML = `Thành phần này chưa có bản dịch sẵn. <a href="${gUrl}" target="_blank" rel="noopener">Mở bản dịch trên Google Dịch</a><small>Trang có sẵn bản dịch cho các thành phần được cài nhiều nhất. Với các thành phần khác, nếu trình duyệt có bộ dịch tích hợp (Chrome có bật Translator API) thì bản dịch máy sẽ hiện ngay tại đây.</small>`;
     }
   }
 

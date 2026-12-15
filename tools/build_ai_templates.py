@@ -47,6 +47,9 @@ def git_date():
 
 def main():
     comps = json.load(open(os.path.join(PUB, "components.json"), encoding="utf-8"))
+    # bản dịch tiếng Việt viết tay cho các thành phần được cài nhiều nhất
+    vi_path = os.path.join(ROOT, "tools", "vi_descriptions.json")
+    VI = json.load(open(vi_path, encoding="utf-8")) if os.path.isfile(vi_path) else {}
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     os.makedirs(os.path.join(OUT, "c"))
@@ -68,7 +71,7 @@ def main():
             seen.add(uid)
             sec = it.get("skillspector") or {}
             cmd = it.get("installCommand") or (f"npx claude-code-templates@latest {FLAG[typ]} {path}" if typ in FLAG else "")
-            desc = (it.get("description") or "").strip()
+            desc = (it.get("description") or "").replace("\\n", "\n").strip()
             row = {
                 "t": typ, "p": path, "n": it["name"], "c": it.get("category") or "",
                 "d": desc if len(desc) <= MAX_DESC_CARD else desc[:MAX_DESC_CARD].rstrip() + "…",
@@ -79,6 +82,9 @@ def main():
             if it.get("source"): row["x"] = 1      # skill lấy từ repo của tác giả
             kw = it.get("keywords") or []
             if kw: row["k"] = kw[:8]
+            if uid in VI:
+                lead = VI[uid]["lead"]
+                row["v"] = lead if len(lead) <= MAX_DESC_CARD else lead[:MAX_DESC_CARD].rstrip() + "…"
             index.append(row)
 
             # ---- chi tiết ----
@@ -90,7 +96,7 @@ def main():
                 "references": it.get("references") or [], "source": it.get("source"),
                 "contains": it.get("contains"), "modules": it.get("modules"), "userConfig": it.get("userConfig"),
                 "subtype": it.get("subtype"), "language": it.get("language"), "file": it.get("path"),
-                "security": sec or None,
+                "security": sec or None, "descriptionVi": VI.get(uid),
                 "dir": DIRS.get(typ, ""),
             }
             cf = os.path.join(PUB, "component-content", DIRS.get(typ, key), path + ".json")
