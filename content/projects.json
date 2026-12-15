@@ -110,6 +110,74 @@
     },
     {
       "title": {
+        "vi": "AI Templates: kho cấu hình cho Claude Code bằng tiếng Việt",
+        "en": "AI Templates: a Vietnamese library of Claude Code components"
+      },
+      "status": "done",
+      "visual": "web",
+      "summary": {
+        "vi": "Thư viện 2.170 agent, skill, command, MCP, hook, setting cho Claude Code, có lệnh cài một dòng, lượt cài, kết quả quét bảo mật và nội dung file. Kèm tài liệu hướng dẫn tiếng Việt và trang việc làm.",
+        "en": "A library of 2,170 Claude Code agents, skills, commands, MCPs, hooks and settings, with one-line install commands, install counts, security scan results and file previews. Includes a Vietnamese guide and a jobs page."
+      },
+      "facts": [
+        {
+          "k": {
+            "vi": "Quy mô",
+            "en": "Scale"
+          },
+          "v": {
+            "vi": "2.170 thành phần · 11 loại · 1.420 tin việc làm",
+            "en": "2,170 components · 11 types · 1,420 job posts"
+          }
+        },
+        {
+          "k": {
+            "vi": "Dữ liệu",
+            "en": "Data"
+          },
+          "v": {
+            "vi": "claude-code-templates (MIT), quét bảo mật NVIDIA SkillSpector",
+            "en": "claude-code-templates (MIT), NVIDIA SkillSpector scans"
+          }
+        },
+        {
+          "k": {
+            "vi": "Tính năng",
+            "en": "Features"
+          },
+          "v": {
+            "vi": "Tìm kiếm · Lọc độ an toàn · Thịnh hành · Xem file · Bản dịch tiếng Việt",
+            "en": "Search · Safety filter · Trending · File preview · Vietnamese translations"
+          }
+        }
+      ],
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Python",
+        "GitHub Pages"
+      ],
+      "links": [
+        {
+          "label": {
+            "vi": "Mở thư viện",
+            "en": "Open the library"
+          },
+          "url": "ai-templates/"
+        },
+        {
+          "label": {
+            "vi": "Tài liệu tiếng Việt",
+            "en": "Vietnamese guide"
+          },
+          "url": "ai-templates/tai-lieu/"
+        }
+      ],
+      "image": "img/ait-screen.jpg"
+    },
+    {
+      "title": {
         "vi": "Trang web cá nhân trungbuilds.id.vn",
         "en": "This site: trungbuilds.id.vn"
       },
