@@ -93,8 +93,14 @@
           }
         }
       ],
-      "stack": [],
-      "github": "",
+      "stack": [
+        "JavaScript",
+        "Firebase",
+        "Cloudflare Workers",
+        "Gemini API",
+        "Node test"
+      ],
+      "github": "https://github.com/trung926739-commits/mam-calo-core",
       "demo": "https://mam-calo.web.app/#today",
       "links": [
         {
@@ -103,6 +109,13 @@
             "en": "Try Mâm"
           },
           "url": "https://mam-calo.web.app/#today"
+        },
+        {
+          "label": {
+            "vi": "Mã nguồn phần tính calo",
+            "en": "Calorie maths source"
+          },
+          "url": "https://github.com/trung926739-commits/mam-calo-core"
         }
       ],
       "logo": "img/mam-logo.svg",
@@ -120,8 +133,8 @@
         "en": "Meal photos go through a Cloudflare Workers server to Gemini, which identifies the dish and portion. The calorie target uses Mifflin–St Jeor times an activity factor, with age updated from the birth date and a floor of 1,200 kcal (women) or 1,500 kcal (men). It is an installable web app (PWA) with data in Firebase."
       },
       "result": {
-        "vi": "Bản web đang chạy thật tại mam-calo.web.app, bấm vào vòng calo để xem từng bước tính với số của chính mình. Có kiểm thử giao diện bằng Playwright. Chưa có số liệu người dùng công khai.",
-        "en": "The web app is live at mam-calo.web.app; tap the calorie ring to see each step of the calculation with your own numbers. UI is tested with Playwright. No public user numbers yet."
+        "vi": "Bản web đang chạy thật tại mam-calo.web.app, bấm vào vòng calo để xem từng bước tính với số của chính mình. Phần tính toán được tách ra repo công khai mam-calo-core, có 17 bài test tự chạy trên GitHub Actions. Chưa có số liệu người dùng công khai.",
+        "en": "The web app is live at mam-calo.web.app; tap the calorie ring to see each step with your own numbers. The calculation code is public in the mam-calo-core repo, with 17 tests running on GitHub Actions. No public user numbers yet."
       }
     },
     {
