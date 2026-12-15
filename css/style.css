@@ -405,7 +405,8 @@ footer a:hover { color: var(--text); }
 .sd-sec { margin-top: 40px; }
 .sd-sec h2 { font-size: 22px; font-weight: 700; letter-spacing: -.02em; margin-bottom: 14px; }
 .sd-sub { color: var(--mute); font-size: 14.5px; margin-bottom: 12px; }
-.sd-sec blockquote { margin: 0; padding: 18px 20px; border-left: 2px solid var(--signal); border-radius: 0 var(--r-sm) var(--r-sm) 0; background: var(--panel); }
+.sd-quote { border: 1px solid var(--line); border-radius: var(--r); background: var(--panel); overflow: hidden; }
+.sd-sec blockquote { margin: 0; padding: 18px 20px; border-left: 2px solid var(--line2); }
 .sd-sec blockquote p { color: var(--soft); font-size: 15px; }
 .sd-sec blockquote footer { margin-top: 10px; padding: 0; border: 0; font-size: 13px; color: var(--mute); }
 .sd-files { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
@@ -441,3 +442,13 @@ footer a:hover { color: var(--text); }
   .sd-rels { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 640px) { .sd-files { grid-template-columns: minmax(0, 1fr); } }
+
+/* Cần chuẩn bị / Lưu ý: mỗi dòng một thẻ, chấm cyan (chuẩn bị) hoặc chấm vàng (lưu ý) */
+.sd-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.sd-list li { position: relative; padding: 13px 16px 13px 38px; border-radius: var(--r-sm); background: var(--panel); border: 1px solid var(--line); font-size: 15px; color: var(--text); }
+.sd-list li::before { content: ""; position: absolute; left: 17px; top: 21px; width: 7px; height: 7px; border-radius: 50%; background: var(--signal); box-shadow: 0 0 8px rgba(95, 212, 245, .6); }
+.sd-list.note li { color: var(--soft); }
+.sd-list.note li::before { background: #f5c451; box-shadow: 0 0 8px rgba(245, 196, 81, .5); }
+.sd-vi { padding: 16px 20px 18px 22px; border-top: 1px solid var(--line); border-left: 2px solid var(--signal); background: rgba(95, 212, 245, .04); }
+.sd-vi-lab { font-size: 13px; font-weight: 600; color: var(--signal); margin-bottom: 6px; }
+.sd-vi p:last-child { color: var(--text); font-size: 15.5px; line-height: 1.7; }

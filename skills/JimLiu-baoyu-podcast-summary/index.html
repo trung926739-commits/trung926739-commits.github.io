@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../css/style.css?v=18">
+  <link rel="stylesheet" href="../../css/style.css?v=19">
 </head>
 <body class="skills-page">
   <canvas id="bg" aria-hidden="true"></canvas>
@@ -78,9 +78,22 @@ Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự vi�
           </section>
           <p class="sd-warn">Skill do bên thứ ba viết. Nên xem qua <a href="https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-podcast-summary/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> trước khi cho AI làm việc với dữ liệu quan trọng.</p>
 
+          <section class="sd-sec" aria-labelledby="h-prep">
+            <h2 id="h-prep">Cần chuẩn bị</h2>
+            <ul class="sd-list"><li>Claude Code hoặc Codex trên máy tính</li><li>Bài viết hoặc đoạn văn cần làm</li></ul>
+          </section>
+
+          <section class="sd-sec" aria-labelledby="h-notes">
+            <h2 id="h-notes">Lưu ý</h2>
+            <ul class="sd-list note"><li>Một số ví dụ và từ khoá trong skill viết bằng tiếng Trung, không ảnh hưởng khi bạn dùng bằng tiếng Việt.</li><li>Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.</li><li>Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt.</li></ul>
+          </section>
+
           <section class="sd-sec" aria-labelledby="h-orig">
             <h2 id="h-orig">Tác giả mô tả skill này</h2>
-            <blockquote lang="en"><p>Summarizes podcasts, interviews, panels, and other conversation transcripts into an objective, reader-first summary written in the user&#x27;s preferred language. Leads with the few takeaways worth keeping, retells them faithfully with clear speaker attribution, and adds no opinions of its own. Accepts a pasted transcript, a transcript file, or a YouTube URL (transcript fetched through baoyu-youtube-transcript), infers unnamed speakers from context, and uses web search to verify names and supply background. Use when the user provides a transcript or a podcast/interview link and asks to &quot;summarize this podcast&quot;, &quot;podcast summary&quot;, &quot;interview summary&quot;, &quot;key takeaways&quot;, &quot;总结播客&quot;, &quot;播客总结&quot;, &quot;访谈总结&quot;, &quot;总结一下这期播客&quot;, &quot;总结这个访谈&quot;, or shares a YouTube interview and wants a written summary rather than the raw transcript.</p><footer>Trích từ <a href="https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-podcast-summary/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> của JimLiu</footer></blockquote>
+            <div class="sd-quote">
+              <blockquote lang="en"><p>Summarizes podcasts, interviews, panels, and other conversation transcripts into an objective, reader-first summary written in the user&#x27;s preferred language. Leads with the few takeaways worth keeping, retells them faithfully with clear speaker attribution, and adds no opinions of its own. Accepts a pasted transcript, a transcript file, or a YouTube URL (transcript fetched through baoyu-youtube-transcript), infers unnamed speakers from context, and uses web search to verify names and supply background. Use when the user provides a transcript or a podcast/interview link and asks to &quot;summarize this podcast&quot;, &quot;podcast summary&quot;, &quot;interview summary&quot;, &quot;key takeaways&quot;, &quot;总结播客&quot;, &quot;播客总结&quot;, &quot;访谈总结&quot;, &quot;总结一下这期播客&quot;, &quot;总结这个访谈&quot;, or shares a YouTube interview and wants a written summary rather than the raw transcript.</p><footer>Bản gốc, trích từ <a href="https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-podcast-summary/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> của JimLiu</footer></blockquote>
+              <div class="sd-vi"><p class="sd-vi-lab">Bản dịch tiếng Việt</p><p>Tóm tắt podcast, phỏng vấn, toạ đàm và các bản ghi hội thoại khác thành bản tóm tắt khách quan, dễ đọc, viết bằng ngôn ngữ người dùng muốn. Mở đầu bằng vài ý đáng giữ nhất, thuật lại trung thực và ghi rõ ai nói, không thêm ý kiến riêng. Nhận bản ghi dán trực tiếp, file bản ghi hoặc link YouTube (lấy bản ghi qua baoyu-youtube-transcript), tự suy ra người nói chưa được nêu tên dựa vào ngữ cảnh, và tìm trên web để xác minh tên và bổ sung bối cảnh. Dùng khi người dùng đưa bản ghi hoặc link podcast, phỏng vấn và muốn &quot;tóm tắt podcast&quot;, &quot;tóm tắt phỏng vấn&quot;, &quot;ý chính&quot; (kể cả các câu tương ứng bằng tiếng Trung), hoặc chia sẻ một buổi phỏng vấn trên YouTube và muốn bản tóm tắt thay vì bản ghi thô.</p></div>
+            </div>
           </section>
 
           <section class="sd-sec" aria-labelledby="h-files">
@@ -128,7 +141,7 @@ Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự vi�
     <div class="wrap"><span>© 2026 Nguyễn Minh Trung · TP. Hồ Chí Minh</span><a href="../">Tất cả skill miễn phí</a></div>
   </footer>
 
-  <script src="../../js/bg.js?v=18"></script>
-  <script src="../../js/skill-page.js?v=18"></script>
+  <script src="../../js/bg.js?v=19"></script>
+  <script src="../../js/skill-page.js?v=19"></script>
 </body>
 </html>

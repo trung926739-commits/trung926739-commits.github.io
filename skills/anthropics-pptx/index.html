@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../css/style.css?v=18">
+  <link rel="stylesheet" href="../../css/style.css?v=19">
 </head>
 <body class="skills-page">
   <canvas id="bg" aria-hidden="true"></canvas>
@@ -78,9 +78,22 @@ Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự vi�
           </section>
           <p class="sd-warn">Skill do bên thứ ba viết. Nên xem qua <a href="https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> trước khi cho AI làm việc với dữ liệu quan trọng.</p>
 
+          <section class="sd-sec" aria-labelledby="h-prep">
+            <h2 id="h-prep">Cần chuẩn bị</h2>
+            <ul class="sd-list"><li>Claude Code hoặc Codex trên máy tính</li><li>Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md</li><li>Node.js để chạy lệnh npm hoặc npx</li><li>LibreOffice để chuyển đổi định dạng hoặc tính lại công thức</li><li>File hoặc nội dung cần xử lý</li></ul>
+          </section>
+
+          <section class="sd-sec" aria-labelledby="h-notes">
+            <h2 id="h-notes">Lưu ý</h2>
+            <ul class="sd-list note"><li>Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.</li><li>Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.</li><li>Thư mục có 58 file, nên tải trọn thư mục để skill chạy đủ.</li><li>Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt.</li></ul>
+          </section>
+
           <section class="sd-sec" aria-labelledby="h-orig">
             <h2 id="h-orig">Tác giả mô tả skill này</h2>
-            <blockquote lang="en"><p>Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions &quot;deck,&quot; &quot;slides,&quot; &quot;presentation,&quot; or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill.</p><footer>Trích từ <a href="https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> của Anthropic</footer></blockquote>
+            <div class="sd-quote">
+              <blockquote lang="en"><p>Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions &quot;deck,&quot; &quot;slides,&quot; &quot;presentation,&quot; or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill.</p><footer>Bản gốc, trích từ <a href="https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> của Anthropic</footer></blockquote>
+              <div class="sd-vi"><p class="sd-vi-lab">Bản dịch tiếng Việt</p><p>Dùng skill này mỗi khi có file .pptx hoặc .potx liên quan, dù là đầu vào, đầu ra hay cả hai. Bao gồm: tạo bộ slide, slide gọi vốn hay bài thuyết trình; đọc, phân tích hoặc trích chữ từ file .pptx/.potx (kể cả khi nội dung sẽ dùng ở chỗ khác như email hay bản tóm tắt); sửa, cập nhật bài thuyết trình có sẵn; gộp hoặc tách file slide; làm việc với mẫu (.potx), bố cục, ghi chú người nói hay bình luận. Kích hoạt mỗi khi người dùng nhắc tới &quot;deck&quot;, &quot;slide&quot;, &quot;bài thuyết trình&quot; hoặc tên một file .pptx/.potx, bất kể họ định làm gì với nội dung sau đó. Nếu cần mở, tạo hay động vào file .pptx/.potx, hãy dùng skill này.</p></div>
+            </div>
           </section>
 
           <section class="sd-sec" aria-labelledby="h-files">
@@ -128,7 +141,7 @@ Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự vi�
     <div class="wrap"><span>© 2026 Nguyễn Minh Trung · TP. Hồ Chí Minh</span><a href="../">Tất cả skill miễn phí</a></div>
   </footer>
 
-  <script src="../../js/bg.js?v=18"></script>
-  <script src="../../js/skill-page.js?v=18"></script>
+  <script src="../../js/bg.js?v=19"></script>
+  <script src="../../js/skill-page.js?v=19"></script>
 </body>
 </html>

@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../css/style.css?v=18">
+  <link rel="stylesheet" href="../../css/style.css?v=19">
 </head>
 <body class="skills-page">
   <canvas id="bg" aria-hidden="true"></canvas>
@@ -78,9 +78,22 @@ Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự vi�
           </section>
           <p class="sd-warn">Skill do bên thứ ba viết. Nên xem qua <a href="https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> trước khi cho AI làm việc với dữ liệu quan trọng.</p>
 
+          <section class="sd-sec" aria-labelledby="h-prep">
+            <h2 id="h-prep">Cần chuẩn bị</h2>
+            <ul class="sd-list"><li>Claude Code hoặc Codex trên máy tính</li><li>Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md</li><li>Node.js để chạy lệnh npm hoặc npx</li><li>LibreOffice để chuyển đổi định dạng hoặc tính lại công thức</li><li>Pandoc để trích nội dung tài liệu</li><li>File hoặc nội dung cần xử lý</li></ul>
+          </section>
+
+          <section class="sd-sec" aria-labelledby="h-notes">
+            <h2 id="h-notes">Lưu ý</h2>
+            <ul class="sd-list note"><li>Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.</li><li>Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.</li><li>Thư mục có 61 file, nên tải trọn thư mục để skill chạy đủ.</li><li>Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt.</li></ul>
+          </section>
+
           <section class="sd-sec" aria-labelledby="h-orig">
             <h2 id="h-orig">Tác giả mô tả skill này</h2>
-            <blockquote lang="en"><p>Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of &#x27;Word doc&#x27;, &#x27;word document&#x27;, &#x27;.docx&#x27;, &#x27;.dotx&#x27;, or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a &#x27;report&#x27;, &#x27;memo&#x27;, &#x27;letter&#x27;, &#x27;template&#x27;, or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.</p><footer>Trích từ <a href="https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> của Anthropic</footer></blockquote>
+            <div class="sd-quote">
+              <blockquote lang="en"><p>Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of &#x27;Word doc&#x27;, &#x27;word document&#x27;, &#x27;.docx&#x27;, &#x27;.dotx&#x27;, or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a &#x27;report&#x27;, &#x27;memo&#x27;, &#x27;letter&#x27;, &#x27;template&#x27;, or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.</p><footer>Bản gốc, trích từ <a href="https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> của Anthropic</footer></blockquote>
+              <div class="sd-vi"><p class="sd-vi-lab">Bản dịch tiếng Việt</p><p>Dùng skill này bất cứ khi nào người dùng muốn tạo, đọc, sửa hoặc xử lý tài liệu Word (file .docx) hay mẫu Word (file .dotx). Kích hoạt khi có nhắc tới &quot;Word doc&quot;, &quot;tài liệu word&quot;, &quot;.docx&quot;, &quot;.dotx&quot;, hoặc khi được yêu cầu làm tài liệu chuyên nghiệp có mục lục, tiêu đề, số trang hay tiêu đề thư. Cũng dùng khi cần trích xuất hoặc sắp xếp lại nội dung trong file .docx/.dotx, chèn hoặc thay ảnh, tìm và thay thế chữ trong file Word, làm việc với theo dõi thay đổi hoặc bình luận, hay chuyển nội dung thành một tài liệu Word chỉn chu. Nếu người dùng cần một &quot;báo cáo&quot;, &quot;bản ghi nhớ&quot;, &quot;thư&quot;, &quot;mẫu&quot; hoặc sản phẩm tương tự dưới dạng file Word hoặc .docx, hãy dùng skill này. KHÔNG dùng cho PDF, bảng tính, Google Docs hoặc việc lập trình không liên quan đến tạo tài liệu.</p></div>
+            </div>
           </section>
 
           <section class="sd-sec" aria-labelledby="h-files">
@@ -128,7 +141,7 @@ Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự vi�
     <div class="wrap"><span>© 2026 Nguyễn Minh Trung · TP. Hồ Chí Minh</span><a href="../">Tất cả skill miễn phí</a></div>
   </footer>
 
-  <script src="../../js/bg.js?v=18"></script>
-  <script src="../../js/skill-page.js?v=18"></script>
+  <script src="../../js/bg.js?v=19"></script>
+  <script src="../../js/skill-page.js?v=19"></script>
 </body>
 </html>

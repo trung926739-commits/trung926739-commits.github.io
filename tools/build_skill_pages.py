@@ -12,7 +12,7 @@ import shutil
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "content/free-skills.json").read_text(encoding="utf-8"))
 OUT = ROOT / "skills"
-VER = "18"
+VER = "19"
 
 VENDOR = {
     "anthropic": "Anthropic · Claude",
@@ -56,6 +56,8 @@ def page(it, related):
         f'<pre class="sd-prompt" data-target="{k}"{"" if k == "claude" else " hidden"}>{e(install_prompt(it, k))}</pre>'
         for k in TARGETS
     )
+    prep = "".join(f"<li>{e(x)}</li>" for x in it["prep"])
+    notes = "".join(f"<li>{e(x)}</li>" for x in it["notes"])
     rel = "".join(
         f'<a class="sd-rel" href="../{e(r["id"])}/"><span>{e(VENDOR[r["vendor"]])}</span><b>{e(r["title"])}</b><small>{e(r["desc"])}</small></a>'
         for r in related
@@ -125,9 +127,22 @@ def page(it, related):
           </section>
           <p class="sd-warn">Skill do bên thứ ba viết. Nên xem qua <a href="{e(it["skillMd"])}" target="_blank" rel="noopener">SKILL.md</a> trước khi cho AI làm việc với dữ liệu quan trọng.</p>
 
+          <section class="sd-sec" aria-labelledby="h-prep">
+            <h2 id="h-prep">Cần chuẩn bị</h2>
+            <ul class="sd-list">{prep}</ul>
+          </section>
+
+          <section class="sd-sec" aria-labelledby="h-notes">
+            <h2 id="h-notes">Lưu ý</h2>
+            <ul class="sd-list note">{notes}</ul>
+          </section>
+
           <section class="sd-sec" aria-labelledby="h-orig">
             <h2 id="h-orig">Tác giả mô tả skill này</h2>
-            <blockquote lang="en"><p>{e(it["origDesc"])}</p><footer>Trích từ <a href="{e(it["skillMd"])}" target="_blank" rel="noopener">SKILL.md</a> của {e(it["authorName"])}</footer></blockquote>
+            <div class="sd-quote">
+              <blockquote lang="en"><p>{e(it["origDesc"])}</p><footer>Bản gốc, trích từ <a href="{e(it["skillMd"])}" target="_blank" rel="noopener">SKILL.md</a> của {e(it["authorName"])}</footer></blockquote>
+              <div class="sd-vi"><p class="sd-vi-lab">Bản dịch tiếng Việt</p><p>{e(it["origDescVi"])}</p></div>
+            </div>
           </section>
 
           <section class="sd-sec" aria-labelledby="h-files">

@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../css/style.css?v=18">
+  <link rel="stylesheet" href="../../css/style.css?v=19">
 </head>
 <body class="skills-page">
   <canvas id="bg" aria-hidden="true"></canvas>
@@ -78,9 +78,22 @@ Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự vi�
           </section>
           <p class="sd-warn">Skill do bên thứ ba viết. Nên xem qua <a href="https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> trước khi cho AI làm việc với dữ liệu quan trọng.</p>
 
+          <section class="sd-sec" aria-labelledby="h-prep">
+            <h2 id="h-prep">Cần chuẩn bị</h2>
+            <ul class="sd-list"><li>Claude Code hoặc Codex trên máy tính</li><li>Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md</li><li>Node.js để chạy lệnh npm hoặc npx</li><li>Khoá Anthropic API nếu bạn chạy code gọi Claude</li><li>Một thư mục làm việc để lưu kết quả</li></ul>
+          </section>
+
+          <section class="sd-sec" aria-labelledby="h-notes">
+            <h2 id="h-notes">Lưu ý</h2>
+            <ul class="sd-list note"><li>Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.</li><li>Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.</li><li>Gọi API sẽ tính phí theo bảng giá của nhà cung cấp.</li><li>Thư mục có 117 file, nên tải trọn thư mục để skill chạy đủ.</li><li>Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.</li><li>Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt.</li></ul>
+          </section>
+
           <section class="sd-sec" aria-labelledby="h-orig">
             <h2 id="h-orig">Tác giả mô tả skill này</h2>
-            <blockquote lang="en"><p>Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don&#x27;t skip because it &quot;looks like a one-liner&quot; — whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching) — never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens). SKIP only when another provider is being worked on (overrides all triggers): OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE &#x27;openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama&#x27;` over the project hits (run this grep FIRST if no provider named — don&#x27;t Read the file).</p><footer>Trích từ <a href="https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> của Anthropic</footer></blockquote>
+            <div class="sd-quote">
+              <blockquote lang="en"><p>Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don&#x27;t skip because it &quot;looks like a one-liner&quot; — whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching) — never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens). SKIP only when another provider is being worked on (overrides all triggers): OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE &#x27;openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama&#x27;` over the project hits (run this grep FIRST if no provider named — don&#x27;t Read the file).</p><footer>Bản gốc, trích từ <a href="https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> của Anthropic</footer></blockquote>
+              <div class="sd-vi"><p class="sd-vi-lab">Bản dịch tiếng Việt</p><p>Tài liệu tham khảo cho Claude API và Anthropic SDK: mã mô hình, giá, tham số, truyền luồng, dùng công cụ, MCP, agent, bộ nhớ đệm, đếm token, chuyển đổi mô hình. KÍCH HOẠT, đọc TRƯỚC khi mở file cần sửa, đừng bỏ qua vì việc &quot;trông như chỉ một dòng&quot;, mỗi khi: yêu cầu nhắc tới Claude hoặc Anthropic dưới bất kỳ dạng nào (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); người dùng hỏi về mô hình ngôn ngữ (giá, chọn mô hình, giới hạn, bộ nhớ đệm), không bao giờ trả lời theo trí nhớ; HOẶC việc có dạng ứng dụng LLM mà chưa nêu nhà cung cấp (agent, MCP, định nghĩa công cụ, nhiều agent, RAG, LLM chấm điểm, điều khiển máy tính; tạo, tóm tắt, trích xuất, phân loại, viết lại, trò chuyện trên ngôn ngữ tự nhiên; gỡ lỗi từ chối trả lời, bị cắt, truyền luồng, gọi công cụ, token). CHỈ BỎ QUA khi đang làm với nhà cung cấp khác (ưu tiên hơn mọi điều kiện kích hoạt): yêu cầu nêu tên OpenAI, GPT, Gemini, Llama, Mistral, Cohere, Ollama; HOẶC lệnh `grep -rE &#x27;openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama&#x27;` trên dự án có kết quả (chạy grep này TRƯỚC nếu chưa nêu nhà cung cấp, đừng đọc file).</p></div>
+            </div>
           </section>
 
           <section class="sd-sec" aria-labelledby="h-files">
@@ -128,7 +141,7 @@ Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự vi�
     <div class="wrap"><span>© 2026 Nguyễn Minh Trung · TP. Hồ Chí Minh</span><a href="../">Tất cả skill miễn phí</a></div>
   </footer>
 
-  <script src="../../js/bg.js?v=18"></script>
-  <script src="../../js/skill-page.js?v=18"></script>
+  <script src="../../js/bg.js?v=19"></script>
+  <script src="../../js/skill-page.js?v=19"></script>
 </body>
 </html>

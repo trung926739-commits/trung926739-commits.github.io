@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../css/style.css?v=18">
+  <link rel="stylesheet" href="../../css/style.css?v=19">
 </head>
 <body class="skills-page">
   <canvas id="bg" aria-hidden="true"></canvas>
@@ -78,9 +78,22 @@ Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự vi�
           </section>
           <p class="sd-warn">Skill do bên thứ ba viết. Nên xem qua <a href="https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statistical-analysis/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> trước khi cho AI làm việc với dữ liệu quan trọng.</p>
 
+          <section class="sd-sec" aria-labelledby="h-prep">
+            <h2 id="h-prep">Cần chuẩn bị</h2>
+            <ul class="sd-list"><li>Claude Code hoặc Codex trên máy tính</li><li>Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md</li><li>Dữ liệu của bạn (file CSV, Excel) hoặc kho dữ liệu đã kết nối</li></ul>
+          </section>
+
+          <section class="sd-sec" aria-labelledby="h-notes">
+            <h2 id="h-notes">Lưu ý</h2>
+            <ul class="sd-list note"><li>Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.</li><li>Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.</li><li>Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt.</li></ul>
+          </section>
+
           <section class="sd-sec" aria-labelledby="h-orig">
             <h2 id="h-orig">Tác giả mô tả skill này</h2>
-            <blockquote lang="en"><p>Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-formatted reporting. Use whenever a user wants to compare groups, test a hypothesis, analyze experimental or survey data, check statistical assumptions, compute required sample sizes, or write up results - even if they never name a specific test. Covers t-tests, ANOVA, chi-square, correlation, regression, non-parametric and Bayesian methods. For low-level model APIs, see the statsmodels and pymc skills.</p><footer>Trích từ <a href="https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statistical-analysis/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> của K-Dense AI</footer></blockquote>
+            <div class="sd-quote">
+              <blockquote lang="en"><p>Guided statistical analysis for research data - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives, and APA-formatted reporting. Use whenever a user wants to compare groups, test a hypothesis, analyze experimental or survey data, check statistical assumptions, compute required sample sizes, or write up results - even if they never name a specific test. Covers t-tests, ANOVA, chi-square, correlation, regression, non-parametric and Bayesian methods. For low-level model APIs, see the statsmodels and pymc skills.</p><footer>Bản gốc, trích từ <a href="https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statistical-analysis/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> của K-Dense AI</footer></blockquote>
+              <div class="sd-vi"><p class="sd-vi-lab">Bản dịch tiếng Việt</p><p>Phân tích thống kê có hướng dẫn cho dữ liệu nghiên cứu: chọn phép kiểm định, kiểm tra giả định, độ lớn hiệu ứng, phân tích lực thống kê, phương pháp Bayes thay thế và báo cáo theo chuẩn APA. Dùng mỗi khi người dùng muốn so sánh các nhóm, kiểm định giả thuyết, phân tích dữ liệu thí nghiệm hoặc khảo sát, kiểm tra giả định thống kê, tính cỡ mẫu cần thiết hay viết phần kết quả, kể cả khi họ không nêu tên phép kiểm định nào. Bao gồm kiểm định t, ANOVA, khi bình phương, tương quan, hồi quy, phương pháp phi tham số và Bayes. Với API mô hình ở mức thấp, xem skill statsmodels và pymc.</p></div>
+            </div>
           </section>
 
           <section class="sd-sec" aria-labelledby="h-files">
@@ -128,7 +141,7 @@ Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự vi�
     <div class="wrap"><span>© 2026 Nguyễn Minh Trung · TP. Hồ Chí Minh</span><a href="../">Tất cả skill miễn phí</a></div>
   </footer>
 
-  <script src="../../js/bg.js?v=18"></script>
-  <script src="../../js/skill-page.js?v=18"></script>
+  <script src="../../js/bg.js?v=19"></script>
+  <script src="../../js/skill-page.js?v=19"></script>
 </body>
 </html>

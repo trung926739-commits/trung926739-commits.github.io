@@ -43,6 +43,21 @@
     "scripts/templates/commentsIds.xml",
     "scripts/templates/people.xml",
     "scripts/office/helpers/__init__.py"
+   ],
+   "origDescVi": "Dùng skill này bất cứ khi nào người dùng muốn tạo, đọc, sửa hoặc xử lý tài liệu Word (file .docx) hay mẫu Word (file .dotx). Kích hoạt khi có nhắc tới \"Word doc\", \"tài liệu word\", \".docx\", \".dotx\", hoặc khi được yêu cầu làm tài liệu chuyên nghiệp có mục lục, tiêu đề, số trang hay tiêu đề thư. Cũng dùng khi cần trích xuất hoặc sắp xếp lại nội dung trong file .docx/.dotx, chèn hoặc thay ảnh, tìm và thay thế chữ trong file Word, làm việc với theo dõi thay đổi hoặc bình luận, hay chuyển nội dung thành một tài liệu Word chỉn chu. Nếu người dùng cần một \"báo cáo\", \"bản ghi nhớ\", \"thư\", \"mẫu\" hoặc sản phẩm tương tự dưới dạng file Word hoặc .docx, hãy dùng skill này. KHÔNG dùng cho PDF, bảng tính, Google Docs hoặc việc lập trình không liên quan đến tạo tài liệu.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "LibreOffice để chuyển đổi định dạng hoặc tính lại công thức",
+    "Pandoc để trích nội dung tài liệu",
+    "File hoặc nội dung cần xử lý"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Thư mục có 61 file, nên tải trọn thư mục để skill chạy đủ.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -76,6 +91,19 @@
     "scripts/office/validators/docx.py",
     "scripts/office/validators/pptx.py",
     "scripts/office/validators/redlining.py"
+   ],
+   "origDescVi": "Dùng skill này mỗi khi đầu vào hoặc kết quả chính là một file bảng tính. Tức là mọi việc người dùng muốn: mở, đọc, sửa hoặc chữa một file .xlsx, .xlsm, .xltx, .csv hay .tsv có sẵn (ví dụ thêm cột, tính công thức, định dạng, vẽ biểu đồ, làm sạch dữ liệu lộn xộn); tạo bảng tính mới từ đầu hoặc từ nguồn dữ liệu khác; hoặc chuyển đổi giữa các định dạng bảng. Đặc biệt kích hoạt khi người dùng nhắc tới một file bảng tính theo tên hoặc đường dẫn, kể cả nói qua loa (như \"cái file xlsx trong thư mục tải về\"), và muốn làm gì đó với nó hoặc từ nó. Cũng kích hoạt khi cần làm sạch, sắp xếp lại file dữ liệu dạng bảng bị lỗi (dòng hỏng, tiêu đề sai chỗ, dữ liệu rác) thành bảng tính chuẩn. Kết quả phải là một file bảng tính. KHÔNG kích hoạt khi kết quả chính là tài liệu Word, báo cáo HTML, script Python độc lập, đường ống cơ sở dữ liệu hay tích hợp Google Sheets API, kể cả khi có dữ liệu dạng bảng.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "LibreOffice để chuyển đổi định dạng hoặc tính lại công thức",
+    "File hoặc nội dung cần xử lý"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Thư mục có 53 file, nên tải trọn thư mục để skill chạy đủ.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -109,6 +137,20 @@
     "scripts/office/helpers/pptx_chart.py",
     "scripts/office/helpers/pptx_slide.py",
     "scripts/office/helpers/pptx_theme.py"
+   ],
+   "origDescVi": "Dùng skill này mỗi khi có file .pptx hoặc .potx liên quan, dù là đầu vào, đầu ra hay cả hai. Bao gồm: tạo bộ slide, slide gọi vốn hay bài thuyết trình; đọc, phân tích hoặc trích chữ từ file .pptx/.potx (kể cả khi nội dung sẽ dùng ở chỗ khác như email hay bản tóm tắt); sửa, cập nhật bài thuyết trình có sẵn; gộp hoặc tách file slide; làm việc với mẫu (.potx), bố cục, ghi chú người nói hay bình luận. Kích hoạt mỗi khi người dùng nhắc tới \"deck\", \"slide\", \"bài thuyết trình\" hoặc tên một file .pptx/.potx, bất kể họ định làm gì với nội dung sau đó. Nếu cần mở, tạo hay động vào file .pptx/.potx, hãy dùng skill này.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "LibreOffice để chuyển đổi định dạng hoặc tính lại công thức",
+    "File hoặc nội dung cần xử lý"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Thư mục có 58 file, nên tải trọn thư mục để skill chạy đủ.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -140,6 +182,17 @@
     "scripts/extract_form_structure.py",
     "scripts/fill_fillable_fields.py",
     "scripts/fill_pdf_form_with_annotations.py"
+   ],
+   "origDescVi": "Dùng skill này mỗi khi người dùng muốn làm bất cứ việc gì với file PDF: đọc hoặc trích chữ, bảng từ PDF; gộp nhiều PDF thành một; tách PDF; xoay trang; thêm hình mờ; tạo PDF mới; điền biểu mẫu PDF; đặt hoặc gỡ mật khẩu; trích ảnh; và nhận dạng chữ (OCR) trên PDF scan để tìm kiếm được. Nếu người dùng nhắc tới file .pdf hoặc cần tạo ra một file PDF, hãy dùng skill này.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "File hoặc nội dung cần xử lý"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -160,6 +213,16 @@
    "fileCount": 1,
    "files": [
     "SKILL.md"
+   ],
+   "origDescVi": "Dẫn người dùng qua một quy trình có cấu trúc để cùng viết tài liệu. Dùng khi người dùng muốn viết tài liệu, đề xuất, đặc tả kỹ thuật, tài liệu ra quyết định hoặc nội dung có cấu trúc tương tự. Quy trình giúp người dùng truyền đạt bối cảnh hiệu quả, chỉnh nội dung qua nhiều vòng, và kiểm tra xem tài liệu có thật sự dễ hiểu với người đọc. Kích hoạt khi người dùng nhắc tới viết tài liệu, soạn đề xuất, phác thảo đặc tả hoặc việc tương tự.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "File hoặc nội dung cần xử lý"
+   ],
+   "notes": [
+    "Kho không ghi một giấy phép chung cho cả repo; xem điều khoản trong repo trước khi dùng cho việc thương mại.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -185,6 +248,15 @@
     "examples/company-newsletter.md",
     "examples/faq-answers.md",
     "examples/general-comms.md"
+   ],
+   "origDescVi": "Bộ tài liệu giúp viết mọi loại thông báo nội bộ theo đúng khuôn mẫu công ty hay dùng. Claude nên dùng skill này mỗi khi được nhờ viết thông báo nội bộ (báo cáo tình hình, cập nhật cho lãnh đạo, cập nhật kiểu 3P, bản tin công ty, câu hỏi thường gặp, báo cáo sự cố, cập nhật dự án…).",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "File hoặc nội dung cần xử lý"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -218,6 +290,17 @@
     "references/executor-chart.md",
     "references/executor-image.md",
     "references/executor-notes.md"
+   ],
+   "origDescVi": "Quy trình dùng AI để tạo bộ slide và trang PPTX chỉnh sửa được, dựng lại hình ảnh trang, tạo không gian làm việc tái sử dụng cho thương hiệu, phong cách, bố cục, bộ slide, điền mẫu PPTX gốc và nâng cấp file PPTX đã làm xong. Dùng khi người dùng muốn tạo, dựng lại, làm đẹp, thiết kế lại, làm mẫu, điền hoặc nâng cấp một bài thuyết trình, PPT, PPTX, bộ slide hay bài giảng, kể cả thêm lời thuyết minh hoặc hiệu ứng; khi cần video tự chạy có thuyết minh dựng từ bài thuyết trình; hoặc khi nhắc tới ppt-master.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "File hoặc nội dung cần xử lý"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Thư mục rất nặng (13.089 file, chủ yếu là mẫu và tài nguyên), tải về sẽ mất thời gian.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -251,6 +334,17 @@
     "reference/database-best-practices.md",
     "reference/decision-log-database.md",
     "reference/documentation-database.md"
+   ],
+   "origDescVi": "Ghi lại cuộc trò chuyện và quyết định thành các trang Notion có cấu trúc; dùng khi biến chat hoặc ghi chú thành mục wiki, hướng dẫn, quyết định hay câu hỏi thường gặp, có liên kết đầy đủ.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Tài khoản Notion đã kết nối với trợ lý (máy chủ MCP của Notion)",
+    "File hoặc nội dung cần xử lý"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -273,6 +367,15 @@
     "SKILL.md",
     "LICENSE.txt",
     "agents/openai.yaml"
+   ],
+   "origDescVi": "Giúp người dùng đặt một mục tiêu cụ thể, đo được trước khi bắt đầu làm, nhất là khi họ muốn dùng công cụ mục tiêu, tạo mục tiêu, đặt chỉ tiêu, làm rõ tiêu chí thành công hoặc biến một ý định mơ hồ thành kết quả định lượng. Chỉ dùng skill này để tạo và tinh chỉnh mục tiêu; nó không quản lý bản lưu lâu dài, nhật ký quyết định hay sản phẩm của các tác vụ chạy dài.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "File hoặc nội dung cần xử lý"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -293,6 +396,14 @@
    "fileCount": 1,
    "files": [
     "SKILL.md"
+   ],
+   "origDescVi": "Viết lại đoạn văn nghe như AI viết để đọc giống chính người viết mà không đổi nội dung. Dùng khi biên tập hoặc rà soát văn để tìm dấu hiệu AI: kiểu đối lập \"không phải X mà là Y\", câu chốt một dòng, mở bài dàn dựng, liệt kê ba ý gượng ép, gạch ngang khắp nơi, khẳng định phóng đại, giọng bán hàng, từ ngữ AI quen thuộc, nhãn in đậm hoặc chữ độn.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Bài viết hoặc đoạn văn cần làm"
+   ],
+   "notes": [
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -317,6 +428,15 @@
     "references/ai-tells.md",
     "references/copy-frameworks.md",
     "references/natural-transitions.md"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn viết hoặc viết lại chữ cho trang web (trang chủ, landing page, trang giá, trang tính năng), hoặc hỏi nên mở đầu bằng tiêu đề, lời hứa hay thông điệp nào. Skill chẩn đoán đầu vào trước (bản brief trống, giọng văn thật, hay chỉ sửa một chỗ) và chỉ thay đổi đúng phần cần thay. Mọi khẳng định phải chứng minh được; khẳng định nào bị từ chối sẽ ghi rõ cần bằng chứng gì mới dùng được. Không có dấu hiệu AI như \"không phải X, mà là Y\" hay \"không X, không Y, không Z\". Để biên tập, xem copy-editing. Viết email, xem emails. Về ưu đãi, xem offers.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Bài viết hoặc đoạn văn cần làm"
+   ],
+   "notes": [
+    "Skill thuộc bộ marketingskills. Các skill khác được nhắc trong mô tả (ví dụ copywriting, cro) cần cài riêng nếu muốn dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -341,6 +461,15 @@
     "references/checklist.md",
     "references/content-refresh.md",
     "references/plain-english-alternatives.md"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn sửa, rút gọn, soát lỗi hoặc làm mới nội dung có sẵn, hay hỏi nên giữ, cắt hoặc đổi một câu, mà không viết lại từ đầu. Mỗi lần sửa đều gỡ dấu hiệu AI: kiểu \"không phải X, mà là Y\", liệt kê \"không X, không Y, không Z\", và câu kéo dài thêm nhiều mệnh đề sau dấu phẩy. Yêu cầu sửa một câu thì chỉ sửa đúng câu đó. Viết nội dung mới, xem copywriting.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Bài viết hoặc đoạn văn cần làm"
+   ],
+   "notes": [
+    "Skill thuộc bộ marketingskills. Các skill khác được nhắc trong mô tả (ví dụ copywriting, cro) cần cài riêng nếu muốn dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -364,6 +493,16 @@
     "evals/evals.json",
     "references/content-distribution.md",
     "references/headless-cms.md"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn lên kế hoạch nội dung, hoặc hỏi nên ưu tiên chủ đề hay bài nào, nên viết về gì, hay vì sao bài đăng không mang về khách hàng: cụm chủ đề, lịch biên tập, lộ trình gắn với khách hàng và tìm kiếm. Viết từng bài, xem copywriting. Kiểm tra SEO, xem seo-audit. Nội dung mạng xã hội, xem social.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Bài viết hoặc đoạn văn cần làm"
+   ],
+   "notes": [
+    "Skill thuộc bộ marketingskills. Các skill khác được nhắc trong mô tả (ví dụ copywriting, cro) cần cài riêng nếu muốn dùng.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -396,6 +535,16 @@
     "references/ship-post.md",
     "references/short-form-video.md",
     "references/x-algorithm.md"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn nội dung mạng xã hội tự nhiên (không trả phí) cho LinkedIn, X, Instagram, TikTok hoặc Facebook, hay hỏi nên đăng gì, ưu tiên định dạng nào, đăng từ tài khoản nào: bài đăng, chuỗi bài, carousel, kịch bản video ngắn, lịch đăng, bài kể quá trình làm sản phẩm từ các commit, theo dõi phản hồi. Không có dấu hiệu AI như \"không phải X, mà là Y\" hay kiểu thơ xuống dòng từng câu. Chiến lược nội dung, xem content-strategy. Quảng cáo trả phí, xem ad-creative. Báo chí, xem public-relations.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Bài viết hoặc đoạn văn cần làm"
+   ],
+   "notes": [
+    "Skill thuộc bộ marketingskills. Các skill khác được nhắc trong mô tả (ví dụ copywriting, cro) cần cài riêng nếu muốn dùng.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -426,6 +575,17 @@
     "scripts/package.json",
     "references/config/extend-schema.md",
     "references/config/first-time-setup.md"
+   ],
+   "origDescVi": "Dùng skill này khi người dùng yêu cầu \"dịch\", \"dịch bài viết\", \"dịch sang tiếng Trung\", \"dịch sang tiếng Anh\", \"bản địa hoá\", \"dịch kỹ\", \"soát bản dịch\", \"dịch nhanh\" (kể cả các câu tương ứng bằng tiếng Trung), hoặc đưa một đường link hay file kèm ý muốn dịch. Có ba chế độ (nhanh, thường, kỹ) và hỗ trợ bảng thuật ngữ riêng.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Bun hoặc Node.js (skill chạy script bằng bun, hoặc npx -y bun nếu chưa có bun)",
+    "Bài viết hoặc đoạn văn cần làm"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Một số ví dụ và từ khoá trong skill viết bằng tiếng Trung, không ảnh hưởng khi bạn dùng bằng tiếng Việt.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -453,6 +613,17 @@
     "scripts/package-lock.json",
     "scripts/package.json",
     "scripts/quotes.ts"
+   ],
+   "origDescVi": "Trình bày văn bản thường hoặc file markdown với frontmatter, tiêu đề, tóm tắt, đề mục, in đậm, danh sách và khối code. Dùng khi người dùng muốn \"định dạng markdown\", \"làm đẹp bài viết\", \"thêm định dạng\" hoặc cải thiện bố cục bài. Kết quả lưu ra file {tên-file}-formatted.md.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Bun hoặc Node.js (skill chạy script bằng bun, hoặc npx -y bun nếu chưa có bun)",
+    "Bài viết hoặc đoạn văn cần làm"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Một số ví dụ và từ khoá trong skill viết bằng tiếng Trung, không ảnh hưởng khi bạn dùng bằng tiếng Việt.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -474,6 +645,16 @@
    "files": [
     "SKILL.md",
     "references/output-zh.md"
+   ],
+   "origDescVi": "Tóm tắt podcast, phỏng vấn, toạ đàm và các bản ghi hội thoại khác thành bản tóm tắt khách quan, dễ đọc, viết bằng ngôn ngữ người dùng muốn. Mở đầu bằng vài ý đáng giữ nhất, thuật lại trung thực và ghi rõ ai nói, không thêm ý kiến riêng. Nhận bản ghi dán trực tiếp, file bản ghi hoặc link YouTube (lấy bản ghi qua baoyu-youtube-transcript), tự suy ra người nói chưa được nêu tên dựa vào ngữ cảnh, và tìm trên web để xác minh tên và bổ sung bối cảnh. Dùng khi người dùng đưa bản ghi hoặc link podcast, phỏng vấn và muốn \"tóm tắt podcast\", \"tóm tắt phỏng vấn\", \"ý chính\" (kể cả các câu tương ứng bằng tiếng Trung), hoặc chia sẻ một buổi phỏng vấn trên YouTube và muốn bản tóm tắt thay vì bản ghi thô.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Bài viết hoặc đoạn văn cần làm"
+   ],
+   "notes": [
+    "Một số ví dụ và từ khoá trong skill viết bằng tiếng Trung, không ảnh hưởng khi bạn dùng bằng tiếng Việt.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -494,6 +675,16 @@
    "fileCount": 1,
    "files": [
     "SKILL.md"
+   ],
+   "origDescVi": "Rà soát tài liệu và bài viết xem có đúng Bộ nguyên tắc viết hay không. Dùng khi được nhờ \"xem lại tài liệu của tôi\", \"kiểm tra văn phong\", \"rà soát bài viết\", \"xem giọng điệu tài liệu\" hoặc \"đối chiếu trang này với cẩm nang viết\".",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Bài viết hoặc đoạn văn cần làm"
+   ],
+   "notes": [
+    "Kho không ghi một giấy phép chung cho cả repo; xem điều khoản trong repo trước khi dùng cho việc thương mại.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -517,6 +708,15 @@
     "evals/evals.json",
     "references/guerrilla-marketing.md",
     "references/ideas-by-category.md"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn ý tưởng marketing hay chiến thuật tăng trưởng cho một sản phẩm phần mềm, hoặc hỏi nên thử gì để được chú ý hay có thêm khách khi ít thời gian, ít ngân sách, hoặc sau khi đã thử hết các kênh quen thuộc. Dựa trên kho 139 ý tưởng. Cho từng kênh cụ thể, xem skill tương ứng (ads, social, emails…). Cần kế hoạch đầy đủ, xem marketing-plan.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Thông tin về sản phẩm, khách hàng và mục tiêu của bạn"
+   ],
+   "notes": [
+    "Skill thuộc bộ marketingskills. Các skill khác được nhắc trong mô tả (ví dụ copywriting, cro) cần cài riêng nếu muốn dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -541,6 +741,15 @@
     "references/launch-week.md",
     "references/shipped-changes.md",
     "references/site-launch-qa.md"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn lên kế hoạch ra mắt sản phẩm hoặc tính năng, hoặc hỏi đã sẵn sàng chưa, khi nào công bố, làm sao để được chú ý: Product Hunt, bản beta và truy cập sớm, danh sách chờ, đưa bản phát hành ra thị trường, danh sách kiểm tra ra mắt, ghi chú phát hành. Marketing sau ra mắt, xem marketing-ideas. Về ưu đãi, xem offers.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Thông tin về sản phẩm, khách hàng và mục tiêu của bạn"
+   ],
+   "notes": [
+    "Skill thuộc bộ marketingskills. Các skill khác được nhắc trong mô tả (ví dụ copywriting, cro) cần cài riêng nếu muốn dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -566,6 +775,15 @@
     "references/pricing-page-teardown.md",
     "references/research-methods.md",
     "references/tier-structure.md"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn đặt giá và đóng gói sản phẩm, hoặc hỏi nên bán bao nhiêu, có nên tăng giá không, chuyển khách cũ sang giá mới thế nào: các gói, thước đo giá trị, tính theo người dùng hay theo mức sử dụng, miễn phí cơ bản và dùng thử, mức sẵn lòng chi trả, trang giá. Màn hình nâng cấp trong app, xem paywalls. Ưu đãi cho dịch vụ, khoá học và B2B giá cao, xem offers.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Thông tin về sản phẩm, khách hàng và mục tiêu của bạn"
+   ],
+   "notes": [
+    "Skill thuộc bộ marketingskills. Các skill khác được nhắc trong mô tả (ví dụ copywriting, cro) cần cài riêng nếu muốn dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -596,6 +814,16 @@
     "references/rankings-push.md",
     "references/technical-seo.md",
     "references/title-tags.md"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn kiểm tra hoặc chẩn đoán SEO, hoặc hỏi vì sao lượt truy cập giảm, trang không lên hạng, hay các thiết lập như canonical, hreflang, chuyển hướng có đúng không: SEO kỹ thuật, lập chỉ mục, cập nhật của Google, tối ưu trên trang và tiêu đề, Core Web Vitals, SEO địa phương. Bắt đầu ở đây khi ai đó chỉ nói SEO của họ tệ. Trang hàng loạt, xem programmatic-seo. Dữ liệu có cấu trúc, xem schema. Tìm kiếm bằng AI, xem ai-seo.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Thông tin về sản phẩm, khách hàng và mục tiêu của bạn"
+   ],
+   "notes": [
+    "Skill thuộc bộ marketingskills. Các skill khác được nhắc trong mô tả (ví dụ copywriting, cro) cần cài riêng nếu muốn dùng.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -629,6 +857,18 @@
     "references/how-ai-search-works.md",
     "references/linkedin-ai-citations.md",
     "references/multilingual-and-commerce.md"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn được trích dẫn và gợi ý trong câu trả lời của AI (ChatGPT, Perplexity, AI Overviews), hoặc hỏi vì sao AI trích dẫn đối thủ, nội dung nào được trích dẫn, có đáng làm llms.txt hay một định dạng trang nào đó không: AEO, GEO, mức hiển thị trên AI, website máy đọc được. SEO kỹ thuật và trên trang, xem seo-audit. Dữ liệu có cấu trúc, xem schema.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "Thông tin về sản phẩm, khách hàng và mục tiêu của bạn"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Skill thuộc bộ marketingskills. Các skill khác được nhắc trong mô tả (ví dụ copywriting, cro) cần cài riêng nếu muốn dùng.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -662,6 +902,15 @@
     "references/linkedin-b2b-playbook.md",
     "references/meta-andromeda-playbook.md",
     "references/meta-decision-system.md"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn lên kế hoạch, chạy hoặc sửa quảng cáo trả phí trên Google, Meta, LinkedIn, hoặc cần đánh giá: quảng cáo có đáng không, chia kênh và ngân sách thế nào, vì sao chi phí mỗi chuyển đổi tăng, nên dừng hay giữ chiến dịch. Kết thúc bằng sự thật, giả thuyết và dữ liệu còn thiếu; dữ liệu không có thì ghi là THIẾU thay vì ước đoán. Nội dung quảng cáo, xem ad-creative. Pixel và CAPI, xem conversion-tracking. Landing page, xem cro.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Thông tin về sản phẩm, khách hàng và mục tiêu của bạn"
+   ],
+   "notes": [
+    "Skill thuộc bộ marketingskills. Các skill khác được nhắc trong mô tả (ví dụ copywriting, cro) cần cài riêng nếu muốn dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -687,6 +936,15 @@
     "references/email-types.md",
     "references/price-change-sequence.md",
     "references/sequence-templates.md"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn tạo hoặc cải thiện chuỗi email tự động, hoặc hỏi nên gửi gì, khi nào, email hay chuỗi email có hiệu quả không: chào mừng, hướng dẫn bắt đầu, nuôi dưỡng khách và kéo khách quay lại. Không có dấu hiệu AI như \"không phải X, mà là Y\", liệt kê \"không X, không Y, không Z\" hay tiêu đề giả \"Re:\". Tiếp cận khách lạ, xem cold-email. Hướng dẫn trong app, xem onboarding. Tin nhắn SMS, xem sms.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Thông tin về sản phẩm, khách hàng và mục tiêu của bạn"
+   ],
+   "notes": [
+    "Skill thuộc bộ marketingskills. Các skill khác được nhắc trong mô tả (ví dụ copywriting, cro) cần cài riêng nếu muốn dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -708,6 +966,15 @@
    "files": [
     "SKILL.md",
     "evals/evals.json"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn áp dụng tâm lý học vào marketing, hoặc hỏi vì sao người mua hành xử và đánh giá giá trị như vậy, hay một chiến thuật thuyết phục có trung thực không: thiên kiến, mô hình tư duy, hiệu ứng mỏ neo, bằng chứng xã hội, sự khan hiếm, sợ mất mát, cách đóng khung. Cho một trang cụ thể, xem cro. Chiến thuật giá, xem pricing. Viết nội dung, xem copywriting.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Thông tin về sản phẩm, khách hàng và mục tiêu của bạn"
+   ],
+   "notes": [
+    "Skill thuộc bộ marketingskills. Các skill khác được nhắc trong mô tả (ví dụ copywriting, cro) cần cài riêng nếu muốn dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -731,6 +998,15 @@
     "evals/evals.json",
     "references/interviews-and-surveys.md",
     "references/source-guides.md"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn thực hiện hoặc tổng hợp nghiên cứu khách hàng, hoặc hỏi những câu trích lời, đánh giá, phản hồi của khách thật ra có nghĩa gì, kết luận được đến đâu và nên hỏi gì tiếp: phỏng vấn, khảo sát, tiếng nói khách hàng, chân dung khách hàng, JTBD (việc khách cần làm), khai thác Reddit và các bài đánh giá. Viết nội dung từ kết quả nghiên cứu, xem copywriting. Áp dụng lên trang, xem cro.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Thông tin về sản phẩm, khách hàng và mục tiêu của bạn"
+   ],
+   "notes": [
+    "Skill thuộc bộ marketingskills. Các skill khác được nhắc trong mô tả (ví dụ copywriting, cro) cần cài riêng nếu muốn dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -756,6 +1032,17 @@
     "references/form.md",
     "references/screen-simplification.md",
     "scripts/screen-counts.mjs"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn một trang hoặc biểu mẫu ra nhiều chuyển đổi hơn, hoặc hỏi vì sao trang không ra đơn, nên sửa gì trước, nên thêm hay bỏ một ô nhập hay thành phần nào: landing page và trang giá, biểu mẫu thu thông tin, hoặc một đường link được gửi để góp ý. Luồng đăng ký, xem signup. Kích hoạt người dùng, xem onboarding. Cửa sổ bật lên, xem popups. Chạy thử nghiệm, xem ab-testing.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "Thông tin về sản phẩm, khách hàng và mục tiêu của bạn"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Skill thuộc bộ marketingskills. Các skill khác được nhắc trong mô tả (ví dụ copywriting, cro) cần cài riêng nếu muốn dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -789,6 +1076,17 @@
     "canvas-fonts/BricolageGrotesque-Regular.ttf",
     "canvas-fonts/CrimsonPro-Bold.ttf",
     "canvas-fonts/CrimsonPro-Italic.ttf"
+   ],
+   "origDescVi": "Tạo tác phẩm hình ảnh đẹp dưới dạng file .png và .pdf dựa trên một triết lý thiết kế. Dùng skill này khi người dùng muốn tạo poster, tranh, thiết kế hoặc một tác phẩm tĩnh khác. Tạo thiết kế nguyên bản, không bao giờ sao chép tác phẩm của nghệ sĩ có sẵn để tránh vi phạm bản quyền.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Chủ đề, nội dung hoặc phong cách bạn muốn"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Thư mục có 83 file, nên tải trọn thư mục để skill chạy đủ.",
+    "Skill được viết để tạo tác phẩm nguyên bản, không sao chép tranh của nghệ sĩ có sẵn.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -810,6 +1108,15 @@
    "files": [
     "SKILL.md",
     "LICENSE.txt"
+   ],
+   "origDescVi": "Hướng dẫn thiết kế giao diện có chủ đích và cá tính khi xây UI mới hoặc làm lại UI cũ. Giúp chọn hướng thẩm mỹ, kiểu chữ, và đưa ra lựa chọn không trông như mẫu mặc định.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Chủ đề, nội dung hoặc phong cách bạn muốn"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -842,6 +1149,15 @@
     "themes/ocean-depths.md",
     "themes/sunset-boulevard.md",
     "themes/tech-innovation.md"
+   ],
+   "origDescVi": "Bộ công cụ để áp chủ đề (theme) cho sản phẩm. Sản phẩm có thể là slide, tài liệu, báo cáo, landing page HTML… Có 10 chủ đề dựng sẵn gồm màu và font để áp cho bất kỳ sản phẩm nào đã tạo, hoặc tạo chủ đề mới ngay tại chỗ.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Chủ đề, nội dung hoặc phong cách bạn muốn"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -865,6 +1181,17 @@
     "LICENSE.txt",
     "templates/generator_template.js",
     "templates/viewer.html"
+   ],
+   "origDescVi": "Tạo tranh thuật toán bằng p5.js với yếu tố ngẫu nhiên có hạt giống (seed) và khám phá tham số tương tác. Dùng khi người dùng muốn tạo tranh bằng code, nghệ thuật tạo sinh, tranh thuật toán, trường dòng chảy (flow field) hay hệ hạt. Tạo tranh thuật toán nguyên bản thay vì sao chép tác phẩm của nghệ sĩ có sẵn để tránh vi phạm bản quyền.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Chủ đề, nội dung hoặc phong cách bạn muốn"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Skill được viết để tạo tác phẩm nguyên bản, không sao chép tranh của nghệ sĩ có sẵn.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -898,6 +1225,16 @@
     "references/layouts/comic-strip.md",
     "references/layouts/comparison-matrix.md",
     "references/layouts/dashboard.md"
+   ],
+   "origDescVi": "Tạo infographic chuyên nghiệp với 21 kiểu bố cục và 22 phong cách hình ảnh. Phân tích nội dung, gợi ý cặp bố cục và phong cách phù hợp, rồi tạo infographic sẵn sàng đăng. Dùng khi người dùng muốn tạo \"infographic\", \"tóm tắt bằng hình\", \"trực quan hoá\" hoặc \"hình thông tin mật độ cao\" (kể cả các câu tương ứng bằng tiếng Trung).",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Nội dung cần minh hoạ, cùng một công cụ tạo ảnh AI mà trợ lý của bạn dùng được"
+   ],
+   "notes": [
+    "Thư mục có 50 file, nên tải trọn thư mục để skill chạy đủ.",
+    "Một số ví dụ và từ khoá trong skill viết bằng tiếng Trung, không ảnh hưởng khi bạn dùng bằng tiếng Việt.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -931,6 +1268,15 @@
     "references/dimensions/font.md",
     "references/dimensions/mood.md",
     "references/dimensions/text.md"
+   ],
+   "origDescVi": "Tạo ảnh bìa bài viết theo 5 yếu tố (kiểu, bảng màu, cách thể hiện, chữ, cảm xúc), kết hợp 11 bảng màu và 7 phong cách thể hiện. Hỗ trợ khổ điện ảnh (2,35:1), màn ảnh rộng (16:9) và vuông (1:1). Dùng khi người dùng muốn \"tạo ảnh bìa\", \"làm bìa bài viết\" hoặc \"làm cover\".",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Nội dung cần minh hoạ, cùng một công cụ tạo ảnh AI mà trợ lý của bạn dùng được"
+   ],
+   "notes": [
+    "Một số ví dụ và từ khoá trong skill viết bằng tiếng Trung, không ảnh hưởng khi bạn dùng bằng tiếng Việt.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -964,6 +1310,17 @@
     "references/art-styles/chalk.md",
     "references/art-styles/ink-brush.md",
     "references/art-styles/ligne-claire.md"
+   ],
+   "origDescVi": "Tạo truyện tranh kiến thức với nhiều phong cách vẽ và giọng điệu. Làm truyện tranh giáo dục nguyên bản với bố cục khung tranh chi tiết và tạo ảnh hàng loạt. Dùng khi người dùng muốn tạo \"truyện tranh kiến thức\", \"truyện tranh giáo dục\", \"truyện tranh tiểu sử\", \"truyện tranh hướng dẫn\" hoặc \"truyện tranh kiểu Logicomix\".",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Bun hoặc Node.js (skill chạy script bằng bun, hoặc npx -y bun nếu chưa có bun)",
+    "Nội dung cần minh hoạ, cùng một công cụ tạo ảnh AI mà trợ lý của bạn dùng được"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Một số ví dụ và từ khoá trong skill viết bằng tiếng Trung, không ảnh hưởng khi bạn dùng bằng tiếng Việt.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -997,6 +1354,18 @@
     "scripts/themes.ts",
     "themes/dark.json",
     "themes/light.json"
+   ],
+   "origDescVi": "Tạo sơ đồ chuyên nghiệp với giao diện tối/sáng tuỳ chỉnh bằng biến CSS. Dùng skill này mỗi khi người dùng cần bất kỳ sơ đồ kỹ thuật hay khái niệm nào: trực quan hoá hệ thống, luồng quy trình, luồng dữ liệu, quan hệ giữa các thành phần, sơ đồ mạng, cây quyết định, sơ đồ tổ chức, máy trạng thái, hay mọi hình biểu diễn cấu trúc, logic, quy trình. Cũng kích hoạt khi người dùng nói \"vẽ sơ đồ\", \"vẽ sơ đồ kiến trúc\", \"flowchart\", \"sơ đồ tuần tự\", \"vẽ cho tôi…\" hoặc tải nội dung lên và muốn trực quan hoá. Kết quả gồm một SVG nền tối, một SVG nền sáng và bản PNG @2x của mỗi cái.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "Chủ đề, nội dung hoặc phong cách bạn muốn"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Một số ví dụ và từ khoá trong skill viết bằng tiếng Trung, không ảnh hưởng khi bạn dùng bằng tiếng Việt.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1018,6 +1387,16 @@
    "files": [
     "SKILL.md",
     "references/command.md"
+   ],
+   "origDescVi": "Rà soát code giao diện xem có đúng Bộ nguyên tắc giao diện web hay không. Dùng khi được nhờ \"xem lại UI của tôi\", \"kiểm tra khả năng truy cập\", \"rà soát thiết kế\", \"xem trải nghiệm người dùng\" hoặc \"đối chiếu trang của tôi với thực hành tốt nhất\".",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Chủ đề, nội dung hoặc phong cách bạn muốn"
+   ],
+   "notes": [
+    "Kho không ghi một giấy phép chung cho cả repo; xem điều khoản trong repo trước khi dùng cho việc thương mại.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1048,6 +1427,18 @@
     "references/prompting.md",
     "references/sample-prompts.md",
     "scripts/image_gen.py"
+   ],
+   "origDescVi": "Tạo hoặc sửa ảnh bitmap khi việc đó cần hình ảnh do AI tạo như ảnh chụp, minh hoạ, chất liệu, sprite, mockup hay ảnh tách nền trong suốt. Dùng khi Codex cần tạo ảnh hoàn toàn mới, biến đổi ảnh có sẵn hoặc tạo biến thể từ ảnh tham khảo, và kết quả là file ảnh bitmap chứ không phải code hay ảnh vector. Không dùng khi việc đó nên làm bằng cách sửa SVG, ảnh vector hoặc tài nguyên dạng code có sẵn, mở rộng bộ biểu tượng hay logo đã có, hoặc dựng hình trực tiếp bằng HTML/CSS/canvas.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Codex có công cụ tạo ảnh sẵn; khoá OPENAI_API_KEY chỉ cần khi bạn tự chọn chạy bằng dòng lệnh",
+    "Chủ đề, nội dung hoặc phong cách bạn muốn"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1075,6 +1466,19 @@
     "poster.html",
     "pyproject.toml",
     "README.md"
+   ],
+   "origDescVi": "Dựng mọi loại video bằng cách trò chuyện. Chép lời, cắt, chỉnh màu, tạo hiệu ứng chữ chồng lên hình, gắn phụ đề cố định, cho video nói chuyện trước camera, video ghép, hướng dẫn, du lịch, phỏng vấn. Không có mẫu sẵn, không có menu. Hỏi lại, xác nhận kế hoạch, thực hiện, chỉnh tiếp và lưu lại. Quy tắc để video xuất ra đúng chuẩn là bắt buộc; mọi thứ khác là tự do sáng tạo.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "FFmpeg để xử lý âm thanh, video",
+    "Khoá ElevenLabs API (ELEVENLABS_API_KEY) để chép lời",
+    "File video, âm thanh hoặc nội dung cần dựng"
+   ],
+   "notes": [
+    "Gọi API sẽ tính phí theo bảng giá của nhà cung cấp.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1108,6 +1512,18 @@
     "references/rendering.md",
     "references/scene-planning.md",
     "references/troubleshooting.md"
+   ],
+   "origDescVi": "Quy trình sản xuất video hoạt hình toán học và kỹ thuật bằng Manim Community Edition. Tạo video giải thích kiểu 3Blue1Brown, trực quan hoá thuật toán, biến đổi phương trình, sơ đồ kiến trúc và câu chuyện dữ liệu. Dùng khi người dùng muốn: video giải thích động, hoạt hình toán học, trực quan hoá khái niệm, đi qua từng bước thuật toán, video giải thích kỹ thuật, video kiểu 3Blue1Brown, hoặc bất kỳ hoạt hình nào dựng bằng code có nội dung hình học, toán học.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "FFmpeg để xử lý âm thanh, video",
+    "Manim Community Edition",
+    "File video, âm thanh hoặc nội dung cần dựng"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1132,6 +1548,16 @@
     "video-layout.md",
     "agents/openai.yaml",
     "assets/remotion-icon.svg"
+   ],
+   "origDescVi": "Tạo một video Remotion mới.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "File video, âm thanh hoặc nội dung cần dựng"
+   ],
+   "notes": [
+    "Remotion có điều khoản giấy phép riêng cho doanh nghiệp, xem remotion.dev/license trước khi dùng cho công ty.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1157,6 +1583,15 @@
     "transcribe-captions.md",
     "agents/openai.yaml",
     "assets/remotion-icon.svg"
+   ],
+   "origDescVi": "Chép lời, hiển thị và tạo hiệu ứng cho phụ đề.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "File video, âm thanh hoặc nội dung cần dựng"
+   ],
+   "notes": [
+    "Remotion có điều khoản giấy phép riêng cho doanh nghiệp, xem remotion.dev/license trước khi dùng cho công ty.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1183,6 +1618,19 @@
     "assets/transcribe.png",
     "references/api.md",
     "scripts/transcribe_diarize.py"
+   ],
+   "origDescVi": "Chép lời file âm thanh thành văn bản, có thể tách người nói và nhận gợi ý tên người nói đã biết. Dùng khi người dùng muốn chép lời từ âm thanh hoặc video, lấy chữ từ bản ghi âm, hoặc đánh dấu người nói trong buổi phỏng vấn, cuộc họp.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Khoá OpenAI API (OPENAI_API_KEY)",
+    "File video, âm thanh hoặc nội dung cần dựng"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Gọi API sẽ tính phí theo bảng giá của nhà cung cấp.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1216,6 +1664,19 @@
     "references/prompting.md",
     "references/sample-prompts.md",
     "references/voice-directions.md"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn chuyển chữ thành giọng đọc để thuyết minh, lồng tiếng, đọc cho người khó nhìn, làm lời nhắc bằng âm thanh hoặc tạo giọng nói hàng loạt qua OpenAI Audio API; chạy công cụ dòng lệnh đi kèm (scripts/text_to_speech.py) với các giọng có sẵn, và cần OPENAI_API_KEY để gọi thật. Không hỗ trợ tạo giọng tuỳ chỉnh.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Khoá OpenAI API (OPENAI_API_KEY)",
+    "File video, âm thanh hoặc nội dung cần dựng"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Gọi API sẽ tính phí theo bảng giá của nhà cung cấp.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1244,6 +1705,18 @@
     "scripts/transcript.ts",
     "scripts/types.ts",
     "scripts/youtube.ts"
+   ],
+   "origDescVi": "Tải phụ đề và ảnh bìa của video YouTube theo link hoặc mã video. Hỗ trợ nhiều ngôn ngữ, dịch, chia chương và nhận diện người nói. Lưu dữ liệu gốc để định dạng lại nhanh. Dùng khi người dùng muốn \"lấy phụ đề YouTube\", \"tải phụ đề\", \"lấy chú thích\", \"ảnh bìa YouTube\", \"ảnh thu nhỏ video\" (kể cả các câu tương ứng bằng tiếng Trung), hoặc đưa link YouTube và muốn lấy chữ phụ đề hay ảnh bìa.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Bun hoặc Node.js (skill chạy script bằng bun, hoặc npx -y bun nếu chưa có bun)",
+    "Link video YouTube"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Một số ví dụ và từ khoá trong skill viết bằng tiếng Trung, không ảnh hưởng khi bạn dùng bằng tiếng Việt.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1270,6 +1743,17 @@
     "core/frame_composer.py",
     "core/gif_builder.py",
     "core/validators.py"
+   ],
+   "origDescVi": "Kiến thức và công cụ để tạo ảnh GIF động tối ưu cho Slack. Cung cấp các giới hạn kỹ thuật, công cụ kiểm tra và ý tưởng chuyển động. Dùng khi người dùng muốn GIF động cho Slack, kiểu \"làm cho tôi cái GIF X đang làm Y để gửi Slack\".",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "File video, âm thanh hoặc nội dung cần dựng"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1297,6 +1781,17 @@
     "scripts/server.cjs",
     "scripts/start-server.sh",
     "scripts/stop-server.sh"
+   ],
+   "origDescVi": "BẮT BUỘC dùng skill này trước mọi việc sáng tạo: làm tính năng, xây thành phần, thêm chức năng, thay đổi hành vi, hay lên kế hoạch cho bất cứ điều gì mới, trong phần mềm hay ngoài đời (một bài nói, một việc kinh doanh, một lần sửa nhà).",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "Một thư mục dự án để AI làm việc"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Skill thuộc bộ superpowers và hay dẫn sang skill khác trong bộ, nên cài cả bộ để chạy trọn vẹn.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1322,6 +1817,17 @@
     "defense-in-depth.md",
     "find-polluter.sh",
     "root-cause-tracing.md"
+   ],
+   "origDescVi": "Dùng khi gặp bất kỳ lỗi, test thất bại hay hành vi bất thường nào, trước khi đề xuất cách sửa.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "Một thư mục dự án để AI làm việc"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Skill thuộc bộ superpowers và hay dẫn sang skill khác trong bộ, nên cài cả bộ để chạy trọn vẹn.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1343,6 +1849,15 @@
    "files": [
     "SKILL.md",
     "writing-good-tests.md"
+   ],
+   "origDescVi": "Dùng khi làm bất kỳ tính năng hay bản sửa lỗi nào, trước khi viết code triển khai.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Một thư mục dự án để AI làm việc"
+   ],
+   "notes": [
+    "Skill thuộc bộ superpowers và hay dẫn sang skill khác trong bộ, nên cài cả bộ để chạy trọn vẹn.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1363,6 +1878,15 @@
    "fileCount": 1,
    "files": [
     "SKILL.md"
+   ],
+   "origDescVi": "Dùng khi đã có đặc tả hoặc yêu cầu cho một việc nhiều bước, trước khi động vào code.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Một thư mục dự án để AI làm việc"
+   ],
+   "notes": [
+    "Skill thuộc bộ superpowers và hay dẫn sang skill khác trong bộ, nên cài cả bộ để chạy trọn vẹn.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1383,6 +1907,15 @@
    "fileCount": 1,
    "files": [
     "SKILL.md"
+   ],
+   "origDescVi": "Dùng khi sắp tuyên bố việc đã xong, đã sửa hay đã chạy đúng, trước khi commit hoặc tạo pull request. Bắt buộc chạy lệnh kiểm chứng và xác nhận kết quả trước khi nói là thành công; luôn có bằng chứng trước khi khẳng định.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Một thư mục dự án để AI làm việc"
+   ],
+   "notes": [
+    "Skill thuộc bộ superpowers và hay dẫn sang skill khác trong bộ, nên cài cả bộ để chạy trọn vẹn.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1408,6 +1941,18 @@
     "examples/element_discovery.py",
     "examples/static_html_automation.py",
     "scripts/with_server.py"
+   ],
+   "origDescVi": "Bộ công cụ để tương tác và kiểm thử ứng dụng web chạy trên máy bằng Playwright. Hỗ trợ kiểm tra chức năng giao diện, gỡ lỗi hành vi UI, chụp màn hình trình duyệt và xem log của trình duyệt.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Playwright (AI sẽ cài trình duyệt tự động khi cần)",
+    "Một thư mục dự án để AI làm việc"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1432,6 +1977,17 @@
     "scripts/bundle-artifact.sh",
     "scripts/init-artifact.sh",
     "scripts/shadcn-components.tar.gz"
+   ],
+   "origDescVi": "Bộ công cụ để tạo các artifact HTML nhiều thành phần, phức tạp trên claude.ai bằng công nghệ web hiện đại (React, Tailwind CSS, shadcn/ui). Dùng cho artifact phức tạp cần quản lý trạng thái, định tuyến hoặc thành phần shadcn/ui; không dùng cho artifact HTML/JSX đơn giản một file.",
+   "prep": [
+    "Claude Code, Codex, hoặc Claude trên claude.ai",
+    "Một thư mục dự án để AI làm việc"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Skill được thiết kế cho artifact trên claude.ai, kết quả là một file HTML đã đóng gói.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1462,6 +2018,19 @@
     "scripts/evaluation.py",
     "scripts/example_evaluation.xml",
     "scripts/requirements.txt"
+   ],
+   "origDescVi": "Hướng dẫn tạo máy chủ MCP (Model Context Protocol) chất lượng cao, giúp mô hình ngôn ngữ làm việc với dịch vụ bên ngoài qua các công cụ được thiết kế tốt. Dùng khi xây máy chủ MCP để tích hợp API hoặc dịch vụ bên ngoài, bằng Python (FastMCP) hoặc Node/TypeScript (MCP SDK).",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "Một thư mục dự án để AI làm việc"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1495,6 +2064,16 @@
     "rules/async-cheap-condition-before-await.md",
     "rules/async-defer-await.md",
     "rules/async-dependencies.md"
+   ],
+   "origDescVi": "Nguyên tắc tối ưu hiệu năng React và Next.js từ đội kỹ sư Vercel. Nên dùng skill này khi viết, rà soát hoặc tái cấu trúc code React/Next.js để bảo đảm các mẫu hiệu năng tối ưu. Kích hoạt với các việc liên quan tới component React, trang Next.js, tải dữ liệu, tối ưu gói (bundle) hoặc cải thiện hiệu năng.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Một thư mục dự án để AI làm việc"
+   ],
+   "notes": [
+    "Kho không ghi một giấy phép chung cho cả repo; xem điều khoản trong repo trước khi dùng cho việc thương mại.",
+    "Thư mục có 76 file, nên tải trọn thư mục để skill chạy đủ.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1515,6 +2094,18 @@
    "fileCount": 1,
    "files": [
     "SKILL.md"
+   ],
+   "origDescVi": "Triển khai ứng dụng và website lên Vercel. Dùng khi người dùng muốn triển khai, ví dụ \"deploy app của tôi\", \"deploy rồi gửi tôi link\", \"đưa cái này lên mạng\" hoặc \"tạo bản triển khai xem trước\".",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "Tài khoản Vercel",
+    "Một thư mục dự án để AI làm việc"
+   ],
+   "notes": [
+    "Kho không ghi một giấy phép chung cho cả repo; xem điều khoản trong repo trước khi dùng cho việc thương mại.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1543,6 +2134,18 @@
     "references/cli.md",
     "references/workflows.md",
     "scripts/playwright_cli.sh"
+   ],
+   "origDescVi": "Dùng khi việc cần tự động hoá một trình duyệt thật từ terminal (điều hướng, điền biểu mẫu, chụp nhanh trang, chụp màn hình, trích dữ liệu, gỡ lỗi luồng giao diện) qua playwright-cli hoặc script bọc đi kèm.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "Playwright (AI sẽ cài trình duyệt tự động khi cần)",
+    "Một thư mục dự án để AI làm việc"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1575,6 +2178,16 @@
     "references/python-django-web-server-security.md",
     "references/python-fastapi-web-server-security.md",
     "references/python-flask-web-server-security.md"
+   ],
+   "origDescVi": "Rà soát thực hành bảo mật tốt theo từng ngôn ngữ và framework, rồi đề xuất cải thiện. Chỉ kích hoạt khi người dùng yêu cầu rõ hướng dẫn thực hành bảo mật, rà soát hoặc báo cáo bảo mật, hoặc giúp viết code an toàn ngay từ đầu. Chỉ kích hoạt với ngôn ngữ được hỗ trợ (Python, JavaScript/TypeScript, Go). Không kích hoạt cho rà soát code chung, gỡ lỗi hay việc không liên quan bảo mật.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Một thư mục dự án để AI làm việc"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Chỉ hỗ trợ Python, JavaScript/TypeScript và Go.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1598,6 +2211,16 @@
     "CHANGELOG.md",
     "assets/feedback-issue-template.md",
     "references/skill-feedback.md"
+   ],
+   "origDescVi": "Dùng khi làm BẤT KỲ việc gì liên quan đến Supabase. Kích hoạt với: các sản phẩm Supabase (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); thư viện client và tích hợp SSR (supabase-js, @supabase/ssr) trong Next.js, React, SvelteKit, Astro, Remix; vấn đề đăng nhập (đăng nhập, đăng xuất, phiên, JWT, cookie, getSession, getUser, getClaims, RLS); Supabase CLI hoặc máy chủ MCP; thay đổi schema, migration, schema khai báo, kiểm tra bảo mật, tiện ích mở rộng Postgres (pg_graphql, pg_cron, pg_vector); gỡ lỗi và xử lý sự cố trên dự án Supabase (lỗi HTTP, lỗi Postgres, RLS chạy không như mong đợi, bị từ chối quyền, lỗi bộ nhớ đệm schema, quá thời gian, Edge Function bị sập, Realtime rớt kết nối, Storage lỗi) và đọc hoặc truy vấn log (Logs Explorer, ClickHouse).",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Một dự án Supabase; Supabase CLI hoặc máy chủ MCP nếu muốn AI thao tác trực tiếp",
+    "Một thư mục dự án để AI làm việc"
+   ],
+   "notes": [
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1622,6 +2245,15 @@
     "references/platform-apis.md",
     "references/runtime-patterns.md",
     "references/skill-feedback.md"
+   ],
+   "origDescVi": "Thực hành tốt cho Cloudflare Workers trong ứng dụng chạy thật. Dùng khi viết, rà soát hoặc cấu hình Workers.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Tài khoản Cloudflare và công cụ Wrangler nếu bạn triển khai Workers",
+    "Một thư mục dự án để AI làm việc"
+   ],
+   "notes": [
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1642,6 +2274,15 @@
    "fileCount": 1,
    "files": [
     "SKILL.md"
+   ],
+   "origDescVi": "Trả lời câu hỏi về dữ liệu, từ tra nhanh đến phân tích đầy đủ. Dùng khi tra một chỉ số, tìm nguyên nhân của một xu hướng hay một lần sụt giảm, so sánh các nhóm theo thời gian, hoặc chuẩn bị báo cáo dữ liệu chính thức cho các bên liên quan.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Dữ liệu của bạn (file CSV, Excel) hoặc kho dữ liệu đã kết nối"
+   ],
+   "notes": [
+    "Skill nằm trong plugin data của Anthropic. Các bước kết nối kho dữ liệu qua MCP là tuỳ chọn, không có thì AI làm với file bạn đưa.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1662,6 +2303,15 @@
    "fileCount": 1,
    "files": [
     "SKILL.md"
+   ],
+   "origDescVi": "Dựng dashboard HTML tương tác có biểu đồ, bộ lọc và bảng. Dùng khi làm trang tổng quan cho lãnh đạo với các thẻ chỉ số KPI, biến kết quả truy vấn thành báo cáo độc lập để chia sẻ, dựng bảng theo dõi cho đội, hoặc cần nhiều biểu đồ có bộ lọc trong một file mở được bằng trình duyệt.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Dữ liệu của bạn (file CSV, Excel) hoặc kho dữ liệu đã kết nối"
+   ],
+   "notes": [
+    "Skill nằm trong plugin data của Anthropic. Các bước kết nối kho dữ liệu qua MCP là tuỳ chọn, không có thì AI làm với file bạn đưa.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1682,6 +2332,15 @@
    "fileCount": 1,
    "files": [
     "SKILL.md"
+   ],
+   "origDescVi": "Viết SQL đúng và nhanh trên các phương ngữ kho dữ liệu phổ biến (Snowflake, BigQuery, Databricks, PostgreSQL…). Dùng khi viết truy vấn, tối ưu câu SQL chạy chậm, chuyển giữa các phương ngữ, hoặc dựng truy vấn phân tích phức tạp với CTE, hàm cửa sổ hay phép gộp.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Dữ liệu của bạn (file CSV, Excel) hoặc kho dữ liệu đã kết nối"
+   ],
+   "notes": [
+    "Skill nằm trong plugin data của Anthropic. Các bước kết nối kho dữ liệu qua MCP là tuỳ chọn, không có thì AI làm với file bạn đưa.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1702,6 +2361,15 @@
    "fileCount": 1,
    "files": [
     "SKILL.md"
+   ],
+   "origDescVi": "Tạo biểu đồ chất lượng xuất bản bằng Python. Dùng khi biến kết quả truy vấn hoặc DataFrame thành biểu đồ, chọn loại biểu đồ phù hợp để thể hiện xu hướng hay so sánh, vẽ biểu đồ cho báo cáo hoặc bài thuyết trình, hoặc cần biểu đồ tương tác có rê chuột và phóng to.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Dữ liệu của bạn (file CSV, Excel) hoặc kho dữ liệu đã kết nối"
+   ],
+   "notes": [
+    "Skill nằm trong plugin data của Anthropic. Các bước kết nối kho dữ liệu qua MCP là tuỳ chọn, không có thì AI làm với file bạn đưa.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1733,6 +2401,19 @@
     "scripts/generate_schematic_ai.py",
     "scripts/search_databases.py",
     "scripts/verify_citations.py"
+   ],
+   "origDescVi": "Thực hiện tổng quan tài liệu có hệ thống, tổng quan phạm vi và tổng quan tường thuật bằng PubMed, arXiv, bioRxiv, Semantic Scholar và các nguồn phù hợp khác. Dùng để tổng hợp nghiên cứu, tìm tài liệu có thể lặp lại, sàng lọc, kiểm tra trích dẫn hoặc soạn bài tổng quan dạng Markdown và PDF. Theo dõi độ bao phủ của tìm kiếm, phân biệt bản ghi với nghiên cứu, và ghi rõ giới hạn của bằng chứng; hỗ trợ lên kế hoạch phân tích gộp (meta-analysis) nhưng không có sẵn công cụ phân tích gộp.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Pandoc và XeLaTeX nếu muốn xuất bài tổng quan ra PDF",
+    "Dữ liệu của bạn (file CSV, Excel) hoặc kho dữ liệu đã kết nối"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Hỗ trợ lên kế hoạch phân tích gộp nhưng không tự chạy phân tích gộp.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1759,6 +2440,17 @@
     "references/reporting_standards.md",
     "references/test_selection_guide.md",
     "scripts/assumption_checks.py"
+   ],
+   "origDescVi": "Phân tích thống kê có hướng dẫn cho dữ liệu nghiên cứu: chọn phép kiểm định, kiểm tra giả định, độ lớn hiệu ứng, phân tích lực thống kê, phương pháp Bayes thay thế và báo cáo theo chuẩn APA. Dùng mỗi khi người dùng muốn so sánh các nhóm, kiểm định giả thuyết, phân tích dữ liệu thí nghiệm hoặc khảo sát, kiểm tra giả định thống kê, tính cỡ mẫu cần thiết hay viết phần kết quả, kể cả khi họ không nêu tên phép kiểm định nào. Bao gồm kiểm định t, ANOVA, khi bình phương, tương quan, hồi quy, phương pháp phi tham số và Bayes. Với API mô hình ở mức thấp, xem skill statsmodels và pymc.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Dữ liệu của bạn (file CSV, Excel) hoặc kho dữ liệu đã kết nối"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1789,6 +2481,17 @@
     "references/unsupervised_learning.md",
     "scripts/classification_pipeline.py",
     "scripts/clustering_analysis.py"
+   ],
+   "origDescVi": "Hỗ trợ machine learning bằng Python với scikit-learn. Áp dụng khi làm học có giám sát (phân loại, hồi quy), học không giám sát (phân cụm, giảm chiều), đánh giá mô hình, tinh chỉnh siêu tham số, tiền xử lý hoặc dựng pipeline ML. Cung cấp tài liệu tham khảo đầy đủ về thuật toán, kỹ thuật tiền xử lý, pipeline và thực hành tốt.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Dữ liệu của bạn (file CSV, Excel) hoặc kho dữ liệu đã kết nối"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1822,6 +2525,18 @@
     "references/pubmed_search.md",
     "references/script_reference.md",
     "references/search_strategies.md"
+   ],
+   "origDescVi": "Quản lý trích dẫn đầy đủ cho nghiên cứu học thuật. Tìm bài báo trên OpenAlex, PubMed và Google Scholar, trích thông tin mô tả chính xác, kiểm tra trích dẫn và tạo mục BibTeX đúng định dạng. Nên dùng khi cần tìm bài báo, xác minh thông tin trích dẫn, đổi DOI sang BibTeX, hoặc bảo đảm tài liệu tham khảo chính xác trong bài viết khoa học.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Python 3.9 trở lên kèm thư viện requests",
+    "Dữ liệu của bạn (file CSV, Excel) hoặc kho dữ liệu đã kết nối"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1853,6 +2568,18 @@
     "references/quality-checklist.md",
     "references/tutorial-patterns.md",
     "scripts/new_notebook.py"
+   ],
+   "origDescVi": "Dùng khi người dùng muốn tạo, dựng khung hoặc sửa Jupyter notebook (.ipynb) cho thí nghiệm, khám phá dữ liệu hoặc bài hướng dẫn; ưu tiên dùng mẫu có sẵn và chạy script hỗ trợ new_notebook.py để tạo một notebook khởi đầu sạch.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Jupyter để mở và chạy notebook",
+    "Dữ liệu của bạn (file CSV, Excel) hoặc kho dữ liệu đã kết nối"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1886,6 +2613,17 @@
     "scripts/generate_report.py",
     "scripts/improve_description.py",
     "scripts/package_skill.py"
+   ],
+   "origDescVi": "Tạo skill mới, sửa và cải thiện skill có sẵn, và đo hiệu quả của skill. Dùng khi người dùng muốn tạo skill từ đầu, sửa hoặc tối ưu một skill, chạy bài đánh giá (eval) để thử skill, so sánh hiệu năng skill kèm phân tích độ dao động, hoặc tối ưu phần mô tả để skill được gọi đúng lúc hơn.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Ý tưởng hoặc quy trình bạn muốn biến thành skill"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1915,6 +2653,16 @@
     "references/graphviz-conventions.dot",
     "references/persuasion-principles.md",
     "references/testing-skills-with-subagents.md"
+   ],
+   "origDescVi": "Dùng khi tạo skill mới, sửa skill có sẵn, hoặc kiểm chứng skill chạy đúng trước khi đưa vào dùng.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Ý tưởng hoặc quy trình bạn muốn biến thành skill"
+   ],
+   "notes": [
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Skill thuộc bộ superpowers và hay dẫn sang skill khác trong bộ, nên cài cả bộ để chạy trọn vẹn.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1936,6 +2684,19 @@
    "files": [
     "SKILL.md",
     "references/migration.md"
+   ],
+   "origDescVi": "Dùng skill này khi viết code gọi Gemini API để: tạo văn bản, trò chuyện nhiều lượt, hiểu dữ liệu đa phương thức, tạo ảnh, tạo video, chép lời âm thanh (giọng nói thành chữ), tạo giọng nói (TTS), thiết kế giọng, nhân bản giọng, trả kết quả dạng luồng, chạy tác vụ nghiên cứu nền, gọi hàm, đầu ra có cấu trúc, ra quyết định có hiệu chỉnh (có/không, chọn một, chấm theo thang tiêu chí), hoặc chuyển từ API generateContent cũ. Bao gồm cách dùng SDK và thực hành tốt cho mô hình và agent Gemini bằng Python và TypeScript.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "Khoá Gemini API (GEMINI_API_KEY), tạo miễn phí trên Google AI Studio",
+    "Một thư mục làm việc để lưu kết quả"
+   ],
+   "notes": [
+    "Gọi API sẽ tính theo bảng giá của Google; Gemini có hạn mức dùng miễn phí.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1956,6 +2717,17 @@
    "fileCount": 1,
    "files": [
     "SKILL.md"
+   ],
+   "origDescVi": "Gọi Gemini API từ dòng lệnh bằng gemini-api. Dùng để tạo nội dung đa phương tiện (ảnh, giọng đọc, nhạc, video), phân tích file và video YouTube, chép lời âm thanh/video, Deep Research và chạy agent trong môi trường cách ly.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Khoá Gemini API (GEMINI_API_KEY), tạo miễn phí trên Google AI Studio",
+    "Một thư mục làm việc để lưu kết quả"
+   ],
+   "notes": [
+    "Gọi API sẽ tính theo bảng giá của Google; Gemini có hạn mức dùng miễn phí.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -1977,6 +2749,19 @@
    "files": [
     "SKILL.md",
     "references/migration.md"
+   ],
+   "origDescVi": "Dùng skill này khi xây ứng dụng truyền phát hai chiều theo thời gian thực với Gemini Live API, hoặc chuyển các mô hình Live cũ (2.0/2.5/3.1/3.5/3.8) sang Gemini 4 Live, Gemini 4 Live Translate và Gemini Transcribe Live 1. Bao gồm truyền âm thanh, video, văn bản qua WebSocket, Proactive Video, cập nhật ngữ cảnh giữa phiên, hơn 2.000 giọng có sẵn, phát hiện giọng nói (VAD), suy luận chạy nền, gọi hàm bất đồng bộ, quản lý phiên, token tạm thời, chép lời trực tiếp và dịch trực tiếp. SDK được đề cập: google-genai (Python), @google/genai (JavaScript/TypeScript).",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "Khoá Gemini API (GEMINI_API_KEY), tạo miễn phí trên Google AI Studio",
+    "Một thư mục làm việc để lưu kết quả"
+   ],
+   "notes": [
+    "Gọi API sẽ tính theo bảng giá của Google; Gemini có hạn mức dùng miễn phí.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -2010,6 +2795,22 @@
     "shared/google-cloud-anthropic-managed.md",
     "shared/harness-audit.md",
     "shared/latency-optimization.md"
+   ],
+   "origDescVi": "Tài liệu tham khảo cho Claude API và Anthropic SDK: mã mô hình, giá, tham số, truyền luồng, dùng công cụ, MCP, agent, bộ nhớ đệm, đếm token, chuyển đổi mô hình. KÍCH HOẠT, đọc TRƯỚC khi mở file cần sửa, đừng bỏ qua vì việc \"trông như chỉ một dòng\", mỗi khi: yêu cầu nhắc tới Claude hoặc Anthropic dưới bất kỳ dạng nào (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); người dùng hỏi về mô hình ngôn ngữ (giá, chọn mô hình, giới hạn, bộ nhớ đệm), không bao giờ trả lời theo trí nhớ; HOẶC việc có dạng ứng dụng LLM mà chưa nêu nhà cung cấp (agent, MCP, định nghĩa công cụ, nhiều agent, RAG, LLM chấm điểm, điều khiển máy tính; tạo, tóm tắt, trích xuất, phân loại, viết lại, trò chuyện trên ngôn ngữ tự nhiên; gỡ lỗi từ chối trả lời, bị cắt, truyền luồng, gọi công cụ, token). CHỈ BỎ QUA khi đang làm với nhà cung cấp khác (ưu tiên hơn mọi điều kiện kích hoạt): yêu cầu nêu tên OpenAI, GPT, Gemini, Llama, Mistral, Cohere, Ollama; HOẶC lệnh `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` trên dự án có kết quả (chạy grep này TRƯỚC nếu chưa nêu nhà cung cấp, đừng đọc file).",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "Khoá Anthropic API nếu bạn chạy code gọi Claude",
+    "Một thư mục làm việc để lưu kết quả"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Gọi API sẽ tính phí theo bảng giá của nhà cung cấp.",
+    "Thư mục có 117 file, nên tải trọn thư mục để skill chạy đủ.",
+    "Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -2039,6 +2840,18 @@
     "references/upgrade-guide.md",
     "scripts/fetch-codex-manual.mjs",
     "scripts/resolve-latest-model-info.js"
+   ],
+   "origDescVi": "Dùng khi người dùng hỏi cách xây dựng với sản phẩm hoặc API của OpenAI, hỏi về chính Codex hay chọn nền tảng Codex, cần tài liệu chính thức mới nhất kèm trích dẫn, cần chọn mô hình mới nhất cho một mục đích, hoặc cần hướng dẫn nâng cấp mô hình và prompt; dùng công cụ MCP tài liệu OpenAI cho câu hỏi không về Codex, dùng trước công cụ tra cẩm nang Codex cho câu hỏi tổng quát về Codex, và chỉ duyệt web dự phòng trên các tên miền chính thức của OpenAI.",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Node.js để chạy lệnh npm hoặc npx",
+    "Kết nối Internet để tra tài liệu chính thức của OpenAI",
+    "Một thư mục làm việc để lưu kết quả"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   },
   {
@@ -2066,6 +2879,17 @@
     "scripts/github_utils.py",
     "scripts/install-skill-from-github.py",
     "scripts/list-skills.py"
+   ],
+   "origDescVi": "Cài skill cho Codex vào $CODEX_HOME/skills từ danh sách chọn lọc hoặc từ một đường dẫn repo GitHub. Dùng khi người dùng muốn xem các skill có thể cài, cài một skill trong danh sách chọn lọc, hoặc cài skill từ repo khác (kể cả repo riêng tư).",
+   "prep": [
+    "Claude Code hoặc Codex trên máy tính",
+    "Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md",
+    "Một thư mục làm việc để lưu kết quả"
+   ],
+   "notes": [
+    "Kho không có một giấy phép chung; skill này có file LICENSE riêng trong thư mục, nên đọc trước khi dùng cho việc thương mại.",
+    "Skill có script chạy trên máy bạn. Nên đọc qua trước khi cho AI chạy, nhất là với thư mục chứa dữ liệu quan trọng.",
+    "Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt."
    ]
   }
  ]

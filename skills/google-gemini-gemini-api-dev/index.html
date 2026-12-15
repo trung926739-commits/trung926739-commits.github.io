@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../css/style.css?v=18">
+  <link rel="stylesheet" href="../../css/style.css?v=19">
 </head>
 <body class="skills-page">
   <canvas id="bg" aria-hidden="true"></canvas>
@@ -78,9 +78,22 @@ Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự vi�
           </section>
           <p class="sd-warn">Skill do bên thứ ba viết. Nên xem qua <a href="https://github.com/google-gemini/gemini-skills/blob/main/skills/gemini-api-dev/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> trước khi cho AI làm việc với dữ liệu quan trọng.</p>
 
+          <section class="sd-sec" aria-labelledby="h-prep">
+            <h2 id="h-prep">Cần chuẩn bị</h2>
+            <ul class="sd-list"><li>Claude Code hoặc Codex trên máy tính</li><li>Python 3 trên máy, vì skill có script Python; thư viện cần thiết AI sẽ cài theo SKILL.md</li><li>Node.js để chạy lệnh npm hoặc npx</li><li>Khoá Gemini API (GEMINI_API_KEY), tạo miễn phí trên Google AI Studio</li><li>Một thư mục làm việc để lưu kết quả</li></ul>
+          </section>
+
+          <section class="sd-sec" aria-labelledby="h-notes">
+            <h2 id="h-notes">Lưu ý</h2>
+            <ul class="sd-list note"><li>Gọi API sẽ tính theo bảng giá của Google; Gemini có hạn mức dùng miễn phí.</li><li>Skill có bước tra cứu trên Internet, cần kết nối mạng khi dùng.</li><li>Hướng dẫn gốc viết bằng tiếng Anh. Hãy dặn AI trả lời bằng tiếng Việt.</li></ul>
+          </section>
+
           <section class="sd-sec" aria-labelledby="h-orig">
             <h2 id="h-orig">Tác giả mô tả skill này</h2>
-            <blockquote lang="en"><p>Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, audio transcription (speech-to-text), speech generation (TTS), voice design, voice replication, streaming responses, background research tasks, function calling, structured output, calibrated decisions (yes/no, choice, rubric scoring), or migrating from the old generateContent API. Covers SDK usage and best practices for Gemini models and agents in Python and TypeScript.</p><footer>Trích từ <a href="https://github.com/google-gemini/gemini-skills/blob/main/skills/gemini-api-dev/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> của Google</footer></blockquote>
+            <div class="sd-quote">
+              <blockquote lang="en"><p>Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, audio transcription (speech-to-text), speech generation (TTS), voice design, voice replication, streaming responses, background research tasks, function calling, structured output, calibrated decisions (yes/no, choice, rubric scoring), or migrating from the old generateContent API. Covers SDK usage and best practices for Gemini models and agents in Python and TypeScript.</p><footer>Bản gốc, trích từ <a href="https://github.com/google-gemini/gemini-skills/blob/main/skills/gemini-api-dev/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> của Google</footer></blockquote>
+              <div class="sd-vi"><p class="sd-vi-lab">Bản dịch tiếng Việt</p><p>Dùng skill này khi viết code gọi Gemini API để: tạo văn bản, trò chuyện nhiều lượt, hiểu dữ liệu đa phương thức, tạo ảnh, tạo video, chép lời âm thanh (giọng nói thành chữ), tạo giọng nói (TTS), thiết kế giọng, nhân bản giọng, trả kết quả dạng luồng, chạy tác vụ nghiên cứu nền, gọi hàm, đầu ra có cấu trúc, ra quyết định có hiệu chỉnh (có/không, chọn một, chấm theo thang tiêu chí), hoặc chuyển từ API generateContent cũ. Bao gồm cách dùng SDK và thực hành tốt cho mô hình và agent Gemini bằng Python và TypeScript.</p></div>
+            </div>
           </section>
 
           <section class="sd-sec" aria-labelledby="h-files">
@@ -128,7 +141,7 @@ Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự vi�
     <div class="wrap"><span>© 2026 Nguyễn Minh Trung · TP. Hồ Chí Minh</span><a href="../">Tất cả skill miễn phí</a></div>
   </footer>
 
-  <script src="../../js/bg.js?v=18"></script>
-  <script src="../../js/skill-page.js?v=18"></script>
+  <script src="../../js/bg.js?v=19"></script>
+  <script src="../../js/skill-page.js?v=19"></script>
 </body>
 </html>
