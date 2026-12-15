@@ -12,7 +12,7 @@
       navAbout: "Giới thiệu", navSkills: "Kỹ năng", navProjects: "Dự án", navRoadmap: "Lộ trình", navAch: "Thành tích", navContact: "Liên hệ",
       ctaProjects: "Xem dự án", ctaContact: "Liên hệ", ctaHandbook: "Tải cẩm nang",
       noticeTitle: "Cẩm nang 200 Prompt AI", noticeText: "Tải miễn phí bản PDF",
-      heroLead: "Điện tử – Viễn thông & AI",
+      heroLead: "Học [Điện tử – Viễn thông],", heroLine2: "làm sản phẩm với AI.",
       projectsIntro: "Những thứ tôi đã làm và đang làm, từ cẩm nang đến ứng dụng.",
       quick: { camnang: ["Cẩm nang 200 Prompt AI", "Tải bản PDF miễn phí"], mam: ["App Mâm", "Chụp món ăn, AI đếm calo"], roadmap: ["Lộ trình 4 năm", "Tôi đang ở đâu, sắp làm gì"], github: ["GitHub", "Mã nguồn các dự án"], facebook: ["Facebook", "Theo dõi và nhắn tin"], email: ["Gửi email", "Hẹn trao đổi, thực tập"] },
       fSchool: "Trường", fProgram: "Ngành", fYears: "Khoá", fFocus: "Định hướng",
@@ -43,7 +43,7 @@
       navAbout: "About", navSkills: "Skills", navProjects: "Projects", navRoadmap: "Roadmap", navAch: "Achievements", navContact: "Contact",
       ctaProjects: "See projects", ctaContact: "Contact", ctaHandbook: "Get the handbook",
       noticeTitle: "200 practical AI prompts", noticeText: "Free PDF handbook",
-      heroLead: "Electronics, telecom & AI",
+      heroLead: "Studying [electronics & telecom],", heroLine2: "building products with AI.",
       projectsIntro: "What I have built and what I am building, from a handbook to an app.",
       quick: { camnang: ["200 AI prompts handbook", "Free PDF download"], mam: ["Mâm app", "Snap a meal, AI counts calories"], roadmap: ["Four-year roadmap", "Where I am and what is next"], github: ["GitHub", "Source code"], facebook: ["Facebook", "Follow and message me"], email: ["Email me", "Internships and chats"] },
       fSchool: "School", fProgram: "Programme", fYears: "Class of", fFocus: "Focus",
@@ -119,7 +119,9 @@
   /* ---------- 1. Hero ---------- */
   function renderHero() {
     const p = C.profile;
-    $("heroLead").textContent = t("heroLead");
+    // Phần trong [ ] luôn nằm trên một dòng (không bị ngắt giữa cụm)
+    $("heroLead").innerHTML = esc(t("heroLead")).replace(/\[(.+?)\]/, '<span class="nw">$1</span>');
+    $("heroLine2").textContent = t("heroLine2");
     $("name").textContent = p.name;
     $("brandName").textContent = p.name;
     $("status").textContent = tr(p.status);
@@ -162,43 +164,72 @@
     $("marquee").innerHTML = row + row;
   }
 
-  /* Sóng dao động ký phía sau tiêu đề: một tín hiệu cyan và một tín hiệu tím chạy chậm.
-     Người dùng bật "giảm chuyển động" thì chỉ vẽ một khung hình đứng yên. */
-  function startScope() {
-    const cv = $("scope"), ctx = cv.getContext("2d");
+  /* Nền chuyển động cho cả trang: các điểm (trạm) trôi rất chậm, nối nhau khi ở gần,
+     thỉnh thoảng một "gói dữ liệu" sáng chạy dọc một đường nối.
+     - Bật "giảm chuyển động" trên máy: chỉ vẽ một khung hình đứng yên
+     - Chuyển sang tab khác: tạm dừng để đỡ tốn pin */
+  function startNet() {
+    const cv = $("bg"), ctx = cv.getContext("2d");
     const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let W = 0, H = 0, dpr = 1, raf = 0, visible = true;
-    const size = () => {
-      dpr = Math.min(2, window.devicePixelRatio || 1);
-      W = cv.clientWidth; H = cv.clientHeight;
+    const LINK = 170, CYAN = "95,212,245", VIOLET = "169,139,255";
+    let W = 0, H = 0, nodes = [], packets = [], last = 0, nextPacket = 0, raf = 0;
+    const rnd = (a, b) => a + Math.random() * (b - a);
+    function size() {
+      const dpr = Math.min(1.5, window.devicePixelRatio || 1);
+      W = innerWidth; H = innerHeight;
       cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    };
-    const trace = (time, amp, freq, speed, color, width, yOff) => {
-      ctx.beginPath();
-      for (let x = 0; x <= W; x += 3) {
-        const u = x / W, env = Math.sin(Math.PI * u) ** 1.5;
-        const y = H * yOff + env * amp * (Math.sin(u * freq + time * speed) + .35 * Math.sin(u * freq * 2.7 - time * speed * 1.3));
-        x ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
-      }
-      ctx.strokeStyle = color; ctx.lineWidth = width; ctx.shadowColor = color; ctx.shadowBlur = 14; ctx.stroke();
-    };
-    const frame = ms => {
-      const time = ms / 1000;
-      ctx.clearRect(0, 0, W, H); ctx.shadowBlur = 0;
-      ctx.strokeStyle = "rgba(120,200,240,.07)"; ctx.lineWidth = 1; ctx.beginPath();
-      const step = 56;
-      for (let x = (W / 2) % step; x < W; x += step) { ctx.moveTo(x, 0); ctx.lineTo(x, H); }
-      for (let y = (H / 2) % step; y < H; y += step) { ctx.moveTo(0, y); ctx.lineTo(W, y); }
-      ctx.stroke();
-      trace(time, H * .16, 9, .55, "rgba(95,212,245,.55)", 2, .46);
-      trace(time + 3, H * .10, 6, -.4, "rgba(169,139,255,.35)", 1.5, .52);
-      if (!still && visible) raf = requestAnimationFrame(frame);
-    };
-    size(); frame(4000);
-    new ResizeObserver(() => { size(); if (still) frame(4000); }).observe(cv);
-    if (!still) {
-      new IntersectionObserver(([e]) => { visible = e.isIntersecting; cancelAnimationFrame(raf); if (visible) raf = requestAnimationFrame(frame); }).observe(cv);
+      const n = Math.min(70, Math.round(W * H / 24000));
+      while (nodes.length < n) nodes.push({ x: rnd(0, W), y: rnd(0, H), vx: rnd(-.12, .12), vy: rnd(-.12, .12), r: rnd(1, 2.2), hub: Math.random() < .12 });
+      nodes.length = n;
     }
+    function links() {
+      const out = [];
+      for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++) {
+        const a = nodes[i], b = nodes[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+        if (d < LINK) out.push([a, b, d]);
+      }
+      return out;
+    }
+    function draw(now) {
+      const dt = Math.min(50, now - last || 16); last = now;
+      ctx.clearRect(0, 0, W, H);
+      if (!still) for (const p of nodes) {
+        p.x += p.vx * dt / 16; p.y += p.vy * dt / 16;
+        if (p.x < -20) p.x = W + 20; if (p.x > W + 20) p.x = -20;
+        if (p.y < -20) p.y = H + 20; if (p.y > H + 20) p.y = -20;
+      }
+      const L = links();
+      ctx.lineWidth = 1;
+      for (const [a, b, d] of L) {
+        ctx.strokeStyle = `rgba(${CYAN},${(1 - d / LINK) * .13})`;
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      }
+      for (const p of nodes) {
+        ctx.fillStyle = p.hub ? `rgba(${VIOLET},.55)` : `rgba(${CYAN},.35)`;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.hub ? p.r + 1 : p.r, 0, 7); ctx.fill();
+      }
+      if (still) return;
+      // gói dữ liệu: tối đa 5 gói cùng lúc, mỗi gói chạy hết một đường nối trong ~1,6 giây
+      if (now > nextPacket && packets.length < 5 && L.length) {
+        const [a, b] = L[(Math.random() * L.length) | 0];
+        packets.push({ a, b, t: 0, c: Math.random() < .25 ? VIOLET : CYAN });
+        nextPacket = now + rnd(350, 900);
+      }
+      packets = packets.filter(k => (k.t += dt / 1600) < 1 && Math.hypot(k.a.x - k.b.x, k.a.y - k.b.y) < LINK * 1.2);
+      for (const k of packets) {
+        const x = k.a.x + (k.b.x - k.a.x) * k.t, y = k.a.y + (k.b.y - k.a.y) * k.t, f = Math.sin(Math.PI * k.t);
+        const g = ctx.createRadialGradient(x, y, 0, x, y, 10);
+        g.addColorStop(0, `rgba(${k.c},${.9 * f})`); g.addColorStop(1, `rgba(${k.c},0)`);
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, 10, 0, 7); ctx.fill();
+      }
+      raf = requestAnimationFrame(draw);
+    }
+    size(); last = performance.now(); draw(last);
+    addEventListener("resize", () => { size(); if (still) draw(performance.now()); });
+    if (!still) document.addEventListener("visibilitychange", () => {
+      cancelAnimationFrame(raf);
+      if (!document.hidden) { last = performance.now(); raf = requestAnimationFrame(draw); }
+    });
   }
 
   /* ---------- 2. Giới thiệu ---------- */
@@ -494,7 +525,7 @@
   });
 
   /* ---------- Khởi động ---------- */
-  startScope();
+  startNet();
   function renderAll() {
     renderUI(); applyTheme(); renderHero(); renderAbout(); renderSkills();
     renderProjects(); renderRoadmap(); renderAchievements(); renderContact();

@@ -21,11 +21,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- ?v=8 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
+  <!-- ?v=10 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
        (ở cả 2 chỗ) để trình duyệt của người xem tải file mới thay vì dùng bản cũ -->
-  <link rel="stylesheet" href="css/style.css?v=8">
+  <link rel="stylesheet" href="css/style.css?v=10">
 </head>
 <body>
+  <!-- Nền chuyển động: mạng lưới điểm nối và gói dữ liệu chạy dọc đường nối (vẽ trong main.js) -->
+  <canvas id="bg" aria-hidden="true"></canvas>
   <!-- Thanh thông báo trên cùng: chữ do JS điền theo ngôn ngữ -->
   <a class="notice" href="camnang/" id="notice"><b data-ui="noticeTitle">Cẩm nang 200 Prompt AI</b><span data-ui="noticeText">Tải miễn phí bản PDF</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 
@@ -55,12 +57,11 @@
     </div>
   </nav>
 
-  <!-- 1. HERO: tiêu đề căn giữa, sóng dao động ký phía sau, khung lối tắt bên dưới -->
+  <!-- 1. HERO: tên và trạng thái ở dòng nhỏ, tiêu đề nói về việc tôi làm, khung lối tắt bên dưới -->
   <header class="hero" id="top">
-    <canvas id="scope" aria-hidden="true"></canvas>
     <div class="wrap hero-in">
-      <span class="status"><i></i><span id="status"></span></span>
-      <h1><span class="h1a" id="heroLead"></span><span class="h1b" id="name"></span></h1>
+      <p class="who"><img src="img/logo.png" width="28" height="28" alt=""><b id="name"></b><span class="sep" aria-hidden="true"></span><span class="status"><i></i><span id="status"></span></span></p>
+      <h1><span class="h1a" id="heroLead"></span><span class="h1b" id="heroLine2"></span></h1>
       <p class="tagline" id="tagline"></p>
       <div class="cta">
         <a class="btn pri" href="#projects" data-ui="ctaProjects">Xem dự án</a>
@@ -142,6 +143,6 @@
 
   <p class="loaderr" id="loadErr" hidden></p>
 
-  <script src="js/main.js?v=8"></script>
+  <script src="js/main.js?v=10"></script>
 </body>
 </html>
