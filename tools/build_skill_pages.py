@@ -91,6 +91,7 @@ def page(it, related):
         <li><a href="../../#about">Giới thiệu</a></li>
         <li><a href="../../#projects">Dự án</a></li>
         <li><a href="../" aria-current="page">Skill miễn phí</a></li>
+        <li><a href="../../ai-templates/">AI Templates</a></li>
         <li><a href="../../camnang/">Cẩm nang</a></li>
       </ul>
       <div class="tools">

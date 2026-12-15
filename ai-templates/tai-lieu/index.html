@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tài liệu AI Templates bằng tiếng Việt · Nguyễn Minh Trung</title>
+  <meta name="description" content="Hướng dẫn tiếng Việt để tìm, cài và dùng agent, skill, command, MCP, hook, setting cho Claude Code bằng claude-code-templates.">
+  <meta name="theme-color" content="#050a12">
+  <link rel="canonical" href="https://trungbuilds.id.vn/ai-templates/tai-lieu/">
+  <link rel="icon" type="image/png" sizes="48x48" href="../../img/favicon.png">
+  <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Tài liệu AI Templates bằng tiếng Việt">
+  <meta property="og:description" content="Cài thành phần Claude Code bằng một lệnh: agent, skill, command, MCP, hook, setting, loop, mod, plugin, template.">
+  <meta property="og:image" content="https://trungbuilds.id.vn/img/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css?v=20">
+  <link rel="stylesheet" href="../../css/ait.css?v=20">
+</head>
+<body class="ait-page">
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <nav aria-label="Chính">
+    <div class="wrap">
+      <a class="brand" href="../../"><img class="mono" src="../../img/logo.png" width="34" height="34" alt=""><span>Nguyễn Minh Trung</span></a>
+      <ul class="menu" id="menu">
+        <li><a href="../../#about">Giới thiệu</a></li>
+        <li><a href="../../#projects">Dự án</a></li>
+        <li><a href="../../skills/">Skill miễn phí</a></li>
+        <li><a href="../" aria-current="page">AI Templates</a></li>
+        <li><a href="../../camnang/">Cẩm nang</a></li>
+      </ul>
+      <div class="tools">
+        <a class="btn pri sm navcta" href="../../#contact">Liên hệ</a>
+        <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="ait-sub">
+    <div class="ait-subin">
+      <a class="ait-logo" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg>AI Templates</a>
+      <div class="ait-tabs">
+        <a href="../">Thư viện</a>
+        <a href="./" aria-current="page">Tài liệu</a>
+        <a href="../viec-lam/">Việc làm</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="ait-shell">
+    <aside class="ait-side doc-side" aria-label="Mục lục tài liệu">
+      <p class="ait-sh">Bắt đầu</p>
+      <ul class="ait-types doc-nav">
+        <li><a href="#gioi-thieu"><span>Giới thiệu AI Templates</span></a></li>
+        <li><a href="#bat-dau-nhanh"><span>Bắt đầu nhanh</span></a></li>
+        <li><a href="#cai-dat"><span>Cài vào đâu, phạm vi nào</span></a></li>
+      </ul>
+      <p class="ait-sh">Thành phần</p>
+      <ul class="ait-types doc-nav">
+        <li><a href="#thanh-phan"><span>Hệ thống thành phần</span></a></li>
+        <li><a href="#agents"><span>Agents</span></a></li>
+        <li><a href="#skills"><span>Skills</span></a></li>
+        <li><a href="#commands"><span>Commands</span></a></li>
+        <li><a href="#mcp"><span>MCP và kết nối dịch vụ</span></a></li>
+        <li><a href="#hooks"><span>Hooks</span></a></li>
+        <li><a href="#settings"><span>Settings</span></a></li>
+        <li><a href="#loops"><span>Loops</span></a></li>
+        <li><a href="#mods"><span>Mods</span></a></li>
+        <li><a href="#plugins"><span>Plugins</span></a></li>
+        <li><a href="#templates"><span>Templates dự án</span></a></li>
+      </ul>
+      <p class="ait-sh">Hướng dẫn</p>
+      <ul class="ait-types doc-nav">
+        <li><a href="#cai-nhieu"><span>Cài nhiều thành phần</span></a></li>
+        <li><a href="#tuong-tac"><span>Chế độ tương tác</span></a></li>
+        <li><a href="#chay-thu"><span>Chạy thử trên đám mây</span></a></li>
+      </ul>
+      <p class="ait-sh">Tham khảo</p>
+      <ul class="ait-types doc-nav">
+        <li><a href="#cli"><span>Tham khảo CLI</span></a></li>
+        <li><a href="#suc-khoe"><span>Kiểm tra sức khoẻ cấu hình</span></a></li>
+        <li><a href="#an-toan"><span>Kiểm duyệt an toàn</span></a></li>
+        <li><a href="#su-co"><span>Xử lý sự cố</span></a></li>
+        <li><a href="#dong-gop"><span>Đóng góp cho thư viện</span></a></li>
+      </ul>
+      <div class="ait-src"><p>Viết lại bằng tiếng Việt từ <a href="https://github.com/davila7/claude-code-templates/tree/main/docs-site" target="_blank" rel="noopener">tài liệu gốc</a> của claude-code-templates (MIT), bản ngày 15/12/2026.</p></div>
+    </aside>
+
+    <main class="doc-main" id="main">
+      <h1>Tài liệu AI Templates</h1>
+      <p class="doc-lead">Hướng dẫn bằng tiếng Việt để tìm, cài và dùng các cấu hình có sẵn cho Claude Code. Mọi thứ cài bằng một lệnh <code style="font:500 15px var(--mono)">npx</code>, không cần cài gì cố định lên máy.</p>
+      <label class="ait-sel doc-jump"><span class="sr">Đi tới mục</span><select id="jump" aria-label="Đi tới mục"></select></label>
+      <div class="doc-cards">
+        <a href="../"><b>Mở thư viện</b><span>Tìm, xem file và chép lệnh cài của hơn 2.000 thành phần.</span></a>
+        <a href="#bat-dau-nhanh"><b>Bắt đầu nhanh</b><span>Cài thành phần đầu tiên trong hai phút.</span></a>
+        <a href="#thanh-phan"><b>Chọn đúng loại</b><span>Agent, skill, hook… khác nhau thế nào.</span></a>
+        <a href="#cli"><b>Tham khảo CLI</b><span>Mọi cờ của lệnh claude-code-templates.</span></a>
+      </div>
+
+      <section class="doc-sec" id="gioi-thieu">
+        <h2>Giới thiệu AI Templates</h2>
+        <p>Claude Code được cấu hình bằng những file nhỏ: một agent là một file Markdown, một hook là vài dòng JSON, một skill là một thư mục có file <code>SKILL.md</code>. Dự án <b>Claude Code Templates</b> gom những cấu hình tốt vào một thư viện chung tại <a href="https://www.aitmpl.com" target="_blank" rel="noopener">aitmpl.com</a>, và cài chúng vào dự án của bạn bằng một lệnh:</p>
+        <pre><code>npx claude-code-templates@latest --agent development-team/frontend-developer</code></pre>
+        <p>Mỗi thành phần là file chữ thường, bạn đọc được trước khi cài và sửa được sau khi cài. Không có gì giấu trong file chạy.</p>
+        <h3>Các phần ghép với nhau thế nào</h3>
+        <ol>
+          <li><b>Thư viện</b> nằm trong thư mục <a href="https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components" target="_blank" rel="noopener"><code>cli-tool/components/</code></a> trên GitHub. Mỗi lần có người gửi thêm, thành phần được trình kiểm tra plugin của Claude Code soát định dạng và được NVIDIA SkillSpector quét bảo mật trước khi nhận vào.</li>
+          <li><b>aitmpl.com</b> (và <a href="../">trang thư viện tiếng Việt này</a>) hiển thị thư viện: tìm kiếm, xem file, kết quả quét bảo mật.</li>
+          <li><b>CLI</b> (<code>npx claude-code-templates</code>) tải đúng file bạn chọn và ghi vào chỗ Claude Code đọc, gộp vào cấu hình đang có thay vì ghi đè.</li>
+        </ol>
+        <p>Dự án mã nguồn mở theo giấy phép MIT, do <a href="https://github.com/davila7" target="_blank" rel="noopener">Daniel Avila</a> và cộng đồng duy trì, và có tên trong tài liệu Claude Code của Anthropic.</p>
+      </section>
+
+      <section class="doc-sec" id="bat-dau-nhanh">
+        <h2>Bắt đầu nhanh</h2>
+        <p>Bạn cần <b>Node.js 18 trở lên</b> (CLI dùng hàm <code>fetch</code> có sẵn) và <b>Claude Code</b>. Không cài gì cố định: mỗi lần chạy, <code>npx</code> lấy bản CLI mới nhất.</p>
+        <ol class="doc-steps">
+          <li><b>Mở trình duyệt thư viện trong terminal.</b> Đứng ở thư mục gốc dự án, chạy CLI không kèm tham số:
+            <pre><code>npx claude-code-templates@latest</code></pre>
+            Chọn loại, tìm, chọn một hoặc nhiều thành phần (chọn lẫn nhiều loại cũng được), rồi xác nhận kế hoạch cài. Khi không có terminal tương tác (ví dụ AI agent, CI, lệnh nối ống), CLI chỉ in hướng dẫn ngắn rồi thoát, không đứng chờ.</li>
+          <li><b>Hoặc cài thẳng theo đường dẫn.</b> Mỗi thành phần có đường dẫn dạng <code>danh-mục/tên</code>, ghi trên trang của nó:
+            <pre><code>npx claude-code-templates@latest --agent development-team/frontend-developer</code></pre>
+            Nên ghi đủ danh mục. Từ bản 1.33.0, chỉ ghi tên vẫn được nếu trong loại đó chỉ có đúng một thành phần mang tên ấy; nếu không, CLI gợi ý các đường dẫn gần nhất.</li>
+          <li><b>Dùng trong Claude Code.</b> Chạy <code>claude</code> trong cùng thư mục. Agent hiện trong <code>/agents</code>, command là <code>/tên</code>, máy chủ MCP trong <code>/mcp</code>, hook trong <code>/hooks</code>. Skill và mod tự tải.</li>
+        </ol>
+        <h3>Cài cả bộ một lần</h3>
+        <p>Các cờ ghép được với nhau, mỗi cờ nhận danh sách cách nhau bằng dấu phẩy:</p>
+        <pre><code>npx claude-code-templates@latest \
+  --agent development-team/frontend-developer,security/security-auditor \
+  --command testing/generate-tests \
+  --mcp devtools/context7 \
+  --setting permissions/read-only-mode \
+  --hook automation/simple-notifications \
+  --yes</code></pre>
+        <p><code>--yes</code> bỏ qua mọi câu hỏi và ghi settings, hooks vào <code>.claude/settings.local.json</code>. Xem thêm ở mục <a href="#cai-nhieu">Cài nhiều thành phần</a>.</p>
+      </section>
+
+      <section class="doc-sec" id="cai-dat">
+        <h2>Cài vào đâu, phạm vi nào</h2>
+        <p>CLI ghi vào thư mục hiện tại, trừ khi bạn thêm <code>--directory &lt;đường-dẫn&gt;</code>. Nó không bao giờ xoá file của bạn: cấu hình JSON được gộp từng khoá, file Markdown được ghi cạnh các file bạn đã có.</p>
+        <h3>Mỗi loại được ghi vào đâu</h3>
+        <table class="doc-tbl">
+          <thead><tr><th>Loại</th><th>Cờ</th><th>Ghi vào</th></tr></thead>
+          <tbody>
+            <tr><td>Agent</td><td><code>--agent</code></td><td><code>.claude/agents/&lt;tên&gt;.md</code></td></tr>
+            <tr><td>Command</td><td><code>--command</code></td><td><code>.claude/commands/&lt;tên&gt;.md</code></td></tr>
+            <tr><td>Skill</td><td><code>--skill</code></td><td><code>.claude/skills/&lt;tên&gt;/</code> (cả thư mục)</td></tr>
+            <tr><td>Hook</td><td><code>--hook</code></td><td>gộp vào khoá <code>hooks</code> của file settings bạn chọn; script đặt ở <code>.claude/hooks/</code></td></tr>
+            <tr><td>Máy chủ MCP</td><td><code>--mcp</code></td><td>gộp vào <code>.mcp.json</code></td></tr>
+            <tr><td>Setting</td><td><code>--setting</code></td><td>gộp vào file settings bạn chọn; script status line đặt ở <code>.claude/scripts/</code></td></tr>
+            <tr><td>Loop</td><td><code>--loop</code></td><td><code>.claude/loops/&lt;tên&gt;.md</code> và mọi thành phần loop liệt kê</td></tr>
+            <tr><td>Mod</td><td><code>--mod</code></td><td><code>.claude/skills/&lt;tên&gt;/</code> (một thư mục plugin đầy đủ)</td></tr>
+            <tr><td>Plugin</td><td><code>--plugin</code></td><td>Claude Code tự cài vào <code>~/.claude/plugins/cache/aitmpl/</code></td></tr>
+            <tr><td>Template</td><td><code>--template</code></td><td><code>CLAUDE.md</code> và các file khởi đầu trong dự án</td></tr>
+          </tbody>
+        </table>
+        <h3>Phạm vi của settings</h3>
+        <p>Khi cài setting hoặc hook, CLI hỏi nên ghi vào đâu. Có <code>--yes</code>, hoặc không có terminal để hỏi, thì mặc định là <b>local</b>.</p>
+        <table class="doc-tbl">
+          <thead><tr><th>Phạm vi</th><th>File</th><th>Dùng cho</th></tr></thead>
+          <tbody>
+            <tr><td>Local (mặc định)</td><td><code>.claude/settings.local.json</code></td><td>Thiết lập riêng của bạn, không đưa lên git</td></tr>
+            <tr><td>Project</td><td><code>.claude/settings.json</code></td><td>Thiết lập cả nhóm dùng chung</td></tr>
+            <tr><td>User</td><td><code>~/.claude/settings.json</code></td><td>Mọi dự án trên máy bạn</td></tr>
+            <tr><td>Enterprise</td><td><code>managed-settings.json</code> trong thư mục hệ thống</td><td>Chính sách của tổ chức; cần quyền quản trị</td></tr>
+          </tbody>
+        </table>
+        <p>Claude Code chỉ đọc giao diện (theme) tự tạo từ <code>~/.claude/themes/</code>, nên setting nào kèm theme sẽ ghi theme vào đó, dù bạn chọn phạm vi nào.</p>
+        <h3>Xem trước khi ghi</h3>
+        <pre><code>npx claude-code-templates@latest --agent security/security-auditor --dry-run</code></pre>
+        <p><code>--dry-run</code> liệt kê mọi file sẽ được ghi mà không thay đổi gì.</p>
+        <h3>Cập nhật một thành phần</h3>
+        <p>Chạy lại đúng lệnh cài. CLI tải bản hiện tại từ nhánh <code>main</code> và thay file. Những gì bạn tự sửa trong file đó sẽ bị ghi đè, nên commit trước hoặc lưu thành tên khác.</p>
+      </section>
+
+      <section class="doc-sec" id="thanh-phan">
+        <h2>Hệ thống thành phần</h2>
+        <p>Mỗi thành phần là một hoặc vài file chữ thường, có đường dẫn dạng <code>loại/danh-mục/tên</code>. Bạn cài bằng cờ của loại đó kèm <code>danh-mục/tên</code>.</p>
+        <h3>Mình cần loại nào?</h3>
+        <table class="doc-tbl">
+          <thead><tr><th>Bạn muốn Claude…</th><th>Dùng</th></tr></thead>
+          <tbody>
+            <tr><td>Giao việc cho một chuyên gia có ngữ cảnh và danh sách công cụ riêng</td><td><a href="#agents">Agent</a></td></tr>
+            <tr><td>Chạy cùng một prompt mỗi khi bạn gõ <code>/gì-đó</code></td><td><a href="#commands">Command</a></td></tr>
+            <tr><td>Biết cách làm một việc, chỉ nạp khi việc đó cần tới</td><td><a href="#skills">Skill</a></td></tr>
+            <tr><td>Luôn chạy một bước kiểm tra hay script khi có sự kiện (trước khi dùng công cụ, cuối lượt)</td><td><a href="#hooks">Hook</a></td></tr>
+            <tr><td>Kết nối dịch vụ ngoài: cơ sở dữ liệu, GitHub, trình duyệt, tài liệu</td><td><a href="#mcp">Máy chủ MCP</a></td></tr>
+            <tr><td>Mặc định cư xử khác đi: quyền, model, thanh trạng thái</td><td><a href="#settings">Setting</a></td></tr>
+            <tr><td>Làm tiếp tới mục tiêu theo chu kỳ đến khi đạt điều kiện</td><td><a href="#loops">Loop</a></td></tr>
+            <tr><td>Đổi giao diện hoặc cách xử lý yêu cầu của chính Claude Code</td><td><a href="#mods">Mod</a></td></tr>
+            <tr><td>Nhận trọn một plugin nhiều phần từ tác giả</td><td><a href="#plugins">Plugin</a></td></tr>
+            <tr><td>Khởi đầu dự án với <code>CLAUDE.md</code> hợp ngôn ngữ</td><td><a href="#templates">Template</a></td></tr>
+          </tbody>
+        </table>
+        <div class="doc-note"><p>Hook và skill hay bị nhầm. Skill là lời khuyên Claude có thể làm theo; hook là mã luôn chạy. Việc gì bắt buộc lần nào cũng phải xảy ra thì dùng hook.</p></div>
+        <div class="doc-note warn"><p>Thành phần chạy mã (hook, máy chủ MCP, status line, mod) chạy với quyền của tài khoản bạn. Đọc file trên trang thành phần trước khi cài: mỗi trang đều hiện đúng các file CLI sẽ ghi và kết quả quét SkillSpector.</p></div>
+      </section>
+
+      <section class="doc-sec" id="agents">
+        <h2>Agents</h2>
+        <p>Agent là một file Markdown có phần đầu YAML, định nghĩa một <a href="https://code.claude.com/docs/en/sub-agents" target="_blank" rel="noopener">subagent của Claude Code</a>: một chuyên gia có prompt hệ thống riêng, vùng ngữ cảnh riêng và (tuỳ chọn) danh sách công cụ bị giới hạn. Claude giao việc cho nó khi việc khớp với mô tả, hoặc khi bạn gọi đúng tên.</p>
+        <pre><code>npx claude-code-templates@latest --agent security/security-auditor</code></pre>
+        <p>Ghi vào <code>.claude/agents/security-auditor.md</code>, hiện trong <code>/agents</code> từ lần mở Claude Code tiếp theo.</p>
+        <h3>Cấu trúc file</h3>
+        <pre><code>---
+name: security-auditor
+description: Use this agent when conducting security audits…
+tools: Read, Grep, Glob
+---
+
+You are a senior security auditor…</code></pre>
+        <table class="doc-tbl">
+          <thead><tr><th>Trường</th><th>Ý nghĩa</th></tr></thead>
+          <tbody>
+            <tr><td><code>name</code></td><td>Tên để bạn và Claude gọi agent. Trùng tên file.</td></tr>
+            <tr><td><code>description</code></td><td>Khi nào Claude nên giao việc. Claude đọc mục này để quyết định, nên đây là phần quan trọng nhất.</td></tr>
+            <tr><td><code>tools</code></td><td>Tuỳ chọn, danh sách công cụ được phép. Bỏ trống thì dùng mọi công cụ; agent chỉ đi soát lỗi thì chỉ nên cho công cụ đọc.</td></tr>
+            <tr><td><code>model</code></td><td>Tuỳ chọn: <code>sonnet</code>, <code>opus</code>, <code>haiku</code> hoặc <code>inherit</code>.</td></tr>
+          </tbody>
+        </table>
+        <h3>Cách dùng</h3>
+        <ul>
+          <li>Để Claude tự chọn: mô tả việc cần làm, Claude giao cho agent khi mô tả khớp.</li>
+          <li>Gọi đích danh: “Dùng agent security-auditor để soát <code>src/auth</code>”.</li>
+          <li>Sửa file thoải mái sau khi cài, file đó là của bạn.</li>
+        </ul>
+        <p><a href="../?loai=agent">Xem tất cả agent trong thư viện</a></p>
+      </section>
+
+      <section class="doc-sec" id="skills">
+        <h2>Skills</h2>
+        <p>Skill là một thư mục có file <code>SKILL.md</code> và có thể kèm script, tài liệu tham khảo, mẫu. Claude chỉ thấy tên và mô tả của từng skill cho tới khi việc khớp; lúc đó nó đọc toàn bộ <code>SKILL.md</code> và làm theo. Nhờ vậy cài hàng trăm skill vẫn không tốn ngữ cảnh.</p>
+        <pre><code>npx claude-code-templates@latest --skill development/systematic-debugging</code></pre>
+        <p>Ghi vào <code>.claude/skills/systematic-debugging/</code>, gồm mọi file trong thư mục.</p>
+        <p>Trường <code>description</code> quyết định khi nào skill được dùng, nên skill tốt ghi rõ cả việc nó làm lẫn lúc nên dùng. Định dạng theo chuẩn mở <a href="https://agentskills.io" target="_blank" rel="noopener">Agent Skills</a>.</p>
+        <h3>Skill lấy từ repo của tác giả</h3>
+        <p>Một số skill không chép vào kho chung. Thư mục của chúng chỉ có file <code>source.json</code> trỏ tới repo của tác giả, ghim theo một commit đầy đủ:</p>
+        <pre><code>{
+  "repo": "t3dotgg/tstack",
+  "path": "skills/babysit-pr",
+  "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+  "license": "MIT",
+  "author": "Theo Browne",
+  "requires": ["git/leaving-pr-comments"]
+}</code></pre>
+        <p>Cài như bình thường (<code>--skill git/babysit-pr</code>). CLI tải file ở đúng commit đó, đối chiếu từng file với mã băm git, và cài luôn các skill trong <code>requires</code>. Thay đổi phía tác giả chỉ tới tay bạn sau khi kho chung nhận một yêu cầu dời commit đã ghim, nên bạn nhận đúng bản đã được soát và quét. Trong thư viện, các skill này có nhãn <b>Repo tác giả</b>.</p>
+        <div class="doc-note warn"><p>Skill có thể kèm script mà Claude sẽ chạy. Mọi skill đều được quét bằng NVIDIA SkillSpector, và yêu cầu thêm skill có rủi ro cao bị chặn. Vẫn nên đọc file trước khi cài.</p></div>
+        <p><a href="../?loai=skill">Xem tất cả skill trong thư viện</a></p>
+      </section>
+
+      <section class="doc-sec" id="commands">
+        <h2>Commands</h2>
+        <p>Command là một file Markdown trở thành lệnh gạch chéo. Gõ <code>/generate-tests src/cart.ts</code> là Claude nhận nội dung file, với <code>$ARGUMENTS</code> được thay bằng phần bạn gõ sau tên lệnh.</p>
+        <pre><code>npx claude-code-templates@latest --command testing/generate-tests</code></pre>
+        <p>Ghi vào <code>.claude/commands/generate-tests.md</code>, dùng bằng <code>/generate-tests</code>.</p>
+        <pre><code>---
+allowed-tools: Read, Write, Edit, Bash
+argument-hint: "[file-path] | [component-name]"
+description: Generate a complete test file for a specified source file or component.
+---
+
+Generate tests for: $ARGUMENTS</code></pre>
+        <table class="doc-tbl">
+          <thead><tr><th>Trường</th><th>Ý nghĩa</th></tr></thead>
+          <tbody>
+            <tr><td><code>description</code></td><td>Hiện trong menu <code>/</code>.</td></tr>
+            <tr><td><code>argument-hint</code></td><td>Hiện sau tên lệnh khi bạn đang gõ.</td></tr>
+            <tr><td><code>allowed-tools</code></td><td>Công cụ lệnh được dùng mà không cần hỏi.</td></tr>
+          </tbody>
+        </table>
+        <p>Command của dự án (<code>.claude/commands/</code>) được chia sẻ với ai clone repo. Muốn lệnh có mặt ở mọi dự án, chuyển file sang <code>~/.claude/commands/</code>.</p>
+        <h3>Command hay skill?</h3>
+        <p>Dùng command khi <b>bạn</b> quyết định lúc nào chạy. Dùng skill khi <b>Claude</b> nên tự quyết dựa trên việc đang làm. Claude Code cũng đưa skill vào menu <code>/</code>, nên khác biệt chủ yếu là ai bấm nút.</p>
+        <p><a href="../?loai=command">Xem tất cả command</a></p>
+      </section>
+
+      <section class="doc-sec" id="mcp">
+        <h2>MCP và kết nối dịch vụ</h2>
+        <p>Máy chủ MCP cho Claude thêm công cụ dựa trên dịch vụ bên ngoài: truy vấn cơ sở dữ liệu, mở issue GitHub, điều khiển trình duyệt, đọc tài liệu thư viện bản mới. Mục trong thư viện chính là cấu hình của máy chủ.</p>
+        <pre><code>npx claude-code-templates@latest --mcp devtools/context7</code></pre>
+        <p>Gộp vào <code>.mcp.json</code> ở thư mục gốc dự án, máy chủ đã có vẫn được giữ.</p>
+        <pre><code>{
+  "mcpServers": {
+    "supabase": {
+      "command": "npx",
+      "args": ["-y", "@supabase/mcp-server-supabase@latest", "--read-only", "--project-ref=&lt;project-ref&gt;"],
+      "env": { "SUPABASE_ACCESS_TOKEN": "&lt;personal-access-token&gt;" }
+    }
+  }
+}</code></pre>
+        <p>Giá trị trong ngoặc nhọn là chỗ trống để điền. Thay chúng trong <code>.mcp.json</code> sau khi cài; CLI không bao giờ ghi khoá thật. Đừng để token lên git: tham chiếu biến môi trường (<code>"${SUPABASE_ACCESS_TOKEN}"</code>) rồi đặt biến trong shell.</p>
+        <p>Một số máy chủ chạy từ xa (<code>"type": "http"</code> kèm <code>url</code>) và sẽ mời bạn đăng nhập bằng OAuth lần đầu dùng trong Claude Code.</p>
+        <h3>Máy chủ cung cấp những gì</h3>
+        <p>Thành phần có thể khai báo thêm thứ máy chủ cung cấp, đặt cạnh <code>mcpServers</code> và dùng cùng tên máy chủ: <code>mcpTools</code> (công cụ), <code>mcpSkills</code> (skill phục vụ qua MCP, từ Claude Code 2.1.331), <code>mcpEvents</code> (loại sự kiện, giao thức 2026-07-28). Trang thành phần liệt kê chúng, còn CLI không ghi chúng vào <code>.mcp.json</code>. Danh sách là những gì máy chủ có lúc thêm vào thư viện, máy chủ có thể đổi bất cứ lúc nào.</p>
+        <h3>Server Card</h3>
+        <p>Máy chủ từ xa có công bố <a href="https://modelcontextprotocol.io/seps/2127-mcp-server-cards" target="_blank" rel="noopener">MCP Server Card</a> (một file JSON công khai tại <code>&lt;url&gt;/server-card</code> ghi tên, phiên bản, repo, địa chỉ) sẽ có dấu <b>Server Card</b>. Thư viện tự đọc card mỗi lần dựng lại, kiểm theo lược đồ của đặc tả và kiểm card trỏ đúng địa chỉ của thành phần; dấu chỉ ghi “đã xác minh” khi qua cả hai.</p>
+        <h3>Sau khi cài</h3>
+        <p>Khởi động lại Claude Code rồi gõ <code>/mcp</code> để xem máy chủ, trạng thái và công cụ. Claude Code sẽ hỏi trước khi dùng máy chủ MCP của dự án lần đầu.</p>
+        <p><a href="../?loai=mcp">Xem tất cả MCP</a></p>
+      </section>
+
+      <section class="doc-sec" id="hooks">
+        <h2>Hooks</h2>
+        <p>Hook là lệnh shell Claude Code chạy khi có sự kiện: trước hoặc sau khi dùng công cụ, khi bạn gửi prompt, khi Claude dừng, khi Claude cần bạn chú ý. Khác với lời dặn, hook luôn chạy, nên hợp với những bước kiểm tra không được phép bỏ qua.</p>
+        <pre><code>npx claude-code-templates@latest --hook automation/simple-notifications</code></pre>
+        <p>CLI hỏi nên dùng file settings nào (local, project, user hay enterprise; có <code>--yes</code> thì là local) và gộp hook vào khoá <code>hooks</code>. Hook cần script thì script được đặt ở <code>.claude/hooks/</code>.</p>
+        <pre><code>{
+  "description": "Send desktop notifications when Claude Code finishes working or needs user input.",
+  "hooks": {
+    "Stop": [{ "hooks": [{ "type": "command", "command": "osascript -e 'display notification …'" }] }],
+    "Notification": [{ "hooks": [{ "type": "command", "command": "osascript -e 'display notification …'" }] }]
+  }
+}</code></pre>
+        <p>Sự kiện, bộ lọc và mã thoát là của chính Claude Code, xem <a href="https://code.claude.com/docs/en/hooks" target="_blank" rel="noopener">tài liệu hooks</a>. Hook <code>PreToolUse</code> thoát với mã 2 sẽ chặn lần dùng công cụ đó và đưa nội dung stderr cho Claude.</p>
+        <div class="doc-note warn"><p>Hook chạy với quyền của bạn mỗi lần sự kiện xảy ra. Đọc lệnh trên trang thành phần, và ưu tiên hook chỉ đọc (linter, trình quét, thông báo) trừ khi bạn tin tác giả.</p></div>
+        <p>Gõ <code>/hooks</code> trong Claude Code để xem mọi hook đang bật và file nào bật nó. <a href="../?loai=hook">Xem tất cả hook</a></p>
+      </section>
+
+      <section class="doc-sec" id="settings">
+        <h2>Settings</h2>
+        <p>Một setting là một mảnh của <code>settings.json</code>. Cài là gộp mảnh đó vào file bạn chọn, nên ghép được nhiều cái.</p>
+        <pre><code>npx claude-code-templates@latest --setting permissions/read-only-mode</code></pre>
+        <table class="doc-tbl">
+          <thead><tr><th>Danh mục</th><th>Ví dụ</th></tr></thead>
+          <tbody>
+            <tr><td><code>permissions</code></td><td><code>read-only-mode</code>, danh sách cho phép và chặn</td></tr>
+            <tr><td><code>statusline</code></td><td><code>context-monitor</code>: thanh trạng thái hiện mức dùng ngữ cảnh, chi phí, thời gian</td></tr>
+            <tr><td><code>model</code></td><td>Model và mức suy nghĩ mặc định</td></tr>
+            <tr><td><code>cleanup</code></td><td><code>retention-7-days</code>: giữ lịch sử hội thoại bao lâu</td></tr>
+            <tr><td><code>environment</code>, <code>telemetry</code>, <code>authentication</code>, <code>api</code></td><td>Biến môi trường và tuỳ chọn nhà cung cấp</td></tr>
+            <tr><td><code>appearance</code></td><td>Giao diện (theme)</td></tr>
+          </tbody>
+        </table>
+        <h3>Status line có script</h3>
+        <p>Một số status line chạy script, ví dụ <code>"command": "python3 .claude/scripts/context-monitor.py"</code>. CLI tải script vào <code>.claude/scripts/</code> và cấp quyền chạy. Đường dẫn tương đối tính từ thư mục gốc dự án, nên hãy mở Claude Code ở đó.</p>
+        <p><a href="../?loai=setting">Xem tất cả setting</a></p>
+      </section>
+
+      <section class="doc-sec" id="loops">
+        <h2>Loops</h2>
+        <p>Loop là mục tiêu lặp lại: Claude quan sát, lên kế hoạch, làm và kiểm tra theo chu kỳ cho tới khi điều kiện dừng đúng. File loop mô tả mục tiêu và liệt kê các thành phần nó dựa vào.</p>
+        <pre><code>npx claude-code-templates@latest --loop engineering/docs-sweep-loop</code></pre>
+        <p>Ghi <code>.claude/loops/docs-sweep-loop.md</code> và cài mọi thành phần trong danh sách <code>components</code>.</p>
+        <pre><code>---
+name: docs-sweep-loop
+interval: 30m
+stop-condition: Every public API, command and config option is documented and the docs build passes with no warnings.
+components: [agent:documentation/documentation-engineer, command:documentation/update-docs, command:git-workflow/create-pr]
+---</code></pre>
+        <p>Mỗi loop ghi cách khởi chạy, đa số dùng lệnh <code>/loop</code> của Claude Code, ví dụ <code>/loop 30m "…"</code>.</p>
+        <div class="doc-note warn"><p>Loop tiếp tục tiêu token cho tới khi đạt điều kiện dừng hoặc bạn dừng nó. Bắt đầu với chu kỳ dài và theo dõi vài vòng đầu.</p></div>
+        <p><a href="../?loai=loop">Xem tất cả loop</a></p>
+      </section>
+
+      <section class="doc-sec" id="mods">
+        <h2>Mods</h2>
+        <p>Mod là plugin Claude Code mà phần xử lý nằm trong một module function-hooks: TypeScript đăng ký middleware vào sự kiện của engine (<code>$.turn.step</code>, <code>$.tool.call</code>, <code>$.ui.render</code>…) để thêm khung, thanh trạng thái, lệnh, hoặc sửa yêu cầu trước khi gửi. Tài liệu chuẩn ở <a href="https://code.claude.com/docs/en/plugins/mods/overview" target="_blank" rel="noopener">mods của Anthropic</a>.</p>
+        <pre><code>npx claude-code-templates@latest --mod ui/stack-viewer</code></pre>
+        <p>Ghi trọn plugin vào <code>.claude/skills/stack-viewer/</code>, Claude Code nạp nó với tên <code>stack-viewer@skills-dir</code>. Sau đó gõ <code>/stack</code>.</p>
+        <table class="doc-tbl">
+          <thead><tr><th>Claude Code</th><th>Mods</th></tr></thead>
+          <tbody>
+            <tr><td>2.1.287 trở lên</td><td>Bật sẵn</td></tr>
+            <tr><td>2.1.259 tới 2.1.286</td><td>Đặt <code>CLAUDE_CODE_ENABLE_FUNCTION_HOOKS=1</code></td></tr>
+            <tr><td>Cũ hơn</td><td>Không hỗ trợ</td></tr>
+          </tbody>
+        </table>
+        <div class="doc-note warn"><p>Mod trong <code>.claude/skills/</code> của dự án chỉ được nạp sau khi bạn đồng ý tin cậy thư mục đó. <code>claude -p</code> không bao giờ hỏi, nên chạy không giao diện ở thư mục mới sẽ không nạp mod. Mở <code>claude</code> một lần trong thư mục, hoặc cài vào <code>~/.claude/skills/</code> (luôn được nạp).</p></div>
+        <h3>Tuỳ chọn</h3>
+        <p>Tuỳ chọn khai báo trong <code>.claude-plugin/plugin.json</code> của mod (<code>userConfig</code>) và đọc từ settings <b>user</b> hoặc managed, không bao giờ từ settings dự án:</p>
+        <pre><code>{
+  "pluginConfigs": {
+    "stack-viewer@skills-dir": { "options": { } }
+  }
+}</code></pre>
+        <h3>Mod cài rồi mà im lặng</h3>
+        <ol>
+          <li><b>Dự án chưa được tin cậy.</b> Xem lưu ý ở trên.</li>
+          <li><b>Nhìn sai chỗ.</b> <code>$.ui.log</code> ghi một dòng mờ vào hội thoại; với <code>claude -p</code> thì xem <code>~/.claude/debug/&lt;session-id&gt;.txt</code>.</li>
+          <li><b>Tuỳ chọn đặt sai khoá.</b> Nhật ký debug báo <code>no pluginConfigs["&lt;tên&gt;@skills-dir"].options</code>.</li>
+          <li><b>Function hooks đang tắt</b> trên Claude Code dưới 2.1.287.</li>
+        </ol>
+        <p><code>claude --debug</code> hiện <code>hooks module &lt;tên&gt;@skills-dir loaded …</code> khi mod đang chạy. <a href="../?loai=mod">Xem tất cả mod</a></p>
+      </section>
+
+      <section class="doc-sec" id="plugins">
+        <h2>Plugins</h2>
+        <p>Một số thành phần là cả plugin Claude Code: command, agent, skill và hook tham chiếu lẫn nhau, phải đi cùng nhau. Thư viện công bố chúng thành chợ plugin tên <code>aitmpl</code> tại <code>https://www.aitmpl.com/marketplace.json</code>. Mỗi mục trỏ tới repo tác giả, ghim theo commit đã được soát và quét.</p>
+        <pre><code>npx claude-code-templates@latest --plugin productivity/champion-kit</code></pre>
+        <p>CLI nhờ chính Claude Code cài (<code>claude plugin marketplace add</code> và <code>claude plugin install champion-kit@aitmpl</code>), nên file nằm ở <code>~/.claude/plugins/cache/aitmpl/</code> và bạn quản lý bằng <code>/plugin</code> như mọi plugin khác. Nếu lệnh <code>claude</code> không có trong PATH, CLI ghi hai khoá settings tương ứng, lần sau mở Claude Code ở thư mục đó sẽ được mời cài.</p>
+        <table class="doc-tbl">
+          <thead><tr><th><code>--scope</code></th><th>Bật trong</th></tr></thead>
+          <tbody>
+            <tr><td><code>project</code> (mặc định)</td><td><code>.claude/settings.json</code></td></tr>
+            <tr><td><code>user</code></td><td><code>~/.claude/settings.json</code></td></tr>
+            <tr><td><code>local</code></td><td><code>.claude/settings.local.json</code></td></tr>
+          </tbody>
+        </table>
+        <h3>Không dùng CLI</h3>
+        <pre><code>/plugin marketplace add https://www.aitmpl.com/marketplace.json
+/plugin install champion-kit@aitmpl</code></pre>
+        <p><a href="../?loai=plugin">Xem tất cả plugin</a></p>
+      </section>
+
+      <section class="doc-sec" id="templates">
+        <h2>Templates dự án</h2>
+        <p>Template là file <code>CLAUDE.md</code> khởi đầu (Claude Code đọc file này ở đầu mỗi phiên), viết cho một ngôn ngữ và có thể cho một framework.</p>
+        <pre><code>npx claude-code-templates@latest --template python</code></pre>
+        <p>Có <code>--yes</code> mà không có <code>--template</code> thì CLI dùng ngôn ngữ nó nhận ra trong dự án, hoặc <code>common</code>. Ngôn ngữ có sẵn: <code>common</code> (không phụ thuộc ngôn ngữ), <code>javascript-typescript</code> (React, Vue.js, Angular, Node.js), <code>python</code> (Django, Flask, FastAPI), <code>ruby</code> (Rails 8, Sinatra), <code>rust</code> và <code>go</code>.</p>
+        <p>Template chỉ là điểm xuất phát. Sửa <code>CLAUDE.md</code> theo lệnh, cấu trúc và quy tắc thật của dự án; một file ngắn mà đúng tốt hơn file dài chung chung. <code>--language</code> và <code>--framework</code> vẫn chạy nhưng đã bị thay bằng <code>--template</code>. <a href="../?loai=template">Xem tất cả template</a></p>
+      </section>
+
+      <section class="doc-sec" id="cai-nhieu">
+        <h2>Cài nhiều thành phần</h2>
+        <p>Một bộ (stack) là nhiều thành phần cài trong một lần chạy. CLI hiện một kế hoạch, hỏi một lần nơi ghi settings và hooks, rồi báo kết quả từng cái.</p>
+        <pre><code>npx claude-code-templates@latest \
+  --agent development-team/backend-architect,security/security-auditor \
+  --command testing/generate-tests,security/security-audit \
+  --skill development/test-driven-development \
+  --mcp database/supabase \
+  --setting statusline/context-monitor \
+  --hook security/secret-scanner</code></pre>
+        <p>Thêm <code>--dry-run</code> để xem file trước, thêm <code>--yes</code> để chạy không hỏi (CI, script, agent). Sau khi cài, CLI in trang của từng thành phần, và khi cài từ hai cái trở lên thì in thêm dòng <code>Stack:</code> là một lệnh để cài lại cả bộ.</p>
+        <h3>Gợi ý bộ</h3>
+        <table class="doc-tbl">
+          <thead><tr><th>Mục tiêu</th><th>Bộ</th></tr></thead>
+          <tbody>
+            <tr><td>Soát lỗi an toàn hơn</td><td><code>--agent security/security-auditor --command security/security-audit --hook security/secret-scanner --setting permissions/read-only-mode</code></td></tr>
+            <tr><td>Viết test trước</td><td><code>--skill development/test-driven-development,development/systematic-debugging --command testing/generate-tests</code></td></tr>
+            <tr><td>Ngữ cảnh tốt hơn</td><td><code>--mcp devtools/context7 --setting statusline/context-monitor</code></td></tr>
+          </tbody>
+        </table>
+        <h3>Cài xong chạy luôn prompt</h3>
+        <pre><code>npx claude-code-templates@latest --agent security/security-auditor \
+  --prompt "Use the security-auditor agent to review this repository"</code></pre>
+        <p><code>--prompt</code> mở Claude Code với prompt đó ngay khi cài xong. Không có terminal thì CLI in lệnh để bạn tự chạy.</p>
+      </section>
+
+      <section class="doc-sec" id="tuong-tac">
+        <h2>Chế độ tương tác</h2>
+        <p>Không muốn nhớ đường dẫn? Chạy CLI không kèm cờ nào, trong terminal, nó mở trình duyệt thư viện ngay trong cửa sổ lệnh:</p>
+        <pre><code>npx claude-code-templates@latest</code></pre>
+        <ol>
+          <li>Chọn loại thành phần.</li>
+          <li>Gõ để tìm, chọn một hoặc nhiều mục, có thể chọn ở nhiều loại khác nhau.</li>
+          <li>Xem kế hoạch cài (file nào, ghi vào đâu) và xác nhận.</li>
+        </ol>
+        <p>Muốn tìm nhanh mà không cài gì, dùng <code>--search</code> (từ bản 1.33.0). CLI in tối đa 5 thành phần có tên, đường dẫn, từ khoá hoặc mô tả chứa mọi từ bạn gõ, kèm trang và lệnh cài. Chỉ việc có tìm được ghi nhận, không ghi lại từ khoá bạn gõ.</p>
+        <pre><code>npx claude-code-templates@latest --search "code review"</code></pre>
+      </section>
+
+      <section class="doc-sec" id="chay-thu">
+        <h2>Chạy thử trên đám mây</h2>
+        <p><code>--try</code> chạy agent, skill, command bạn chỉ định trong một sandbox đám mây Claude Managed Agents thay vì cài vào máy. CLI phát trực tiếp quá trình chạy và tải các file nó tạo về thư mục <code>cct-run-&lt;id&gt;/</code>.</p>
+        <pre><code>npx claude-code-templates@latest --try --skill development/systematic-debugging \
+  --prompt "Tìm lỗi trong đoạn mã này…" --budget 1</code></pre>
+        <ul>
+          <li>Cần đăng nhập <code>ant auth login</code> hoặc có <code>ANTHROPIC_API_KEY</code>. Chi phí tính vào tổ chức Claude Console của bạn, giới hạn bởi <code>--budget</code> (mặc định 1 USD).</li>
+          <li><code>--web</code>: mở một trang trên máy để viết việc cần làm, chạy và xem trực tiếp.</li>
+          <li><code>--export [thư-mục]</code>: thay vì chạy, ghi agent và skill thành file để dùng với <code>ant apply</code>.</li>
+          <li><code>--to-cma</code>: tải skill (và agent) lên tổ chức Claude Console cho Claude Managed Agents, không chạy gì, không tính phí.</li>
+        </ul>
+        <div class="doc-note"><p>Bộ khởi chạy sandbox cũ (E2B, Cloudflare, Docker, cờ <code>--sandbox</code>) đã bị gỡ khỏi CLI từ bản 1.31.0. Mã của chúng vẫn ở mục <a href="../?loai=sandbox">Sandbox</a> để tham khảo.</p></div>
+      </section>
+
+      <section class="doc-sec" id="cli">
+        <h2>Tham khảo CLI</h2>
+        <pre><code>npx claude-code-templates@latest [cờ]</code></pre>
+        <p>Không có cờ, trong terminal, CLI mở trình duyệt thư viện. Không có terminal thì in hướng dẫn ngắn rồi thoát với mã 0, để agent và CI không bị treo.</p>
+        <table class="doc-tbl">
+          <thead><tr><th>Cờ</th><th>Tác dụng</th></tr></thead>
+          <tbody>
+            <tr><td><code>-V</code>, <code>--version</code></td><td>In số phiên bản</td></tr>
+            <tr><td><code>-t</code>, <code>--template &lt;mẫu&gt;</code></td><td>Chọn template (common, javascript-typescript, python, ruby…)</td></tr>
+            <tr><td><code>-l</code>, <code>--language</code> / <code>-f</code>, <code>--framework</code></td><td>Chọn ngôn ngữ / framework (cũ, nên dùng <code>--template</code>)</td></tr>
+            <tr><td><code>-d</code>, <code>--directory &lt;thư-mục&gt;</code></td><td>Thư mục đích (mặc định: thư mục hiện tại)</td></tr>
+            <tr><td><code>-y</code>, <code>--yes</code></td><td>Bỏ qua câu hỏi, dùng mặc định</td></tr>
+            <tr><td><code>--dry-run</code></td><td>Hiện những gì sẽ chép mà không chép</td></tr>
+            <tr><td><code>--agent</code>, <code>--command</code>, <code>--mcp</code>, <code>--setting</code>, <code>--hook</code>, <code>--skill</code></td><td>Cài thành phần tương ứng (nhận nhiều giá trị cách nhau dấu phẩy)</td></tr>
+            <tr><td><code>--loop &lt;loop&gt;</code></td><td>Cài loop và mọi thành phần nó tham chiếu</td></tr>
+            <tr><td><code>--mod &lt;mod&gt;</code></td><td>Cài Claude Mod (plugin function-hooks) thành plugin cục bộ</td></tr>
+            <tr><td><code>--plugin &lt;plugin&gt;</code></td><td>Cài plugin từ chợ aitmpl bằng chính Claude Code, ghim ở commit đã soát</td></tr>
+            <tr><td><code>--scope &lt;phạm-vi&gt;</code></td><td>Nơi <code>--plugin</code> bật plugin: project (mặc định), user hoặc local</td></tr>
+            <tr><td><code>--search &lt;từ&gt;</code></td><td>Tìm trong thư viện, in 5 kết quả đầu kèm trang và lệnh cài (không cài gì)</td></tr>
+            <tr><td><code>--workflow &lt;workflow&gt;</code></td><td>Cài workflow từ mã băm (#hash) hoặc YAML mã hoá base64, dùng cùng <code>--agent</code>/<code>--command</code>/<code>--mcp</code></td></tr>
+            <tr><td><code>--prompt &lt;prompt&gt;</code></td><td>Chạy prompt trong Claude Code sau khi cài (với <code>--try</code>: việc giao cho agent trên đám mây)</td></tr>
+            <tr><td><code>--try</code>, <code>--budget</code>, <code>--web</code>, <code>--export</code>, <code>--to-cma</code></td><td>Chạy thử trên đám mây, xem <a href="#chay-thu">mục trên</a></td></tr>
+            <tr><td><code>--analytics</code></td><td>Mở bảng số liệu Claude Code trên máy (http://localhost:3333)</td></tr>
+            <tr><td><code>--chats</code></td><td>Xem lại hội thoại Claude Code trên giao diện web cục bộ (http://localhost:9876)</td></tr>
+            <tr><td><code>--health-check</code>, <code>--health</code></td><td>Kiểm tra toàn diện bản cài Claude Code</td></tr>
+            <tr><td><code>--verbose</code></td><td>Ghi nhật ký chi tiết để gỡ lỗi</td></tr>
+            <tr><td><code>-h</code>, <code>--help</code></td><td>Hiện trợ giúp</td></tr>
+          </tbody>
+        </table>
+        <ul>
+          <li><b>Thư mục hệ thống.</b> CLI từ chối cài vào <code>C:\Windows</code> (và mọi thứ bên trong) hoặc gốc ổ đĩa, nơi terminal quản trị hay mở sẵn, và bảo bạn nên mở thư mục nào.</li>
+          <li><b>Cờ đã gỡ.</b> 17 cờ ít dùng đã bị gỡ ở bản 1.31.0 (02/11/2026); chạy chúng sẽ in cờ thay thế và thoát mã 1. Cần bản cũ thì chạy <code>npx claude-code-templates@1.30.0 &lt;cờ&gt;</code>, trừ <code>--tunnel</code> (từng đưa lịch sử hội thoại lên địa chỉ công khai không xác thực; dùng chuyển cổng SSH thay thế).</li>
+          <li>Kiểm tra bản bạn đang chạy: <code>npx claude-code-templates@latest --version</code>.</li>
+        </ul>
+      </section>
+
+      <section class="doc-sec" id="suc-khoe">
+        <h2>Kiểm tra sức khoẻ cấu hình</h2>
+        <pre><code>npx claude-code-templates@latest --health-check</code></pre>
+        <p>Kiểm tra phiên bản Node.js (18 trở lên), bản cài và đăng nhập Claude Code, các file settings, rồi in ra những gì cần sửa.</p>
+        <h3>Bảng số liệu và trình xem hội thoại</h3>
+        <pre><code>npx claude-code-templates@latest --analytics   # http://localhost:3333
+npx claude-code-templates@latest --chats       # http://localhost:9876</code></pre>
+        <p>Hai công cụ này đọc dữ liệu Claude Code trên chính máy bạn (<code>~/.claude/projects</code>) và không tải lên đâu cả. Máy chủ chỉ nghe ở 127.0.0.1 và từ chối yêu cầu từ trang khác, nên trang web lạ không đọc được lịch sử của bạn. Muốn mở từ máy khác, chuyển cổng qua SSH:</p>
+        <pre><code>ssh -L 3333:localhost:3333 may-chu-cua-ban</code></pre>
+      </section>
+
+      <section class="doc-sec" id="an-toan">
+        <h2>Kiểm duyệt an toàn</h2>
+        <p>Hook, máy chủ MCP, status line, mod và script trong skill chạy mã với quyền của bạn. Đây là các bước kiểm mà mọi thành phần phải qua trước khi lên thư viện:</p>
+        <table class="doc-tbl">
+          <thead><tr><th>Bước kiểm</th><th>Làm gì</th><th>Khi nào</th></tr></thead>
+          <tbody>
+            <tr><td><code>claude plugin validate</code></td><td>Trình kiểm tra của Claude Code soát định dạng</td><td>Mỗi yêu cầu gửi thêm; cả thư viện mỗi tuần</td></tr>
+            <tr><td><a href="https://github.com/NVIDIA/skillspector" target="_blank" rel="noopener">NVIDIA SkillSpector</a></td><td>Phân tích tĩnh với 64 mẫu: chèn prompt, rò dữ liệu, mã nguy hiểm, chuỗi cung ứng</td><td>Mỗi yêu cầu; kết quả hiện trên trang thành phần</td></tr>
+            <tr><td>Kiểm kiểu cho mod</td><td>Mọi module mod phải khớp kiểu với API của Claude Code</td><td>Mỗi yêu cầu</td></tr>
+            <tr><td>Duyệt</td><td>Duyệt tự động rồi người bảo trì duyệt</td><td>Mỗi yêu cầu</td></tr>
+          </tbody>
+        </table>
+        <p>Yêu cầu thêm hoặc sửa skill có điểm SkillSpector trên 50 (cao hoặc nghiêm trọng) bị chặn tới khi sửa xong. Với loại khác, kết quả quét chỉ được báo, không chặn, vì ở đó hay báo nhầm.</p>
+        <h3>Đọc nhãn trong thư viện</h3>
+        <ul>
+          <li><span class="sbadge ok">An toàn</span> SkillSpector khuyên có thể dùng (SAFE).</li>
+          <li><span class="sbadge warn">Cân nhắc</span> Có điểm cần xem lại trước khi dùng (CAUTION).</li>
+          <li><span class="sbadge bad">Không nên cài</span> Máy quét khuyên không cài (DO_NOT_INSTALL), thường vì có lệnh mạng, quyền rộng hoặc mẫu giống chèn prompt. Có thể là báo nhầm, nhưng hãy đọc kỹ.</li>
+        </ul>
+        <p>Kết quả quét là thông tin, không phải phán quyết. Hãy đọc file trước khi cài, nhất là thứ chạy lệnh. Skill và plugin ngoài được ghim theo commit, nên mã bạn cài là mã đã được quét.</p>
+        <p>Thấy thành phần độc hại hoặc lỗ hổng trong CLI? Báo riêng theo <a href="https://github.com/davila7/claude-code-templates/blob/main/SECURITY.md" target="_blank" rel="noopener">SECURITY.md</a>, đừng mở issue công khai.</p>
+      </section>
+
+      <section class="doc-sec" id="su-co">
+        <h2>Xử lý sự cố</h2>
+        <div class="doc-faq">
+          <details><summary>Báo không tìm thấy thành phần (404)</summary><div><p>Ghi đủ đường dẫn <code>danh-mục/tên</code>, ví dụ <code>--agent development-team/frontend-developer</code>, đừng chỉ ghi <code>frontend-developer</code>. Chép đường dẫn từ trang thành phần. Tên viết thường, nối bằng gạch ngang.</p></div></details>
+          <details><summary>Cờ báo “was removed in 1.31.0”</summary><div><p>Cờ đó không còn. Thông báo ghi cờ thay thế. Cần đúng cờ cũ thì chạy <code>npx claude-code-templates@1.30.0</code>.</p></div></details>
+          <details><summary>Mod cài rồi mà không làm gì</summary><div><p>Kiểm theo thứ tự: Claude Code từ 2.1.287 trở lên; dự án đã được tin cậy (mở <code>claude</code> trong thư mục một lần và đồng ý, vì <code>claude -p</code> không hỏi); đang nhìn đúng chỗ (dòng <code>$.ui.log</code> ở <code>~/.claude/debug/&lt;session&gt;.txt</code> khi chạy không giao diện); tuỳ chọn đặt dưới <code>pluginConfigs["&lt;tên&gt;@skills-dir"]</code>.</p></div></details>
+          <details><summary>Máy chủ MCP không hiện trong /mcp</summary><div><p>Khởi động lại Claude Code sau khi cài, và điền khoá API mà máy chủ cần: CLI chỉ ghi chỗ trống, không bao giờ ghi khoá thật. Kiểm file <code>.mcp.json</code> ở thư mục gốc.</p></div></details>
+          <details><summary>Bảng số liệu hoặc trình xem hội thoại hiện 0 hội thoại</summary><div><p>Cập nhật lên 1.31.0 trở lên. Bản cũ dừng lại ở một liên kết hỏng mà Claude Code để lại trong <code>~/.claude/debug/</code>.</p></div></details>
+          <details><summary>Cần mở bảng số liệu từ máy khác</summary><div><p>Từ 1.31.0 các bảng chỉ nghe ở 127.0.0.1. Chuyển cổng qua SSH: <code>ssh -L 3333:localhost:3333 &lt;máy&gt;</code> (cổng 9876 cho <code>--chats</code>).</p></div></details>
+          <details><summary>npx cài bản cũ</summary><div><p>Ghi rõ <code>@latest</code>, nếu không <code>npx</code> có thể dùng lại bản đã lưu. <code>npx claude-code-templates@latest --version</code> in bản bạn vừa chạy.</p></div></details>
+          <details><summary>Windows báo không cho cài vào thư mục</summary><div><p>CLI từ chối <code>C:\Windows</code> và gốc ổ đĩa. Mở terminal ở thư mục dự án của bạn (ví dụ <code>cd D:\du-an\web</code>) rồi chạy lại.</p></div></details>
+        </div>
+        <p style="margin-top:14px">Vẫn chưa được? <a href="https://github.com/davila7/claude-code-templates/issues" target="_blank" rel="noopener">Mở issue</a> kèm lệnh bạn chạy và kết quả in ra.</p>
+      </section>
+
+      <section class="doc-sec" id="dong-gop">
+        <h2>Đóng góp cho thư viện</h2>
+        <p>Thành phần nằm trong <code>cli-tool/components/</code> theo dạng <code>{loại}/{danh-mục}/{tên}</code>. Fork kho, thêm thành phần của bạn, rồi mở pull request.</p>
+        <table class="doc-tbl">
+          <thead><tr><th>Loại</th><th>Đường dẫn</th><th>Bắt buộc</th></tr></thead>
+          <tbody>
+            <tr><td>Agent</td><td><code>agents/{danh-mục}/{tên}.md</code></td><td>frontmatter <code>name</code>, <code>description</code></td></tr>
+            <tr><td>Command</td><td><code>commands/{danh-mục}/{tên}.md</code></td><td>frontmatter <code>description</code></td></tr>
+            <tr><td>Skill</td><td><code>skills/{danh-mục}/{tên}/SKILL.md</code></td><td>frontmatter <code>name</code> (= tên thư mục), <code>description</code></td></tr>
+            <tr><td>Hook</td><td><code>hooks/{danh-mục}/{tên}.json</code></td><td><code>description</code>, <code>hooks</code>; script cùng tên đặt cạnh</td></tr>
+            <tr><td>MCP</td><td><code>mcps/{danh-mục}/{tên}.json</code></td><td><code>mcpServers</code>, dùng chỗ trống thay cho khoá</td></tr>
+            <tr><td>Setting</td><td><code>settings/{danh-mục}/{tên}.json</code></td><td><code>description</code> và các khoá settings</td></tr>
+            <tr><td>Loop</td><td><code>loops/{danh-mục}/{tên}.md</code></td><td><code>interval</code>, <code>stop-condition</code>, <code>components</code> đã có sẵn</td></tr>
+            <tr><td>Mod</td><td><code>mods/{danh-mục}/{tên}/</code></td><td>xem hướng dẫn viết mod của kho gốc</td></tr>
+          </tbody>
+        </table>
+        <h3>Quy tắc</h3>
+        <ul>
+          <li><b>Chỉ commit thành phần của bạn.</b> Không chạy <code>scripts/generate_components_json.py</code>, không commit <code>docs/components.json</code> hay bất cứ gì trong <code>dashboard/public/</code>; chúng được dựng lại sau khi nhận.</li>
+          <li><b>Không có bí mật.</b> Khoá API ghi dạng chỗ trống (<code>&lt;your-api-key&gt;</code>) hoặc biến môi trường.</li>
+          <li><b>Chỉ dùng đường dẫn tương đối</b> như <code>.claude/hooks/</code>, <code>.claude/scripts/</code>.</li>
+          <li><b>Mỗi pull request một thành phần</b>, hoặc một nhóm nhỏ liên quan.</li>
+          <li><b>Mô tả rõ ràng</b> việc nó làm và khi nào dùng. Claude đọc mô tả để quyết định.</li>
+        </ul>
+        <h3>Thử trước khi gửi</h3>
+        <p>CLI cài từ nhánh <code>main</code> nên chưa cài được nhánh của bạn. Chép file vào chỗ Claude Code đọc (agent vào <code>.claude/agents/</code>, thư mục skill vào <code>.claude/skills/</code>, hook vào <code>.claude/settings.local.json</code>), thử trong phiên thật, rồi chạy trình kiểm tra:</p>
+        <pre><code>python3 scripts/validate_components.py --changed cli-tool/components/agents/security/my-agent.md</code></pre>
+        <table class="doc-tbl">
+          <thead><tr><th>Bước duyệt</th><th>Chặn nhận?</th></tr></thead>
+          <tbody>
+            <tr><td><code>claude plugin validate</code> trên thành phần đổi</td><td>Có, khi có lỗi</td></tr>
+            <tr><td>SkillSpector trên skill đổi</td><td>Có, khi điểm trên 50</td></tr>
+            <tr><td>SkillSpector trên loại khác</td><td>Không, chỉ ghi bình luận</td></tr>
+            <tr><td>Kiểm kiểu mod</td><td>Có</td></tr>
+            <tr><td>AI duyệt, rồi người bảo trì</td><td>Có</td></tr>
+          </tbody>
+        </table>
+        <p>Hook có script, mod và mọi thứ chạy mã hay gửi dữ liệu ra ngoài máy luôn được người bảo trì duyệt tay. Vị trí tài trợ trên aitmpl.com không ảnh hưởng tới việc duyệt, xếp hạng hay tìm kiếm.</p>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="wrap"><span>© 2026 Nguyễn Minh Trung · Nội dung dựa trên tài liệu claude-code-templates (MIT)</span><a href="../">Về thư viện</a></div>
+  </footer>
+
+  <script src="../../js/bg.js?v=20"></script>
+  <script src="../../js/ait-common.js?v=20"></script>
+  <script>
+  /* Nút chép cho khối lệnh và đánh dấu mục đang đọc ở mục lục */
+  (function () {
+    document.querySelectorAll(".doc-sec pre").forEach(pre => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "btn sec sm cp"; b.innerHTML = '<span class="lab">Chép</span>';
+      b.onclick = () => AIT.copy(pre.querySelector("code").innerText.replace(/\s+#.*$/gm, ""), b);
+      pre.appendChild(b);
+    });
+    const links = [...document.querySelectorAll(".doc-nav a")];
+    const jump = document.getElementById("jump");
+    jump.innerHTML = '<option value="">Mục lục: chọn mục để đọc</option>' + links.map(a => `<option value="${a.getAttribute("href")}">${a.textContent}</option>`).join("");
+    jump.onchange = () => { if (jump.value) location.hash = jump.value; };
+    const map = new Map(links.map(a => [a.getAttribute("href").slice(1), a]));
+    const io = new IntersectionObserver(es => {
+      es.forEach(e => {
+        if (!e.isIntersecting) return;
+        links.forEach(a => a.removeAttribute("aria-current"));
+        const a = map.get(e.target.id); if (a) a.setAttribute("aria-current", "true");
+      });
+    }, { rootMargin: "-30% 0px -65% 0px" });
+    document.querySelectorAll(".doc-sec").forEach(s => io.observe(s));
+  })();
+  </script>
+</body>
+</html>

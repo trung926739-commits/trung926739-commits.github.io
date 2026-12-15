@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Việc làm có dùng Claude Code · AI Templates · Nguyễn Minh Trung</title>
+  <meta name="description" content="Tin tuyển dụng nhắc tới Claude Code từ Anthropic, Greenhouse, Ashby, Lever, Hacker News. Lọc theo kỹ năng, nguồn, làm từ xa.">
+  <meta name="theme-color" content="#050a12">
+  <link rel="canonical" href="https://trungbuilds.id.vn/ai-templates/viec-lam/">
+  <link rel="icon" type="image/png" sizes="48x48" href="../../img/favicon.png">
+  <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+  <meta property="og:title" content="Việc làm có dùng Claude Code">
+  <meta property="og:image" content="https://trungbuilds.id.vn/img/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css?v=20">
+  <link rel="stylesheet" href="../../css/ait.css?v=20">
+</head>
+<body class="ait-page">
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <nav aria-label="Chính">
+    <div class="wrap">
+      <a class="brand" href="../../"><img class="mono" src="../../img/logo.png" width="34" height="34" alt=""><span>Nguyễn Minh Trung</span></a>
+      <ul class="menu" id="menu">
+        <li><a href="../../#about">Giới thiệu</a></li>
+        <li><a href="../../#projects">Dự án</a></li>
+        <li><a href="../../skills/">Skill miễn phí</a></li>
+        <li><a href="../" aria-current="page">AI Templates</a></li>
+        <li><a href="../../camnang/">Cẩm nang</a></li>
+      </ul>
+      <div class="tools">
+        <a class="btn pri sm navcta" href="../../#contact">Liên hệ</a>
+        <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="ait-sub">
+    <div class="ait-subin">
+      <a class="ait-logo" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg>AI Templates</a>
+      <div class="ait-tabs">
+        <a href="../">Thư viện</a>
+        <a href="../tai-lieu/">Tài liệu</a>
+        <a href="./" aria-current="page">Việc làm</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="ait-main" style="max-width:1400px;margin:0 auto;padding-left:max(3vw,16px);padding-right:max(3vw,16px);position:relative;z-index:1">
+    <header class="job-hero">
+      <h1>Việc làm có dùng Claude Code</h1>
+      <p>Tin tuyển dụng có nhắc tới Claude Code, gom từ trang tuyển dụng của Anthropic, Greenhouse, Ashby, Lever, RemoteOK và Hacker News. Tin gốc bằng tiếng Anh; bấm vào để đọc đầy đủ và ứng tuyển trên trang của công ty.</p>
+      <dl class="ait-stats" id="jStats"></dl>
+    </header>
+
+    <div class="ait-bar" style="margin-top:28px">
+      <label class="ait-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="jq" type="search" placeholder="Tìm vị trí, công ty, địa điểm…" aria-label="Tìm việc" autocomplete="off"></label>
+      <label class="ait-sel"><span class="sr">Kỹ năng</span><select id="jTag" aria-label="Kỹ năng"></select></label>
+      <label class="ait-sel"><span class="sr">Nguồn</span><select id="jSrc" aria-label="Nguồn tin"></select></label>
+      <label class="ait-sel"><span class="sr">Sắp xếp</span><select id="jSort" aria-label="Sắp xếp"><option value="new">Mới đăng trước</option><option value="pay">Có ghi lương trước</option><option value="co">Theo tên công ty</option></select></label>
+      <label class="chk"><input type="checkbox" id="jRemote"> Chỉ việc từ xa</label>
+    </div>
+    <p class="ait-count" id="jCount" aria-live="polite"></p>
+    <div class="job-list" id="jList"></div>
+    <div class="ait-more"><button class="btn sec" id="jMore" type="button" hidden>Xem thêm</button></div>
+    <p class="ait-foot">Dữ liệu từ tệp <a href="https://github.com/davila7/claude-code-templates/blob/main/dashboard/public/claude-jobs.json" target="_blank" rel="noopener">claude-jobs.json</a> của claude-code-templates, cập nhật <span id="jDate"></span>. Tin có thể đã đóng; mình không kiểm chứng từng tin, hãy xem kỹ trên trang công ty trước khi nộp hồ sơ và không đóng phí cho bất kỳ ai để được tuyển.</p>
+  </main>
+
+  <footer>
+    <div class="wrap"><span>© 2026 Nguyễn Minh Trung</span><a href="../">Về thư viện</a></div>
+  </footer>
+
+  <script src="../../js/bg.js?v=20"></script>
+  <script src="../../js/ait-common.js?v=20"></script>
+  <script src="../../js/ait-jobs.js?v=20"></script>
+</body>
+</html>

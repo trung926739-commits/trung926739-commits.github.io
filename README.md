@@ -215,3 +215,14 @@ Vì tên repository có dạng `tên-tài-khoản.github.io`, trang sẽ nằm n
   Khi cập nhật số sao, sửa luôn trường `updated` để trang hiện đúng ngày.
 - Thứ tự mặc định ("Gợi ý") là thứ tự trong file JSON.
 - Nền chuyển động dùng chung: `js/bg.js`.
+
+## AI Templates (`/ai-templates/`)
+
+Thư viện agent, skill, command, MCP, hook, setting, loop, mod, plugin, sandbox, template cho Claude Code, kèm trang Tài liệu tiếng Việt và trang Việc làm. Dữ liệu lấy từ kho [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) (MIT).
+
+Cập nhật dữ liệu:
+
+```bash
+git clone --depth 1 https://github.com/davila7/claude-code-templates /tmp/cct
+python3 tools/build_ai_templates.py /tmp/cct
+```
