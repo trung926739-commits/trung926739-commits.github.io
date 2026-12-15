@@ -1,6 +1,157 @@
 {
-  "_ghi_chu": "status: done (Đã hoàn thành), doing (Đang làm), planned (Dự định). Để trống \"\" nếu chưa có. visual: \"forecast\" để vẽ biểu đồ dự báo, hoặc \"\" để vẽ hình mặc định.",
+  "_ghi_chu": "status: done (Đã hoàn thành), doing (Đang làm), planned (Dự định). visual: forecast | handbook | app | game | web, hoặc \"\" để vẽ lưới mặc định. image: đường dẫn ảnh thật (ví dụ img/bia-camnang.jpg) để thay hình vẽ. links: danh sách nút riêng [{\"label\":{\"vi\":\"\",\"en\":\"\"},\"url\":\"\"}]; nếu không có thì dùng github/demo. problem/data/method/result: để trống hoặc bỏ đi thì phần Chi tiết kỹ thuật sẽ ẩn.",
   "projects": [
+    {
+      "title": {
+        "vi": "Cẩm nang 200 Prompt AI thực chiến",
+        "en": "Handbook: 200 practical AI prompts"
+      },
+      "status": "done",
+      "visual": "handbook",
+      "summary": {
+        "vi": "Cẩm nang 200 prompt AI dùng được ngay cho học tập và công việc, tự biên soạn và chia sẻ miễn phí.",
+        "en": "A handbook of 200 ready-to-use AI prompts for study and work, written by me and shared for free."
+      },
+      "facts": [
+        {
+          "k": {
+            "vi": "Định dạng",
+            "en": "Format"
+          },
+          "v": {
+            "vi": "PDF · miễn phí",
+            "en": "PDF · free"
+          }
+        },
+        {
+          "k": {
+            "vi": "Phát hành",
+            "en": "Released"
+          },
+          "v": {
+            "vi": "12/2026",
+            "en": "Dec 2026"
+          }
+        }
+      ],
+      "stack": [
+        "Prompt engineering",
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "links": [
+        {
+          "label": {
+            "vi": "Tải PDF",
+            "en": "Download PDF"
+          },
+          "url": "camnang/"
+        }
+      ]
+    },
+    {
+      "title": {
+        "vi": "Mâm: ứng dụng đếm calo",
+        "en": "Mâm: a calorie-counting app"
+      },
+      "status": "doing",
+      "visual": "app",
+      "summary": {
+        "vi": "Ứng dụng giúp ghi lại bữa ăn và theo dõi lượng calo mỗi ngày. Đang xây dựng.",
+        "en": "An app for logging meals and tracking daily calories. In progress."
+      },
+      "facts": [],
+      "stack": [],
+      "github": "",
+      "demo": ""
+    },
+    {
+      "title": {
+        "vi": "Trò chơi ôn tập tiếng Anh tiểu học",
+        "en": "English review games for primary pupils"
+      },
+      "status": "doing",
+      "visual": "game",
+      "summary": {
+        "vi": "Các trò chơi ôn bài cho học sinh lớp 2 và lớp 4, làm từ giáo án theo bộ sách Let's Smile.",
+        "en": "Review games for grade 2 and grade 4 pupils, built from lesson plans that follow the Let's Smile textbooks."
+      },
+      "facts": [
+        {
+          "k": {
+            "vi": "Đối tượng",
+            "en": "Audience"
+          },
+          "v": {
+            "vi": "Lớp 2 · Lớp 4",
+            "en": "Grade 2 · Grade 4"
+          }
+        },
+        {
+          "k": {
+            "vi": "Giáo trình",
+            "en": "Textbook"
+          },
+          "v": {
+            "vi": "Let's Smile 2, 4",
+            "en": "Let's Smile 2, 4"
+          }
+        }
+      ],
+      "stack": [],
+      "github": "",
+      "demo": ""
+    },
+    {
+      "title": {
+        "vi": "Trang web cá nhân trungbuilds.id.vn",
+        "en": "This site: trungbuilds.id.vn"
+      },
+      "status": "done",
+      "visual": "web",
+      "summary": {
+        "vi": "Portfolio song ngữ, nội dung tách ra file JSON để tự cập nhật trong 4 năm đại học.",
+        "en": "A bilingual portfolio whose content lives in JSON files, so I can keep it updated through university."
+      },
+      "facts": [
+        {
+          "k": {
+            "vi": "Tên miền",
+            "en": "Domain"
+          },
+          "v": {
+            "vi": "trungbuilds.id.vn",
+            "en": "trungbuilds.id.vn"
+          }
+        },
+        {
+          "k": {
+            "vi": "Lưu trữ",
+            "en": "Hosting"
+          },
+          "v": {
+            "vi": "GitHub Pages",
+            "en": "GitHub Pages"
+          }
+        }
+      ],
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "GitHub Pages"
+      ],
+      "links": [
+        {
+          "label": {
+            "vi": "Mã nguồn",
+            "en": "Source code"
+          },
+          "url": "https://github.com/trung926739-commits/trung926739-commits.github.io"
+        }
+      ]
+    },
     {
       "title": {
         "vi": "Dự báo lưu lượng và phát hiện bất thường cho mạng di động",
@@ -13,9 +164,36 @@
         "en": "Forecast Internet traffic per network cell 1–24 hours ahead and automatically flag anomalies."
       },
       "facts": [
-        { "k": { "vi": "Dữ liệu", "en": "Data" }, "v": { "vi": "Milan · 10.000 ô · mỗi 10 phút", "en": "Milan · 10,000 cells · every 10 min" } },
-        { "k": { "vi": "Mô hình", "en": "Models" }, "v": { "vi": "LightGBM · LSTM · Isolation Forest", "en": "LightGBM · LSTM · Isolation Forest" } },
-        { "k": { "vi": "Triển khai", "en": "Deploy" }, "v": { "vi": "FastAPI · Docker · Streamlit", "en": "FastAPI · Docker · Streamlit" } }
+        {
+          "k": {
+            "vi": "Dữ liệu",
+            "en": "Data"
+          },
+          "v": {
+            "vi": "Milan · 10.000 ô · mỗi 10 phút",
+            "en": "Milan · 10,000 cells · every 10 min"
+          }
+        },
+        {
+          "k": {
+            "vi": "Mô hình",
+            "en": "Models"
+          },
+          "v": {
+            "vi": "LightGBM · LSTM · Isolation Forest",
+            "en": "LightGBM · LSTM · Isolation Forest"
+          }
+        },
+        {
+          "k": {
+            "vi": "Triển khai",
+            "en": "Deploy"
+          },
+          "v": {
+            "vi": "FastAPI · Docker · Streamlit",
+            "en": "FastAPI · Docker · Streamlit"
+          }
+        }
       ],
       "problem": {
         "vi": "Dự báo lưu lượng Internet của từng ô mạng trong 1–24 giờ tới, tự động đánh dấu thời điểm lệch bất thường và trình bày bằng dashboard.",
@@ -29,7 +207,14 @@
         "vi": "Mô hình mốc (“giờ này tuần trước”), LightGBM/XGBoost, LSTM/GRU. Phát hiện bất thường bằng phần dư + ngưỡng và Isolation Forest. Đánh giá bằng MAE, RMSE, MAPE, chia dữ liệu theo thời gian.",
         "en": "Baseline (“same hour last week”), LightGBM/XGBoost, LSTM/GRU. Anomaly detection with residuals + thresholds and Isolation Forest. Evaluated with MAE, RMSE and MAPE on a time-based split."
       },
-      "stack": ["Python", "LightGBM", "PyTorch", "FastAPI", "Docker", "Streamlit"],
+      "stack": [
+        "Python",
+        "LightGBM",
+        "PyTorch",
+        "FastAPI",
+        "Docker",
+        "Streamlit"
+      ],
       "result": "",
       "github": "",
       "demo": ""

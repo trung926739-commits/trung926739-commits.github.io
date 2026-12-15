@@ -18,9 +18,18 @@
     "vi": "Kỹ thuật Điện tử - Viễn thông",
     "en": "Electronics and Telecommunications Engineering"
   },
-  "years": { "start": 2026, "end": 2030 },
-  "location": { "vi": "TP. Hồ Chí Minh", "en": "Ho Chi Minh City" },
-  "focus": { "vi": "AI cho mạng viễn thông", "en": "AI for telecom networks" },
+  "years": {
+    "start": 2026,
+    "end": 2030
+  },
+  "location": {
+    "vi": "TP. Hồ Chí Minh",
+    "en": "Ho Chi Minh City"
+  },
+  "focus": {
+    "vi": "AI cho mạng viễn thông",
+    "en": "AI for telecom networks"
+  },
   "about": {
     "vi": [
       "Mạng di động tạo ra rất nhiều dữ liệu mỗi phút. Tôi muốn dùng AI để biến dữ liệu đó thành mạng ổn định hơn và tiết kiệm năng lượng hơn.",
@@ -33,13 +42,32 @@
   },
   "_ghi_chu_interests": "icon chỉ dùng 1 trong 4: forecast, alert, energy, assistant",
   "interests": [
-    { "icon": "forecast", "vi": "Dự báo lưu lượng mạng", "en": "Traffic forecasting" },
-    { "icon": "alert", "vi": "Phát hiện sự cố sớm", "en": "Early fault detection" },
-    { "icon": "energy", "vi": "Tiết kiệm năng lượng trạm", "en": "Base station energy saving" },
-    { "icon": "assistant", "vi": "Trợ lý AI vận hành mạng", "en": "AI assistants for network ops" }
+    {
+      "icon": "forecast",
+      "vi": "Dự báo lưu lượng mạng",
+      "en": "Traffic forecasting"
+    },
+    {
+      "icon": "alert",
+      "vi": "Phát hiện sự cố sớm",
+      "en": "Early fault detection"
+    },
+    {
+      "icon": "energy",
+      "vi": "Tiết kiệm năng lượng trạm",
+      "en": "Base station energy saving"
+    },
+    {
+      "icon": "assistant",
+      "vi": "Trợ lý AI vận hành mạng",
+      "en": "AI assistants for network ops"
+    }
   ],
   "email": "trung926739@gmail.com",
   "github": "https://github.com/trung926739-commits",
   "linkedin": "",
-  "cv": ""
+  "cv": "",
+  "website": "https://trungbuilds.id.vn",
+  "_ghi_chu_facebook": "Dán link trang Facebook cá nhân vào \"facebook\", ví dụ https://www.facebook.com/ten.cua.ban",
+  "facebook": ""
 }

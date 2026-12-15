@@ -114,7 +114,6 @@
     const parts = p.name.split(" ");
     const last = parts.splice(-2).join(" ");
     $("name").innerHTML = `${esc(parts.join(" "))}<br>${esc(last)}`;
-    $("mono").textContent = p.initials;
     $("brandName").textContent = p.name;
     $("status").textContent = tr(p.status);
     $("tagline").textContent = tr(p.tagline);
@@ -222,15 +221,15 @@
       : `<span class="todo">${esc(label)}: ${esc(t("noLink"))}</span>`;
     $("projectList").innerHTML = C.projects.projects.map((p, i) => `
       <article class="proj">
-        <div class="pvis"><svg data-visual="${esc(p.visual || "")}" data-i="${i}" aria-hidden="true"></svg><span class="cap">${esc(t("illus"))}</span></div>
+        <div class="pvis${p.image ? " has-img" : ""}">${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy">` : ""}<svg data-visual="${esc(p.visual || "")}" data-i="${i}" aria-hidden="true"></svg>${p.visual === "forecast" ? `<span class="cap">${esc(t("illus"))}</span>` : ""}</div>
         <div class="pbody">
           <div>${badge(p.status)}</div>
           <h3>${esc(tr(p.title))}</h3>
           <p>${esc(tr(p.summary))}</p>
           <dl class="pfacts">${(p.facts || []).map(f => `<div><dt>${esc(tr(f.k))}</dt><dd>${esc(tr(f.v))}</dd></div>`).join("")}</dl>
           <div class="chips">${p.stack.map(s => `<span>${esc(s)}</span>`).join("")}</div>
-          <div class="plinks">${link(p.github, t("pCode"))}${link(p.demo, t("pDemo"))}</div>
-          <details>
+          <div class="plinks">${p.links ? p.links.map(l => link(l.url, tr(l.label))).join("") : link(p.github, t("pCode")) + link(p.demo, t("pDemo"))}</div>
+          ${p.problem ? `<details>
             <summary>${esc(t("details"))}</summary>
             <div class="pdetail">
               <p><b>${esc(t("pProblem"))}</b>${esc(tr(p.problem))}</p>
@@ -238,7 +237,7 @@
               <p><b>${esc(t("pMethod"))}</b>${esc(tr(p.method))}</p>
               <p><b>${esc(t("pResult"))}</b>${tr(p.result) ? esc(tr(p.result)) : `<span class="todo">${esc(t("noResult"))}</span>`}</p>
             </div>
-          </details>
+          </details>` : ""}
         </div>
       </article>`).join("");
     document.querySelectorAll(".pvis svg").forEach(s => visRO.observe(s));
@@ -265,19 +264,19 @@
       up += `${h === NOW ? "M" : "L"}${x(h).toFixed(1)} ${y(v + w).toFixed(1)} `;
       lo = `L${x(h).toFixed(1)} ${y(v - w).toFixed(1)} ` + lo;
     }
-    const txt = (tx, ty, str, col = "#a1a1aa", anchor = "start") => `<text x="${tx}" y="${ty}" font-size="13" font-family="Inter,sans-serif" fill="${col}" text-anchor="${anchor}">${esc(str)}</text>`;
+    const txt = (tx, ty, str, col = "#8fb3c7", anchor = "start") => `<text x="${tx}" y="${ty}" font-size="13" font-family="Inter,sans-serif" fill="${col}" text-anchor="${anchor}">${esc(str)}</text>`;
     let g = "";
     for (let d = 1; d <= 4; d++) g += `<line x1="${x(d * 24)}" x2="${x(d * 24)}" y1="${m.t}" y2="${H - m.b}" stroke="#fff" stroke-opacity=".07"/>`;
-    g += `<path d="${path(0, NOW, h => series[h])} L${x(NOW)} ${y(0)} L${x(0)} ${y(0)}Z" fill="#fff" fill-opacity=".08"/>`;
-    g += `<path d="${path(0, NOW, h => series[h])}" fill="none" stroke="#e4e4e7" stroke-width="2"/>`;
-    g += `<path d="${up}${lo}Z" fill="#fff" fill-opacity=".1"/>`;
-    g += `<path d="${path(NOW, HOURS, traffic)}" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 5"/>`;
+    g += `<path d="${path(0, NOW, h => series[h])} L${x(NOW)} ${y(0)} L${x(0)} ${y(0)}Z" fill="#5fd4f5" fill-opacity=".1"/>`;
+    g += `<path d="${path(0, NOW, h => series[h])}" fill="none" stroke="#5fd4f5" stroke-width="2"/>`;
+    g += `<path d="${up}${lo}Z" fill="#8f9bff" fill-opacity=".16"/>`;
+    g += `<path d="${path(NOW, HOURS, traffic)}" fill="none" stroke="#a9b4ff" stroke-width="2" stroke-dasharray="5 5"/>`;
     g += `<line x1="${x(NOW)}" x2="${x(NOW)}" y1="${m.t - 14}" y2="${H - m.b}" stroke="#fff" stroke-opacity=".5"/>`;
     const ax = x(ANOM), ay = y(series[ANOM]);
-    g += `<circle cx="${ax}" cy="${ay}" r="12" fill="none" stroke="#e10600" stroke-width="2"/><circle cx="${ax}" cy="${ay}" r="4.5" fill="#e10600"/>`;
+    g += `<circle cx="${ax}" cy="${ay}" r="12" fill="none" stroke="#b18cff" stroke-width="2"/><circle cx="${ax}" cy="${ay}" r="4.5" fill="#b18cff"/>`;
     g += txt(m.l, 26, t("cHistory"));
     g += txt(x(NOW) + 8, 26, t("cNow"), "#fff");
-    g += txt(ax + 18, ay + 4, t("cAnomaly"), "#ff4d45");
+    g += txt(ax + 18, ay + 4, t("cAnomaly"), "#c9b0ff");
     if (!small) g += txt(W - m.r + 8, y(traffic(HOURS)) + 4, t("cForecast"), "#fff");
     s.innerHTML = g;
   }
@@ -287,11 +286,62 @@
     let g = "";
     for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
       const v = (Math.sin(i * 1.3) + Math.cos(j * 0.9) + 2) / 4;
-      g += `<rect x="${W / 2 - n * c / 2 + i * c}" y="${H / 2 - n * c / 2 + j * c}" width="${c - 2}" height="${c - 2}" fill="#fff" fill-opacity="${(v * .5).toFixed(2)}"/>`;
+      g += `<rect x="${W / 2 - n * c / 2 + i * c}" y="${H / 2 - n * c / 2 + j * c}" width="${c - 2}" height="${c - 2}" fill="#5fd4f5" fill-opacity="${(v * .45).toFixed(2)}"/>`;
     }
     s.innerHTML = g;
   }
-  const drawVisual = s => s.dataset.visual === "forecast" ? drawForecast(s) : drawGrid(s);
+  /* Các hình minh hoạ cùng bộ màu với ảnh Circuit T: cyan #5fd4f5, xanh #6aa8ff, tím #a98bff.
+     Vẽ trong khung 400×300 rồi co giãn theo khung thật (preserveAspectRatio). */
+  const GLOW = '<defs><filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>';
+  const fixed = (s, body) => { s.setAttribute("viewBox", "0 0 400 300"); s.setAttribute("preserveAspectRatio", "xMidYMid meet"); s.innerHTML = GLOW + body; };
+  // Cẩm nang: cuốn sách mở, trang phải là các dòng prompt
+  function drawHandbook(s) {
+    let g = `<rect x="70" y="58" width="260" height="184" rx="10" fill="#0d2234" stroke="#5fd4f5" stroke-opacity=".5"/>`;
+    g += `<line x1="200" y1="58" x2="200" y2="242" stroke="#5fd4f5" stroke-opacity=".5"/>`;
+    g += `<text x="135" y="140" text-anchor="middle" font-family="Montserrat,Inter,sans-serif" font-weight="800" font-size="50" fill="#5fd4f5" filter="url(#gl)">200</text>`;
+    g += `<text x="135" y="170" text-anchor="middle" font-family="Montserrat,Inter,sans-serif" font-weight="700" font-size="15" letter-spacing="4" fill="#cfe9f7">PROMPT AI</text>`;
+    for (let i = 0; i < 7; i++) {
+      const y = 90 + i * 21, w = [92, 70, 100, 60, 88, 76, 50][i];
+      g += `<circle cx="222" cy="${y}" r="3" fill="${i % 3 === 2 ? "#a98bff" : "#5fd4f5"}"/><rect x="232" y="${y - 3}" width="${w}" height="6" rx="3" fill="#6aa8ff" fill-opacity="${.35 + (i % 2) * .2}"/>`;
+    }
+    fixed(s, g);
+  }
+  // App Mâm: điện thoại với vòng calo
+  function drawApp(s) {
+    let g = `<rect x="140" y="30" width="120" height="240" rx="20" fill="#0d2234" stroke="#6aa8ff" stroke-opacity=".7" stroke-width="2"/><rect x="180" y="40" width="40" height="5" rx="2.5" fill="#6aa8ff" fill-opacity=".5"/>`;
+    const C = 2 * Math.PI * 38;
+    g += `<circle cx="200" cy="120" r="38" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="10"/>`;
+    g += `<circle cx="200" cy="120" r="38" fill="none" stroke="#5fd4f5" stroke-width="10" stroke-linecap="round" stroke-dasharray="${(C * .68).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 200 120)" filter="url(#gl)"/>`;
+    g += `<text x="200" y="126" text-anchor="middle" font-family="Montserrat,Inter,sans-serif" font-weight="800" font-size="18" fill="#eaf6ff">kcal</text>`;
+    [["#5fd4f5", .8], ["#6aa8ff", .55], ["#a98bff", .4]].forEach(([c, w], i) => {
+      g += `<rect x="158" y="${180 + i * 24}" width="84" height="8" rx="4" fill="#fff" fill-opacity=".07"/><rect x="158" y="${180 + i * 24}" width="${84 * w}" height="8" rx="4" fill="${c}"/>`;
+    });
+    fixed(s, g);
+  }
+  // Trò chơi ôn tập: lưới thẻ lật, một thẻ đang sáng
+  function drawGame(s) {
+    let g = "";
+    const L = ["A", "B", "C", "?", "Hi", "★", "ABC", "?"];
+    L.forEach((l, i) => {
+      const x = 74 + (i % 4) * 66, y = 80 + Math.floor(i / 4) * 80, on = i === 5;
+      g += `<rect x="${x}" y="${y}" width="56" height="68" rx="9" fill="${on ? "#1b3550" : "#0d2234"}" stroke="${on ? "#a98bff" : "#5fd4f5"}" stroke-opacity="${on ? 1 : .45}" ${on ? 'filter="url(#gl)"' : ""}/>`;
+      g += `<text x="${x + 28}" y="${y + 42}" text-anchor="middle" font-family="Montserrat,Inter,sans-serif" font-weight="800" font-size="${l.length > 2 ? 15 : 22}" fill="${on ? "#d9c9ff" : "#9fdcf2"}">${l}</text>`;
+    });
+    fixed(s, g);
+  }
+  // Trang web này: cửa sổ trình duyệt có logo chữ T mạch điện
+  function drawWeb(s) {
+    let g = `<rect x="50" y="50" width="300" height="200" rx="12" fill="#0d2234" stroke="#6aa8ff" stroke-opacity=".6"/><line x1="50" y1="76" x2="350" y2="76" stroke="#6aa8ff" stroke-opacity=".4"/>`;
+    ["#5fd4f5", "#6aa8ff", "#a98bff"].forEach((c, i) => { g += `<circle cx="${68 + i * 14}" cy="63" r="4" fill="${c}"/>`; });
+    g += `<rect x="120" y="56" width="170" height="14" rx="7" fill="#fff" fill-opacity=".06"/><text x="205" y="67" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#9fdcf2">trungbuilds.id.vn</text>`;
+    g += `<g filter="url(#gl)" stroke-linecap="round"><path d="M120 120H280" stroke="#5fd4f5" stroke-width="8"/><path d="M200 120V215" stroke="#8f9bff" stroke-width="8"/></g>`;
+    g += `<rect x="184" y="106" width="32" height="28" rx="6" fill="#0d2234" stroke="#5fd4f5" stroke-width="2"/><text x="200" y="125" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="800" font-size="11" fill="#fff">AI</text>`;
+    [120, 280].forEach(x => { g += `<circle cx="${x}" cy="120" r="8" fill="#07111c" stroke="#5fd4f5" stroke-width="3"/>`; });
+    g += `<circle cx="200" cy="218" r="8" fill="#07111c" stroke="#a98bff" stroke-width="3"/>`;
+    fixed(s, g);
+  }
+  const VISUALS = { forecast: drawForecast, handbook: drawHandbook, app: drawApp, game: drawGame, web: drawWeb };
+  const drawVisual = s => (VISUALS[s.dataset.visual] || drawGrid)(s);
   const visRO = new ResizeObserver(es => es.forEach(e => drawVisual(e.target)));
 
   /* ---------- 5. Lộ trình dạng biểu đồ Gantt ----------
@@ -371,6 +421,8 @@
       : `<div><b>${esc(label)}</b><span class="todo">${esc(t("todo"))}</span></div>`;
     $("links").innerHTML =
       (p.email ? `<div><b>Email</b><span>${esc(p.email)}</span></div>` : row("Email", "", "")) +
+      row("Facebook", p.facebook || "", (p.facebook || "").replace(/^https?:\/\/(www\.)?/, "")) +
+      row("Website", p.website || "", (p.website || "").replace(/^https?:\/\//, "")) +
       row("GitHub", p.github, p.github.replace(/^https?:\/\//, "")) +
       row("LinkedIn", p.linkedin, p.linkedin.replace(/^https?:\/\//, ""));
     $("copyright").textContent = `© ${new Date().getFullYear()} ${p.name} · ${tr(p.location)}`;
@@ -399,8 +451,9 @@
     light: "M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4",
     dark: "M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"
   };
-  let theme = (() => { try { return localStorage.getItem("theme"); } catch { return null; } })();
-  if (!THEMES.includes(theme)) theme = "auto";
+  // Giao diện Circuit T chỉ có nền tối, nút đổi sáng/tối được ẩn bằng CSS.
+  // Muốn bật lại chế độ tự động: đổi "dark" thành localStorage.getItem("theme").
+  let theme = "dark";
   function applyTheme() {
     if (theme === "auto") document.documentElement.removeAttribute("data-theme");
     else document.documentElement.setAttribute("data-theme", theme);
@@ -426,7 +479,6 @@
   });
 
   /* ---------- Khởi động ---------- */
-  drawTower();
   function renderAll() {
     renderUI(); applyTheme(); renderHero(); renderAbout(); renderSkills();
     renderProjects(); renderRoadmap(); renderAchievements(); renderContact();

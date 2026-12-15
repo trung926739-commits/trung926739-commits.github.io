@@ -5,18 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nguyễn Minh Trung</title>
   <meta name="description" content="Nguyễn Minh Trung, sinh viên Kỹ thuật Điện tử - Viễn thông tại PTIT, định hướng AI cho mạng viễn thông.">
+  <meta name="theme-color" content="#07111c">
+  <link rel="canonical" href="https://trungbuilds.id.vn/">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <!-- Ảnh và chữ hiện ra khi chia sẻ link lên Facebook / Zalo -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trungbuilds.id.vn/">
+  <meta property="og:title" content="Nguyễn Minh Trung · Electronics · Telecom · AI">
+  <meta property="og:description" content="Sinh viên Điện tử - Viễn thông PTIT. Dự án AI, cẩm nang 200 prompt, app Mâm và lộ trình 4 năm.">
+  <meta property="og:image" content="https://trungbuilds.id.vn/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <!-- ?v=3 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <!-- ?v=4 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
        (ở cả 2 chỗ) để trình duyệt của người xem tải file mới thay vì dùng bản cũ -->
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
   <!-- Thanh điều hướng: chữ trong các thẻ có data-ui sẽ được JS điền theo ngôn ngữ -->
   <nav aria-label="Chính">
     <div class="wrap">
-      <a class="brand" href="#top"><span class="mono" id="mono">MT</span><span id="brandName">Nguyễn Minh Trung</span></a>
+      <a class="brand" href="#top"><img class="mono" id="mono" src="img/logo.png" width="36" height="36" alt=""><span id="brandName">Nguyễn Minh Trung</span></a>
       <ul class="menu" id="menu">
         <li><a href="#about" data-ui="navAbout">Giới thiệu</a></li>
         <li><a href="#skills" data-ui="navSkills">Kỹ năng</a></li>
@@ -40,7 +53,7 @@
     </div>
   </nav>
 
-  <!-- 1. HERO: chữ bên trái, hình trạm phát sóng bên phải -->
+  <!-- 1. HERO: chữ bên trái, ảnh đại diện bên phải -->
   <header class="hero" id="top">
     <div class="wrap hgrid">
       <div class="htext">
@@ -52,8 +65,10 @@
           <a class="btn sec" href="#contact" data-ui="ctaContact">Liên hệ</a>
         </div>
       </div>
-      <!-- Hình minh hoạ do JS vẽ: trạm phát sóng, sóng vô tuyến và lưới ô mạng -->
-      <div class="tower"><svg id="towerArt" viewBox="0 0 520 520" preserveAspectRatio="xMidYMax meet" aria-hidden="true"></svg></div>
+      <!-- Ảnh đại diện Facebook "Circuit T" -->
+      <figure class="avatar">
+        <img src="img/avatar.jpg" width="720" height="720" alt="Ảnh đại diện Circuit T của Nguyễn Minh Trung: chữ T dạng mạch điện với chip AI">
+      </figure>
     </div>
     <div class="wrap facts" id="facts"></div>
   </header>
@@ -132,6 +147,6 @@
 
   <p class="loaderr" id="loadErr" hidden></p>
 
-  <script src="js/main.js?v=3"></script>
+  <script src="js/main.js?v=4"></script>
 </body>
 </html>

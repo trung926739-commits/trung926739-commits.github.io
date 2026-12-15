@@ -190,3 +190,19 @@ Chỉ làm một lần:
 5. Đợi 1–2 phút, mở https://trung926739-commits.github.io
 
 Vì tên repository có dạng `tên-tài-khoản.github.io`, trang sẽ nằm ngay ở địa chỉ gốc, không có đuôi phía sau.
+
+## Cập nhật 12/2026: giao diện Circuit T và tên miền riêng
+
+- **Giao diện**: khối "GIAO DIỆN CIRCUIT T" ở cuối `css/style.css` ghi đè tông đen – đỏ cũ. Xoá khối đó là quay lại bản cũ.
+- **Ảnh**: `img/avatar.jpg` (ảnh đại diện ở đầu trang), `img/logo.png` (logo trên menu), `img/og.jpg` (ảnh hiện ra khi chia sẻ link lên Facebook/Zalo), `img/favicon.png`.
+  Đổi ảnh thì giữ nguyên tên file.
+- **Dự án** (`content/projects.json`):
+  - `visual`: `forecast`, `handbook`, `app`, `game`, `web`, hoặc `""` (lưới mặc định).
+  - `image`: đường dẫn ảnh thật, ví dụ `"img/bia-camnang.jpg"`, sẽ thay hình vẽ.
+  - `links`: các nút riêng, ví dụ `[{"label":{"vi":"Tải PDF","en":"Download PDF"},"url":"camnang/"}]`.
+  - Không có `problem` thì phần "Chi tiết kỹ thuật" tự ẩn.
+- **Liên hệ** (`content/profile.json`): điền `facebook` để hiện link trang Facebook.
+- **Link ngắn** `trungbuilds.id.vn/camnang`: sửa link Drive trong `camnang/index.html` (2 chỗ).
+- **Tên miền**: file `CNAME` chứa `trungbuilds.id.vn`. DNS ở Tenten:
+  - 4 bản ghi A cho `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+  - CNAME cho `www` → `trung926739-commits.github.io`

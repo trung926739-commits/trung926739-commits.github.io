@@ -1,4 +1,31 @@
 {
   "_ghi_chu": "Thêm cuộc thi, chứng chỉ, thực tập khi có thật. Mỗi mục: { \"title\": {\"vi\":\"\",\"en\":\"\"}, \"type\": \"competition|certificate|internship|activity\", \"date\": \"2027-05\", \"desc\": {\"vi\":\"\",\"en\":\"\"}, \"link\": \"\" }",
-  "items": []
+  "items": [
+    {
+      "title": {
+        "vi": "Phát hành “Cẩm nang 200 Prompt AI thực chiến”",
+        "en": "Released “200 practical AI prompts” handbook"
+      },
+      "type": "activity",
+      "date": "2026-12",
+      "desc": {
+        "vi": "Tự biên soạn và chia sẻ miễn phí trên Facebook.",
+        "en": "Written by me and shared for free on Facebook."
+      },
+      "link": "https://trungbuilds.id.vn/camnang"
+    },
+    {
+      "title": {
+        "vi": "Ra mắt trang web trungbuilds.id.vn",
+        "en": "Launched trungbuilds.id.vn"
+      },
+      "type": "activity",
+      "date": "2026-12",
+      "desc": {
+        "vi": "Đưa portfolio lên tên miền riêng.",
+        "en": "Moved my portfolio to its own domain."
+      },
+      "link": "https://trungbuilds.id.vn"
+    }
+  ]
 }
