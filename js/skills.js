@@ -22,11 +22,16 @@
   const state = { vendor: "all", cat: "all", target: "claude", q: "", sort: "pick" };
 
   // Câu lệnh để dán cho trợ lý AI: tự tải đúng thư mục skill từ GitHub về máy
+  // (Giống hệt câu lệnh trên trang chi tiết, do tools/build_skill_pages.py tạo)
   const prompt = it =>
-    `Hãy cài giúp tôi skill mã nguồn mở "${it.name}" cho ${TARGETS[state.target]}.\n` +
-    `Nguồn: ${it.url}\n` +
-    `Tải đúng thư mục chứa file SKILL.md ở link trên vào ${DIRS[state.target]}/${it.name}/ (giữ nguyên các file đi kèm), ` +
-    `đọc qua SKILL.md để báo tôi skill này làm gì và có cần cài thêm gì không, rồi xác nhận khi xong.`;
+    `Cài giúp tôi skill mã nguồn mở "${it.name}" cho ${TARGETS[state.target]} ` +
+    `(${it.authorName}, giấy phép ${it.license || "xem trong repo"}).\n` +
+    `Nguồn: ${it.url}\n\n` +
+    `Làm theo thứ tự:\n` +
+    `1. Chỉ tải thư mục ở đường dẫn trên (thư mục có file SKILL.md). Không tải cả kho, không chạy script nào trong lúc cài.\n` +
+    `2. Lưu vào ${DIRS[state.target]}/${it.name}/ và giữ nguyên các file đi kèm.\n` +
+    `3. Đọc SKILL.md rồi tóm tắt cho tôi bằng tiếng Việt: skill dùng để làm gì, gọi nó ra thế nào, có cần cài thêm gì không.\n\n` +
+    `Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự viết một skill khác thay thế.`;
 
   function chips(el, entries, key, counts) {
     el.innerHTML = entries.map(([k, label]) =>
@@ -66,28 +71,31 @@
     $("skGrid").innerHTML = L.length ? L.map(it => `
       <article class="sk-card">
         <div class="sk-top"><span class="sk-cat">${esc(DATA.categories[it.cat])}</span><span class="sk-v ${esc(it.vendor)}">${esc(VENDORS[it.vendor])}</span></div>
-        <h3>${esc(it.title)}</h3>
+        <h3><a href="${esc(it.id)}/">${esc(it.title)}</a></h3>
         <p>${esc(it.desc)}</p>
         <dl class="sk-meta">
-          <div><dt>Tác giả</dt><dd><a href="https://github.com/${esc(it.author)}" target="_blank" rel="noopener">${esc(it.author)}</a></dd></div>
+          <div><dt>Tác giả</dt><dd>${esc(it.authorName)}</dd></div>
           <div><dt>Skill</dt><dd><code>${esc(it.name)}</code></dd></div>
           <div><dt>Giấy phép</dt><dd>${it.license ? esc(it.license) : `<a href="${esc(it.skillMd)}" target="_blank" rel="noopener">Xem trong repo</a>`}</dd></div>
         </dl>
         <div class="sk-foot">
           <a class="sk-stars" href="https://github.com/${esc(it.repo)}/stargazers" target="_blank" rel="noopener" title="Số sao GitHub của repo ${esc(it.repo)}">${STAR}<b>${num(it.stars)}</b><span>sao GitHub</span></a>
           <div class="sk-act">
-            <a class="btn sec sm" href="${esc(it.url)}" target="_blank" rel="noopener">Xem nguồn</a>
-            <button type="button" class="btn pri sm" data-copy="${esc(it.id)}">Lấy prompt cài</button>
+            <a class="btn sec sm" href="${esc(it.id)}/">Chi tiết</a>
+            <button type="button" class="btn pri sm" data-copy="${esc(it.id)}">Chép prompt</button>
           </div>
         </div>
       </article>`).join("")
       : `<div class="empty"><div><b>Không có skill nào khớp.</b><p>Thử từ khoá khác hoặc chọn "Tất cả" ở bộ lọc.</p></div></div>`;
   }
 
-  let toastT;
-  function toast(msg) {
-    const t = $("toast"); t.textContent = msg; t.classList.add("on");
-    clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("on"), 2600);
+  // Phản hồi ngay trên nút: "Đã chép ✓" trong 1,8 giây rồi trở lại
+  function flash(btn, ok) {
+    if (!btn.dataset.label) btn.dataset.label = btn.textContent;
+    btn.textContent = ok ? "Đã chép ✓" : "Không chép được";
+    btn.classList.toggle("done", ok);
+    clearTimeout(btn._t);
+    btn._t = setTimeout(() => { btn.textContent = btn.dataset.label; btn.classList.remove("done"); }, 1800);
   }
   async function copy(text) {
     try { await navigator.clipboard.writeText(text); return true; }
@@ -102,8 +110,7 @@
   $("skGrid").addEventListener("click", async e => {
     const b = e.target.closest("[data-copy]"); if (!b) return;
     const it = DATA.items.find(x => x.id === b.dataset.copy);
-    const ok = await copy(prompt(it));
-    toast(ok ? `Đã chép prompt cài "${it.name}" cho ${TARGETS[state.target]}. Dán vào cuộc trò chuyện là xong.` : "Trình duyệt chặn chép tự động. Hãy mở Xem nguồn và cài thủ công.");
+    flash(b, await copy(prompt(it)));
   });
   let qt;
   $("skQ").addEventListener("input", e => { clearTimeout(qt); qt = setTimeout(() => { state.q = e.target.value; render(); }, 120); });

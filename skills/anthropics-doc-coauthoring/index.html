@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cùng AI viết tài liệu · Skill miễn phí · Nguyễn Minh Trung</title>
+  <meta name="description" content="Cùng AI viết tài liệu: Quy trình từng bước để viết đề xuất, tài liệu kỹ thuật, bản mô tả cùng AI mà không bị lan man. Skill miễn phí của Anthropic.">
+  <meta name="theme-color" content="#050a12">
+  <link rel="canonical" href="https://trungbuilds.id.vn/skills/anthropics-doc-coauthoring/">
+  <link rel="icon" type="image/png" sizes="48x48" href="../../img/favicon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cùng AI viết tài liệu · skill AI miễn phí">
+  <meta property="og:description" content="Cùng AI viết tài liệu: Quy trình từng bước để viết đề xuất, tài liệu kỹ thuật, bản mô tả cùng AI mà không bị lan man. Skill miễn phí của Anthropic.">
+  <meta property="og:image" content="https://trungbuilds.id.vn/img/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css?v=18">
+</head>
+<body class="skills-page">
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <nav aria-label="Chính">
+    <div class="wrap">
+      <a class="brand" href="../../"><img class="mono" src="../../img/logo.png" width="34" height="34" alt=""><span id="brandName">Nguyễn Minh Trung</span></a>
+      <ul class="menu" id="menu">
+        <li><a href="../../#about">Giới thiệu</a></li>
+        <li><a href="../../#projects">Dự án</a></li>
+        <li><a href="../" aria-current="page">Skill miễn phí</a></li>
+        <li><a href="../../camnang/">Cẩm nang</a></li>
+      </ul>
+      <div class="tools">
+        <a class="btn pri sm navcta" href="../../#contact">Liên hệ</a>
+        <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="band sd">
+    <div class="wrap">
+      <a class="sd-back" href="../"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg>Tất cả skill miễn phí</a>
+      <div class="sd-grid">
+        <div class="sd-body">
+          <header class="sd-head">
+            <p class="sd-cat">Văn phòng &amp; tài liệu</p>
+            <h1>Cùng AI viết tài liệu</h1>
+            <p class="sd-lead">Quy trình từng bước để viết đề xuất, tài liệu kỹ thuật, bản mô tả cùng AI mà không bị lan man.</p>
+            <div class="sd-tags"><span class="sd-free">Miễn phí</span><span>Skill <code>doc-coauthoring</code></span><span class="sk-v anthropic">Anthropic · Claude</span><span>Dùng với Claude Code, Codex</span></div>
+          </header>
+
+          <section class="sd-box" aria-labelledby="h-prompt">
+            <div class="sd-box-head">
+              <h2 id="h-prompt">Prompt cài</h2>
+              <div class="sd-tabs" role="group" aria-label="Cài cho">
+                <button type="button" data-t="claude" aria-pressed="true">Claude Code</button>
+                <button type="button" data-t="codex" aria-pressed="false">Codex</button>
+              </div>
+            </div>
+            <pre class="sd-prompt" data-target="claude">Cài giúp tôi skill mã nguồn mở &quot;doc-coauthoring&quot; cho Claude Code (Anthropic, giấy phép xem trong repo).
+Nguồn: https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring
+
+Làm theo thứ tự:
+1. Chỉ tải thư mục ở đường dẫn trên (thư mục có file SKILL.md). Không tải cả kho, không chạy script nào trong lúc cài.
+2. Lưu vào ~/.claude/skills/doc-coauthoring/ và giữ nguyên các file đi kèm.
+3. Đọc SKILL.md rồi tóm tắt cho tôi bằng tiếng Việt: skill dùng để làm gì, gọi nó ra thế nào, có cần cài thêm gì không.
+
+Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự viết một skill khác thay thế.</pre><pre class="sd-prompt" data-target="codex" hidden>Cài giúp tôi skill mã nguồn mở &quot;doc-coauthoring&quot; cho Codex (Anthropic, giấy phép xem trong repo).
+Nguồn: https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring
+
+Làm theo thứ tự:
+1. Chỉ tải thư mục ở đường dẫn trên (thư mục có file SKILL.md). Không tải cả kho, không chạy script nào trong lúc cài.
+2. Lưu vào ~/.codex/skills/doc-coauthoring/ và giữ nguyên các file đi kèm.
+3. Đọc SKILL.md rồi tóm tắt cho tôi bằng tiếng Việt: skill dùng để làm gì, gọi nó ra thế nào, có cần cài thêm gì không.
+
+Nếu không tải được, hãy báo lỗi và dừng lại, đừng tự viết một skill khác thay thế.</pre>
+            <div class="sd-box-foot"><span>Chép rồi dán vào cuộc trò chuyện với trợ lý.</span><button type="button" class="btn pri sm sd-copy">Chép prompt</button></div>
+          </section>
+          <p class="sd-warn">Skill do bên thứ ba viết. Nên xem qua <a href="https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> trước khi cho AI làm việc với dữ liệu quan trọng.</p>
+
+          <section class="sd-sec" aria-labelledby="h-orig">
+            <h2 id="h-orig">Tác giả mô tả skill này</h2>
+            <blockquote lang="en"><p>Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.</p><footer>Trích từ <a href="https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md" target="_blank" rel="noopener">SKILL.md</a> của Anthropic</footer></blockquote>
+          </section>
+
+          <section class="sd-sec" aria-labelledby="h-files">
+            <h2 id="h-files">Trong thư mục skill có gì</h2>
+            <p class="sd-sub">1 file. AI đọc SKILL.md trước, các file còn lại là hướng dẫn phụ, mẫu hoặc script đi kèm.</p>
+            <ul class="sd-files"><li><code>SKILL.md</code></li></ul>
+          </section>
+
+          <section class="sd-sec" aria-labelledby="h-manual">
+            <h2 id="h-manual">Tự cài bằng tay</h2>
+            <ol class="sd-steps">
+              <li>Mở <a href="https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring" target="_blank" rel="noopener">thư mục skill trên GitHub</a> và tải toàn bộ thư mục đó về máy.</li>
+              <li>Chép thư mục vào <code>~/.claude/skills/doc-coauthoring/</code> nếu dùng Claude Code, hoặc <code>~/.codex/skills/doc-coauthoring/</code> nếu dùng Codex.</li>
+              <li>Mở phiên làm việc mới. Trợ lý sẽ tự dùng skill khi yêu cầu của bạn khớp với mô tả.</li>
+            </ol>
+          </section>
+        </div>
+
+        <aside class="sd-side" aria-label="Thông tin skill">
+          <div class="sd-card">
+            <p class="sd-price">Miễn phí</p>
+            <dl>
+              <div><dt>Loại</dt><dd>Skill mã nguồn mở</dd></div>
+              <div><dt>Nguồn</dt><dd>Anthropic · Claude</dd></div>
+              <div><dt>Tác giả</dt><dd><a href="https://github.com/anthropics" target="_blank" rel="noopener">Anthropic</a></dd></div>
+              <div><dt>Giấy phép</dt><dd><a href="https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md" target="_blank" rel="noopener">Theo từng skill</a></dd></div>
+              <div><dt>Sao GitHub (cả kho)</dt><dd><a class="sk-stars" href="https://github.com/anthropics/skills/stargazers" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg><b>208.303</b></a></dd></div>
+              <div><dt>Kho mã</dt><dd><code>anthropics/skills</code></dd></div>
+            </dl>
+            <button type="button" class="btn pri sd-copy">Chép prompt cài</button>
+            <a class="btn sec" href="https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring" target="_blank" rel="noopener">Mã nguồn trên GitHub</a>
+            <p class="sd-date">Số sao lấy từ GitHub API ngày 15/12/2026.</p>
+          </div>
+        </aside>
+      </div>
+
+      <section class="sd-sec sd-related" aria-labelledby="h-rel">
+        <h2 id="h-rel">Skill cùng chủ đề</h2>
+        <div class="sd-rels"><a class="sd-rel" href="../hugohe3-ppt-master/"><span>Cộng đồng</span><b>Từ tài liệu ra PowerPoint sửa được</b><small>Biến tài liệu hoặc chủ đề thành file PPTX có hình khối gốc, sửa trực tiếp trong PowerPoint.</small></a><a class="sd-rel" href="../openai-notion-knowledge-capture/"><span>OpenAI · ChatGPT Codex</span><b>Lưu kiến thức vào Notion</b><small>Chuyển cuộc trò chuyện và ghi chú thành trang Notion có cấu trúc, dễ tìm lại.</small></a><a class="sd-rel" href="../openai-define-goal/"><span>OpenAI · ChatGPT Codex</span><b>Đặt mục tiêu rõ ràng trước khi làm</b><small>Giúp biến một yêu cầu mơ hồ thành mục tiêu cụ thể, đo được trước khi bắt tay vào việc.</small></a></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap"><span>© 2026 Nguyễn Minh Trung · TP. Hồ Chí Minh</span><a href="../">Tất cả skill miễn phí</a></div>
+  </footer>
+
+  <script src="../../js/bg.js?v=18"></script>
+  <script src="../../js/skill-page.js?v=18"></script>
+</body>
+</html>
