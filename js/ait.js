@@ -6,6 +6,7 @@
   const PAGE = 24;
   const REPO = "davila7/claude-code-templates";
   const RAW = "https://raw.githubusercontent.com/";
+  const DV = "21";   // tăng số này mỗi lần dựng lại dữ liệu để trình duyệt không dùng bản cũ
 
   const st = { items: [], meta: {}, type: "skill", q: "", cat: "", safe: "", sort: "pop", shown: PAGE, view: "list", trend: null, trType: "all" };
   const typeInfo = Object.fromEntries(TYPES.map(t => [t[0], { label: t[1], what: t[2], where: t[3] }]));
@@ -180,7 +181,7 @@
     $("drawer").focus();
     writeUrl(id, push);
     const enc = p.split("/").map(encodeURIComponent).join("/");
-    fetch(`data/c/${t}/${enc}.json`).then(r => { if (!r.ok) throw 0; return r.json(); })
+    fetch(`data/c/${t}/${enc}.json?v=${DV}`).then(r => { if (!r.ok) throw 0; return r.json(); })
       .then(d => { cur = d; renderDetail(d); })
       .catch(() => { $("dBody").innerHTML = `<p class="dr-load">Không tải được thành phần này. Thử tải lại trang.</p>`; });
   }
@@ -462,8 +463,8 @@
   $("q").value = st.q; $("safe").value = st.safe; $("sort").value = st.sort;
   bind();
   Promise.all([
-    fetch("data/index.json").then(r => r.json()),
-    fetch("data/trending.json").then(r => r.json()).catch(() => null)
+    fetch(`data/index.json?v=${DV}`).then(r => r.json()),
+    fetch(`data/trending.json?v=${DV}`).then(r => r.json()).catch(() => null)
   ]).then(([idx, tr]) => {
     st.items = idx.items; st.meta = idx.meta; st.trend = tr;
     renderStats(); showView();

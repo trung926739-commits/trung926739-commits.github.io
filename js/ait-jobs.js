@@ -54,7 +54,7 @@
     $("jMore").textContent = `Xem thêm (còn ${nf.format(l.length - st.shown)})`;
   }
 
-  fetch("../data/jobs.json").then(r => r.json()).then(d => {
+  fetch("../data/jobs.json?v=21").then(r => r.json()).then(d => {
     st.jobs = d.jobs;
     $("jDate").textContent = dateVi(d.updated);
     const tags = {}, srcs = {};
