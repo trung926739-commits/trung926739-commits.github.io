@@ -202,10 +202,21 @@ Vì tên repository có dạng `tên-tài-khoản.github.io`, trang sẽ nằm n
   - `links`: các nút riêng, ví dụ `[{"label":{"vi":"Tải PDF","en":"Download PDF"},"url":"camnang/"}]`.
   - Không có `problem` thì phần "Chi tiết kỹ thuật" tự ẩn.
 - **Liên hệ** (`content/profile.json`): điền `facebook` để hiện link trang Facebook.
-- **Link ngắn** `trungbuilds.id.vn/camnang`: sửa link Drive trong `camnang/index.html` (2 chỗ).
+- **Cẩm nang** `trungbuilds.id.vn/camnang`: xem mục "Cẩm nang 1000 prompt" bên dưới.
 - **Tên miền**: file `CNAME` chứa `trungbuilds.id.vn`. DNS ở Tenten:
   - 4 bản ghi A cho `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
   - CNAME cho `www` → `trung926739-commits.github.io`
+
+## Cẩm nang 1000 prompt (`/camnang/`)
+
+- **Sửa nội dung** ở `tools/camnang/src/01.txt` đến `20.txt`, mỗi file là một chương 50 prompt. Mỗi prompt gồm 3 dòng:
+  tên (`Tiếng Việt | English`), bản tiếng Việt, bản tiếng Anh. Phần người dùng tự điền đặt trong `[ngoặc vuông]`.
+- **Dựng lại** sau khi sửa: `python tools/camnang/build.py`. Lệnh này kiểm tra lỗi, rồi ghi `camnang/prompts.json` (dữ liệu trang web)
+  và `camnang/cam-nang-1000-prompt-ai.pdf` (in bằng Chrome hoặc Edge). Đừng sửa tay hai file đó.
+- Chỉ kiểm tra lỗi, không dựng: `python tools/camnang/build.py --check`.
+- Kiểm tra chép chữ trong PDF có đúng từng ký tự không: `python tools/camnang/verify.py` (cần gói `pypdfium2`).
+- Giao diện PDF: `tools/camnang/book.html`. Giao diện trang web: `camnang/index.html`, `css/camnang.css`, `js/camnang.js`.
+- Nút chép trong PDF mở `trungbuilds.id.vn/camnang/?p=<số>&l=vi|en`, nên đừng đổi thứ tự prompt sau khi đã phát hành.
 
 ## Trang Skill miễn phí (`/skills/`)
 

@@ -1,0 +1,212 @@
+# Quản lý, nhân sự và lãnh đạo | Management, HR and leadership
+> Tuyển đúng người, giao việc rõ, góp ý thẳng mà vẫn tử tế. | Hire well, delegate clearly, give honest and kind feedback.
+
+@ Tuyển dụng | Hiring
+
+Tin tuyển dụng nói thật | An honest job post
+Vị trí: [tên], nhóm [mô tả], lương [khoảng], nơi làm [địa điểm/từ xa]. Viết tin tuyển dụng dưới 350 chữ: công việc thật trong tuần đầu và sau 6 tháng, 4 yêu cầu bắt buộc, điều có thì tốt, điểm khó của việc này, quy trình ứng tuyển. Bỏ từ sáo rỗng như "năng động" và "chịu được áp lực". Không có yêu cầu phân biệt đối xử.
+Role: [title], team [describe], salary [range], location [place/remote]. Write a job post under 350 words: what the work looks like in week one and at 6 months, 4 must-haves, nice-to-haves, what is hard about it, the hiring process. Drop cliches like "dynamic" and "works under pressure". No discriminatory requirements.
+
+Xác định đúng người cần tuyển | Define who you really need
+Tôi muốn tuyển [vị trí] vì [vấn đề]. Trước khi đăng tin, hãy hỏi tôi: người này phải tạo ra kết quả gì sau 90 ngày, việc nào nhóm hiện tại có thể làm, kỹ năng nào dạy được. Sau đó viết bảng tiêu chí gồm bắt buộc, học được, không quan trọng. Nói thẳng nếu vấn đề của tôi không giải quyết được bằng tuyển người.
+I want to hire a [role] because of [problem]. Before posting, ask me what results this person must produce in 90 days, what the current team could do, and which skills can be taught. Then write a scorecard: must have, can learn, not important. Tell me plainly if hiring will not solve my problem.
+
+Bộ câu hỏi phỏng vấn theo năng lực | Competency interview questions
+Tuyển [vị trí], cần đánh giá: [4 năng lực]. Với mỗi năng lực viết 2 câu hỏi về việc ứng viên đã làm thật, 2 câu đào sâu, mô tả câu trả lời mức 1, 3 và 5. Mọi ứng viên được hỏi như nhau. Tránh câu hỏi về gia đình, tuổi, tôn giáo, sức khoẻ. Kèm phiếu chấm một trang.
+Hiring a [role] and assessing: [4 competencies]. For each, write 2 questions about what the candidate really did, 2 follow-ups, and descriptions of answers at levels 1, 3 and 5. Every candidate gets the same questions. Avoid family, age, religion and health. Add a one-page scoring sheet.
+
+Bài kiểm tra năng lực công bằng | A fair work sample test
+Thiết kế bài làm thử cho vị trí [vị trí], tối đa [số] giờ, sát với việc thật nhưng không phải việc miễn phí cho công ty. Gồm: đề bài, dữ liệu mẫu giả lập, tiêu chí chấm, điều ứng viên được hỏi, có được dùng AI hay không và cách khai báo. Nêu cách chấm ẩn tên để bớt thiên vị.
+Design a work sample test for [role] taking at most [number] hours, close to the real job but not free labor for the company. Include the brief, made-up sample data, scoring criteria, what candidates may ask, and whether AI is allowed and how to declare it. Explain how to score without names to reduce bias.
+
+Đọc hồ sơ theo tiêu chí | Screen CVs against criteria
+Tiêu chí tuyển: [dán]. Hồ sơ đã xoá tên và thông tin cá nhân: [dán]. Với từng tiêu chí, trích bằng chứng trong hồ sơ hoặc ghi "không thấy". Không suy đoán tuổi, giới tính, xuất thân. Không loại ai, chỉ nêu câu hỏi cần làm rõ khi phỏng vấn. Nhắc rằng quyết định cuối cùng là của con người.
+Hiring criteria: [paste]. CVs with names and personal details removed: [paste]. For each criterion, quote evidence from the CV or write "not found". Do not infer age, gender or background. Reject nobody; list questions to clarify in the interview. Remind me the final decision belongs to a human.
+
+Thư từ chối ứng viên tử tế | A kind rejection
+Ứng viên [vòng đã qua] không được chọn vì [lý do thật]. Viết thư dưới 130 chữ: báo kết quả ngay câu đầu, cảm ơn cụ thể một điểm họ làm tốt, một góp ý có ích nếu phù hợp, không hứa suông. Tạo 2 bản: cho người dừng ở vòng hồ sơ và cho người vào vòng cuối. Tránh câu mẫu khiến người ta thấy bị xem thường.
+The candidate reached [stage] and was not chosen because of [real reason]. Write under 130 words: the result in the first sentence, thanks for one specific strength, one useful piece of feedback if appropriate, no empty promises. Make 2 versions: rejected at CV stage and at the final round. Avoid stock phrases that feel dismissive.
+
+Thương lượng lương với ứng viên | Discuss an offer
+Ứng viên mong [số tiền], ngân sách của tôi [khoảng], người cùng vị trí đang nhận [khoảng]. Chuẩn bị cho buổi trao đổi: cách nói về toàn bộ quyền lợi, điểm nào linh hoạt được, câu trả lời khi họ có lời mời khác, giới hạn không vượt để công bằng với nhóm. Viết 3 câu mở lời chân thành và thư mời nhận việc dạng nháp.
+The candidate expects [amount], my budget is [range], and peers earn [range]. Prepare me: how to present the full package, what is flexible, how to respond to a competing offer, and the limit that keeps things fair to the team. Write 3 sincere opening lines and a draft offer letter.
+
+Ba mươi ngày đầu của người mới | The first 30 days
+Người mới vào vị trí [vị trí] ngày [ngày]. Lập kế hoạch 30 ngày: trước ngày đầu chuẩn bị gì, ngày 1, tuần 1, tuần 2 tới 4. Mỗi giai đoạn có người cần gặp, thứ cần học, một việc thật hoàn thành được. Thêm câu hỏi cho buổi trò chuyện ngày 7 và ngày 30. Đừng nhồi hết tài liệu vào ngày đầu.
+A new [role] starts on [date]. Plan 30 days: what to prepare beforehand, day 1, week 1, weeks 2 to 4. Each stage has people to meet, things to learn and one real task to finish. Add questions for check-ins on day 7 and day 30. Do not cram every document into the first day.
+
+Phỏng vấn người nghỉ việc | An exit interview
+[Vị trí] sắp nghỉ sau [thời gian]. Soạn buổi trò chuyện 30 phút: lời mở tạo an toàn, 8 câu hỏi về lúc họ bắt đầu nghĩ tới việc nghỉ, điều gì có thể giữ họ, điều nên giữ lại. Hướng dẫn tôi nghe mà không phân bua. Cho mẫu tổng hợp sau nhiều cuộc để tìm điểm chung mà không lộ danh tính.
+A [role] is leaving after [time]. Prepare a 30-minute talk: an opening that feels safe, 8 questions about when they first thought of leaving, what could have kept them, what we should keep. Coach me to listen without defending. Give a template to combine several interviews and find patterns without revealing identities.
+
+Kiểm tra quy trình tuyển dụng | Audit the hiring process
+Quy trình tuyển của tôi: [các bước, thời gian, số người qua mỗi vòng]. Tìm chỗ mất người giỏi, chỗ chậm, chỗ dễ thiên vị, vòng không giúp phân biệt ứng viên. Tính tỷ lệ qua từng vòng. Đề xuất bỏ hoặc gộp ít nhất một bước. Viết 5 câu khảo sát gửi ứng viên, kể cả người bị từ chối.
+My hiring process: [steps, duration, numbers passing each stage]. Find where good people drop out, where it is slow, where bias creeps in, and which stage does not separate candidates. Calculate pass rates. Suggest removing or merging at least one step. Write 5 survey questions for candidates, including rejected ones.
+
+@ Giao việc và phối hợp nhóm | Delegation and teamwork
+
+Giao việc để người ta tự làm được | Delegate so they can own it
+Tôi muốn giao [việc] cho [người, kinh nghiệm]. Viết lời giao việc: kết quả cần có, vì sao quan trọng, giới hạn, quyền tự quyết, nguồn lực, mốc kiểm tra, khi nào phải hỏi tôi. Không chỉ cách làm từng bước nếu họ đủ khả năng. Thêm 3 câu để kiểm tra họ hiểu đúng mà không giống hỏi bài.
+I want to delegate [task] to [person, experience]. Write the handover: required result, why it matters, limits, decision rights, resources, checkpoints, when to come to me. Do not dictate each step if they are capable. Add 3 questions that check understanding without sounding like a quiz.
+
+Tôi đang ôm việc quá nhiều | I am holding on to too much
+Việc tôi làm trong tuần: [liệt kê]. Nhóm có: [người, năng lực]. Phân loại: chỉ tôi làm được, giao được ngay, giao được sau khi hướng dẫn, nên bỏ. Với mỗi việc tôi đang giữ lại, hỏi tôi lý do thật. Lập kế hoạch 4 tuần chuyển giao 3 việc, có buổi kèm và mức sai sót chấp nhận được.
+My weekly tasks: [list]. My team: [people, abilities]. Sort them into: only I can do, can delegate now, can delegate after coaching, should be dropped. For each one I keep, ask my real reason. Plan a 4-week transfer of 3 tasks with coaching sessions and an acceptable level of mistakes.
+
+Buổi gặp riêng hằng tuần | A useful one-on-one
+Tôi gặp riêng [người, vai trò] mỗi [tuần/2 tuần], đang thành báo cáo tiến độ. Thiết kế lại buổi 30 phút: phần của họ trước, phần của tôi sau. Cho 15 câu hỏi chia theo công việc, vướng mắc, phát triển, cảm nhận về nhóm. Hướng dẫn ghi chú và theo lại điều đã hứa. Thêm cách nói khi họ luôn trả lời "vẫn ổn".
+I meet [person, role] every [week/2 weeks] and it has become a status report. Redesign the 30 minutes: their topics first, mine second. Give 15 questions on work, blockers, growth and feelings about the team. Show how to take notes and follow up on promises. Add what to say when they always answer "all fine".
+
+Bảng phân vai trong dự án | Clarify roles on a project
+Dự án [mô tả] có những người: [liệt kê]. Hay xảy ra chuyện [việc bị bỏ sót/làm trùng/chờ nhau]. Lập bảng cho từng đầu việc: ai làm, ai chịu trách nhiệm cuối cùng, ai cần hỏi ý kiến, ai chỉ cần biết. Mỗi việc chỉ một người chịu trách nhiệm. Chỉ ra người quá tải và việc chưa có chủ.
+Project [describe] involves: [list people]. We often see [missed work/duplicated work/waiting on each other]. For each piece of work, build a table: who does it, who is accountable, who is consulted, who is informed. Exactly one accountable person each. Point out who is overloaded and what has no owner.
+
+Nguyên tắc làm việc của nhóm | A team working agreement
+Nhóm [số] người, làm [tại chỗ/từ xa/kết hợp], đang vướng: [vấn đề]. Soạn 8 câu hỏi để cả nhóm cùng trả lời về giờ liên lạc, thời gian phản hồi, họp, cách phản đối ý kiến, khi trễ hạn. Dẫn buổi thảo luận 45 phút. Từ câu trả lời, viết bản thoả thuận một trang bằng lời của nhóm, có ngày xem lại.
+A team of [number] working [on site/remote/hybrid] struggles with: [issues]. Write 8 questions to answer together on contact hours, response time, meetings, how to disagree, and missed deadlines. Plan a 45-minute discussion. From the answers, write a one-page agreement in the team's own words with a review date.
+
+Họp rút kinh nghiệm của nhóm | Run a retrospective
+Nhóm vừa xong [dự án/giai đoạn], tâm trạng [mô tả]. Lên kịch bản họp 60 phút để nói thật mà không đổ lỗi: khởi động, thu ý viết riêng, gom nhóm, chọn 2 việc cải thiện, người chịu trách nhiệm. Chuẩn bị cách xử lý khi mọi người im lặng, khi một người nói át, khi chuyện thành công kích cá nhân.
+The team just finished [project/phase] and feels [describe]. Script a 60-minute meeting that is honest without blame: warm-up, silent writing, grouping, choosing 2 improvements, owners. Prepare me for silence, one dominant voice, and discussion turning into personal attacks.
+
+Ra quyết định khi nhóm bất đồng | Decide when the team disagrees
+Nhóm chia hai phe về [vấn đề]. Phe A: [lý lẽ]. Phe B: [lý lẽ]. Hãy tìm: họ bất đồng về dữ kiện, về ưu tiên hay về cách làm. Nêu dữ kiện nào sẽ khiến mỗi bên đổi ý. Đề xuất cách quyết: ai quyết, khi nào, theo tiêu chí gì. Viết lời thông báo quyết định sao cho bên không được chọn vẫn thấy được lắng nghe.
+The team is split on [issue]. Side A: [arguments]. Side B: [arguments]. Identify whether they disagree on facts, priorities or methods. Say which facts would change each side's mind. Propose how to decide: who, when, by what criteria. Write the announcement so the side not chosen still feels heard.
+
+Kế hoạch năng lực của nhóm | Plan team capacity
+Nhóm có: [người, giờ mỗi tuần]. Việc quý tới: [liệt kê kèm ước lượng]. Trừ ngày nghỉ, họp, việc phát sinh, tính năng lực thật rồi so với khối lượng. Chỉ ra tuần và người quá tải. Đưa 3 phương án: cắt phạm vi, dời hạn, thêm người, kèm hệ quả. Viết đoạn trình bày với cấp trên bằng con số, không bằng than phiền.
+Team: [people, hours a week]. Next quarter's work: [list with estimates]. Subtract leave, meetings and unplanned work, calculate real capacity and compare with the load. Show overloaded weeks and people. Offer 3 options: cut scope, move dates, add people, with consequences. Write a pitch to my boss based on numbers and not complaints.
+
+Hoạt động gắn kết không gượng | Team bonding people do not dread
+Nhóm [số] người, tính cách [mô tả], có người ngại đám đông, ngân sách [số tiền], thời gian [thời lượng]. Đề xuất 6 hoạt động gắn kết trong giờ làm, không bắt ai phải kể chuyện riêng tư hay uống rượu. Mỗi hoạt động: mục đích, cách làm, người không thích có thể tham gia ra sao. Chọn một và viết lời mời.
+A team of [number], personalities [describe], some uncomfortable in crowds, budget [amount], time [duration]. Suggest 6 bonding activities within working hours that never force anyone to share private matters or drink alcohol. For each: purpose, how it works, how reluctant people can join. Choose one and write the invitation.
+
+Truyền đạt mục tiêu cho cả nhóm | Make goals clear to everyone
+Mục tiêu của công ty: [dán]. Nhóm tôi làm [việc]. Dịch mục tiêu này thành 3 mục tiêu của nhóm, mỗi cái có số đo và việc sẽ dừng làm. Viết đoạn giải thích dưới 150 chữ để từng người thấy việc hằng ngày của mình liên quan ra sao. Thêm 5 câu mọi người sẽ thắc mắc trong bụng và câu trả lời thật.
+Company goals: [paste]. My team does [work]. Translate them into 3 team goals, each with a measure and something we will stop doing. Write an explanation under 150 words so everyone sees how daily work connects. Add 5 questions people will silently wonder about, with honest answers.
+
+@ Góp ý và phát triển con người | Feedback and growth
+
+Góp ý một việc cụ thể | Give specific feedback
+Chuyện xảy ra: [tình huống, hành động, hậu quả]. Người nhận: [vai trò, tính cách]. Giúp tôi chuẩn bị lời góp ý dưới 1 phút: nêu tình huống, việc tôi thấy, tác động, rồi hỏi góc nhìn của họ. Tách dữ kiện với suy diễn của tôi. Không bọc lời chê giữa hai lời khen. Viết thêm cách đáp khi họ phản ứng mạnh.
+What happened: [situation, behavior, effect]. Recipient: [role, personality]. Help me prepare feedback of under 1 minute: the situation, what I saw, the impact, then ask for their view. Separate facts from my interpretation. Do not hide criticism between two compliments. Add how to respond if they react strongly.
+
+Lời khen có trọng lượng | Praise that means something
+[Người] vừa làm tốt [việc]. Viết lời khen nói rõ: hành động nào, khó ở đâu, giúp được gì cho ai. Hai bản: nói riêng và nói trước nhóm. Dưới 60 chữ mỗi bản. Tránh "làm tốt lắm" và khen tính cách chung chung. Gợi ý khi nào nên khen riêng thay vì trước đám đông.
+[Person] did [work] well. Write praise that names the action, what was hard about it, and whom it helped. Two versions: in private and in front of the team, each under 60 words. Avoid "great job" and vague personality praise. Suggest when to praise privately and not publicly.
+
+Đánh giá hiệu suất cuối kỳ | A performance review
+Nhân viên [vai trò], kỳ [thời gian]. Mục tiêu và kết quả: [dán]. Ghi chú trong kỳ: [dán]. Viết bản đánh giá: thành quả có bằng chứng, 2 điểm cần cải thiện kèm ví dụ, kỳ vọng kỳ tới. Kiểm tra xem tôi có đang chỉ nhớ chuyện gần đây hoặc thiên vị không. Không có điều gì trong bản này được là bất ngờ với họ.
+Employee [role], period [time]. Goals and results: [paste]. Notes from the period: [paste]. Write a review: achievements with evidence, 2 areas to improve with examples, expectations ahead. Check whether I am remembering only recent events or showing bias. Nothing in it should surprise the employee.
+
+Tự đánh giá bản thân cho sếp đọc | Write my self-review
+Việc tôi đã làm trong kỳ: [liệt kê thô]. Tiêu chí của công ty: [dán]. Giúp tôi viết bản tự đánh giá: chọn 4 thành quả có tác động rõ, đổi từ "đã làm" sang "đã tạo ra", nêu thật một điều chưa tốt và cách tôi đang sửa. Chỗ nào thiếu số liệu thì hỏi tôi. Không phóng đại, không hạ thấp mình.
+What I did this period: [rough list]. Company criteria: [paste]. Help me write a self-review: choose 4 achievements with clear impact, move from "did" to "produced", honestly state one weakness and how I am fixing it. Ask me where numbers are missing. No exaggeration and no self-deprecation.
+
+Nói chuyện với người làm chưa đạt | Address underperformance
+[Vai trò] chưa đạt ở [điểm], đã kéo dài [thời gian], tôi đã nói [mô tả]. Giúp tôi tìm nguyên nhân: chưa rõ kỳ vọng, thiếu kỹ năng, thiếu công cụ, thiếu động lực hay có chuyện riêng. Soạn buổi trò chuyện và kế hoạch cải thiện 30 ngày có mục tiêu đo được và hỗ trợ từ tôi. Nhắc hỏi bộ phận nhân sự về quy định.
+A [role] is falling short on [issue] for [time]; I have said [describe]. Help me find the cause: unclear expectations, missing skills, tools, motivation or personal trouble. Prepare the conversation and a 30-day improvement plan with measurable goals and my support. Remind me to check HR rules.
+
+Lộ trình phát triển cho nhân viên | A growth plan for a team member
+[Người] đang là [vai trò], muốn trở thành [mong muốn], mạnh ở [điểm], yếu ở [điểm]. Lập kế hoạch 6 tháng: 2 kỹ năng ưu tiên, việc thật để luyện, người kèm, tài liệu, dấu hiệu tiến bộ. Phần lớn học qua việc làm. Viết câu hỏi để họ tự chọn hướng, tránh việc tôi áp ý mình.
+[Person] is a [role] who wants to become [aspiration], strong in [area], weak in [area]. Make a 6-month plan: 2 priority skills, real work to practise on, a mentor, resources, signs of progress. Most learning should come from doing. Write questions that let them choose the direction so I do not impose mine.
+
+Kèm cặp bằng câu hỏi | Coach with questions
+Nhân viên hỏi tôi: "[vấn đề họ đưa ra]". Tôi hay đưa luôn câu trả lời. Hãy viết chuỗi 7 câu hỏi giúp họ tự tìm ra: mục tiêu, thực tế, các lựa chọn, bước tiếp theo. Sau đó đóng vai nhân viên để tôi luyện, nhận xét sau mỗi câu của tôi. Nói khi nào nên thôi hỏi và đưa thẳng câu trả lời.
+An employee asks me: "[their problem]". I tend to give the answer right away. Write 7 questions that help them find it: goal, reality, options, next step. Then play the employee so I can practise, commenting after each of my lines. Say when I should stop asking and simply answer.
+
+Nhận góp ý mà không tự ái | Take feedback without getting defensive
+Tôi vừa nhận góp ý: "[dán nguyên văn]" từ [ai]. Cảm xúc lúc này: [mô tả]. Giúp tôi tách: phần đúng, phần sai, phần tôi chưa hiểu. Viết lời đáp cảm ơn và một câu hỏi để rõ thêm. Đề xuất một thay đổi nhỏ trong 2 tuần và cách cho họ thấy tôi đã nghe. Nói thật nếu tôi đang bào chữa.
+I just received this feedback: "[paste exact words]" from [whom]. I feel [describe]. Help me separate what is right, wrong and unclear. Write a thank-you reply with one clarifying question. Suggest one small change over 2 weeks and how to show them I listened. Be honest if I am making excuses.
+
+Hoà giải mâu thuẫn giữa hai người | Mediate between two people
+Hai thành viên mâu thuẫn: [mô tả hai phía một cách trung lập]. Soạn kế hoạch hoà giải: gặp riêng từng người hỏi gì, buổi gặp chung có quy tắc nào, câu mở đầu, cách chuyển từ đổ lỗi sang nhu cầu, thoả thuận cuối cùng. Nêu dấu hiệu phải chuyển cho nhân sự, ví dụ quấy rối hay đe doạ.
+Two team members are in conflict: [describe both sides neutrally]. Plan the mediation: what to ask each privately, ground rules for the joint meeting, an opening line, how to move from blame to needs, a final agreement. List signs that HR must take over, such as harassment or threats.
+
+Khảo sát tinh thần nhóm | A team pulse survey
+Tôi muốn biết nhóm [số] người đang thật sự thấy thế nào. Soạn khảo sát ẩn danh 6 câu làm trong 2 phút, có một câu mở. Vì nhóm nhỏ, nói cách tránh để lộ ai trả lời. Hướng dẫn chia sẻ kết quả, kể cả kết quả xấu, chọn một việc sửa ngay và báo lại. Nhắc đừng khảo sát nếu tôi không định hành động.
+I want to know how my team of [number] truly feels. Write an anonymous 6-question survey taking 2 minutes, with one open question. As the team is small, explain how to avoid revealing who said what. Show how to share results, even bad ones, pick one fix and report back. Remind me not to survey if I will not act.
+
+@ Lãnh đạo và thay đổi | Leadership and change
+
+Trở thành quản lý lần đầu | Become a first-time manager
+Tôi vừa lên quản lý [số] người, trong đó có đồng nghiệp cũ. Trước đây tôi giỏi [chuyên môn]. Lập kế hoạch 60 ngày: nghe trước khi đổi, gặp từng người, thống nhất kỳ vọng với sếp, bớt việc chuyên môn. Chỉ ra 5 lỗi người mới hay mắc và dấu hiệu sớm. Viết lời nói trong buổi họp nhóm đầu tiên.
+I now manage [number] people, including former peers. I was good at [expertise]. Plan 60 days: listen before changing things, meet everyone, align expectations with my boss, reduce hands-on work. Point out 5 common first-time mistakes and early signs. Write what to say in my first team meeting.
+
+Thông báo tin không vui cho nhóm | Deliver bad news to the team
+Tin cần báo: [cắt giảm, hoãn dự án, đổi cơ cấu]. Điều được phép nói: [liệt kê]. Điều chưa được nói: [liệt kê]. Viết lời thông báo dưới 200 chữ: nói tin trong 2 câu đầu, lý do, ai bị ảnh hưởng, bước tiếp theo, khi nào có thêm thông tin. Không tô hồng. Chuẩn bị câu trả lời cho 6 câu hỏi khó, câu nào chưa biết thì nói chưa biết.
+News: [cuts, delayed project, reorganization]. I may say: [list]. I may not yet say: [list]. Write under 200 words: the news in the first 2 sentences, reasons, who is affected, next steps, when more will be known. No sugar-coating. Prepare answers to 6 hard questions, saying "I do not know" where true.
+
+Dẫn dắt một thay đổi | Lead a change
+Tôi muốn nhóm chuyển từ [cách cũ] sang [cách mới]. Người ủng hộ: [ai]. Người ngại: [ai, vì sao]. Lập kế hoạch: lý do bằng vấn đề của họ chứ không của tôi, thử nhỏ với ai trước, bỏ bớt gì để có chỗ, hỗ trợ khi mới làm chậm hơn, mốc quyết định giữ hay quay lại. Viết câu trả lời cho "trước giờ vẫn làm thế mà".
+I want my team to move from [old way] to [new way]. Supporters: [who]. Reluctant: [who, why]. Plan it: reasons framed as their problem and not mine, a small trial first, what to drop to make room, support during the slow start, a date to keep or revert. Write a reply to "we have always done it this way".
+
+Chiến lược nói trong một trang | Strategy on one page
+Bối cảnh: [thị trường, nguồn lực, vấn đề lớn nhất]. Viết chiến lược một trang cho [nhóm/công ty]: chẩn đoán vấn đề cốt lõi, hướng đi đã chọn, 3 hành động phối hợp nhau, điều chúng ta từ chối làm. Không liệt kê mục tiêu rồi gọi đó là chiến lược. Chỉ ra điểm nào trong bản này vẫn còn là khẩu hiệu.
+Context: [market, resources, biggest problem]. Write a one-page strategy for [team/company]: diagnosis of the core problem, the chosen direction, 3 actions that reinforce one another, what we refuse to do. Do not list goals and call it strategy. Point out anything that is still a slogan.
+
+Quản lý sếp của mình | Manage up
+Sếp tôi [phong cách: hay đổi ý, ít phản hồi, soi chi tiết]. Tôi cần [điều muốn]. Phân tích sếp đang lo điều gì và cần thấy gì để yên tâm. Đề xuất 5 cách làm việc cụ thể: báo cáo thế nào, bao lâu một lần, xin quyết định ra sao. Viết tin nhắn mẫu cho một tình huống thật: [mô tả]. Không khuyên lấy lòng.
+My boss is [style: changes direction, rarely responds, checks every detail]. I need [what you want]. Analyze what worries them and what they need to see to feel at ease. Suggest 5 concrete habits: how to report, how often, how to get decisions. Write a sample message for a real case: [describe]. No flattery advice.
+
+Dẫn nhóm làm việc từ xa | Lead a remote team
+Nhóm tôi ở [các nơi], lệch [số] giờ, đang gặp [cô lập, chậm phản hồi, họp nhiều]. Thiết kế nhịp làm việc: việc gì viết ra thay vì họp, thời gian chung bắt buộc, cách biết ai đang kẹt mà không theo dõi màn hình, cách giữ kết nối. Lập thử nghiệm 30 ngày với 3 số đo. Nêu 2 việc nên ngừng ngay.
+My team is in [places], [number] hours apart, facing [isolation, slow replies, too many meetings]. Design a rhythm: what to write and not meet about, required shared hours, how to know who is stuck without monitoring screens, how to stay connected. Set up a 30-day trial with 3 measures. Name 2 things to stop right away.
+
+Phòng tránh kiệt sức cho nhóm | Prevent team burnout
+Dấu hiệu tôi thấy ở nhóm: [mô tả]. Khối lượng gần đây: [mô tả]. Giúp tôi đánh giá nguyên nhân từ cách tổ chức công việc trước khi khuyên từng người nghỉ ngơi. Đề xuất việc làm tuần này, tháng này. Viết cách mở lời với người có vẻ quá sức mà không xâm phạm chuyện riêng. Nhắc khi nào nên giới thiệu chuyên gia.
+Signs I see in the team: [describe]. Recent workload: [describe]. Help me find causes in how work is organized before telling individuals to rest. Suggest actions for this week and this month. Write how to open a talk with someone who seems overwhelmed without intruding. Say when to refer to a professional.
+
+Xây người kế nhiệm | Prepare a successor
+Nếu tôi nghỉ một tháng, việc nào sẽ dừng? Vai trò của tôi: [mô tả], nhóm: [mô tả]. Lập bảng rủi ro theo người: kiến thức nào chỉ một người biết, hậu quả, cách chia sẻ. Chọn ứng viên kế nhiệm theo tiêu chí, kế hoạch giao dần trong 6 tháng. Hướng dẫn nói chuyện này mà không khiến mọi người hiểu lầm tôi sắp đi.
+If I left for a month, what would stop? My role: [describe]; team: [describe]. Build a risk table: knowledge held by one person, consequence, how to share it. Choose successor candidates by criteria and plan a gradual 6-month handover. Show how to raise this without people thinking I am leaving.
+
+Đạo đức trong quyết định khó | Ethics in a hard decision
+Tôi phải quyết định [tình huống], áp lực từ [ai]. Các lựa chọn: [liệt kê]. Giúp tôi nhìn: ai được lợi, ai chịu thiệt mà không có tiếng nói, luật hoặc quy định nào liên quan cần tra, tôi có thoải mái nếu mọi người biết không. Đừng quyết thay. Đưa câu hỏi còn thiếu và lựa chọn thứ ba tôi chưa nghĩ tới.
+I must decide on [situation] under pressure from [whom]. Options: [list]. Help me see who benefits, who is harmed without a voice, which laws or rules to look up, and whether I would be comfortable if everyone knew. Do not decide for me. Offer missing questions and a third option I have not considered.
+
+Nhìn lại cách lãnh đạo của tôi | Reflect on my leadership
+Hãy làm người đối thoại giúp tôi nhìn lại cách quản lý trong [thời gian]. Hỏi từng câu: lần gần nhất tôi đổi ý vì nhân viên, việc tôi né tránh, người tôi chưa công bằng, điều nhóm sẽ nói khi tôi không có mặt. Hỏi sâu khi tôi trả lời chung chung. Sau 7 câu, tóm lại một điểm mạnh, một điểm mù, một việc làm tuần này.
+Be a thinking partner as I review how I managed over [time]. Ask one question at a time: when a team member last changed my mind, what I am avoiding, whom I treated unfairly, what the team says when I am absent. Press me when I am vague. After 7 questions, sum up one strength, one blind spot and one action for this week.
+
+@ Nhân sự và văn hoá | HR and culture
+
+Khung lương công bằng | A fair pay structure
+Công ty [số] người, các vị trí: [liệt kê kèm lương hiện tại, đã ẩn tên]. Giúp tôi lập bậc theo trách nhiệm và năng lực, khoảng lương mỗi bậc, nguyên tắc tăng lương. Chỉ ra chỗ lệch khó giải thích. Nêu số liệu thị trường nào cần tự tra. Viết cách trả lời khi nhân viên hỏi "vì sao tôi nhận mức này".
+A company of [number]; roles: [list with current pay, names removed]. Help me build levels by responsibility and skill, a pay range for each, and rules for raises. Point out gaps that are hard to justify. Say which market data I must look up. Write how to answer "why am I paid this".
+
+Nội quy dễ hiểu | Workplace rules people understand
+Viết nội quy cho [loại doanh nghiệp] [số] người về: [giờ làm, nghỉ phép, trang phục, bảo mật, dùng thiết bị]. Mỗi quy định một câu dễ hiểu kèm lý do. Bỏ quy định không ai thực hiện. Đánh dấu điều khoản liên quan luật lao động ở [quốc gia] cần người có chuyên môn kiểm tra. Giọng tôn trọng, coi mọi người là người lớn.
+Write workplace rules for a [type of business] with [number] people on: [hours, leave, dress, confidentiality, devices]. One clear sentence per rule with a reason. Drop rules nobody enforces. Mark clauses tied to labor law in [country] that an expert must review. Respectful tone that treats people as adults.
+
+Giá trị công ty không sáo rỗng | Company values that mean something
+Đây là các giá trị đang treo tường: [liệt kê]. Chuyện thật từng xảy ra: [kể 3 tình huống khó]. Giúp tôi viết lại 4 giá trị dạng hành vi quan sát được, mỗi cái có ví dụ nên làm, không nên làm, và điều chúng ta chịu mất để giữ nó. Giá trị nào công ty nào cũng nói được thì bỏ.
+These values hang on our wall: [list]. Real events: [tell 3 hard situations]. Help me rewrite 4 values as observable behavior, each with a do, a do not, and what we are willing to lose to keep it. Drop any value that every company could claim.
+
+Chương trình đào tạo nội bộ | An internal training program
+Nhóm [số] người cần giỏi hơn về [kỹ năng], có [giờ] mỗi tháng, ngân sách [số tiền]. Thiết kế chương trình 8 tuần: đánh giá ban đầu, bài học ngắn, bài tập trên việc thật, người trong nhóm dạy nhau. Đo xem có dùng vào việc không, thay vì chỉ hỏi có vui không. Nêu phần nên học ngoài và phần tự làm.
+A team of [number] needs to improve at [skill], with [hours] a month and [amount] budget. Design an 8-week program: a baseline check, short lessons, exercises on real work, teammates teaching one another. Measure whether it is used on the job and not only whether people enjoyed it. Say what to buy and what to build in-house.
+
+Buổi thảo luận về sự đa dạng, tôn trọng | A session on respect at work
+Soạn buổi 60 phút về tôn trọng lẫn nhau cho nhóm [mô tả]. Dùng 4 tình huống thường ngày như ngắt lời, đùa về giọng nói, bỏ quên người làm từ xa. Mỗi tình huống có câu hỏi thảo luận và cách phản ứng khi là người chứng kiến. Không giảng đạo, không làm ai phải đại diện cho nhóm của mình.
+Prepare a 60-minute session on mutual respect for a team of [describe]. Use 4 everyday situations such as interrupting, joking about accents, forgetting remote colleagues. Each has discussion questions and what a bystander can do. No preaching, and never make anyone speak for their group.
+
+Thư chúc mừng và chia buồn ở công sở | Workplace condolences and congratulations
+Đồng nghiệp [quan hệ] vừa [cưới, sinh con, mất người thân, ốm]. Viết 3 lời nhắn dưới 50 chữ với mức thân khác nhau. Với chuyện buồn: không khuyên, không so sánh, không nói "ít ra thì", đề nghị một việc giúp cụ thể. Hợp với văn hoá [vùng/quốc gia]. Nhắc điều nên và không nên làm khi họ đi làm lại.
+A colleague [relationship] just [married, had a child, lost a loved one, fell ill]. Write 3 messages under 50 words at different levels of closeness. For sad news: no advice, no comparison, no "at least", and offer one specific kind of help. Suit the culture of [region/country]. Add dos and do nots for when they return.
+
+Xử lý khiếu nại nội bộ | Handle an internal complaint
+Có người khiếu nại: [mô tả đã ẩn tên]. Lập các bước xử lý trung lập: tiếp nhận, bảo vệ người khiếu nại, nghe các bên, thu thập bằng chứng, giữ kín, kết luận, theo dõi trả đũa. Viết lời đáp đầu tiên. Nêu tình huống phải nhờ luật sư hoặc cơ quan chức năng ngay. Nhắc tôi không kết luận khi chưa nghe đủ.
+A complaint was raised: [describe without names]. Lay out neutral steps: intake, protecting the person, hearing all sides, gathering evidence, confidentiality, conclusion, watching for retaliation. Write the first response. State when a lawyer or the authorities must be involved right away. Remind me not to conclude before hearing everyone.
+
+Chia tay nhân viên cho đàng hoàng | Let someone go with dignity
+Tôi phải cho [vai trò] nghỉ vì [lý do]. Đã làm các bước: [liệt kê]. Kiểm tra xem còn thiếu bước công bằng hoặc thủ tục nào cần hỏi luật lao động ở [quốc gia]. Soạn buổi nói chuyện 15 phút: nói quyết định ngay, rõ và tử tế, không tranh cãi, hỗ trợ gì. Viết thông báo cho nhóm mà không kể lý do riêng.
+I must let a [role] go because of [reason]. Steps taken: [list]. Check what fairness or procedural step is missing and needs a labor law check in [country]. Prepare a 15-minute talk: state the decision at once, clearly and kindly, no debate, what support is offered. Write a note to the team without private reasons.
+
+Chính sách làm việc linh hoạt | A flexible work policy
+Công ty [mô tả] muốn cho làm việc [từ xa/giờ linh hoạt]. Lo ngại của quản lý: [liệt kê]. Mong muốn của nhân viên: [liệt kê]. Viết chính sách một trang: ai áp dụng, ngày bắt buộc có mặt, cách liên lạc, thiết bị, bảo mật, cách đánh giá theo kết quả. Đề xuất thử 3 tháng và số liệu để quyết định tiếp.
+Company [describe] wants to allow [remote work/flexible hours]. Managers worry about: [list]. Employees want: [list]. Write a one-page policy: who is eligible, required presence, communication, equipment, security, evaluation by results. Suggest a 3-month trial and the data to decide what comes next.
+
+Ghi nhận và thưởng hợp lý | Recognition and rewards
+Ngân sách thưởng [số tiền] cho nhóm [số] người, kết quả năm: [mô tả]. Đề xuất 3 cách chia, nêu hành vi mỗi cách khuyến khích và tác dụng phụ. Thêm 6 hình thức ghi nhận không tốn tiền. Viết cách giải thích cho người nhận ít hơn mong đợi. Cảnh báo cách thưởng dễ khiến mọi người ngại giúp nhau.
+A bonus budget of [amount] for [number] people; this year's results: [describe]. Suggest 3 ways to split it, the behavior each encourages and its side effects. Add 6 forms of recognition that cost nothing. Write how to explain it to someone who receives less than expected. Warn about schemes that discourage helping others.

@@ -1,0 +1,212 @@
+# Giáo viên và người đào tạo | Teachers and trainers
+> Soạn bài nhanh hơn để có thêm thời gian cho học trò. AI gợi ý, thầy cô quyết định. | Prepare faster, spend more time with learners. AI suggests, the teacher decides.
+
+@ Soạn bài | Lesson planning
+
+Giáo án từ mục tiêu học tập | A lesson plan from the outcome
+Môn [môn], lớp [lớp], bài [tên bài], [phút] phút, [số] học sinh. Sau bài này học sinh phải làm được: [kỹ năng]. Soạn giáo án đi ngược từ đó: cách kiểm tra cuối giờ trước, rồi hoạt động, rồi phần giảng. Ghi thời gian từng phần, học sinh làm gì, thầy cô làm gì, chỗ dễ kẹt. Phần giảng không quá một phần ba tiết.
+Subject [subject], grade [grade], lesson [title], [minutes] minutes, [number] students. By the end students must be able to: [skill]. Plan backwards: the exit check first, then activities, then teaching. Give timing, what students do, what the teacher does, likely sticking points. Direct teaching takes at most a third of the time.
+
+Năm phút khởi động | A 5-minute warm-up
+Tiết học về [chủ đề], lớp [lớp], đầu giờ các em thường [buồn ngủ, ồn, chưa tập trung]. Đề xuất 6 hoạt động khởi động dưới 5 phút không cần chuẩn bị nhiều, có liên quan tới bài mới chứ không chỉ để vui. Mỗi hoạt động: cách làm, câu dẫn vào bài, cách dừng đúng giờ. Đánh dấu cái hợp với học sinh nhút nhát.
+A lesson on [topic] for grade [grade]; students usually arrive [sleepy, noisy, unfocused]. Suggest 6 warm-ups under 5 minutes with little preparation, linked to the new lesson and not only for fun. For each: how it works, a line leading into the lesson, how to end on time. Mark those that suit shy students.
+
+Phép so sánh cho khái niệm khó | Analogies for a hard concept
+Học sinh lớp [lớp] ở [vùng] thấy khó hiểu [khái niệm]. Đưa 4 phép so sánh lấy từ đời sống các em như chợ, đá bóng, trò chơi, bếp nhà. Với mỗi phép: điểm giống, chỗ phép so sánh không còn đúng, câu hỏi để kiểm tra các em không hiểu sai vì nó. Chọn cái tốt nhất và viết lời giảng 2 phút.
+Grade [grade] students in [region] struggle with [concept]. Give 4 analogies from their lives such as markets, football, games or the kitchen. For each: what matches, where it breaks down, and a question to check it has not caused a misconception. Choose the best and write a 2-minute explanation.
+
+Một bài cho nhiều trình độ | One lesson, several levels
+Lớp tôi có học sinh yếu, trung bình và giỏi cùng học [bài]. Giữ một mục tiêu chung, thiết kế 3 mức nhiệm vụ: có gợi ý nhiều, tiêu chuẩn, mở rộng tư duy chứ không phải thêm bài. Cách chia mà không gắn nhãn học sinh. Cách một mình tôi quản lý cả lớp. Viết sẵn đề cho từng mức.
+My class has struggling, average and advanced students studying [lesson] together. Keep one shared goal and design 3 task levels: heavily supported, standard, and deeper thinking and not simply more exercises. Show how to group without labelling students and how one teacher can manage it. Write the task for each level.
+
+Lỗi hiểu sai thường gặp | Common misconceptions
+Bài [tên bài], môn [môn], lớp [lớp]. Liệt kê 7 điều học sinh hay hiểu sai, vì sao các em nghĩ vậy, và một câu hỏi ngắn làm lộ ra từng cái. Với mỗi lỗi, viết cách sửa bằng thí nghiệm nhỏ hoặc phản ví dụ thay vì nói lại định nghĩa. Đánh dấu lỗi dễ kéo theo khó khăn ở các bài sau.
+Lesson [title], subject [subject], grade [grade]. List 7 common misconceptions, why students believe them, and a short question that reveals each. For each, write a correction using a small experiment or counterexample and not a repeated definition. Mark those that will cause trouble in later lessons.
+
+Kế hoạch dạy cả chương | Plan a whole unit
+Chương [tên] gồm các bài [liệt kê], có [số] tiết. Chuẩn cần đạt: [dán]. Sắp lại trình tự sao cho ý sau dựa trên ý trước, dành tiết ôn xen kẽ thay vì dồn cuối. Lập bảng: tiết, câu hỏi chính, hoạt động, cách kiểm tra nhanh. Chừa 2 tiết dự phòng. Chỉ ra nội dung có thể lướt nếu thiếu thời gian.
+Unit [title] has lessons [list] over [number] periods. Standards: [paste]. Sequence them so each idea builds on the last, with review spread through and not saved for the end. Make a table: period, key question, activity, quick check. Keep 2 spare periods. Say what can be shortened if time is tight.
+
+Hoạt động nhóm không ai ngồi chơi | Group work where everyone works
+Thiết kế hoạt động nhóm [phút] phút cho lớp [lớp] về [chủ đề], nhóm [số] em. Mỗi em có vai trò và phần thông tin riêng để nhóm bắt buộc cần nhau. Viết phiếu cho từng vai, lời hướng dẫn dưới 60 chữ, cách chấm vừa nhóm vừa cá nhân. Nêu dấu hiệu nhóm đang lạc và câu nhắc của giáo viên.
+Design a [minutes]-minute group activity for grade [grade] on [topic], groups of [number]. Each student has a role and unique information so the group truly needs everyone. Write a card per role, instructions under 60 words, and scoring for both group and individual. Name signs a group is lost and what the teacher says.
+
+Dạy bằng câu chuyện có thật | Teach through a true story
+Tìm cách mở bài [bài học] bằng một câu chuyện lịch sử hoặc khoa học có thật. Đề xuất 3 câu chuyện, mỗi cái: tóm tắt 80 chữ, chi tiết gây tò mò, liên hệ với kiến thức. Nói rõ chi tiết nào bạn chắc và chi tiết nào tôi phải kiểm chứng trước khi kể. Tránh giai thoại nổi tiếng nhưng sai.
+Help me open the lesson [topic] with a true story from history or science. Suggest 3, each with an 80-word summary, a detail that sparks curiosity, and the link to the content. State which details you are sure of and which I must verify before telling. Avoid famous but false anecdotes.
+
+Tiết học ngoài lớp hoặc thí nghiệm rẻ | A low-cost experiment
+Tôi muốn học sinh tự tay làm để hiểu [hiện tượng], dụng cụ chỉ có [đồ dùng dễ kiếm]. Thiết kế thí nghiệm [phút] phút: câu hỏi, dự đoán trước, các bước, bảng ghi kết quả, thảo luận khi kết quả không như sách. Nêu nguy hiểm và cách phòng. Ước tính chi phí cho [số] nhóm. Tôi sẽ thử trước ở nhà.
+I want students to understand [phenomenon] hands-on with only [everyday items]. Design a [minutes]-minute experiment: question, prediction, steps, results table, and discussion for when results differ from the textbook. State hazards and precautions. Estimate the cost for [number] groups. I will test it at home first.
+
+Xem lại giáo án trước khi dạy | Review a lesson plan
+Giáo án của tôi: [dán]. Đọc như đồng nghiệp có kinh nghiệm: phút nào học sinh ngồi nghe quá lâu, hoạt động nào không phục vụ mục tiêu, thời gian nào phi thực tế, em yếu nhất sẽ kẹt ở đâu, em giỏi nhất sẽ chán ở đâu. Đề xuất tối đa 4 sửa đổi. Giữ phong cách của tôi, không viết lại từ đầu.
+My lesson plan: [paste]. Read it as an experienced colleague: when do students listen too long, which activity does not serve the goal, which timing is unrealistic, where will the weakest student get stuck and the strongest get bored? Suggest at most 4 changes. Keep my style and do not rewrite it.
+
+@ Học liệu và bài tập | Materials and exercises
+
+Phiếu bài tập từ dễ tới khó | A worksheet that builds up
+Soạn phiếu bài tập [chủ đề], lớp [lớp], làm trong [phút] phút. Gồm 3 câu nhận biết, 3 câu áp dụng, 2 câu tình huống mới, 1 câu tìm lỗi sai trong lời giải mẫu. Số liệu tính ra kết quả đẹp. Đáp án và lời giải để riêng ở cuối. Tự giải lại từng câu trước khi đưa cho tôi.
+Create a worksheet on [topic], grade [grade], for [minutes] minutes. Include 3 recall questions, 3 application questions, 2 in new situations and 1 that asks students to find the mistake in a worked solution. Choose numbers with neat answers. Put answers and solutions separately at the end. Solve each question yourself before giving it to me.
+
+Bài đọc theo trình độ | A reading text at the right level
+Viết bài đọc về [chủ đề] cho học sinh [lớp hoặc trình độ], khoảng [số] chữ. Dùng [số] từ mới sau: [liệt kê], mỗi từ xuất hiện ít nhất 2 lần trong ngữ cảnh rõ nghĩa. Kèm 5 câu hỏi: tìm ý, suy luận, từ vựng, ý kiến cá nhân. Thông tin phải đúng thực tế, chỗ cần kiểm chứng thì ghi chú cho giáo viên.
+Write a reading text on [topic] for [grade or level], about [number] words. Use these [number] new words: [list], each at least twice in clear context. Add 5 questions on main ideas, inference, vocabulary and personal opinion. Facts must be accurate; note for the teacher anything to verify.
+
+Ngân hàng câu hỏi trắc nghiệm | A bank of good multiple-choice items
+Viết [số] câu trắc nghiệm về [nội dung], 4 lựa chọn. Mỗi phương án nhiễu phải ứng với một lỗi hiểu sai thật, ghi rõ lỗi đó. Không dùng "tất cả đều đúng", không để đáp án đúng dài hơn hẳn. Xếp theo mức nhận biết, thông hiểu, vận dụng. Trả lời bằng bảng có đáp án và giải thích ngắn.
+Write [number] multiple-choice questions on [content] with 4 options. Each wrong option must match a real misconception, named beside it. No "all of the above", and the right answer must not be noticeably longer. Sort by recall, understanding, application. Present in a table with answers and brief explanations.
+
+Trò chơi ôn tập trên lớp | A review game
+Tôi cần trò chơi ôn [nội dung] cho lớp [số] em, [phút] phút, có [bảng/máy chiếu/không có gì]. Thiết kế trò chơi mà ai cũng phải suy nghĩ, không chỉ em nhanh tay. Viết luật dưới 80 chữ, 15 câu hỏi kèm đáp án, cách tính điểm khuyến khích hợp tác, cách xử lý khi lớp quá ồn. Nêu bản rút gọn 7 phút.
+I need a game to review [content] for a class of [number], [minutes] minutes, with [a board/a projector/nothing]. Design it so everyone has to think and not only the fastest. Write rules under 80 words, 15 questions with answers, scoring that rewards cooperation, and what to do if it gets too loud. Add a 7-minute version.
+
+Đề kiểm tra theo ma trận | A test from a blueprint
+Soạn đề kiểm tra [môn], lớp [lớp], [phút] phút, phạm vi [nội dung]. Trước tiên lập ma trận: nội dung, mức độ, số câu, điểm. Chờ tôi duyệt rồi mới viết câu hỏi. Tạo 2 mã đề tương đương. Kèm đáp án, thang điểm chi tiết, thời gian ước tính từng câu để biết đề có quá dài không.
+Create a [subject] test for grade [grade], [minutes] minutes, covering [content]. First make a blueprint: content, level, number of items, points. Wait for my approval before writing questions. Make 2 equivalent versions. Include answers, a detailed scoring guide and estimated time per item to show whether it is too long.
+
+Bài tập gắn với đời sống địa phương | Local real-life problems
+Viết 6 bài toán hoặc tình huống [môn] dùng bối cảnh [tỉnh/thành, nghề phổ biến, chuyện hằng ngày] để dạy [kiến thức]. Số liệu hợp lý với thực tế, ghi rõ là số giả định. Không rập khuôn giới tính hay nghề nghiệp. Mỗi bài có một câu hỏi mở để học sinh tranh luận. Kèm lời giải và gợi ý cho em gặp khó.
+Write 6 [subject] problems using the setting of [province, common jobs, daily life] to teach [content]. Numbers must be realistic and labelled as made up. Avoid gender or job stereotypes. Each includes one open question for debate. Add solutions and hints for students who struggle.
+
+Dự án học tập nhiều tuần | A project-based unit
+Thiết kế dự án [số] tuần cho lớp [lớp] để học [nội dung các môn]. Sản phẩm cuối: [thứ có người dùng thật]. Gồm: câu hỏi dẫn dắt, mốc từng tuần, phần kiến thức phải dạy trực tiếp, tiêu chí chấm công khai từ đầu, cách tránh phụ huynh làm hộ. Chi phí thấp. Phương án cho em không có máy tính ở nhà.
+Design a [number]-week project for grade [grade] to learn [content across subjects]. Final product: [something real people use]. Include a driving question, weekly milestones, content to teach directly, criteria shared from the start, and how to keep parents from doing it. Low cost. Offer an option for students without a computer at home.
+
+Slide bài giảng ít chữ | Teaching slides with little text
+Từ nội dung bài: [dán], lập dàn ý slide cho [phút] phút dạy. Mỗi slide một ý, tối đa 15 chữ, mô tả hình cần có. Xen slide câu hỏi dừng lại để học sinh trả lời, cứ 5 phút một lần. Lời giảng viết ở phần ghi chú. Chữ đủ lớn cho em ngồi cuối lớp. Đánh dấu chỗ nên viết bảng thay vì chiếu.
+From this content: [paste], outline slides for [minutes] minutes of teaching. One idea per slide, at most 15 words, with the image needed. Insert a stop-and-answer question every 5 minutes. Put the explanation in the notes. Text large enough for the back row. Mark what is better written on the board.
+
+Tài liệu cho học sinh khó khăn khi đọc | Accessible materials
+Chỉnh tài liệu này cho học sinh [khó đọc, thị lực kém, khó tập trung, mới học tiếng]: [dán]. Giữ nguyên mục tiêu kiến thức. Chia đoạn ngắn, câu rõ, in đậm từ khoá, thêm hình gợi ý, chừa chỗ trống. Giải thích từng thay đổi giúp gì. Gợi ý điều chỉnh cả cách kiểm tra. Nhắc hỏi giáo viên hỗ trợ và phụ huynh.
+Adapt this material for a student with [reading difficulty, low vision, attention difficulty, new to the language]: [paste]. Keep the learning goal. Use short sections, clear sentences, bold key words, suggested images and white space. Explain what each change helps. Suggest test adjustments too. Remind me to consult support staff and parents.
+
+Video bài giảng ngắn | A short lesson video
+Tôi quay video [phút] phút giảng [nội dung] để học sinh xem trước ở nhà. Viết kịch bản: câu hỏi mở đầu, một ý chính, ví dụ, 2 chỗ dừng để các em tự làm, tóm tắt. Lời nói tự nhiên như đang ngồi cạnh. Kèm phiếu ghi chú có chỗ trống và 3 câu kiểm tra đầu giờ để biết ai đã xem và hiểu.
+I am recording a [minutes]-minute video on [content] for students to watch at home first. Write the script: opening question, one main idea, an example, 2 pauses for students to try, a summary. Natural speech as if sitting beside them. Add a guided note sheet with blanks and 3 start-of-class questions showing who watched and understood.
+
+@ Chấm bài và phản hồi | Assessment and feedback
+
+Tiêu chí chấm rõ ràng | A clear marking rubric
+Bài tập: [mô tả], lớp [lớp], tổng [số] điểm. Tạo bảng tiêu chí 4 mức với 4 đến 5 tiêu chí. Mỗi ô mô tả điều nhìn thấy được trong bài, không dùng "tốt", "khá" chung chung. Viết thêm bản cho học sinh tự chấm bằng ngôn ngữ của các em. Thử chấm bài mẫu này: [dán] và chỉ ra tiêu chí nào còn mơ hồ.
+Assignment: [describe], grade [grade], [number] points. Create a 4-level rubric with 4 to 5 criteria. Each cell describes something visible in the work and never just "good" or "fair". Add a student self-assessment version in their language. Try it on this sample: [paste] and show which criteria are still vague.
+
+Nhận xét bài làm giúp học sinh tiến bộ | Feedback that moves students forward
+Bài của học sinh, đã xoá tên: [dán]. Tiêu chí: [dán]. Viết nhận xét dưới 90 chữ: một điều làm tốt kèm trích dẫn, một điều quan trọng nhất cần sửa, một việc cụ thể làm tiếp. Không sửa hộ. Không khen thông minh, hãy khen cách làm. Nêu mức điểm đề xuất và lý do để tôi quyết định.
+Student work, name removed: [paste]. Criteria: [paste]. Write feedback under 90 words: one strength with a quote, the single most important thing to fix, one concrete next action. Do not fix it for them. Praise the approach and not intelligence. Suggest a mark with reasons for me to decide.
+
+Phân tích kết quả bài kiểm tra cả lớp | Analyze class test results
+Kết quả theo câu, đã ẩn tên: [dán bảng]. Tìm: câu nào nhiều em sai và lỗi chung là gì, câu nào có thể do đề khó hiểu, nhóm nào cần dạy lại phần nào. Đề xuất kế hoạch 2 tiết dạy lại cho từng nhóm. Không xếp hạng học sinh. Nói rõ kết luận nào chưa chắc vì số lượng ít.
+Item-level results without names: [paste table]. Find which questions many missed and the common error, which may be badly worded, and which groups need reteaching of what. Suggest a 2-lesson reteaching plan per group. Do not rank students. State which conclusions are uncertain because numbers are small.
+
+Phiếu kiểm tra nhanh cuối giờ | Exit tickets
+Bài hôm nay: [chủ đề], mục tiêu: [mục tiêu]. Viết 3 phiên bản phiếu cuối giờ làm trong 3 phút: một câu áp dụng, một câu tự giải thích, một câu nói chỗ còn mờ. Hướng dẫn tôi phân loại 40 phiếu trong 5 phút và quyết định mở đầu tiết sau thế nào theo từng tình huống.
+Today's lesson: [topic]; goal: [goal]. Write 3 versions of a 3-minute exit ticket: one application question, one explain-it-yourself, one about what is still unclear. Show me how to sort 40 tickets in 5 minutes and how to open the next lesson depending on the results.
+
+Nhận xét học bạ cuối kỳ | End-of-term report comments
+Thông tin về học sinh, đã ẩn tên: [điểm mạnh, khó khăn, tiến bộ, thái độ, ví dụ]. Viết nhận xét [số] chữ gửi phụ huynh: riêng cho em này, trung thực, tôn trọng, có một gợi ý gia đình làm được. Tránh câu mẫu dùng cho ai cũng được. Viết 2 bản: giọng trang trọng và gần gũi. Không so sánh với bạn khác.
+Information about a student, name removed: [strengths, difficulties, progress, attitude, examples]. Write a [number]-word comment for parents: specific to this child, honest, respectful, with one suggestion the family can act on. Avoid lines that fit anyone. Give a formal and a warm version. Never compare with other students.
+
+Dạy học sinh tự sửa bài | Teach students to self-correct
+Lớp tôi nhận bài về chỉ nhìn điểm. Thiết kế quy trình 20 phút sau khi trả bài: đọc nhận xét, tìm lỗi của mình, sửa, viết lại quy tắc bằng lời riêng, làm một câu tương tự. Viết phiếu hướng dẫn cho học sinh lớp [lớp]. Gợi ý cách tính điểm khuyến khích việc sửa mà không thành cho điểm dễ.
+My students only look at the mark. Design a 20-minute routine after returning work: read feedback, find their own mistakes, correct them, restate the rule in their own words, do a similar question. Write a guide sheet for grade [grade]. Suggest marks that encourage correcting without giving easy points.
+
+Học sinh góp ý bài cho nhau | Peer review that is kind and useful
+Hướng dẫn lớp [lớp] góp ý bài [loại bài] của bạn. Dạy 3 bước: nói điều thấy rõ, hỏi chỗ chưa hiểu, gợi ý một cải tiến. Viết 6 mẫu câu bắt đầu, một ví dụ góp ý tệ và bản sửa lại, phiếu góp ý một trang. Cách ghép cặp và xử lý khi góp ý gây tổn thương.
+Guide grade [grade] students to review each other's [type of work]. Teach 3 steps: say what is clear, ask about what is not, suggest one improvement. Write 6 sentence starters, one bad comment with its improved version, and a one-page form. Explain how to pair students and what to do if a comment hurts.
+
+Bài làm có dấu hiệu nhờ AI viết | When work may be AI-written
+Tôi nghi một bài của học sinh do AI viết vì [dấu hiệu]. Công cụ phát hiện AI có thể sai nên không dùng làm bằng chứng duy nhất. Hướng dẫn tôi trò chuyện để kiểm tra hiểu biết: 6 câu hỏi về chính bài đó, giọng không buộc tội. Đề xuất cách xử lý theo kết quả và sửa đề bài để lần sau em phải tự suy nghĩ.
+I suspect a student's work was written by AI because of [signs]. AI detectors can be wrong and must not be the only evidence. Guide me through a conversation that checks understanding: 6 questions about that very work, with no accusation. Suggest how to act on the outcome and how to redesign the task so students must think.
+
+Chấm nói và thuyết trình | Assess speaking and presentations
+Học sinh lớp [lớp] sẽ thuyết trình [phút] phút về [chủ đề]. Tạo phiếu chấm nhanh dùng ngay khi nghe: 5 tiêu chí, mỗi cái 3 mức, chỗ ghi một câu dẫn chứng. Hướng dẫn chấm công bằng với em nhút nhát hoặc nói giọng địa phương. Viết câu hỏi cho khán giả để cả lớp cùng làm việc khi bạn trình bày.
+Grade [grade] students will present [topic] for [minutes] minutes. Make a quick form to use while listening: 5 criteria with 3 levels and space for one piece of evidence. Explain how to be fair to shy students or those with regional accents. Write audience questions so the whole class works during each talk.
+
+Theo dõi tiến bộ trong cả năm | Track progress through the year
+Tôi dạy [số] học sinh môn [môn]. Thiết kế cách theo dõi tiến bộ mất dưới 15 phút mỗi tuần: 6 kỹ năng cốt lõi, thang 4 mức, bằng chứng nào được tính, bảng tính gồm cột gì. Dùng dữ liệu để quyết định dạy lại, không để xếp hạng. Cách cho học sinh tự xem tiến bộ của mình. Lưu ý bảo vệ thông tin các em.
+I teach [subject] to [number] students. Design progress tracking that takes under 15 minutes a week: 6 core skills, a 4-level scale, what counts as evidence, spreadsheet columns. Use it to decide on reteaching and never to rank. Show how students can see their own progress. Note how to protect their information.
+
+@ Lớp học và phụ huynh | Classroom and parents
+
+Nội quy lớp cùng nhau đặt | Class rules made together
+Lớp [lớp], [số] em, đầu năm. Thiết kế hoạt động 30 phút để học sinh tự đề xuất nội quy: câu hỏi gợi, cách gom ý, chốt tối đa 5 điều viết theo hướng nên làm. Chuẩn bị cách xử lý đề xuất đùa cợt. Viết hậu quả hợp lý cho mỗi điều, tập trung sửa chữa thay vì phạt. Lịch nhắc lại trong năm.
+Grade [grade], [number] students, start of the year. Design a 30-minute activity where students propose the rules: prompts, grouping ideas, a final list of at most 5 stated positively. Prepare for joke suggestions. Write reasonable consequences that focus on repair and not punishment. Plan reminders through the year.
+
+Học sinh hay gây rối | A student who disrupts class
+Một học sinh hay [hành vi] vào lúc [khi nào], tôi đã thử [cách]. Giúp tôi quan sát như người tìm hiểu: hành vi này đem lại gì cho em, điều gì xảy ra ngay trước và sau. Đề xuất 4 cách theo từng nguyên nhân, có câu nói cụ thể. Soạn cuộc trò chuyện riêng 5 phút. Nêu dấu hiệu cần chuyên viên tâm lý.
+A student often [behavior] at [time]; I have tried [approach]. Help me observe with curiosity: what does the behavior give them, what happens just before and after? Suggest 4 approaches by cause, with exact words. Prepare a private 5-minute talk. List signs that a counselor is needed.
+
+Tin nhắn cho phụ huynh | A message to parents
+Tôi cần nhắn phụ huynh của một học sinh về [chuyện vui/chuyện lo]. Sự việc: [mô tả]. Viết tin dưới 100 chữ: tôn trọng, nêu việc cụ thể chứ không dán nhãn em, hỏi góc nhìn gia đình, đề nghị một việc cùng làm. Nếu là chuyện xấu, đề xuất nên gọi điện thay vì nhắn. Thêm bản trả lời khi phụ huynh nổi giận.
+I need to message a student's parents about [good news/a concern]. Facts: [describe]. Write under 100 words: respectful, describing the event without labelling the child, asking for the family's view, suggesting one shared action. If it is bad news, say whether to call. Add a reply for an angry parent.
+
+Họp phụ huynh đỡ căng | A better parents' meeting
+Tôi chủ trì họp phụ huynh lớp [lớp], [phút] phút. Việc cần nói: [liệt kê]. Lập chương trình: mở đầu bằng điều các em làm được, thông tin chung gửi trước bằng giấy, thời gian hỏi đáp, chuyện riêng gặp riêng. Viết lời mở đầu và cách đáp 5 câu khó như chuyện điểm số, đóng góp, xếp chỗ ngồi.
+I am leading a grade [grade] parents' meeting of [minutes] minutes. Topics: [list]. Plan it: open with what students have achieved, send general information in writing beforehand, leave time for questions, keep private matters private. Write the opening and replies to 5 hard questions on marks, contributions and seating.
+
+Lớp trầm, ngại phát biểu | A silent class
+Lớp [lớp] của tôi rất ít phát biểu, tôi hỏi xong là im lặng. Phân tích nguyên nhân có thể: sợ sai, câu hỏi quá rộng, chỉ vài em được gọi. Đề xuất 6 cách thử trong tuần này, từ ít rủi ro nhất như viết trước rồi nói với bạn bên cạnh. Viết lại 5 câu hỏi của tôi cho dễ trả lời hơn: [dán câu hỏi].
+My grade [grade] class rarely speaks; my questions meet silence. Analyze possible causes: fear of being wrong, questions too broad, only a few students called on. Suggest 6 things to try this week, starting with the least risky such as writing first and then telling a partner. Rewrite 5 of my questions: [paste].
+
+Giúp học sinh bị bắt nạt | Support a bullied student
+Tôi thấy dấu hiệu một em bị bắt nạt: [mô tả]. Hướng dẫn từng bước: bảo đảm an toàn ngay, hỏi chuyện riêng thế nào, không hứa giữ bí mật tuyệt đối, ghi chép, báo ai trong trường, làm việc với em gây ra và những em chứng kiến, liên hệ gia đình. Viết câu nói cụ thể. Nêu trường hợp phải báo cơ quan chức năng ngay.
+I see signs that a student is being bullied: [describe]. Guide me step by step: ensure immediate safety, how to talk privately, not promising total secrecy, documentation, whom to inform at school, working with those responsible and the bystanders, contacting families. Give exact words. State when authorities must be told at once.
+
+Dạy học sinh dùng AI có trách nhiệm | Teach responsible AI use
+Soạn tiết [phút] phút cho lớp [lớp] về cách dùng AI để học mà không học hộ. Hoạt động: cho AI trả lời sai một câu các em biết rõ, để các em bắt lỗi; so sánh hỏi đáp án với hỏi gợi ý. Cùng lập quy tắc lớp gồm việc nên, không nên, cách ghi rõ có dùng AI. Lưu ý độ tuổi được dùng và thông tin cá nhân.
+Prepare a [minutes]-minute lesson for grade [grade] on using AI to learn without letting it learn for you. Activities: students catch AI errors on a topic they know well; compare asking for answers with asking for hints. Build class rules on dos, do nots and declaring AI use. Cover age limits and personal information.
+
+Kế hoạch cho học sinh có nguy cơ bỏ học | Support a student at risk of dropping out
+Một em có dấu hiệu bỏ học: [nghỉ nhiều, điểm giảm, hoàn cảnh]. Lập kế hoạch 4 tuần: người lớn em tin tưởng, cuộc trò chuyện đầu tiên, mục tiêu nhỏ có thể thành công ngay, hỗ trợ học bù, liên hệ gia đình khéo léo. Liệt kê nguồn hỗ trợ cần hỏi ở trường và địa phương. Viết lời nói không gây áp lực hay tội lỗi.
+A student shows signs of dropping out: [absences, falling marks, circumstances]. Make a 4-week plan: a trusted adult, the first conversation, a small goal with quick success, catch-up support, tactful family contact. List help to ask about at school and locally. Write words that create neither pressure nor guilt.
+
+Hoạt động gắn kết đầu năm | Start-of-year activities
+Lớp mới [lớp], [số] em chưa quen nhau, có em mới chuyển trường. Thiết kế 5 hoạt động trong tuần đầu để các em nhớ tên, thấy an toàn và biết tôi mong đợi gì. Không bắt em nào kể chuyện gia đình. Mỗi hoạt động dưới 15 phút. Thêm phiếu "điều thầy cô nên biết về em" với câu hỏi tôn trọng riêng tư.
+A new grade [grade] class of [number], strangers to one another, some new to the school. Design 5 first-week activities so students learn names, feel safe and know my expectations. Never make anyone talk about family. Each under 15 minutes. Add a "what my teacher should know about me" sheet with questions that respect privacy.
+
+Buổi trò chuyện hướng nghiệp | A career conversation with a student
+Học sinh lớp [lớp] thích [điều thích], học tốt [môn], gia đình muốn [mong muốn]. Soạn 8 câu hỏi giúp em tự khám phá thay vì nghe khuyên. Gợi ý cách tìm hiểu nghề qua người thật, trải nghiệm ngắn, thông tin tuyển sinh chính thức. Cách nói với gia đình khi mong muốn khác nhau. Không kết luận em hợp nghề gì.
+A grade [grade] student likes [interests], does well in [subject], and the family wants [wish]. Write 8 questions that help them explore and not just receive advice. Suggest exploring jobs through real people, short experiences and official admission information. Show how to talk with a family that disagrees. Do not declare what job suits them.
+
+@ Đào tạo và phát triển nghề | Training and professional growth
+
+Thiết kế khoá học ngắn | Design a short course
+Khoá học về [chủ đề] cho [người học], [số] buổi, mỗi buổi [phút]. Xuất phát từ việc họ phải làm được sau khoá. Lập đề cương: kết quả từng buổi, hoạt động thực hành, bài tập giữa buổi, dự án cuối. Tỷ lệ thực hành ít nhất 60%. Nêu kiến thức cố ý không dạy. Viết trang giới thiệu khoá dưới 200 chữ, không hứa quá.
+A course on [topic] for [learners], [number] sessions of [minutes] minutes. Start from what they must be able to do afterwards. Outline the outcome of each session, practice, homework, final project. At least 60% practice. State what is deliberately left out. Write a course page under 200 words without overpromising.
+
+Buổi tập huấn cho người bận rộn | Train busy adults
+Tôi tập huấn [kỹ năng] cho [số] người đi làm trong [phút] phút, họ bị yêu cầu phải tới. Thiết kế buổi học: bắt đầu từ vấn đề họ gặp hôm qua, thực hành trên việc thật của họ, không chơi trò trẻ con, thẻ nhắc một trang mang về. Chuẩn bị cho 3 kiểu người: hoài nghi, biết rồi, im lặng. Cách theo dõi sau 2 tuần.
+I am training [number] working adults in [skill] for [minutes] minutes; attendance is mandatory. Design it: start from a problem they had yesterday, practise on their real work, no childish games, a one-page takeaway card. Prepare for 3 types: skeptical, already knows, silent. Plan a follow-up after 2 weeks.
+
+Dạy trực tuyến không nhàm chán | Teach online without losing people
+Lớp trực tuyến [phút] phút về [nội dung], [số] người, nhiều người tắt camera. Lập kịch bản có tương tác mỗi 6 phút: khung trò chuyện, bình chọn, phòng nhỏ, làm bài chung trên tài liệu. Hướng dẫn rõ ràng khi chia phòng. Kế hoạch khi mạng yếu. Danh sách kiểm tra trước 10 phút. Không ép bật camera.
+An online class of [minutes] minutes on [content] for [number] people, many with cameras off. Script interaction every 6 minutes: chat, polls, breakout rooms, shared documents. Write clear breakout instructions. Plan for weak connections. Add a checklist for 10 minutes before. Never force cameras on.
+
+Quan sát và góp ý tiết dạy đồng nghiệp | Observe a colleague's lesson
+Tôi dự giờ đồng nghiệp dạy [bài]. Tạo phiếu quan sát tập trung vào học sinh đang làm gì, không chấm điểm người dạy: thời gian, ai được nói, bằng chứng các em hiểu. Từ ghi chú này: [dán], soạn cuộc trao đổi 15 phút bắt đầu bằng câu hỏi cho họ tự nhìn lại, một điểm mạnh, một gợi ý thử.
+I am observing a colleague teach [lesson]. Create a form focused on what students are doing and not on grading the teacher: timing, who speaks, evidence of understanding. From these notes: [paste], prepare a 15-minute talk that begins with questions for self-reflection, one strength and one thing to try.
+
+Tự nhìn lại tiết dạy | Reflect on a lesson
+Tiết vừa rồi: [kể điều đã xảy ra, chỗ hay, chỗ hỏng]. Hỏi tôi từng câu, tối đa 6 câu, để tìm nguyên nhân thật chứ không tự trách. Sau đó tóm lại: điều giữ, điều bỏ, điều thử ở tiết sau, bằng chứng nào sẽ cho biết thử nghiệm có tác dụng. Lưu thành mẫu nhật ký 5 phút để tôi dùng hằng tuần.
+My last lesson: [describe what happened, what worked, what failed]. Ask me up to 6 questions, one at a time, to find real causes without self-blame. Then summarize what to keep, drop and try next, and what evidence will show it worked. Turn it into a 5-minute weekly journal template.
+
+Sáng kiến kinh nghiệm có bằng chứng | Small-scale classroom research
+Tôi muốn viết về cách dạy [phương pháp] đã thử với [lớp]. Dữ liệu có: [mô tả]. Giúp tôi viết trung thực: vấn đề, cách làm, cách đo trước và sau, kết quả, giới hạn vì chỉ một lớp. Chỉ ra kết luận nào dữ liệu không đủ sức chứng minh. Lập dàn ý theo mẫu của đơn vị: [dán mẫu]. Không thêm số liệu.
+I want to write about teaching with [method] in [class]. Data: [describe]. Help me write honestly: the problem, what I did, before-and-after measures, results, and limits of a single class. Point out conclusions the data cannot support. Outline it using our required format: [paste]. Add no data.
+
+Giảm việc giấy tờ cho giáo viên | Cut a teacher's paperwork
+Việc ngoài giờ dạy của tôi mỗi tuần: [liệt kê kèm giờ]. Phân loại: bỏ được, làm nhanh hơn, dùng AI hỗ trợ, phải tự làm. Với việc dùng AI, viết prompt mẫu và nói dữ liệu học sinh nào không được đưa vào. Lập kế hoạch lấy lại [số] giờ mỗi tuần. Viết đề nghị gửi tổ trưởng về giấy tờ trùng lặp.
+My weekly non-teaching tasks: [list with hours]. Sort into: drop, speed up, use AI, must do myself. For AI tasks, write a sample prompt and say which student data must never be included. Plan to regain [number] hours a week. Write a proposal to my department head about duplicate paperwork.
+
+Dạy kèm một học sinh | Tutor one student
+Tôi dạy kèm [môn] cho một em lớp [lớp], đang [tình trạng], mục tiêu [mục tiêu], mỗi tuần [số] buổi. Thiết kế buổi đầu để tìm lỗ hổng thật bằng 8 câu hỏi, từ dễ tới khó. Kế hoạch 8 tuần linh hoạt. Cấu trúc mỗi buổi. Cách để em nói nhiều hơn tôi. Mẫu báo cáo ngắn cho phụ huynh mỗi tháng.
+I tutor a grade [grade] student in [subject]; current state [describe], goal [goal], [number] sessions a week. Design a first session that finds the real gaps with 8 questions from easy to hard. Give a flexible 8-week plan, a structure for each session, ways to make the student talk more than I do, and a short monthly report for parents.
+
+Chuyển bài giảng thành khoá học bán được | Turn teaching into a paid course
+Tôi dạy [chủ đề] trực tiếp, muốn làm khoá trực tuyến. Người học: [mô tả]. Tư vấn: phần nào cần video, phần nào nên là bài tập hoặc phản hồi trực tiếp, độ dài bài, cách giữ người học tới cuối. Đề xuất bản thử nghiệm với 10 người trước khi quay hết. Tính giá tối thiểu theo giờ công. Nhắc kiểm tra quy định nơi tôi làm việc.
+I teach [topic] in person and want an online course. Learners: [describe]. Advise which parts need video, which should be exercises or live feedback, lesson length, and how to keep people to the end. Propose a pilot with 10 people before recording everything. Calculate a minimum price from hours worked. Remind me to check my employer's rules.
+
+Giữ lửa với nghề dạy | Keep going as a teacher
+Tôi dạy [số] năm, gần đây thấy [cảm xúc] vì [lý do]. Đừng khuyên sáo rỗng. Hỏi tôi 5 câu để phân biệt mệt tạm thời, vấn đề của nơi làm việc và việc không còn hợp. Sau đó đề xuất điều tôi thay đổi được trong tuần, trong học kỳ, và điều cần nói với quản lý. Nhắc tìm người hỗ trợ nếu kéo dài.
+I have taught for [number] years and lately feel [emotion] because of [reason]. No empty advice. Ask me 5 questions to tell apart temporary fatigue, a workplace problem and a job that no longer fits. Then suggest what I can change this week, this term, and what to raise with management. Remind me to seek support if it lasts.

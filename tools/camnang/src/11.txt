@@ -1,0 +1,212 @@
+# Video, âm thanh và nhạc | Video, sound and music
+> Từ ý tưởng, phân cảnh, giọng đọc tới nhạc nền. Dùng cho cả công cụ AI lẫn quay thật. | From idea to shot list, voice and music. For AI tools and for real filming.
+
+@ Tạo video bằng AI | AI video generation
+
+Cảnh video một động tác | A single-action clip
+Video [số] giây: [chủ thể] [một động tác duy nhất] trong [bối cảnh]. Bắt đầu ở [trạng thái đầu], kết thúc ở [trạng thái cuối]. Máy quay [đứng yên/tiến chậm/lia theo]. Ánh sáng [mô tả]. Chuyển động đúng vật lý, tốc độ thật. Không chuyển cảnh, không chữ, chủ thể giữ nguyên hình dáng từ đầu tới cuối. Khung [tỷ lệ].
+A [number]-second video: [subject] performs [one single action] in [setting]. It begins at [first state] and ends at [last state]. Camera [static/slow push-in/panning along]. [Describe] light. Physically correct motion at real speed. No cuts, no text, the subject keeps its shape throughout. [Ratio] frame.
+
+Làm ảnh tĩnh chuyển động | Animate a still image
+Từ ảnh tôi tải lên, tạo video [số] giây chỉ có chuyển động tinh tế: [ví dụ tóc bay nhẹ, khói bốc lên, mặt nước gợn]. Giữ nguyên bố cục, khuôn mặt và màu sắc. Máy quay tiến vào rất chậm. Phần nền gần như đứng yên. Khung cuối gần giống khung đầu để lặp mượt.
+From the image I upload, create a [number]-second video with subtle motion only: [e.g. hair moving slightly, rising steam, rippling water]. Keep composition, faces and colors unchanged. The camera pushes in very slowly. The background stays almost still. The last frame nearly matches the first so it loops smoothly.
+
+Quảng cáo sản phẩm 15 giây | A 15-second product ad
+Viết chuỗi prompt cho quảng cáo 15 giây về [sản phẩm], gồm 4 cảnh ghép lại: mở đầu gây tò mò, sản phẩm xuất hiện, công dụng được thấy bằng hình, cảnh kết có chỗ đặt chữ. Mỗi cảnh ghi thời lượng, hành động, góc máy, ánh sáng, âm thanh. Lặp lại mô tả sản phẩm y hệt ở mọi cảnh để giữ nhất quán.
+Write a series of prompts for a 15-second ad about [product] in 4 shots that cut together: a curious opening, the product appears, its benefit is shown visually, an end shot with room for text. For each shot give duration, action, camera angle, light and sound. Repeat the exact same product description in every shot for consistency.
+
+Chuyển động máy quay có ý đồ | Camera moves with meaning
+Cảnh của tôi: [mô tả cảnh và cảm xúc muốn có]. Hãy đề xuất 4 cách di chuyển máy quay khác nhau như tiến chậm, lùi mở rộng, vòng quanh, cầm tay. Với mỗi cách: người xem sẽ cảm thấy gì, khi nào nên tránh, và câu prompt để công cụ tạo video hiểu đúng. Chọn một cách hợp nhất với cảnh này.
+My scene: [describe the scene and desired feeling]. Suggest 4 different camera moves such as slow push-in, pull-back reveal, orbit and handheld. For each: what viewers feel, when to avoid it, and the prompt wording a video tool will understand. Choose the best one for this scene.
+
+Giữ nhân vật giống nhau giữa các cảnh | Keep a character consistent
+Tôi cần nhân vật xuất hiện trong [số] cảnh video AI mà không bị đổi khác. Nhân vật: [mô tả]. Hãy viết một đoạn mô tả cố định thật chính xác về mặt, tóc, trang phục, tỷ lệ cơ thể. Hướng dẫn tạo ảnh tham chiếu trước, dùng khung cuối cảnh trước làm khung đầu cảnh sau, và cách cắt dựng để che chỗ lệch.
+I need a character to appear in [number] AI video shots without changing. Character: [describe]. Write one precise fixed description of face, hair, clothes and body proportions. Show me how to make reference images first, use the last frame of one shot as the first of the next, and edit around small mismatches.
+
+Phân cảnh cho phim ngắn | Storyboard a short film
+Câu chuyện: [tóm tắt 3-5 câu]. Thời lượng: [số] giây. Hãy chia thành phân cảnh dạng bảng: số cảnh, thời lượng, cỡ cảnh, hành động, chuyển động máy, âm thanh, prompt tạo ảnh khung đầu. Mỗi cảnh chỉ một ý. Xen cỡ cảnh rộng và cận. Đánh dấu cảnh khó tạo bằng AI và gợi ý cách thay.
+Story: [3-5 sentence summary]. Length: [number] seconds. Break it into a storyboard table: shot number, duration, shot size, action, camera move, sound, and a prompt for the first frame. One idea per shot. Alternate wide and close shots. Mark shots that are hard for AI and suggest a substitute.
+
+Video giải thích khái niệm | An explainer video
+Viết kịch bản video giải thích [khái niệm] trong [số] giây cho [người xem]. Mở đầu bằng câu hỏi người xem thật sự thắc mắc. Dùng một phép so sánh xuyên suốt, mỗi câu lời đọc đi với một hình động đơn giản. Bảng gồm: lời đọc, hình, chữ trên màn hình. Tổng lời đọc không quá [số] từ để đọc thong thả.
+Write a script explaining [concept] in [number] seconds for [audience]. Open with a question viewers really have. Use one analogy throughout, with each narrated line matched to a simple animation. Table: narration, visual, on-screen text. Keep narration under [number] words so it can be read calmly.
+
+Video nền cho website | A background video for a website
+Video lặp [số] giây làm nền cho phần đầu trang web về [chủ đề]. Cảnh [mô tả] chuyển động rất chậm và êm, tối dần về [phía đặt chữ] để chữ trắng dễ đọc. Không người nhìn thẳng ống kính, không chữ, không chớp sáng. Khung đầu và cuối khớp nhau. Khung ngang 16:9, vẫn ổn khi cắt thành dọc trên điện thoại.
+A [number]-second looping video for the hero of a website about [topic]. [Describe] scene with very slow, smooth motion, darker toward [text side] so white text is readable. Nobody looks at the camera, no text, no flashing. First and last frames match. Horizontal 16:9, still fine when cropped vertically on phones.
+
+Hoạt hình chữ | Kinetic typography
+Tạo kịch bản hoạt hình chữ cho câu nói: "[câu nói]" dài [số] giây. Chia theo nhịp nói, mỗi lúc tối đa 4 chữ trên màn hình. Ghi rõ chữ nào to lên, đổi màu, bay vào từ đâu và vì sao điều đó hợp nghĩa. Một font, 2 màu. Hướng dẫn làm bằng [CapCut/After Effects/HTML CSS].
+Create a kinetic typography plan for the line: "[quote]" lasting [number] seconds. Split by speech rhythm with at most 4 words on screen. Specify which words grow, change color or fly in and from where, and why that suits the meaning. One font, 2 colors. Explain how to make it in [CapCut/After Effects/HTML CSS].
+
+Chấm video AI trước khi đăng | Review AI video before posting
+Tôi vừa tạo video AI về [nội dung] để đăng ở [nền tảng]. Hãy cho danh sách kiểm tra theo từng giây: tay và mặt, chữ trong hình, vật thể biến dạng, chuyển động sai vật lý, âm thanh lệch. Thêm kiểm tra về đạo đức: có giả người thật, tin giả, thiếu nhãn AI không. Viết sẵn câu ghi chú rằng video tạo bằng AI.
+I just made an AI video about [content] to post on [platform]. Give me a second-by-second checklist: hands and faces, text in frame, warping objects, impossible motion, sound out of sync. Add ethics checks: does it imitate a real person, spread false news or lack an AI label? Write a sample line disclosing that it was made with AI.
+
+@ Kịch bản và quay dựng | Script and filming
+
+Ba giây đầu của video | The first three seconds
+Video của tôi nói về [chủ đề], cho [người xem], đăng ở [nền tảng]. Mở đầu hiện tại: [dán]. Hãy viết 6 cách mở khác nhau, mỗi cách gồm hình đầu tiên, câu nói đầu tiên và chữ trên màn hình. Bắt đầu ngay ở chỗ hay nhất, không chào hỏi. Mỗi lời hứa ở đầu phải được video thực hiện thật.
+My video is about [topic] for [audience] on [platform]. Current opening: [paste]. Write 6 different openings, each with the first image, first spoken line and on-screen text. Start at the most interesting moment with no greeting. Every promise made must be kept by the video.
+
+Kịch bản video dài giữ người xem | A long video that holds attention
+Viết dàn ý video [số] phút về [chủ đề]. Chia theo chương ngắn, mỗi chương mở ra một câu hỏi và trả lời ở chương sau. Chỉ ra chỗ người xem dễ bỏ đi và cách kéo lại: ví dụ, thử nghiệm, đổi cảnh. Ghi thời điểm từng chương để làm mục lục. Kết bằng một việc người xem làm được ngay.
+Outline a [number]-minute video about [topic]. Use short chapters, each opening a question that the next one answers. Point out where viewers tend to leave and how to pull them back: an example, an experiment, a scene change. Give chapter timestamps. End with one thing viewers can do right away.
+
+Danh sách cảnh cần quay | A shot list
+Tôi quay video [mô tả] tại [địa điểm] với [thiết bị], một mình, trong [số] giờ. Từ kịch bản này: [dán], lập danh sách cảnh xếp theo thứ tự quay tiện nhất, không theo thứ tự phim. Mỗi cảnh: cỡ cảnh, góc, thời lượng, đạo cụ, ánh sáng. Thêm 8 cảnh phụ để dựng che lỗi. Đánh dấu cảnh bắt buộc.
+I am filming [describe] at [location] with [equipment], alone, in [number] hours. From this script: [paste], make a shot list in the most convenient shooting order and not film order. Each shot: size, angle, duration, props, light. Add 8 cutaway shots to cover mistakes. Mark the essential ones.
+
+Quay bằng điện thoại cho đẹp | Film better with a phone
+Tôi quay [loại video] bằng điện thoại [dòng máy] ở [không gian, ánh sáng]. Hãy hướng dẫn thiết lập: độ phân giải, tốc độ khung hình, khoá sáng và nét, vị trí đứng so với cửa sổ, cách giữ máy vững, thu âm rõ. Ưu tiên cách không tốn tiền. Cuối cùng cho một bài tập 10 phút để tôi thấy khác biệt ngay.
+I film [type of video] with a [phone model] in [space, light]. Guide my setup: resolution, frame rate, locking exposure and focus, where to stand relative to a window, holding steady, and clear sound. Prefer free solutions. End with a 10-minute exercise that lets me see the difference right away.
+
+Phỏng vấn nhân vật trước máy quay | Interview someone on camera
+Tôi sắp phỏng vấn [nhân vật] về [chủ đề] cho video [số] phút. Hãy viết 10 câu hỏi mở, sắp từ dễ tới sâu, tránh câu trả lời có hoặc không. Thêm câu gợi kể chuyện cụ thể và cách hỏi tiếp khi họ trả lời chung chung. Nhắc cách làm người ngại máy quay thấy thoải mái và xin phép sử dụng hình ảnh.
+I will interview [person] about [topic] for a [number]-minute video. Write 10 open questions from easy to deep, avoiding yes or no answers. Add prompts that draw out specific stories and follow-ups for vague answers. Remind me how to relax a camera-shy person and to get permission to use the footage.
+
+Dựng video cho gọn | Edit for pace
+Đây là lời thoại của bản dựng thô dài [phút]: [dán kèm mốc thời gian]. Tôi muốn còn [phút]. Hãy chỉ ra đoạn nên cắt, đoạn nên giữ, đoạn nên đảo lên trước. Lý do ngắn cho từng đoạn. Gợi ý chỗ chèn cảnh phụ, chữ, khoảng lặng. Trả lời bằng bảng theo mốc thời gian để tôi dựng theo.
+This is the transcript of a [minutes] rough cut: [paste with timestamps]. I want it down to [minutes]. Point out what to cut, keep and move forward, with a short reason each. Suggest where to insert cutaways, text and pauses. Answer as a table by timestamp so I can edit from it.
+
+Phụ đề dễ đọc | Readable subtitles
+Chuyển lời thoại này thành phụ đề: [dán lời thoại và mốc thời gian]. Mỗi dòng tối đa 42 ký tự, tối đa 2 dòng, ngắt đúng cụm ý, hiện đủ lâu để đọc. Bỏ từ đệm như "à", "ừ" nhưng giữ nghĩa. Sửa tên riêng theo danh sách: [danh sách]. Xuất đúng định dạng SRT và không viết gì ngoài nội dung file.
+Turn this dialogue into subtitles: [paste dialogue with timestamps]. At most 42 characters per line and 2 lines, broken at natural phrases, on screen long enough to read. Remove fillers but keep the meaning. Correct names from this list: [list]. Output valid SRT and nothing outside the file content.
+
+Dịch và lồng tiếng video | Translate and dub a video
+Dịch lời thoại video sang [ngôn ngữ] để lồng tiếng: [dán kèm mốc thời gian]. Câu dịch phải nói vừa thời lượng gốc, tự nhiên khi đọc thành tiếng, giữ câu đùa bằng cách thay ví dụ tương đương. Ghi số âm tiết ước tính. Đánh dấu câu quá dài và cho phương án ngắn hơn. Liệt kê chữ trong hình cũng cần dịch.
+Translate this video dialogue into [language] for dubbing: [paste with timestamps]. Lines must fit the original duration, sound natural aloud, and keep jokes by swapping in equivalents. Estimate syllable counts. Mark lines that are too long with a shorter option. List on-screen text that also needs translating.
+
+Cắt video dài thành clip ngắn | Cut long video into shorts
+Từ bản ghi lời của video [phút] này: [dán kèm mốc thời gian], chọn 6 đoạn có thể đứng riêng thành clip dưới 60 giây. Mỗi đoạn phải tự hiểu được mà không cần xem cả video. Ghi mốc bắt đầu và kết thúc, câu mở đầu, tiêu đề, chữ trên màn hình. Xếp theo khả năng được chia sẻ và nói lý do.
+From the transcript of this [minutes] video: [paste with timestamps], choose 6 segments that work alone as clips under 60 seconds. Each must make sense without the full video. Give start and end times, opening line, title and on-screen text. Rank by how shareable they are and explain why.
+
+Vlog kể một ngày có chuyện | A vlog with a story
+Tôi định quay vlog về [một ngày, chuyến đi, sự kiện]. Đừng làm kiểu liệt kê giờ nào làm gì. Hãy tìm một câu hỏi hoặc thử thách xuyên suốt, 3 khoảnh khắc cần bắt được, đoạn nói với máy nên nói gì, và cách kết trả lời câu hỏi ban đầu. Kèm danh sách cảnh ngắn để không quên quay.
+I plan to film a vlog about [a day, trip or event]. Do not just list what happens at each hour. Find one question or challenge running through it, 3 moments I must capture, what to say to the camera, and an ending that answers the opening question. Add a short shot list so I do not forget anything.
+
+@ Giọng đọc và podcast | Voice and podcasts
+
+Kịch bản cho giọng đọc AI | A script for an AI voice
+Chuyển đoạn văn sau thành kịch bản cho giọng đọc AI: [dán]. Viết câu ngắn, dễ nghe một lần là hiểu. Đổi số, ngày, chữ viết tắt, tên nước ngoài thành cách đọc. Dùng dấu câu để tạo chỗ nghỉ. Thêm ghi chú cảm xúc ở đầu mỗi đoạn. Ước tính thời lượng với tốc độ [số] từ mỗi phút.
+Turn this text into a script for an AI voice: [paste]. Write short sentences that are understood on first hearing. Spell out numbers, dates, abbreviations and foreign names as they are spoken. Use punctuation to create pauses. Add an emotion note at the start of each paragraph. Estimate the length at [number] words per minute.
+
+Tả giọng nói muốn có | Describe the voice you want
+Tôi cần một giọng đọc cho [mục đích]. Hãy viết mô tả giọng để dùng với công cụ tạo giọng: độ tuổi, âm vực, vùng miền, tốc độ, năng lượng, chất giọng, bối cảnh như đang nói với ai. Viết 3 lựa chọn khác nhau rõ rệt, mỗi lựa chọn kèm một câu đọc thử. Không mô phỏng giọng của người thật.
+I need a narration voice for [purpose]. Write voice descriptions for a voice design tool: age, pitch, regional accent, pace, energy, texture, and whom it seems to be speaking to. Write 3 clearly different options, each with a sample line to test. Do not imitate a real person's voice.
+
+Lên format cho podcast | Design a podcast format
+Tôi muốn làm podcast về [chủ đề] cho [người nghe], mỗi tập [phút]. Hãy đề xuất 3 format khác nhau, nêu công sức làm mỗi tập và điểm khó giữ lâu dài. Chọn một. Viết cấu trúc tập mẫu theo phút, câu giới thiệu dưới 20 giây, và 10 chủ đề đầu tiên. Chỉ ra khác gì với các podcast cùng đề tài.
+I want a podcast about [topic] for [listeners], [minutes] per episode. Suggest 3 different formats with the effort per episode and what makes each hard to sustain. Choose one. Write a minute-by-minute sample structure, an intro under 20 seconds and the first 10 topics. Say how it differs from others on the subject.
+
+Chuẩn bị khách mời podcast | Prepare for a podcast guest
+Khách mời: [tên, lĩnh vực, vài thông tin công khai]. Chủ đề tập: [chủ đề]. Hãy soạn: phần giới thiệu khách 3 câu, 12 câu hỏi theo mạch từ câu chuyện cá nhân tới quan điểm gây tranh luận, 3 câu người khác chưa hay hỏi. Nêu dữ kiện tôi cần xác minh trước. Viết tin nhắn gửi khách để họ chuẩn bị.
+Guest: [name, field, some public information]. Episode topic: [topic]. Prepare a 3-sentence introduction, 12 questions flowing from personal story to debatable views, and 3 questions others rarely ask. List facts I must verify first. Write the message to send the guest so they can prepare.
+
+Ghi chú cho tập podcast | Podcast show notes
+Từ bản ghi lời của tập podcast: [dán], viết trang ghi chú: tiêu đề nói rõ lợi ích, tóm tắt 3 câu, mốc thời gian các ý chính, 3 câu trích đáng nhớ đúng nguyên văn, danh sách sách và công cụ được nhắc tới. Viết thêm 2 bài đăng mạng xã hội giới thiệu tập. Tên riêng nào nghe không rõ thì đánh dấu.
+From this episode transcript: [paste], write show notes: a title with a clear benefit, a 3-sentence summary, timestamps of key ideas, 3 memorable quotes word for word, and books and tools mentioned. Also write 2 social posts introducing it. Mark any names that were unclear.
+
+Làm sạch âm thanh ghi lỗi | Clean up a poor recording
+Bản ghi âm của tôi bị [ồn quạt/vang phòng/quá nhỏ/tiếng bụp]. Phần mềm: [Audacity/CapCut/khác]. Hướng dẫn xử lý đúng thứ tự: lọc nhiễu, cắt tần thấp, nén, chỉnh âm lượng chuẩn. Cho giá trị khởi đầu và cách nghe để biết đã xử lý quá tay. Nói lỗi nào không cứu được và cách thu lại cho tránh.
+My recording has [fan noise/room echo/low volume/popping]. Software: [Audacity/CapCut/other]. Guide me in the right order: noise reduction, low cut, compression, loudness. Give starting values and how to hear when I have overdone it. Say which problems cannot be saved and how to avoid them when re-recording.
+
+Kể chuyện ru ngủ cho bé | A bedtime story to read aloud
+Viết truyện kể trước giờ ngủ dài [số] phút cho bé [tuổi] tên [tên gọi ở nhà], thích [sở thích]. Nhịp chậm dần về cuối, câu ngắn, có một câu lặp lại để bé nói theo. Không có kẻ xấu đáng sợ, không có cao trào mạnh. Kết bằng cảnh mọi người đi ngủ. Ghi chú chỗ đọc nhỏ lại và chỗ dừng.
+Write a [number]-minute bedtime story to read aloud to a [age] child called [nickname] who loves [interests]. The pace slows toward the end, sentences are short, and one line repeats so the child can join in. No frightening villain and no intense climax. End with everyone going to sleep. Mark where to lower my voice and pause.
+
+Luyện giọng nói trước đám đông | Train your speaking voice
+Tôi nói bị [nhỏ, nhanh, đều đều, nhiều từ đệm]. Tôi sẽ nói trong dịp [mô tả] sau [số] ngày. Hãy cho bài luyện mỗi ngày 10 phút: thở, phát âm, nhấn nhá, ngắt nghỉ. Dùng đoạn này để tập: [dán đoạn nói], đánh dấu chỗ nhấn và chỗ dừng. Hướng dẫn tôi tự ghi âm và nghe lại theo 4 tiêu chí.
+When I speak I am [quiet, fast, monotone, full of fillers]. I will speak at [describe] in [number] days. Give me a 10-minute daily routine: breathing, articulation, emphasis, pauses. Use this passage: [paste], marking stress and pauses. Show me how to record myself and review by 4 criteria.
+
+Kịch bản tổng đài tự động | Phone menu script
+Viết lời thoại cho tổng đài tự động của [doanh nghiệp]. Người gọi thường cần: [liệt kê]. Tối đa 4 lựa chọn mỗi tầng, việc phổ biến nhất đứng đầu, luôn có cách gặp người thật. Câu ngắn, nêu mục đích trước rồi mới tới phím bấm. Thêm lời ngoài giờ làm việc, lời khi bận, lời khi bấm sai. Đọc to mỗi câu dưới 10 giây.
+Write the script for the automated phone line of [business]. Callers usually need: [list]. At most 4 options per level, most common first, always a way to reach a person. Short sentences, naming the purpose before the key. Add after-hours, busy and wrong-key messages. Each line under 10 seconds aloud.
+
+Biến bài viết thành hội thoại | Turn an article into a dialogue
+Chuyển bài viết này thành cuộc trò chuyện giữa 2 người dẫn cho bản nghe [số] phút: [dán bài]. Một người tò mò hay hỏi, một người am hiểu nhưng nói đời thường. Có đoạn hiểu nhầm rồi được giải thích lại. Không khen nhau liên tục. Giữ đúng mọi dữ kiện trong bài và không thêm thông tin mới. Cuối cùng tóm 3 ý bằng lời nói tự nhiên.
+Turn this article into a conversation between 2 hosts for a [number]-minute audio version: [paste article]. One is curious and asks, the other knows the subject but speaks plainly. Include a misunderstanding that gets cleared up. No constant praising. Keep every fact and add nothing new. Close with 3 points in natural speech.
+
+@ Âm nhạc | Music
+
+Mô tả nhạc nền cho video | Describe background music
+Viết prompt tạo nhạc nền không lời cho [loại video], dài [số] giây. Nêu thể loại, nhịp độ BPM, nhạc cụ chính, cảm xúc mở đầu và lúc cao trào ở giây thứ [số], cách kết. Nhạc phải nhường chỗ cho giọng nói: ít giai điệu ở quãng giọng người. Tránh [điều không thích]. Không mô phỏng bài hát hay nghệ sĩ cụ thể.
+Write a prompt for instrumental background music for a [type of video] lasting [number] seconds. State genre, BPM, main instruments, the opening mood, the peak at second [number] and how it ends. The music must leave room for speech: little melody in the voice range. Avoid [dislikes]. Do not imitate a specific song or artist.
+
+Viết lời bài hát | Write song lyrics
+Viết lời bài hát về [chủ đề, câu chuyện], thể loại [thể loại], tâm trạng [mô tả]. Cấu trúc: đoạn 1, tiền điệp khúc, điệp khúc, đoạn 2, điệp khúc, đoạn nối, điệp khúc. Dùng hình ảnh cụ thể thay cho từ sáo rỗng. Điệp khúc ngắn, dễ hát theo. Số âm tiết các câu tương ứng phải đều nhau. Dấu thanh thuận với giai điệu đi lên hoặc xuống.
+Write lyrics about [topic, story] in [genre] with a [describe] mood. Structure: verse 1, pre-chorus, chorus, verse 2, chorus, bridge, chorus. Use concrete images and no cliches. The chorus is short and easy to sing. Matching lines have equal syllable counts, and natural word stress falls on strong beats.
+
+Nhạc hiệu thương hiệu | A brand jingle
+Tạo ý tưởng nhạc hiệu [số] giây cho [thương hiệu], tính cách [3 tính từ]. Đưa 3 phương án: mô tả giai điệu bằng lời và nốt nhạc đơn giản, nhạc cụ, câu hát nếu có dưới 8 từ. Nói phương án nào dễ nhớ nhất sau một lần nghe. Viết prompt để tạo thử bằng công cụ nhạc AI.
+Create [number]-second jingle ideas for [brand], personality [3 adjectives]. Give 3 options: the melody in words and simple notes, instruments, and a sung line of under 8 words if any. Say which is most memorable after one listen. Write the prompt to try it in an AI music tool.
+
+Bài hát chúc mừng riêng một người | A personal celebration song
+Viết bài hát tặng [người nhận] nhân dịp [sinh nhật, cưới, tốt nghiệp]. Chi tiết riêng: [kỷ niệm, thói quen, câu cửa miệng]. Vui và ấm, trêu nhẹ mà không làm họ ngại trước đám đông. Hai đoạn và một điệp khúc có tên họ. Thêm prompt mô tả phần nhạc theo thể loại [thể loại] để tạo bằng AI.
+Write a song for [person] for their [birthday, wedding, graduation]. Personal details: [memories, habits, catchphrase]. Warm and fun, teasing gently without embarrassing them in public. Two verses and a chorus that includes their name. Add a music prompt in [genre] for an AI tool.
+
+Tìm hợp âm cho giai điệu | Chords for a melody
+Giai điệu của tôi: [ghi nốt hoặc mô tả], giọng [giọng]. Hãy đề xuất 3 vòng hợp âm: đơn giản cho người mới, ấm hơn với hợp âm 7, và một phương án bất ngờ. Giải thích vì sao mỗi vòng hợp với giai điệu. Ghi vị trí đổi hợp âm trên từng nhịp. Nhạc cụ của tôi là [guitar/piano].
+My melody: [notes or description], in the key of [key]. Suggest 3 chord progressions: simple for beginners, warmer with seventh chords, and one surprising option. Explain why each suits the melody. Mark where chords change in each bar. I play [guitar/piano].
+
+Học nhạc lý qua bài yêu thích | Learn theory from a song you love
+Tôi thích bài [tên bài] và muốn hiểu vì sao nó hay. Hãy giảng về giọng, nhịp, cấu trúc và hiệu ứng cảm xúc bằng lời dễ hiểu cho người [trình độ]. Không chép lời bài hát. Bạn có thể nhớ sai chi tiết, nên hướng dẫn tôi tự nghe để kiểm tra từng điểm. Kết thúc bằng bài tập áp dụng một kỹ thuật vào đoạn nhạc của tôi.
+I love the song [title] and want to know why it works. Explain its key, rhythm, structure and emotional effect in plain words for someone at [level]. Do not reproduce the lyrics. You may misremember details, so show me how to check each point by listening. End with an exercise that applies one technique to my own music.
+
+Danh sách nhạc theo mục đích | A playlist with a purpose
+Tạo danh sách [số] bài cho [hoạt động, ví dụ chạy bộ 40 phút, học bài, tiệc nhỏ]. Gu của tôi: [nghệ sĩ, thể loại], tránh [điều không thích]. Sắp theo đường cong năng lượng: khởi động, tăng dần, đỉnh, hạ nhiệt. Mỗi bài ghi lý do đặt ở vị trí đó. Bài nào bạn không chắc có thật thì bỏ ra.
+Create a playlist of [number] songs for [activity, e.g. a 40-minute run, studying, a small party]. My taste: [artists, genres]; avoid [dislikes]. Follow an energy curve: warm-up, build, peak, cool-down. Say why each song sits where it does. Leave out any song you are not sure exists.
+
+Hiệu ứng âm thanh cho cảnh | Sound effects for a scene
+Cảnh: [mô tả cảnh, địa điểm, thời gian]. Hãy thiết kế lớp âm thanh: tiếng nền, tiếng hành động, chi tiết nhỏ tạo cảm giác thật, và khoảng lặng có chủ ý. Mỗi âm ghi thời điểm, âm lượng tương đối, xa hay gần. Viết prompt tạo từng hiệu ứng bằng AI và cách tự thu bằng đồ trong nhà.
+Scene: [describe scene, place, time]. Design the sound layers: ambience, action sounds, small details that feel real, and deliberate silence. For each, give timing, relative volume and distance. Write a prompt to generate each effect with AI and a way to record it with household items.
+
+Kế hoạch tập nhạc cụ | A practice plan for an instrument
+Tôi học [nhạc cụ] được [thời gian], mỗi ngày có [phút], muốn chơi được [bài hoặc mục tiêu] sau [số] tuần. Hãy lập lịch tập có khởi động, kỹ thuật, tác phẩm, chơi tự do. Chia bài khó thành đoạn nhỏ và chỉ cách tập chậm. Nêu dấu hiệu tập sai tư thế. Mỗi tuần có một mốc để tôi ghi âm và so sánh.
+I have played [instrument] for [time], have [minutes] a day, and want to play [piece or goal] in [number] weeks. Build a plan with warm-up, technique, repertoire and free play. Split hard passages and show how to practise slowly. Name signs of bad posture. Give a weekly milestone to record and compare.
+
+Kiểm tra bản quyền nhạc | Check music rights before using it
+Tôi muốn dùng [bài nhạc hoặc nguồn nhạc] trong [video YouTube/quảng cáo/sự kiện]. Hãy giải thích các loại quyền liên quan bằng lời đơn giản, câu hỏi cần trả lời trước khi dùng, và khác biệt giữa nhạc miễn phí bản quyền, giấy phép Creative Commons, nhạc tạo bằng AI. Chỉ nơi kiểm tra chính thức. Đây không thay cho tư vấn pháp lý.
+I want to use [song or music source] in [a YouTube video/an ad/an event]. Explain the rights involved in simple words, the questions to answer first, and the difference between royalty-free music, Creative Commons licenses and AI-generated music. Point me to official places to check. This does not replace legal advice.
+
+@ Kênh và phát triển | Growing a channel
+
+Chọn hướng cho kênh | Find a channel direction
+Tôi muốn lập kênh [YouTube/TikTok], biết về [kỹ năng, trải nghiệm], có [số] giờ mỗi tuần. Hãy đề xuất 4 hướng kênh, mỗi hướng: người xem là ai, vì sao họ quay lại, 5 video đầu, độ khó duy trì 1 năm. Phản biện hướng tôi thích nhất: [hướng]. Kết bằng cách thử trong 30 ngày trước khi quyết định.
+I want to start a [YouTube/TikTok] channel. I know about [skills, experiences] and have [number] hours a week. Suggest 4 directions, each with the viewer, why they return, the first 5 videos, and how hard it is to sustain for a year. Challenge my favorite: [direction]. End with a 30-day test before I commit.
+
+Tiêu đề và ảnh bìa đi cùng nhau | Title and thumbnail as a pair
+Video của tôi: [tóm tắt nội dung và điều bất ngờ nhất]. Viết 8 cặp tiêu đề và ý tưởng ảnh bìa. Tiêu đề và ảnh bổ sung nhau, không lặp lại cùng một ý. Tiêu đề dưới 55 ký tự, chữ trên ảnh dưới 4 từ. Không hứa điều video không có. Chọn 2 cặp để thử và nói mỗi cặp nhắm vào động cơ gì của người xem.
+My video: [summary and its most surprising point]. Write 8 pairs of title and thumbnail idea. The two complement each other and do not repeat the same thing. Titles under 55 characters, thumbnail text under 4 words. Promise nothing the video lacks. Choose 2 pairs to test and say which viewer motive each targets.
+
+Đọc số liệu kênh | Read channel analytics
+Số liệu video gần đây: [dán: lượt hiển thị, tỷ lệ nhấp, thời gian xem, điểm rời đi, nguồn]. Hãy tìm nút thắt lớn nhất: ít người thấy, thấy mà không nhấp, nhấp mà bỏ sớm, hay xem hết mà không quay lại. Chỉ ra bằng chứng. Đề xuất một thay đổi cho video sau và con số nào sẽ cho biết nó có hiệu quả.
+Recent video analytics: [paste impressions, click rate, watch time, drop-off points, sources]. Find the biggest bottleneck: few people see it, they see but do not click, click but leave early, or finish but never return. Show the evidence. Suggest one change for the next video and the number that will show whether it worked.
+
+Mô tả và từ khoá cho video | Video description and keywords
+Viết phần mô tả cho video [tiêu đề, nội dung]. Hai dòng đầu nói rõ người xem được gì. Tiếp theo là mốc thời gian, tài nguyên nhắc tới, cách liên hệ. Dùng từ mà người tìm thật sự gõ, không nhồi từ khoá. Đề xuất 5 cụm từ tìm kiếm và cách tôi tự kiểm tra chúng có người tìm hay không.
+Write the description for the video [title, content]. The first two lines say what the viewer gains. Then timestamps, resources mentioned and contact details. Use words people really type, with no keyword stuffing. Suggest 5 search phrases and how I can check whether anyone searches for them.
+
+Trả lời bình luận tiêu cực | Handle negative comments
+Bình luận dưới video của tôi: [dán]. Bối cảnh: [mô tả]. Hãy phân loại: góp ý đúng, hiểu nhầm, khiêu khích, hay quấy rối. Đề xuất nên trả lời, bỏ qua, ẩn hay báo cáo. Với góp ý đúng, viết lời cảm ơn và nói sẽ sửa gì. Trả lời ngắn, không mỉa mai. Nhắc tôi khi nào nên nghỉ đọc bình luận.
+Comments on my video: [paste]. Context: [describe]. Sort them into fair criticism, misunderstanding, provocation or harassment. Recommend replying, ignoring, hiding or reporting. For fair criticism, write a thank-you saying what I will fix. Keep replies short without sarcasm. Tell me when to take a break from comments.
+
+Thư mời tài trợ kênh | A sponsorship pitch
+Kênh của tôi: [chủ đề, số người theo dõi, lượt xem trung bình, người xem là ai]. Nhãn hàng muốn mời: [tên], vì [lý do hợp]. Viết email dưới 150 chữ: vì sao người xem của tôi hợp với họ, một ý tưởng nội dung cụ thể, số liệu thật, bước tiếp theo. Kèm bảng gói hợp tác để trống giá. Nêu yêu cầu ghi rõ nội dung được tài trợ.
+My channel: [topic, followers, average views, who watches]. Brand to approach: [name], because [fit]. Write an email under 150 words: why my viewers suit them, one specific content idea, real numbers, and the next step. Add a package table with prices left blank. State that sponsored content will be labelled.
+
+Quy trình làm video đều đặn | A sustainable production routine
+Tôi làm video một mình, hay đứt quãng vì [lý do]. Mỗi tuần có [số] giờ. Hãy thiết kế quy trình: gom việc cùng loại, mẫu dùng lại, kho ý tưởng, mức chất lượng "đủ tốt" cho từng bước. Chỉ ra việc AI làm giúp được và việc phải tự làm để giữ chất riêng. Đề xuất nhịp đăng thật sự giữ được 6 tháng.
+I make videos alone and keep stopping because of [reason]. I have [number] hours a week. Design a routine: batch similar tasks, reusable templates, an idea bank, a "good enough" standard for each step. Say what AI can do and what I must do to keep my own character. Suggest a posting pace I can truly hold for 6 months.
+
+Livestream không bị trống | A livestream with no dead air
+Tôi sẽ livestream [chủ đề] trong [phút], thường có [số] người xem. Hãy lập kịch bản theo khối 10 phút: nội dung chính, chỗ kéo người mới vào hiểu chuyện, câu hỏi cho khán giả, việc dự phòng khi ít bình luận. Kèm danh sách kiểm tra kỹ thuật trước 15 phút và cách xử lý khi mất mạng hoặc có người phá.
+I will livestream [topic] for [minutes], usually to [number] viewers. Script it in 10-minute blocks: main content, a recap for newcomers, a question for the audience, and backup activities for quiet chat. Add a technical checklist for 15 minutes before and what to do if the connection drops or someone disrupts it.
+
+Tái sử dụng một nội dung nhiều nơi | Reuse one piece everywhere
+Tôi vừa làm xong [video/podcast/bài viết] về [chủ đề]: [dán nội dung]. Hãy biến nó thành: 3 clip ngắn, 1 bài viết, 1 chuỗi ảnh 7 tấm, 1 email, 5 câu trích. Mỗi bản phải phù hợp cách đọc của nơi đăng chứ không phải cắt dán. Lập lịch đăng trong 2 tuần để người theo dõi nhiều nơi không thấy lặp.
+I just finished a [video/podcast/article] about [topic]: [paste content]. Turn it into 3 short clips, 1 article, a 7-image carousel, 1 email and 5 quotes. Each must suit how people read on that channel and not be a cut-and-paste. Schedule them over 2 weeks so people who follow several channels do not feel repetition.
+
+Tổng kết kênh sau 90 ngày | A 90-day channel review
+Sau 90 ngày, đây là danh sách video và số liệu: [dán]. Mục tiêu ban đầu: [mục tiêu]. Hãy chỉ ra: 3 video tốt nhất có điểm gì chung, loại nào tốn công mà không ai xem, người xem thật khác người xem tôi tưởng ra sao. Đề xuất giữ gì, bỏ gì, thử gì trong 90 ngày tới. Nói thẳng nếu nên đổi hướng.
+After 90 days, here are my videos and numbers: [paste]. Original goal: [goal]. Tell me what the 3 best share, which type takes effort but gets no views, and how the real audience differs from the one I imagined. Suggest what to keep, drop and try over the next 90 days. Be frank if I should change direction.

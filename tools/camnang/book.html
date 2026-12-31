@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Cẩm nang 1000 Prompt AI song ngữ Việt - Anh</title>
+<meta name="author" content="Nguyễn Minh Trung">
+<style>
+/* phông đầy đủ (không tách theo bảng chữ) để chữ có dấu không đổi phông giữa từ: file nhẹ hơn, chép ổn định hơn */
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;font-display:block;src:url(https://fonts.gstatic.com/s/bevietnampro/v12/QdVPSTAyLFyeg_IDWvOJmVES_Eww.ttf) format("truetype")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:500;font-display:block;src:url(https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HTEJl8y.ttf) format("truetype")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:600;font-display:block;src:url(https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HToIV8y.ttf) format("truetype")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:700;font-display:block;src:url(https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HSMIF8y.ttf) format("truetype")}
+@font-face{font-family:"Be Vietnam Pro";font-weight:800;font-display:block;src:url(https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HSQI18y.ttf) format("truetype")}
+@page{size:210mm 297mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font:400 9.4pt/1.5 "Be Vietnam Pro";color:#14171F;font-variant-ligatures:none;hyphens:none;width:210mm}
+i{font-style:normal} a{color:inherit;text-decoration:none} ul{list-style:none}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page;break-inside:avoid;padding:15mm 15mm 0}
+.ft{position:absolute;left:15mm;right:15mm;bottom:8mm;display:flex;justify-content:space-between;font-size:7.6pt;color:#6A7180}
+.flow{width:180mm}
+
+/* prompt */
+h2{font-size:15pt;line-height:1.25;font-weight:800;letter-spacing:-.02em;padding:1mm 0 4mm;color:var(--c)}
+h2 i{font-size:10pt;font-weight:500;letter-spacing:0;color:#6A7180;margin-left:3mm}
+article{display:grid;grid-template-columns:1fr 8mm;column-gap:2mm;padding-bottom:5.2mm}
+h3{grid-column:1/3;grid-row:1;font-size:10.6pt;line-height:1.35;font-weight:700;padding-bottom:1.4mm}
+h3 span{color:var(--c);font-weight:800;font-variant-numeric:tabular-nums;margin-right:2.2mm}
+h3 i{font-weight:400;font-size:8.8pt;color:#6A7180;margin-left:2.6mm}
+.vi,.en{padding:2mm 3mm;border-radius:1.4mm;grid-column:1}
+.vi{grid-row:2;background:color-mix(in srgb,var(--c) 8%,#fff)}
+.en{grid-row:3;border:.25mm solid #D9DDE4;margin-top:1.3mm}
+.nw{white-space:nowrap}
+article b{font-weight:600;color:var(--c)}
+.cp{grid-column:2;grid-row:2;width:8mm;height:8mm;border-radius:1.4mm;display:grid;place-items:center;background:var(--c)}
+.cp~.cp{grid-row:3;background:#fff;border:.25mm solid #C6CBD5;margin-top:1.3mm}
+.cp svg{width:4.4mm;height:4.4mm;fill:none;stroke:#fff;stroke-width:1.5}
+.cp~.cp svg{stroke:#14171F}
+
+/* bìa và trang chương */
+.grid{position:absolute;left:0;right:0;bottom:0;width:210mm;display:block}
+.cover{padding:18mm 15mm}
+.cover .big{font-size:176pt;line-height:.86;font-weight:800;letter-spacing:-.065em;margin:26mm 0 0 -3mm}
+.cover h1{font-size:45pt;line-height:1.08;font-weight:800;letter-spacing:-.035em;margin-top:5mm}
+.cover .sub{font-size:14pt;line-height:1.5;margin-top:6mm;max-width:150mm}
+.cover .top{display:flex;justify-content:space-between;font-size:10.5pt;font-weight:600}
+.cover .grid{bottom:15mm;left:15mm;width:180mm}
+.div{background:var(--c);color:#fff;padding-top:20mm}
+.dn{font-size:120pt;line-height:.9;font-weight:800;letter-spacing:-.05em}
+.div h1{font-size:33pt;line-height:1.12;font-weight:800;letter-spacing:-.03em;margin-top:7mm;max-width:165mm}
+.den{font-size:15pt;margin-top:2mm}.dl{font-size:10.6pt;margin-top:6mm;max-width:130mm}
+.div ul{margin-top:9mm;border-top:.3mm solid rgba(255,255,255,.55)}
+.div li a{display:flex;justify-content:space-between;align-items:baseline;padding:2.6mm 0;border-bottom:.3mm solid rgba(255,255,255,.55);font-size:11.5pt;font-weight:600}
+.div li i{font-weight:400;font-size:9.6pt;margin-left:3mm}.div li em{font-style:normal;font-variant-numeric:tabular-nums;font-weight:500}
+.div .grid{left:15mm;bottom:15mm;width:180mm}
+
+/* đầu sách */
+.h{font-size:26pt;line-height:1.12;font-weight:800;letter-spacing:-.03em;margin-bottom:7mm}.h i{display:block;font-size:12pt;font-weight:400;letter-spacing:0;color:#6A7180;margin-top:1.5mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 11mm}
+.how h4{font-size:12pt;font-weight:700;margin:0 0 1.5mm}.how p{margin-bottom:5.5mm}.how .two>div{border-top:.5mm solid #14171F;padding-top:4mm}
+.demo{margin:1mm 0 9mm;--c:#E23D28}
+.toc{column-count:2;column-gap:11mm}
+.tc{break-inside:avoid;padding-bottom:4.4mm;font-size:8.9pt}
+.tc a{display:flex;justify-content:space-between;gap:3mm;padding:.35mm 0 .35mm 9mm}.tc em{font-style:normal;font-variant-numeric:tabular-nums}
+.tc .th{padding-left:0;font-size:10.6pt;font-weight:700;line-height:1.3;border-top:.5mm solid var(--c);padding-top:1.6mm;margin-bottom:.8mm}
+.th b{width:6mm;color:var(--c);font-weight:800;flex:none}.th span{flex:1}.th i{display:block;font-weight:400;font-size:8.3pt;color:#6A7180}
+.skh{color:#14171F;font-size:12.5pt;padding:4mm 0 1.5mm}
+.sk{display:grid;grid-template-columns:78mm 1fr 34mm;gap:4mm;padding:1.25mm 0;border-top:.2mm solid #D9DDE4;font-size:9.2pt}.sk b{font-weight:600}.sk i{color:#6A7180}
+.box{background:#F1F3F7;border-radius:1.4mm;padding:3mm 4mm;margin:2mm 0 5mm}
+.end{background:#14171F;color:#fff;padding-top:32mm}.end h1{font-size:34pt;line-height:1.14;font-weight:800;letter-spacing:-.03em;max-width:160mm}.end p{max-width:135mm;margin-top:6mm;font-size:11pt}
+</style></head><body>
+<section class="page cover"><div class="top"><span>Nguyễn Minh Trung</span><span>trungbuilds.id.vn</span></div>
+<p class="big">{{TOTAL}}</p><h1>prompt AI,<br>chép là dùng được</h1><p class="sub">Song ngữ Việt - Anh, dùng với Claude, ChatGPT, Gemini và mọi trợ lý AI khác. {{TOTAL}} ready-to-copy AI prompts in Vietnamese and English.</p>{{GRID}}</section>
+
+<section class="page how"><p class="h">Cách dùng<i>How to use this book</i></p>
+<div class="demo"><article><h3><span>000</span>Tên prompt<i>Prompt title</i></h3><a class="cp">{{ICON}}</a><p class="vi">Khối có nền màu là bản tiếng Việt. Phần <b>[trong ngoặc vuông]</b> là chỗ bạn thay bằng thông tin của mình.</p><a class="cp">{{ICON}}</a><p class="en">The outlined block is the English version. Replace everything <b>[in square brackets]</b> with your own details.</p></article></div>
+<div class="two"><div>
+<h4>1. Chép trong file PDF</h4><p>Bôi đen từ chữ đầu đến chữ cuối của một khối rồi chép. Trong khối chỉ có đúng nội dung prompt: không nhãn, không số thứ tự, không dấu đầu dòng.</p>
+<h4>2. Chép bằng một chạm</h4><p>Bấm nút vuông bên phải khối. Trang web mở đúng prompt đó, bấm Chép là xong. Cách này tiện nhất trên điện thoại.</p>
+<h4>3. Điền rồi gửi</h4><p>Dán vào trợ lý AI, thay các chỗ [ngoặc vuông]. Càng cụ thể, kết quả càng tốt. Chưa ưng thì hỏi tiếp: "Ngắn hơn", "Cho ví dụ cụ thể hơn".</p>
+<h4>Giữ an toàn</h4><p>Không dán mật khẩu, số tài khoản, CCCD hay tài liệu mật vào AI. AI có thể sai: với y tế, pháp lý và tiền bạc, luôn kiểm tra lại ở nguồn chính thức.</p>
+</div><div>
+<h4>1. Copy inside the PDF</h4><p>Select from the first to the last word of a block and copy. A block holds the prompt and nothing else: no labels, no numbers, no bullets.</p>
+<h4>2. Copy with one tap</h4><p>Tap the square button to the right of a block. The web page opens on that prompt, ready to copy. Best on a phone.</p>
+<h4>3. Fill in and send</h4><p>Paste it into your AI assistant and replace the [square brackets]. The more specific you are, the better the answer. Not happy? Follow up: "Shorter", "Give a more concrete example".</p>
+<h4>Stay safe</h4><p>Never paste passwords, bank details, ID numbers or confidential files into an AI. It can be wrong: for health, legal and money matters, always check an official source.</p>
+</div></div></section>
+
+<div id="tocsrc" hidden>{{TOC}}</div>
+{{BODY}}
+<section class="page skintro" id="skills"><p class="h">{{NSK}} skill miễn phí nên thử<i>Free agent skills worth trying</i></p>
+<div class="two"><p>Skill là một thư mục có file SKILL.md, dạy trợ lý AI làm một loại việc theo đúng quy trình. Bấm vào tên để xem mô tả, tác giả, giấy phép và prompt cài trên trungbuilds.id.vn. Hãy đọc nội dung skill trước khi cài.</p><p>A skill is a folder with a SKILL.md file that teaches an AI assistant to do one kind of work the right way. Tap a name for its description, author, license and install prompt. Read a skill before you install it.</p></div></section>
+<div class="flow" data-ft="Skill miễn phí" data-into="1">{{SKILLS}}</div>
+<section class="page end"><h1>Prompt tốt không phải câu thần chú. Đó là cách bạn nói rõ điều mình cần.</h1><p>A good prompt is not a magic spell. It is a clear way of saying what you need.</p><p>Nguyễn Minh Trung là sinh viên Kỹ thuật Điện tử - Viễn thông tại PTIT, theo hướng ứng dụng AI. Bản 1.0 có 200 prompt. Bản 2.0 mở rộng lên 1000 prompt song ngữ, biên soạn cùng AI.</p><p>Cẩm nang được chia sẻ miễn phí: bạn cứ gửi cho bạn bè, vui lòng giữ tên tác giả và không bán lại.</p><p>Phiên bản 2.0, tháng 12/2026<br>trungbuilds.id.vn</p></section>
+<script>
+(async()=>{
+ await Promise.all([400,500,600,700,800].map(w=>document.fonts.load(w+' 10pt "Be Vietnam Pro"','ấ')));await document.fonts.ready;
+ const mm=document.body.getBoundingClientRect().width/210, H=(297-15-15)*mm;
+ const mk=(cls,ft)=>{const p=document.createElement('section');p.className='page '+(cls||'');p.dataset.ft=ft||'';return p};
+ // mục lục: tối đa 10 chương mỗi trang
+ const src=document.getElementById('tocsrc'),tcs=[...src.children];
+ for(let i=0;i<tcs.length;i+=10){const p=mk('','Mục lục');p.innerHTML=(i?'':'<p class="h">Mục lục<i>Contents</i></p>')+'<div class="toc"></div>';tcs.slice(i,i+10).forEach(t=>p.lastChild.append(t));src.before(p)}
+ src.remove();
+ for(const f of [...document.querySelectorAll('.flow')]){
+  const b=[...f.children],h=b.map(x=>x.getBoundingClientRect().height);let used=0,p=null,box=null;
+  const open=()=>{p=mk('',f.dataset.ft);box=document.createElement('div');box.setAttribute('style',f.getAttribute('style')||'');p.append(box);f.before(p);used=0};
+  if(f.dataset.into){p=document.querySelector('.skintro');p.dataset.ft=f.dataset.ft;box=document.createElement('div');used=p.lastElementChild.getBoundingClientRect().bottom-p.getBoundingClientRect().top-15*mm;p.append(box)}
+  b.forEach((x,i)=>{const need=h[i]+(x.tagName==='H2'?(h[i+1]||0):0);if(!p||used+need>H)open();box.append(x);used+=h[i]});
+  f.remove();
+ }
+ const pages=[...document.querySelectorAll('.page')],no={};
+ pages.forEach((p,i)=>{if(p.id)no[p.id]=i+1;p.querySelectorAll('[id]').forEach(x=>no[x.id]=i+1);
+  if('ft' in p.dataset){const d=document.createElement('div');d.className='ft';d.innerHTML='<span></span><span>'+(i+1)+'</span>';d.firstChild.textContent=p.dataset.ft;p.append(d)}});
+ document.querySelectorAll('[data-pg]').forEach(x=>x.textContent=no[x.dataset.pg]);
+ document.body.dataset.ready=pages.length;
+})();
+</script></body></html>

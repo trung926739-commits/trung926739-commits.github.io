@@ -3,14 +3,14 @@
   "projects": [
     {
       "title": {
-        "vi": "Cẩm nang 200 Prompt AI thực chiến",
-        "en": "Handbook: 200 practical AI prompts"
+        "vi": "Cẩm nang 1000 Prompt AI song ngữ",
+        "en": "Handbook: 1000 AI prompts in two languages"
       },
       "status": "done",
       "visual": "handbook",
       "summary": {
-        "vi": "Cẩm nang 200 prompt AI dùng được ngay cho học tập và công việc, tự biên soạn và chia sẻ miễn phí.",
-        "en": "A handbook of 200 ready-to-use AI prompts for study and work, written by me and shared for free."
+        "vi": "1000 prompt AI tiếng Việt và tiếng Anh, chia 20 chủ đề, tìm và chép một chạm trên web hoặc tải PDF. Bản đầu có 200 prompt, bản mới biên soạn cùng AI.",
+        "en": "1000 AI prompts in Vietnamese and English across 20 topics: search and copy them on the web, or download the PDF. The first edition had 200; this one was compiled with AI."
       },
       "facts": [
         {
@@ -19,8 +19,8 @@
             "en": "Format"
           },
           "v": {
-            "vi": "PDF · miễn phí",
-            "en": "PDF · free"
+            "vi": "Web + PDF · miễn phí",
+            "en": "Web + PDF · free"
           }
         },
         {
@@ -43,8 +43,8 @@
       "links": [
         {
           "label": {
-            "vi": "Tải PDF",
-            "en": "Download PDF"
+            "vi": "Mở cẩm nang",
+            "en": "Open the handbook"
           },
           "url": "camnang/"
         }

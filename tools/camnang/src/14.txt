@@ -1,0 +1,212 @@
+# Khởi nghiệp, sản phẩm và freelance | Startups, products and freelancing
+> Kiểm chứng ý tưởng trước khi bỏ tiền, làm sản phẩm người ta cần, và nhận việc tự do cho đàng hoàng. | Test ideas before spending, build what people need, and freelance professionally.
+
+@ Kiểm chứng ý tưởng | Validate an idea
+
+Ý tưởng này có đáng làm không | Is this idea worth it
+Ý tưởng: [mô tả]. Khách: [ai]. Hãy phản biện như nhà đầu tư đã nghe 1000 ý tưởng: ai đang đau vì vấn đề này, họ đang trả tiền cho cách nào, vì sao bây giờ, vì sao là tôi. Nêu 3 lý do nó có thể chết và 1 lý do nó có thể lớn. Kết bằng phép thử rẻ nhất trong 7 ngày.
+Idea: [describe]. Customers: [who]. Challenge it like an investor who has heard 1000 ideas: who suffers from this problem, what do they pay for today, why now, why me? Give 3 reasons it may die and 1 it may grow. End with the cheapest test possible in 7 days.
+
+Phỏng vấn khách hàng không dẫn dắt | Customer interviews without leading
+Tôi muốn hiểu [nhóm khách] về vấn đề [vấn đề]. Viết 10 câu hỏi về việc họ đã làm trong quá khứ, không hỏi "bạn có thích không" hay "bạn sẽ mua chứ". Thêm câu hỏi đào sâu khi họ trả lời xã giao. Chỉ ra câu nào trong danh sách của tôi đang dẫn dắt: [dán câu hỏi của bạn].
+I want to understand [customer group] about [problem]. Write 10 questions on what they actually did in the past, never "would you like" or "would you buy". Add follow-ups for polite answers. Point out which of my questions are leading: [paste your questions].
+
+Tổng hợp sau các cuộc phỏng vấn | Synthesize interviews
+Ghi chú từ [số] cuộc phỏng vấn: [dán]. Tìm mẫu lặp lại, đếm số người nói mỗi ý, trích nguyên văn một câu cho mỗi mẫu. Tách điều họ làm với điều họ nói sẽ làm. Chỉ ra bằng chứng trái với giả định của tôi: [giả định]. Kết luận nên đi tiếp, đổi hướng hay hỏi thêm.
+Notes from [number] interviews: [paste]. Find recurring patterns, count how many people raised each, and quote one line per pattern. Separate what they do from what they say they will do. Show evidence against my assumption: [assumption]. Conclude whether to continue, pivot or ask more.
+
+Trang thử nhu cầu trước khi làm | A smoke test page
+Trước khi làm [sản phẩm], tôi muốn đo nhu cầu thật. Viết trang giới thiệu ngắn: vấn đề, lời hứa, cách hoạt động, giá dự kiến, nút đăng ký chờ. Nói rõ là sản phẩm chưa có. Đề xuất cách kéo [số] người đúng đối tượng vào xem, và con số nào thì tôi nên làm, nên dừng.
+Before building [product], I want to measure real demand. Write a short page: problem, promise, how it works, expected price, a waitlist button. State clearly that it does not exist yet. Suggest how to bring [number] suitable people to it, and which numbers mean build or stop.
+
+Tính quy mô thị trường thực tế | Size a market realistically
+Tính quy mô thị trường cho [sản phẩm] ở [khu vực] từ dưới lên: số khách có thể tiếp cận, tỷ lệ mua hợp lý, giá, tần suất. Ghi nguồn cần tra cho mỗi con số, số nào tôi phải tự kiểm chứng. Không dùng câu "chỉ cần 1% thị trường". Cho 3 kịch bản và nói con số nào nhạy nhất.
+Size the market for [product] in [area] from the bottom up: reachable customers, a sensible purchase rate, price, frequency. For each number, name the source to check and which I must verify. Never say "we only need 1% of the market". Give 3 scenarios and the most sensitive number.
+
+Bản đồ đối thủ và cách thay thế | Competitors and substitutes
+Khách đang giải quyết [vấn đề] bằng những cách nào, kể cả làm tay, dùng Excel hay mặc kệ? Lập bảng: cách, vì sao họ chọn, điểm bực mình, chi phí đổi sang cái khác. Thông tin tôi có: [mô tả]. Chỉ ra đối thủ nguy hiểm nhất, thường không phải công ty cùng ngành. Đánh dấu điều cần tra lại.
+How do customers solve [problem] today, including by hand, with spreadsheets or by ignoring it? Make a table: method, why they choose it, frustrations, cost of switching. What I know: [describe]. Name the most dangerous competitor, which is often not a company in the field. Mark what needs checking.
+
+Danh sách giả định xếp theo rủi ro | Rank assumptions by risk
+Kế hoạch kinh doanh của tôi: [mô tả]. Liệt kê mọi giả định ngầm về khách hàng, giá, kênh, chi phí, pháp lý. Chấm mỗi giả định theo mức quan trọng và mức chưa chắc. Chọn 3 giả định nguy hiểm nhất. Với mỗi cái: phép thử trong 1 tuần, tiêu chí đạt viết ra trước khi thử.
+My business plan: [describe]. List every hidden assumption about customers, price, channels, cost and law. Score each by importance and uncertainty. Choose the 3 most dangerous. For each: a 1-week test and the pass criteria written before testing.
+
+Bán trước khi có sản phẩm | Pre-sell before building
+Tôi muốn bán trước [sản phẩm/khoá học/dịch vụ] cho [số] khách đầu tiên. Viết lời chào nói thật là đang làm, khi nào giao, giá ưu đãi cho người đầu, chính sách hoàn tiền nếu không giao được. Lập kịch bản tiếp cận 20 người quen đúng đối tượng. Cho biết bao nhiêu đơn là đủ tín hiệu.
+I want to pre-sell [product/course/service] to the first [number] customers. Write an offer that honestly says it is in progress, when it ships, the early price, and a refund if I cannot deliver. Script how to approach 20 suitable contacts. Say how many orders count as a real signal.
+
+Quyết định đi tiếp hay bỏ | Persevere or quit
+Tôi làm [dự án] được [thời gian], bỏ ra [tiền, công]. Kết quả: [số liệu]. Hy vọng ban đầu: [mô tả]. Hãy giúp tôi quyết định không vì tiếc công: nếu hôm nay mới bắt đầu, biết những điều này, tôi có làm không? Nêu bằng chứng cho mỗi phía, đặt điều kiện và hạn chót cho lần thử cuối.
+I have worked on [project] for [time], spending [money, effort]. Results: [data]. Original hope: [describe]. Help me decide without sunk cost: if I started today knowing this, would I? Give evidence for each side and set conditions and a deadline for one last attempt.
+
+Tìm ý tưởng từ kỹ năng sẵn có | Find ideas from what I know
+Kỹ năng: [liệt kê]. Người tôi tiếp cận được: [nhóm người]. Vốn: [số tiền], thời gian: [giờ mỗi tuần]. Đề xuất 8 ý tưởng kinh doanh nhỏ dựa trên vấn đề nhóm người đó đã than phiền. Mỗi ý: khách đầu tiên là ai, thu tiền thế nào, làm được trong 2 tuần không. Loại ý cần vốn lớn hoặc giấy phép khó.
+Skills: [list]. People I can reach: [groups]. Capital: [amount], time: [hours a week]. Suggest 8 small business ideas based on problems those people already complain about. For each: who is the first customer, how it earns, can it start in 2 weeks. Exclude ideas needing large capital or difficult licenses.
+
+@ Làm sản phẩm | Building product
+
+Tài liệu yêu cầu sản phẩm ngắn | A short product brief
+Viết bản mô tả sản phẩm một trang cho [tính năng/sản phẩm]: vấn đề kèm bằng chứng, người dùng, kết quả mong muốn đo được, phạm vi lần này, điều không làm, rủi ro, câu hỏi còn mở. Thông tin: [dán]. Viết để kỹ sư, thiết kế và kinh doanh cùng hiểu. Không mô tả giải pháp quá chi tiết.
+Write a one-page product brief for [feature/product]: problem with evidence, users, measurable outcome, scope this time, what we will not do, risks, open questions. Information: [paste]. Write it so engineers, designers and business people all understand. Do not over-specify the solution.
+
+Xếp ưu tiên tính năng | Prioritize features
+Danh sách tính năng: [liệt kê]. Mục tiêu quý: [mục tiêu]. Chấm mỗi tính năng: bao nhiêu người hưởng lợi, tác động tới mục tiêu, mức chắc chắn, công sức. Tính điểm và xếp hạng, viết rõ phép tính. Sau đó phản biện chính bảng điểm: tính năng nào điểm cao nhưng không nên làm. Chọn 3 việc cho tháng này.
+Feature list: [list]. Quarterly goal: [goal]. Score each by reach, impact on the goal, confidence and effort. Compute and rank with the math shown. Then challenge the scores: which high-scoring feature should not be built? Choose 3 for this month.
+
+Lộ trình sản phẩm theo kết quả | An outcome-based roadmap
+Sản phẩm: [mô tả], chiến lược: [mô tả]. Lập lộ trình 3 khoảng: bây giờ, tiếp theo, sau này. Mỗi mục là một kết quả cho người dùng, không phải tên tính năng, kèm cách đo và điều cần biết trước khi làm. Không ghi ngày cho phần "sau này". Viết cách giải thích lộ trình này với người đòi ngày cụ thể.
+Product: [describe], strategy: [describe]. Build a roadmap in 3 horizons: now, next, later. Each item is a user outcome and not a feature name, with a measure and what we must learn first. No dates for "later". Write how to explain it to someone demanding exact dates.
+
+Trải nghiệm người dùng mới | First-time user experience
+Người mới vào [sản phẩm] thường bỏ sau [bước]. Luồng hiện tại: [mô tả từng bước]. Xác định khoảnh khắc họ thấy giá trị lần đầu, rồi cắt mọi thứ đứng trước nó. Viết lại luồng tối đa 4 bước, câu chữ từng màn hình, dữ liệu mẫu để không bị trống. Nêu chỉ số đo và mục tiêu.
+New users of [product] often leave after [step]. Current flow: [describe each step]. Identify the moment they first feel value, then cut everything before it. Rewrite the flow in at most 4 steps, with the wording of each screen and sample data so nothing is empty. Give the metric and target.
+
+Kiểm thử với 5 người dùng | Usability test with 5 users
+Tôi muốn thử [sản phẩm hoặc bản mẫu] với 5 người. Viết kịch bản 30 phút: lời mở giúp họ thoải mái, 4 nhiệm vụ thực tế không gợi ý cách làm, câu hỏi sau mỗi nhiệm vụ. Nhắc tôi im lặng khi họ lúng túng. Cho mẫu ghi chép và cách xếp hạng vấn đề theo mức nghiêm trọng và số người gặp.
+I want to test [product or prototype] with 5 people. Write a 30-minute script: an opening that relaxes them, 4 realistic tasks with no hints, a question after each. Remind me to stay silent when they struggle. Give a note template and a way to rank issues by severity and frequency.
+
+Phân loại phản hồi người dùng | Triage user feedback
+Phản hồi gần đây: [dán]. Với mỗi cái, tìm vấn đề thật phía sau lời đề nghị. Gom nhóm, đếm số người, ghi loại khách. Tách: lỗi cần sửa ngay, nhu cầu chung, ý thích riêng. Viết câu trả lời lịch sự cho 3 đề nghị ta sẽ không làm và nói thật lý do.
+Recent feedback: [paste]. For each, find the real problem behind the request. Group, count people and note customer type. Separate bugs to fix now, common needs and individual tastes. Write polite replies to 3 requests we will not do, with honest reasons.
+
+Thử giá | Test a price
+Sản phẩm [mô tả] đang bán [giá], nghi là quá thấp. Đề xuất 3 cách thử giá phù hợp với [số] khách mỗi tháng, trong đó có cách chỉ cần trò chuyện. Nêu rủi ro làm khách cũ khó chịu và cách báo tăng giá tử tế. Viết thông báo tăng giá dưới 120 chữ, cho khách cũ giữ giá tới [ngày].
+[Product, describe] sells at [price], which may be too low. Suggest 3 ways to test price with [number] customers a month, including one that only needs conversations. Cover the risk of upsetting existing customers. Write a price increase notice under 120 words that lets them keep the old price until [date].
+
+Bỏ một tính năng | Retire a feature
+Tôi muốn bỏ [tính năng] vì [lý do], hiện có [số] người dùng. Kiểm tra: ai dùng và dùng để làm gì, có cách thay không, dữ liệu của họ ra sao. Lập lịch thông báo 3 lần, viết nội dung mỗi lần, cách xuất dữ liệu, cách xử lý khách phản đối. Nêu điều kiện khiến tôi nên giữ lại.
+I want to remove [feature] because [reason]; [number] people use it. Check who uses it and for what, whether there is a replacement, and what happens to their data. Schedule 3 notices with wording, data export and how to handle objections. State the condition under which I should keep it.
+
+Đo xem sản phẩm có hợp thị trường | Measure product-market fit
+Sản phẩm: [mô tả], [số] người dùng, tỷ lệ quay lại sau 1 tháng [%]. Hướng dẫn tôi đánh giá mức hợp thị trường qua đường cong giữ chân, khảo sát "bạn sẽ thất vọng thế nào nếu không còn sản phẩm này", và cách khách mới tới. Viết khảo sát. Cho biết dấu hiệu giả và việc nên làm khi chưa đạt.
+Product: [describe], [number] users, one-month retention [%]. Show me how to judge product-market fit using the retention curve, the survey "how disappointed would you be without this product", and how new customers arrive. Write the survey. Name false signals and what to do if I am not there yet.
+
+Sản phẩm số bán được nhiều lần | A digital product
+Tôi có kiến thức về [lĩnh vực] và khán giả [mô tả]. Đề xuất 5 sản phẩm số nhỏ như mẫu, bảng tính, sách ngắn, khoá mini. Mỗi cái: giải quyết việc gì, giờ làm, giá, cách giao, công hỗ trợ sau bán. Chọn một, lập dàn ý và kế hoạch làm trong 10 ngày. Nhắc các vấn đề bản quyền và thuế cần tìm hiểu.
+I know about [field] and have [describe] audience. Suggest 5 small digital products such as templates, spreadsheets, a short book or a mini course. For each: the job it solves, hours to make, price, delivery, after-sales support. Choose one, outline it and plan 10 days of work. Note copyright and tax questions to look into.
+
+@ Freelance | Freelancing
+
+Hồ sơ năng lực freelancer | A freelancer profile
+Tôi làm [dịch vụ], kinh nghiệm: [mô tả], dự án thật: [liệt kê]. Viết hồ sơ cho [Upwork/Fiverr/trang cá nhân]: câu đầu nói kết quả khách nhận được, 3 bằng chứng cụ thể, quy trình làm việc, loại dự án hợp và không hợp. Dưới 200 chữ. Ít kinh nghiệm thì nói thật và nêu cách tôi giảm rủi ro cho khách.
+I offer [service]; experience: [describe]; real projects: [list]. Write a profile for [Upwork/Fiverr/personal site]: the first line states the client's result, then 3 specific proofs, my process, and what projects suit me or not. Under 200 words. If experience is thin, be honest and say how I reduce the client's risk.
+
+Thư chào việc trúng ý khách | A proposal that answers the brief
+Mô tả dự án của khách: [dán]. Kinh nghiệm liên quan của tôi: [mô tả]. Viết thư chào dưới 180 chữ: cho thấy tôi hiểu vấn đề hơn cả đề bài, cách làm 3 bước, một ví dụ tương tự, một câu hỏi thông minh, bước tiếp theo. Không mở bằng giới thiệu bản thân. Nói với tôi nếu dự án này có dấu hiệu nên tránh.
+Client's project: [paste]. My relevant experience: [describe]. Write a proposal under 180 words: show I understand the problem beyond the brief, a 3-step approach, a similar example, one smart question, a next step. Do not open by introducing myself. Warn me if the project shows red flags.
+
+Tính giá freelance | Set freelance rates
+Chi phí sống mỗi tháng [số tiền], muốn để dành [số tiền], số giờ làm được trả tiền thật mỗi tuần [số]. Tính mức giá giờ tối thiểu, gồm thuế, bảo hiểm, ngày nghỉ, thời gian tìm khách. Đổi sang giá theo dự án cho [loại dự án]. Giải thích khi nào nên tính theo giá trị. Cho câu trả lời khi khách chê đắt.
+Monthly living cost [amount], savings goal [amount], truly billable hours a week [number]. Calculate my minimum hourly rate including tax, insurance, days off and time spent finding clients. Convert it to project prices for [type of project]. Explain when to price by value. Give a reply for when clients say it is expensive.
+
+Buổi trao đổi đầu với khách | A discovery call
+Tôi có cuộc gọi 30 phút với khách tiềm năng về [dự án]. Soạn: chương trình cuộc gọi, 10 câu hỏi về mục tiêu, người quyết định, ngân sách, thời hạn, điều từng thất bại. Cách hỏi ngân sách không ngượng. Dấu hiệu khách khó làm việc. Email tóm tắt sau cuộc gọi, để chỗ điền.
+I have a 30-minute call with a potential client about [project]. Prepare an agenda and 10 questions on goals, decision maker, budget, deadline and past failures. Show how to ask about budget without awkwardness. List warning signs of difficult clients. Add a follow-up email with blanks to fill in.
+
+Hợp đồng dịch vụ đơn giản | A simple service agreement
+Lập bản nháp thoả thuận cho dự án [mô tả], giá [số tiền], thời gian [thời gian]. Gồm: phạm vi, sản phẩm bàn giao, số lần sửa, lịch thanh toán, quyền sở hữu, bảo mật, chấm dứt, xử lý chậm trả. Viết dễ hiểu. Đánh dấu điều khoản nên nhờ người có chuyên môn luật ở [quốc gia] xem lại.
+Draft an agreement for the project [describe], price [amount], duration [time]. Cover scope, deliverables, number of revisions, payment schedule, ownership, confidentiality, termination and late payment. Use plain language. Mark clauses a legal professional in [country] should review.
+
+Khách đòi thêm việc ngoài thoả thuận | Handle scope creep
+Khách yêu cầu thêm: [mô tả], ngoài phạm vi: [dán phạm vi]. Quan hệ: [mô tả]. Viết phản hồi dưới 120 chữ: vui vẻ nhận yêu cầu, nói rõ nó nằm ngoài phạm vi, đưa 2 lựa chọn gồm làm thêm có giá hoặc để giai đoạn sau. Không xin lỗi vì tính tiền. Gợi ý câu để thêm vào hợp đồng lần tới.
+The client wants extra: [describe], outside the scope: [paste scope]. Relationship: [describe]. Write a reply under 120 words: welcome the request, state that it is out of scope, offer 2 options, paid extra or a later phase. Do not apologize for charging. Suggest a clause for the next contract.
+
+Nhắc thanh toán lịch sự mà chắc | Chase a late payment
+Hoá đơn [số] trị giá [số tiền] quá hạn [số] ngày. Khách: [quan hệ, lý do nếu có]. Viết 3 tin nhắn: nhắc nhẹ, nhắc rõ kèm ngày cụ thể, thông báo tạm dừng công việc. Không giận, không đe doạ điều tôi không làm. Gợi ý cách thoả thuận trả dần và cách phòng ngừa cho dự án sau.
+Invoice [number] for [amount] is [number] days overdue. Client: [relationship, reason if any]. Write 3 messages: a gentle reminder, a firm one with a specific date, a notice that work is paused. No anger and no threats I will not carry out. Suggest a payment plan and how to prevent this next time.
+
+Báo cáo tiến độ khách yên tâm | A progress update clients trust
+Dự án [tên], tuần này: [việc xong, việc trễ, vướng mắc]. Viết cập nhật dưới 150 chữ: tình trạng một câu, đã xong gì, tiếp theo là gì, cần khách làm gì trước ngày nào. Nếu trễ thì nói ngay đầu, kèm lý do ngắn và kế hoạch mới. Làm thành mẫu để tôi dùng hằng tuần.
+Project [name], this week: [done, late, blocked]. Write an update under 150 words: status in one sentence, what is done, what is next, what the client must do and by when. If late, say so first with a short reason and new plan. Turn it into a weekly template.
+
+Tìm khách đều đặn | A steady flow of clients
+Tôi làm [dịch vụ], hiện có [số] khách, hết việc là lại hoảng. Có [số] giờ mỗi tuần để tìm khách. Lập nhịp làm hằng tuần gồm: liên hệ khách cũ, xin giới thiệu, một nội dung chứng minh năng lực, 5 tin nhắn mới. Viết mẫu tin xin giới thiệu và mẫu hỏi thăm khách cũ không gượng gạo.
+I offer [service], have [number] clients and panic when work ends. I have [number] hours a week to find clients. Build a weekly rhythm: contact past clients, ask for referrals, one piece of content proving my skill, 5 new messages. Write a referral request and a natural check-in for past clients.
+
+Kết thúc dự án đẹp | Close a project well
+Dự án [mô tả] vừa xong. Soạn: danh sách bàn giao, email kết thúc gồm hướng dẫn dùng và thời hạn hỗ trợ, tin nhắn xin nhận xét với 3 câu gợi ý, ghi chú rút kinh nghiệm cho riêng tôi. Đề xuất một dịch vụ tiếp theo thật sự có ích cho khách, không ép. Nhắc lưu trữ và xoá dữ liệu của khách.
+The project [describe] just finished. Prepare a handover checklist, a closing email with usage notes and the support period, a testimonial request with 3 guiding questions, and private lessons learned. Suggest one follow-up service that truly helps, without pressure. Remind me about archiving and deleting client data.
+
+@ Tiền và pháp lý | Money and legal basics
+
+Dòng tiền 6 tháng | A 6-month cash flow
+Tiền hiện có [số tiền]. Thu dự kiến: [theo tháng]. Chi cố định: [liệt kê]. Chi biến đổi: [liệt kê]. Khách thường trả sau [số] ngày. Lập bảng dòng tiền 6 tháng, tính theo lúc tiền thật sự vào ra. Chỉ ra tháng nguy hiểm, cho 5 cách xử lý theo thứ tự nên làm. Viết công thức để tôi đưa vào bảng tính.
+Cash now [amount]. Expected income: [by month]. Fixed costs: [list]. Variable costs: [list]. Clients usually pay after [number] days. Build a 6-month cash flow based on when money really moves. Point out the dangerous month and give 5 responses in order. Write the formulas for my spreadsheet.
+
+Lãi thật trên mỗi đơn vị | Unit economics
+Mô hình: [mô tả]. Số liệu: giá, chi phí tạo ra, phí thanh toán, chi phí tìm khách, thời gian khách ở lại: [điền]. Tính lãi gộp, giá trị vòng đời, chi phí có khách, thời gian hoàn vốn. Viết từng phép tính. Nói con số nào đang bóp chết mô hình và nếu cải thiện 20% thì kết quả ra sao.
+Model: [describe]. Data: price, cost to deliver, payment fees, acquisition cost, customer lifetime: [fill in]. Calculate gross margin, lifetime value, acquisition cost and payback time with each step shown. Say which number is choking the model and what a 20% improvement would do.
+
+Chọn loại hình kinh doanh | Choose a business structure
+Tôi định kinh doanh [lĩnh vực] ở [quốc gia], [số] người góp vốn, doanh thu dự kiến [số tiền]. So sánh các loại hình phù hợp như hộ kinh doanh và công ty theo: trách nhiệm tài sản, thủ tục, thuế, uy tín với khách. Luật có thể đã thay đổi nên ghi rõ điều cần tra ở cơ quan chính thức và câu hỏi nên hỏi kế toán.
+I plan to run a [field] business in [country] with [number] founders and expected revenue of [amount]. Compare suitable structures, such as sole proprietorship and company, on liability, paperwork, tax and credibility. Laws may have changed, so mark what to check with official agencies and what to ask an accountant.
+
+Thoả thuận giữa người đồng sáng lập | A founders' agreement
+Chúng tôi có [số] người cùng làm [dự án]: [vai trò, tiền góp, thời gian của mỗi người]. Soạn danh sách những điều cần thống nhất trước khi bắt đầu: tỷ lệ sở hữu, nhận dần theo thời gian, ai quyết việc gì, khi một người rời đi, mâu thuẫn. Với mỗi điều đưa câu hỏi thẳng để cả nhóm trả lời. Nhắc nhờ luật sư soạn bản chính thức.
+We are [number] people building [project]: [each person's role, money, time]. List what to agree before starting: ownership, vesting, who decides what, what happens if someone leaves, disputes. For each, give direct questions for the group to answer. Remind us to have a lawyer draft the final version.
+
+Bài thuyết trình gọi vốn | An investor pitch deck
+Công ty: [mô tả, số liệu thật, số vốn cần]. Lập dàn ý 10 trang: mỗi trang một thông điệp viết thành câu hoàn chỉnh, dữ liệu cần có, hình gợi ý. Đi từ vấn đề tới vì sao bây giờ, sản phẩm, bằng chứng, thị trường, mô hình, đối thủ, đội ngũ, kế hoạch dùng vốn. Nêu 5 câu nhà đầu tư sẽ hỏi khó.
+Company: [describe, real numbers, amount sought]. Outline 10 slides: each has one message as a full sentence, the data needed and a visual idea. Go from problem to why now, product, proof, market, model, competitors, team, use of funds. List 5 tough questions investors will ask.
+
+Đơn xin tài trợ | A grant application
+Chương trình: [tên, tiêu chí, dán yêu cầu]. Dự án của tôi: [mô tả]. Lập bảng đối chiếu từng tiêu chí với bằng chứng tôi có và phần còn thiếu. Viết bản nháp phần [phần cần viết] trong [số] chữ, dùng từ của chính chương trình một cách tự nhiên. Không phóng đại tác động. Cho danh sách giấy tờ và lịch nộp ngược từ hạn chót.
+Program: [name, criteria, paste requirements]. My project: [describe]. Make a table matching each criterion with my evidence and gaps. Draft the [section] in [number] words using the program's own terms naturally. Do not exaggerate impact. Give a document list and a timeline working back from the deadline.
+
+Rà soát chi phí hằng tháng | Audit monthly expenses
+Các khoản chi hằng tháng của việc kinh doanh: [dán]. Chia thành: tạo ra doanh thu, giữ cho hoạt động, thói quen. Tìm khoản trùng, gói đăng ký ít dùng, khoản có thể đàm phán. Ước lượng tiết kiệm mỗi khoản và rủi ro khi cắt. Lập danh sách làm trong 2 giờ, kèm mẫu tin nhắn thương lượng với nhà cung cấp.
+Monthly business expenses: [paste]. Sort them into revenue-generating, operational and habitual. Find duplicates, barely used subscriptions and negotiable items. Estimate the saving and risk of each cut. Make a 2-hour action list with a message template for negotiating with suppliers.
+
+Chính sách bảo mật cho website nhỏ | A privacy policy draft
+Website hoặc ứng dụng của tôi thu thập: [dữ liệu], dùng [công cụ bên thứ ba], khách ở [quốc gia]. Viết bản nháp chính sách bảo mật bằng lời dễ hiểu: thu gì, vì sao, giữ bao lâu, chia sẻ với ai, quyền của người dùng, cách liên hệ. Chỉ nêu điều tôi thật sự làm. Đánh dấu chỗ cần người am hiểu luật xem lại.
+My website or app collects: [data], uses [third-party tools], with customers in [country]. Draft a plain-language privacy policy: what, why, how long, shared with whom, user rights, contact. State only what I truly do. Mark what a legal expert should review.
+
+Chuẩn bị gặp kế toán hoặc luật sư | Prepare for an accountant or lawyer
+Tôi sắp gặp [kế toán/luật sư] về [việc], phí tính theo giờ. Giúp tôi chuẩn bị: tóm tắt tình hình nửa trang, giấy tờ mang theo, 8 câu hỏi xếp theo độ quan trọng, điều tôi cần tự quyết trước. Giải thích các thuật ngữ có thể gặp. Sau buổi gặp, cho mẫu ghi lại việc phải làm.
+I am meeting an [accountant/lawyer] about [matter], billed by the hour. Prepare a half-page summary, documents to bring, 8 questions by importance, and what I must decide myself beforehand. Explain terms I may hear. Add a template to record actions after the meeting.
+
+Đánh giá lời mời góp vốn | Evaluate an investment offer
+Có người mời tôi góp vốn vào [mô tả, số tiền, lời hứa lợi nhuận]. Tôi không cần lời khuyên nên góp hay không, mà cần danh sách câu hỏi để tự đánh giá: tiền dùng vào đâu, giấy tờ pháp lý, ai kiểm soát, rút ra thế nào. Chỉ ra dấu hiệu lừa đảo có trong lời mời. Nhắc hỏi người có chuyên môn trước khi ký.
+Someone invited me to invest in [describe, amount, promised return]. I do not need advice on whether to invest, but questions to judge it myself: where the money goes, legal papers, who controls it, how to exit. Point out fraud warning signs in the offer. Remind me to consult a professional before signing.
+
+@ Vận hành một mình | Running solo
+
+Quy trình cho doanh nghiệp một người | Systems for a one-person business
+Tôi làm một mình: [mô tả các mảng việc]. Mỗi tuần mất nhiều giờ nhất cho [việc]. Vẽ các quy trình chính từ có khách tới nhận tiền. Chỉ ra việc nên bỏ, tự động hoá, thuê ngoài, giữ lại. Bắt đầu với một quy trình, viết thành danh sách kiểm tra. Gợi ý công cụ ít nhất có thể, ưu tiên thứ tôi đang dùng.
+I work alone: [describe areas of work]. Most hours go to [task]. Map the main processes from getting a client to getting paid. Say what to drop, automate, outsource and keep. Start with one process written as a checklist. Suggest as few tools as possible, preferring what I already use.
+
+Tuần làm việc của người làm tự do | A freelancer's week
+Tôi làm tự do, dễ làm quá sức hoặc trôi mất ngày. Việc hiện có: [liệt kê], giờ sung sức: [khung giờ]. Thiết kế tuần mẫu: khối tập trung, khối trao đổi, khối tìm khách, nửa ngày trống. Đặt giới hạn giờ trả lời tin nhắn. Viết câu báo giờ làm việc cho khách. Cách điều chỉnh khi có việc gấp thật.
+I freelance and either overwork or lose the day. Current work: [list], best hours: [time range]. Design a sample week: focus blocks, communication blocks, client-finding blocks, a free half day. Limit message hours. Write a notice of working hours for clients. Show how to adjust for true emergencies.
+
+Thuê người đầu tiên | Hire your first helper
+Tôi định thuê người đầu tiên làm [việc], [số] giờ mỗi tuần, trả [số tiền]. Kiểm tra xem tôi thật sự cần người hay cần bỏ bớt việc. Nếu cần, viết: mô tả công việc, bài thử có trả tiền 2 giờ, tiêu chí chọn, kế hoạch 2 tuần đầu, danh sách quyền truy cập nên và không nên cấp.
+I plan to hire my first helper for [work], [number] hours a week at [pay]. Check whether I truly need a person or fewer tasks. If so, write a job description, a paid 2-hour trial task, selection criteria, a plan for the first 2 weeks, and which access to grant and withhold.
+
+Viết quy trình từ việc đang làm | Document a process as you do it
+Tôi vừa làm việc này: [kể tự nhiên các bước]. Viết thành quy trình người khác làm theo được: mục đích, khi nào làm, cần chuẩn bị gì, từng bước, chỗ dễ sai, thế nào là xong. Hỏi tôi về bước tôi kể thiếu. Đánh dấu bước cần phán đoán để không giao cho người mới ngay.
+I just did this task: [tell the steps naturally]. Turn it into a process someone else can follow: purpose, when, what to prepare, each step, common mistakes, what done looks like. Ask me about steps I skipped. Mark steps needing judgment that a newcomer should not take on yet.
+
+Trả lời khách khi quá tải | Reply when overbooked
+Tôi đang kín việc tới [ngày] mà có khách mới hỏi [việc]. Viết 3 cách trả lời: xếp lịch sau, giới thiệu người khác, nhận bản thu nhỏ. Mỗi tin dưới 70 chữ, ấm áp, không than bận. Gợi ý cách lập danh sách chờ đơn giản và khi nào nên tăng giá vì cầu vượt cung.
+I am booked until [date] and a new client asks for [work]. Write 3 replies: schedule later, refer someone else, accept a smaller version. Each under 70 words, warm, without complaining. Suggest a simple waitlist and when high demand means raising prices.
+
+Mục tiêu quý cho dự án riêng | Quarterly goals for a side project
+Dự án riêng: [mô tả], có [số] giờ mỗi tuần bên cạnh [công việc chính/học]. Giúp tôi chọn đúng một mục tiêu cho 12 tuần, chia thành mốc 3 tuần, mỗi mốc có thứ nhìn thấy được. Lập danh sách "không làm quý này". Đặt buổi xem lại 15 phút mỗi tuần với 3 câu hỏi. Cảnh báo nếu kế hoạch vượt số giờ tôi có.
+Side project: [describe], with [number] hours a week beside [job/study]. Help me choose exactly one goal for 12 weeks, split into 3-week milestones each with something visible. Make a "not this quarter" list. Set a 15-minute weekly review with 3 questions. Warn me if the plan exceeds my hours.
+
+Khảo sát khách hàng cuối dự án | A client satisfaction check
+Tôi muốn biết khách thật sự nghĩ gì sau khi dùng [dịch vụ]. Soạn 5 câu hỏi trả lời trong 2 phút, có một câu mời góp ý thẳng thắn. Viết tin nhắn gửi kèm. Hướng dẫn cách đáp lại khi điểm thấp, và cách dùng câu trả lời tốt để viết giới thiệu dịch vụ mà không phóng đại.
+I want to know what clients really think after using [service]. Write 5 questions taking 2 minutes, one inviting blunt criticism. Write the message to send with it. Explain how to respond to low scores and how to use good answers in my service description without exaggerating.
+
+Bảo vệ công việc trước rủi ro | Protect the business from risk
+Tôi kinh doanh nhỏ: [mô tả]. Liệt kê những gì có thể làm công việc dừng lại: mất tài khoản, hỏng máy, ốm, khách lớn rời đi, nền tảng đổi luật. Với mỗi rủi ro: khả năng, thiệt hại, việc phòng ngừa làm trong 1 giờ, kế hoạch khi xảy ra. Chọn 3 việc làm ngay hôm nay.
+I run a small business: [describe]. List what could stop it: losing an account, a broken computer, illness, a major client leaving, a platform changing rules. For each: likelihood, damage, a 1-hour prevention, and a plan if it happens. Choose 3 to do today.
+
+Học từ đối tác và người đi trước | Learn from people ahead of you
+Tôi muốn hỏi kinh nghiệm [người đi trước trong lĩnh vực] trong 20 phút. Tình hình của tôi: [mô tả]. Soạn tin nhắn xin gặp dưới 80 chữ, 6 câu hỏi mà tìm trên mạng không có câu trả lời, cách ghi chép, lời cảm ơn và cách báo lại kết quả sau khi áp dụng để giữ mối quan hệ.
+I want 20 minutes of advice from [someone ahead of me in the field]. My situation: [describe]. Write a request under 80 words, 6 questions the internet cannot answer, how to take notes, a thank-you, and how to report back after applying the advice to keep the relationship alive.
+
+Nhìn lại một năm kinh doanh | A yearly business review
+Năm qua: [doanh thu, chi phí, khách, dự án, cảm xúc]. Dẫn tôi nhìn lại: 20% việc nào tạo 80% kết quả, khách nào nên có thêm, khách nào nên thôi, quyết định tốt nhất và tệ nhất, tôi muốn cuộc sống ra sao năm tới. Hỏi từng câu, rồi viết bản tóm tắt một trang kèm 3 thay đổi lớn nhất.
+The past year: [revenue, costs, clients, projects, feelings]. Lead me through a review: which 20% of work made 80% of results, which clients to seek or let go, best and worst decisions, and the life I want next year. Ask one question at a time, then write a one-page summary with the 3 biggest changes.

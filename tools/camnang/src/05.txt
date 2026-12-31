@@ -1,0 +1,212 @@
+# Viết prompt và nghĩ cùng AI | Prompting and thinking with AI
+> Kỹ thuật dùng được với mọi trợ lý: cho đủ ngữ cảnh, bắt nó tự kiểm tra, và biết khi nào không nên tin. | Techniques that work with any assistant: give full context, make it check itself, and know when not to trust it.
+
+@ Nền tảng viết prompt | Prompt foundations
+
+Biến ý mơ hồ thành prompt rõ | Turn a vague idea into a clear prompt
+Tôi đang muốn nhờ AI làm việc này nhưng chưa biết nói sao cho rõ: [viết ý của bạn, lộn xộn cũng được]. Hãy đoán mục đích thật phía sau, hỏi tôi tối đa 3 câu nếu thiếu thông tin quan trọng, rồi viết lại thành một prompt hoàn chỉnh có bối cảnh, việc cần làm, giới hạn và dạng kết quả. Cuối cùng nói rõ bạn đã giả định những gì.
+I want an AI to do something but I cannot phrase it well: [write your idea, messy is fine]. Guess the real goal behind it, ask me at most 3 questions if something important is missing, then rewrite it as a complete prompt with context, task, limits and output format. End by listing the assumptions you made.
+
+Mô tả thế nào là làm xong | Define what done looks like
+Trước khi làm việc [mô tả công việc], hãy viết ra tiêu chí hoàn thành: 5 điều kiện cụ thể để một người ngoài nhìn vào cũng biết kết quả đạt hay chưa. Mỗi điều kiện phải kiểm tra được bằng có hoặc không. Chờ tôi sửa danh sách rồi mới bắt đầu, và khi xong thì đối chiếu kết quả với từng điều kiện.
+Before you do [describe the task], write the definition of done: 5 specific conditions that let an outsider tell whether the result passes. Each one must be answerable with yes or no. Wait for me to edit the list before you start, and when you finish, check your result against every condition.
+
+Nói lý do thay vì chỉ ra lệnh | Give reasons with your rules
+Đây là các quy tắc tôi hay ghi trong prompt: [dán các quy tắc]. Với mỗi quy tắc, hãy đoán lý do phía sau rồi viết lại theo mẫu "làm gì, vì sao". Quy tắc nào chỉ cấm mà không nói nên làm gì thì đổi thành hướng dẫn tích cực. Gộp quy tắc trùng nhau, chỉ ra quy tắc mâu thuẫn. Trả về bản mới gọn hơn bản cũ.
+These are the rules I usually put in my prompts: [paste your rules]. For each one, infer the reason behind it and rewrite it as "what to do and why". If a rule only forbids something, turn it into a positive instruction. Merge duplicates and point out contradictions. Return a new version that is shorter than the original.
+
+Chọn ví dụ mẫu cho AI bắt chước | Pick the right examples
+Tôi muốn AI làm loại việc này theo đúng ý tôi: [mô tả việc]. Đây là vài kết quả tôi thích và không thích: [dán ví dụ]. Hãy chọn 3 ví dụ khác nhau nhất để đưa vào prompt, giải thích mỗi ví dụ dạy AI điều gì, và chỉ ra ví dụ nào dễ khiến AI bắt chước nhầm chi tiết phụ. Sau đó viết prompt hoàn chỉnh có kèm các ví dụ đó.
+I want an AI to do this kind of task my way: [describe the task]. Here are results I like and dislike: [paste examples]. Choose the 3 most different examples to include in a prompt, explain what each one teaches the AI, and flag any that may make it copy an irrelevant detail. Then write the complete prompt with those examples in it.
+
+Rút gọn prompt dài dòng | Trim a bloated prompt
+Prompt này đã dài ra qua nhiều lần sửa: [dán prompt]. Hãy cắt bỏ câu lặp ý, lời dặn hiển nhiên mà AI nào cũng tự làm, và các chữ nhấn mạnh như "rất quan trọng". Giữ mọi thông tin riêng mà AI không thể tự biết. Đưa bản mới, kèm bảng: câu đã bỏ và lý do bỏ, để tôi khôi phục nếu cần.
+This prompt has grown through many edits: [paste prompt]. Cut repeated ideas, obvious advice that any AI already follows, and shouting such as "very important". Keep every piece of private information the AI could not know. Give me the new version plus a table of what you removed and why, so I can restore anything I need.
+
+Đặt giới hạn để kết quả bớt chung chung | Add constraints to avoid generic answers
+Câu trả lời của AI cho yêu cầu này quá chung chung: [dán yêu cầu]. Hãy đề xuất 6 giới hạn có thể thêm vào để kết quả cụ thể hơn, ví dụ về độ dài, đối tượng, điều không được nhắc tới, nguồn được dùng, góc nhìn. Với mỗi giới hạn, nói kết quả sẽ đổi ra sao. Sau đó viết lại yêu cầu với 3 giới hạn có tác dụng mạnh nhất.
+The AI gives generic answers to this request: [paste request]. Suggest 6 constraints that would make the result more specific, such as length, audience, things not to mention, allowed sources or point of view. For each, say how the output would change. Then rewrite the request using the 3 constraints with the strongest effect.
+
+Chia một việc lớn thành chuỗi prompt | Split a big job into a prompt chain
+Tôi muốn dùng AI để làm [việc lớn], nhưng gộp vào một prompt thì kết quả kém. Hãy chia thành 3-6 prompt nối tiếp. Với mỗi prompt: mục tiêu, đầu vào lấy từ đâu, đầu ra trông thế nào, và tôi cần kiểm tra gì trước khi sang bước sau. Viết sẵn toàn bộ các prompt để tôi chạy lần lượt.
+I want to use AI for [big job], but a single prompt gives poor results. Split it into 3-6 prompts in sequence. For each one give the goal, where the input comes from, what the output looks like, and what I should check before moving on. Write all the prompts in full so I can run them one by one.
+
+So sánh hai cách viết prompt | Compare two versions of a prompt
+Tôi có hai phiên bản prompt cho cùng một việc. Bản A: [dán A]. Bản B: [dán B]. Đừng chọn theo cảm giác. Hãy nêu mỗi bản có thể bị hiểu sai ở đâu, bản nào bỏ sót thông tin, và 3 đầu vào thử mà hai bản sẽ cho kết quả khác nhau rõ nhất. Tôi sẽ chạy thử rồi gửi kết quả để bạn kết luận.
+I have two versions of a prompt for the same task. Version A: [paste A]. Version B: [paste B]. Do not pick by instinct. Tell me where each could be misread, which one leaves out information, and give 3 test inputs where the two would differ the most. I will run them and send you the results so you can conclude.
+
+Dịch prompt mà không mất ý | Translate a prompt without losing intent
+Dịch prompt sau sang [ngôn ngữ đích] để dùng với AI: [dán prompt]. Không dịch từng chữ: giữ đúng ý định, mức độ bắt buộc và định dạng đầu ra. Giữ nguyên các chỗ điền trong ngoặc vuông, tên riêng, đoạn code. Sau bản dịch, liệt kê những chỗ hai ngôn ngữ khác nhau về sắc thái và cách bạn đã xử lý.
+Translate this prompt into [target language] for use with an AI: [paste prompt]. Do not translate word by word: keep the intent, how strict each rule is, and the output format. Leave square-bracket placeholders, names and code untouched. After the translation, list the places where the two languages differ in nuance and how you handled them.
+
+Bộ câu hỏi nối tiếp hữu ích | Useful follow-up questions
+Tôi vừa nhận được câu trả lời này từ AI: [dán câu trả lời]. Mục đích của tôi là [mục đích]. Hãy viết 8 câu hỏi nối tiếp giúp tôi đi sâu hơn, chia thành: làm rõ chỗ mơ hồ, thử giả định, xin ví dụ thật, áp dụng vào hoàn cảnh của tôi. Đánh dấu 2 câu đáng hỏi nhất và nói vì sao.
+I just got this answer from an AI: [paste answer]. My purpose is [purpose]. Write 8 follow-up questions that help me go deeper, grouped as: clarify vague points, test assumptions, ask for real examples, apply it to my situation. Mark the 2 most valuable questions and say why.
+
+@ Bắt AI nghĩ kỹ hơn | Make the AI think harder
+
+Lập kế hoạch trước khi trả lời | Plan before answering
+Vấn đề của tôi: [mô tả]. Đừng trả lời ngay. Trước hết hãy viết kế hoạch giải quyết gồm các bước, điều bạn chưa chắc, và cách bạn sẽ biết mình đi sai. Dừng lại cho tôi duyệt. Khi tôi nói "đi tiếp", làm từng bước theo kế hoạch và báo ngay nếu thực tế khác với dự tính.
+My problem: [describe]. Do not answer yet. First write a plan with the steps, what you are unsure about, and how you will notice if you are going wrong. Stop so I can review it. When I say "go on", follow the plan step by step and tell me at once if reality differs from what you expected.
+
+Đưa ba lời giải độc lập | Three independent solutions
+Bài toán: [mô tả bài toán]. Hãy giải theo 3 hướng tiếp cận khác hẳn nhau, mỗi hướng làm từ đầu và không dựa vào kết quả của hướng trước. Sau đó so sánh: các hướng có ra cùng kết luận không, khác nhau ở giả định nào. Nếu chúng mâu thuẫn, tìm lỗi trước khi đưa đáp án cuối, và nói mức độ chắc chắn của bạn.
+Problem: [describe]. Solve it with 3 genuinely different approaches, each from scratch and without relying on the previous one. Then compare: do they reach the same conclusion, and which assumptions differ? If they disagree, find the error before giving a final answer, and state how confident you are.
+
+Suy luận ngược từ kết quả | Work backwards from the goal
+Kết quả tôi muốn có vào [thời điểm]: [mô tả kết quả]. Hãy đi ngược: ngay trước khi đạt được nó thì điều gì phải đúng, trước đó nữa là gì, cho tới việc tôi có thể làm hôm nay. Mỗi mắt xích ghi rõ điều kiện cần có và khả năng gãy. Cuối cùng chỉ ra mắt xích yếu nhất và cách gia cố.
+The result I want by [date]: [describe]. Work backwards: what must be true just before it happens, and before that, until you reach something I can do today. For each link, state what it requires and how likely it is to break. Finish by naming the weakest link and how to strengthen it.
+
+Tách điều biết, điều đoán, điều thiếu | Known, guessed and missing
+Hãy phân tích tình huống này: [mô tả]. Chia mọi điều bạn nói thành 3 nhóm: chắc chắn đúng vì có trong thông tin tôi đưa, bạn suy đoán, và chưa đủ thông tin. Với nhóm suy đoán, ghi căn cứ. Với nhóm thiếu, viết đúng câu tôi cần đi hỏi và nên hỏi ai. Chỉ kết luận dựa trên nhóm đầu.
+Analyze this situation: [describe]. Sort everything you say into 3 groups: certain because it is in what I gave you, your guesses, and not enough information. For guesses, state the basis. For gaps, write the exact question I should ask and whom to ask. Base your conclusion only on the first group.
+
+Nghĩ theo nguyên lý gốc | First-principles thinking
+Mọi người thường làm [việc] theo cách [cách quen thuộc]. Hãy bóc vấn đề về các sự thật cơ bản không thể bàn cãi: mục đích thật, giới hạn vật lý, chi phí, con người. Chỉ ra phần nào của cách làm hiện tại chỉ là thói quen. Từ các sự thật đó, dựng lại 2 cách làm khác và nói cách nào đáng thử, thử nhỏ ra sao.
+People usually do [task] by [the usual way]. Strip the problem down to basic facts nobody can dispute: the real purpose, physical limits, cost, people. Show which parts of the current way are only habit. From those facts, rebuild 2 different ways, say which is worth trying, and how to test it on a small scale.
+
+Hội đồng chuyên gia tranh luận | A panel of experts debates
+Câu hỏi: [câu hỏi khó]. Hãy mô phỏng cuộc tranh luận giữa 3 chuyên gia có góc nhìn khác nhau: [vai 1], [vai 2], [vai 3]. Vòng 1 mỗi người nêu quan điểm. Vòng 2 mỗi người phản bác điểm yếu nhất của người khác. Vòng 3 họ nói điều gì đã khiến mình đổi ý. Kết thúc bằng điểm đồng thuận, điểm còn tranh cãi, và lời khuyên cho tôi.
+Question: [a hard question]. Simulate a debate among 3 experts with different views: [role 1], [role 2], [role 3]. In round 1 each states a position. In round 2 each attacks the weakest point of another. In round 3 they say what changed their mind. End with what they agree on, what is still disputed, and advice for me.
+
+Tưởng tượng kế hoạch đã thất bại | Pre-mortem
+Kế hoạch của tôi: [mô tả]. Hãy tưởng tượng bây giờ là [số] tháng sau và kế hoạch đã thất bại hoàn toàn. Viết ngắn gọn câu chuyện vì sao nó hỏng, theo 5 kịch bản khác nhau và thực tế. Với mỗi kịch bản: dấu hiệu sớm nhất tôi có thể nhận ra, và một việc nhỏ làm ngay tuần này để giảm rủi ro.
+My plan: [describe]. Imagine it is [number] months from now and the plan has failed completely. Briefly tell the story of why, in 5 different realistic scenarios. For each: the earliest warning sign I could notice, and one small thing to do this week that lowers the risk.
+
+Tìm phản ví dụ | Hunt for counterexamples
+Tôi tin rằng: [nhận định]. Hãy cố bác bỏ nó. Tìm 5 trường hợp cụ thể mà nhận định này sai hoặc chỉ đúng một phần, ưu tiên trường hợp thật hơn là lý thuyết. Sau đó viết lại nhận định cho chính xác hơn, kèm điều kiện áp dụng. Nếu không tìm được phản ví dụ thuyết phục, nói thẳng như vậy.
+I believe that: [claim]. Try to disprove it. Find 5 specific cases where it is false or only partly true, preferring real cases over theory. Then rewrite the claim more accurately, including when it applies. If you cannot find a convincing counterexample, say so plainly.
+
+Giải bài toán ước lượng | Fermi estimate
+Hãy ước lượng: [câu hỏi, ví dụ có bao nhiêu quán cà phê ở một quận]. Chia thành các con số nhỏ dễ đoán hơn, mỗi số ghi khoảng thấp, khoảng cao và căn cứ. Nhân ra kết quả cuối kèm khoảng dao động. Kiểm tra lại bằng một cách tính thứ hai. Nói con số nào ảnh hưởng mạnh nhất tới kết quả để tôi đi tìm số thật.
+Estimate this: [question, e.g. how many coffee shops are in a district]. Break it into smaller numbers that are easier to guess, each with a low value, a high value and the basis. Multiply to get the final result with a range. Cross-check with a second method. Tell me which number affects the result the most so I can look up the real one.
+
+Giảm thiên kiến khi quyết định | Reduce bias in a decision
+Tôi đang nghiêng về lựa chọn [lựa chọn] vì [lý do]. Hãy soi xem tôi có mắc thiên kiến nào không: tiếc công đã bỏ ra, chỉ tìm tin ủng hộ, sợ mất mát, chạy theo số đông, tin vào ấn tượng đầu. Chỉ nêu thiên kiến có bằng chứng trong lời tôi viết và trích đúng câu đó. Cuối cùng đặt 3 câu hỏi giúp tôi nhìn lại công bằng hơn.
+I am leaning toward [choice] because [reasons]. Check whether I am falling for a bias: sunk cost, confirmation, loss aversion, following the crowd, first impressions. Mention a bias only if my own words show it, and quote the sentence. Finish with 3 questions that would help me look at this more fairly.
+
+@ Kiểm chứng và chống bịa | Verify and stop made-up answers
+
+Chỉ dùng tài liệu tôi đưa | Answer only from my sources
+Chỉ dùng tài liệu dưới đây để trả lời, không dùng kiến thức bên ngoài: [dán tài liệu]. Câu hỏi: [câu hỏi]. Sau mỗi ý, trích nguyên văn một câu ngắn trong tài liệu làm căn cứ. Nếu tài liệu không nói tới, ghi "không có trong tài liệu". Nếu hai đoạn mâu thuẫn, nêu cả hai và không tự chọn.
+Use only the material below, with no outside knowledge: [paste material]. Question: [question]. After each point, quote one short sentence from the material as evidence. If the material does not cover it, write "not in the material". If two passages conflict, show both and do not choose for me.
+
+Gắn mức tin cậy cho từng ý | Attach confidence to each claim
+Trả lời câu hỏi sau: [câu hỏi]. Sau mỗi nhận định, ghi mức tin cậy cao, vừa hoặc thấp và một lý do ngắn. Những gì có thể đã thay đổi theo thời gian như giá, luật, phiên bản phần mềm thì ghi "cần kiểm tra lại". Cuối cùng liệt kê 3 điều tôi nên tự tra trước khi dựa vào câu trả lời này.
+Answer this question: [question]. After each claim, give a confidence level of high, medium or low with a short reason. Mark anything that changes over time, such as prices, laws or software versions, with "check again". End with the 3 things I should look up myself before relying on this answer.
+
+Soi câu trả lời của AI khác | Audit another AI's answer
+Đây là câu trả lời tôi nhận được từ một trợ lý AI: [dán câu trả lời]. Câu hỏi gốc: [câu hỏi]. Hãy đọc như người kiểm tra khó tính: chỗ nào sai, chỗ nào nói chắc mà không có căn cứ, tên riêng hay con số nào đáng ngờ, phần nào của câu hỏi bị bỏ qua. Xếp theo mức nghiêm trọng. Nếu một chỗ đúng thì đừng cố tìm lỗi.
+This is an answer I got from an AI assistant: [paste answer]. Original question: [question]. Read it like a strict checker: what is wrong, what is stated with confidence but no basis, which names or numbers look suspicious, and which part of the question was ignored. Order by severity. If something is correct, do not invent a flaw.
+
+Kiểm tra trích dẫn có thật không | Check whether citations are real
+Đoạn văn này có các trích dẫn: [dán đoạn văn]. Lập bảng cho từng trích dẫn: tác giả, tên tài liệu, năm, nhận định được gắn với nó. Với mỗi cái, cho tôi từ khoá chính xác để tìm và nơi nên tìm. Đánh dấu trích dẫn có dấu hiệu bịa như tên quá chung chung, thiếu nơi xuất bản. Đừng khẳng định có thật nếu bạn chưa tra được.
+This text contains citations: [paste text]. Make a table for each one: author, title, year, and the claim attached to it. For each, give me exact search terms and where to search. Flag citations that look invented, such as very generic titles or no publisher. Do not claim one is real unless you were able to look it up.
+
+Tính lại các con số | Recalculate the numbers
+Đoạn báo cáo này có nhiều số liệu: [dán đoạn]. Hãy tính lại từng phép cộng, tỷ lệ phần trăm, mức tăng giảm và trung bình, viết rõ phép tính. Báo chỗ nào sai, chỗ nào làm tròn gây hiểu nhầm, chỗ nào thiếu mẫu số hoặc mốc so sánh. Trả lời bằng bảng: số trong bài, số tính lại, nhận xét.
+This report excerpt contains many figures: [paste excerpt]. Recalculate every sum, percentage, change and average, showing the arithmetic. Tell me what is wrong, where rounding misleads, and where a base or comparison point is missing. Answer with a table: figure in the text, recalculated figure, comment.
+
+Hỏi ngược để thử độ vững | Stress-test an answer
+Bạn vừa kết luận rằng [kết luận]. Bây giờ hãy bảo vệ kết luận ngược lại một cách mạnh nhất có thể. Sau đó đặt hai bên cạnh nhau và nói bên nào có bằng chứng tốt hơn. Đừng đổi ý chỉ vì tôi hỏi lại; chỉ đổi khi có lý do mới, và nói rõ lý do đó là gì.
+You just concluded that [conclusion]. Now defend the opposite conclusion as strongly as you can. Then put both side by side and say which has better evidence. Do not change your mind just because I asked again; change it only for a new reason, and state what that reason is.
+
+Phân loại nguồn thông tin | Rate information sources
+Tôi đang tìm hiểu [chủ đề] và có các nguồn này: [liệt kê nguồn]. Xếp chúng theo độ tin cậy, dựa trên: ai viết, họ có lợi ích gì, có dẫn chứng không, còn mới không, là nguồn gốc hay kể lại. Nói nguồn nào dùng để ra quyết định được, nguồn nào chỉ để tham khảo, và loại nguồn tôi còn thiếu.
+I am researching [topic] and have these sources: [list sources]. Rank them by reliability based on: who wrote it, what they gain, whether it shows evidence, how recent it is, and whether it is original or retold. Tell me which I can base a decision on, which are only background, and what kind of source I am missing.
+
+Tìm chỗ mâu thuẫn giữa các tài liệu | Find conflicts between documents
+Đây là [số] tài liệu về cùng một việc: [dán hoặc đính kèm]. Tìm những chỗ chúng nói khác nhau về con số, ngày, tên, trách nhiệm hoặc định nghĩa. Lập bảng: vấn đề, tài liệu A nói gì, tài liệu B nói gì, có thể vì sao khác. Không tự quyết định bên nào đúng; viết câu hỏi để tôi gửi người phụ trách.
+Here are [number] documents about the same matter: [paste or attach]. Find where they disagree on figures, dates, names, responsibilities or definitions. Make a table: issue, what document A says, what document B says, possible reason. Do not decide which is right; write the question I should send to the person in charge.
+
+Kiểm tra ảnh hoặc video đáng ngờ | Examine a suspicious image or video
+Tôi nhận được [ảnh/video] này với lời kể: [nội dung lời kể]. Hãy mô tả những gì thật sự nhìn thấy, tách khỏi lời kể. Chỉ ra dấu hiệu bất thường về ánh sáng, chữ, tay, bóng, bối cảnh, thời tiết. Nói rõ các dấu hiệu này không đủ để kết luận là giả. Hướng dẫn tôi cách tìm nguồn gốc bằng tìm kiếm hình ảnh.
+I received this [image/video] with the story: [the story]. Describe what is actually visible, separate from the story. Point out anything odd in light, text, hands, shadows, setting or weather. Say clearly that these signs alone do not prove it is fake. Show me how to trace the origin with reverse image search.
+
+Nhận ra lúc nên dừng hỏi AI | Know when to stop asking AI
+Tôi định dựa vào AI cho việc này: [mô tả việc và hậu quả nếu sai]. Hãy đánh giá thẳng thắn: phần nào AI làm tốt, phần nào dễ sai mà tôi khó nhận ra, phần nào bắt buộc phải hỏi người có chuyên môn hoặc nguồn chính thức. Nói cụ thể nên hỏi ai và cần chuẩn bị thông tin gì trước khi gặp họ.
+I plan to rely on AI for this: [describe the task and what happens if it is wrong]. Assess it frankly: which parts AI does well, which parts it may get wrong without me noticing, and which parts require a qualified person or an official source. Be specific about whom to ask and what information to prepare before meeting them.
+
+@ Ngữ cảnh và bộ nhớ | Context and memory
+
+Hồ sơ cá nhân cho trợ lý AI | A personal profile for your AI
+Hãy giúp tôi viết phần giới thiệu bản thân để dán vào mục hướng dẫn riêng của trợ lý AI. Hỏi tôi lần lượt về: công việc, trình độ, mục tiêu, cách tôi muốn được trả lời, điều tôi không thích. Sau đó viết thành đoạn dưới 200 chữ, chỉ giữ điều ảnh hưởng tới câu trả lời. Không đưa thông tin nhạy cảm như số giấy tờ hay địa chỉ.
+Help me write a personal introduction to paste into my AI assistant's custom instructions. Ask me in turn about my work, level, goals, how I like answers, and what I dislike. Then write it in under 200 words, keeping only what changes the answers. Leave out sensitive details such as ID numbers or my address.
+
+Bản bàn giao sang cuộc trò chuyện mới | Handover to a new chat
+Cuộc trò chuyện này đã dài. Hãy viết bản bàn giao để tôi dán vào một cuộc trò chuyện mới và làm tiếp ngay. Gồm: mục tiêu, quyết định đã chốt kèm lý do, thứ đã thử mà không được, trạng thái hiện tại, việc tiếp theo, và nguyên văn các yêu cầu bắt buộc của tôi. Người đọc chưa biết gì về cuộc trò chuyện này.
+This chat has become long. Write a handover I can paste into a new chat to continue at once. Include: the goal, decisions made and why, what we tried that failed, the current state, the next step, and my mandatory requirements word for word. The reader knows nothing about this conversation.
+
+Chọn thông tin nên đưa cho AI | Decide what context to include
+Tôi sắp nhờ AI làm [việc] và có rất nhiều tài liệu: [liệt kê tên và nội dung chính]. Nhét hết vào sẽ loãng. Hãy chọn tài liệu nào cần đưa toàn bộ, tài liệu nào chỉ cần tóm tắt, tài liệu nào bỏ. Với mỗi lựa chọn, ghi lý do trong một câu. Cuối cùng nói còn thiếu thông tin nào quan trọng.
+I am about to ask an AI to do [task] and have many documents: [list names and main content]. Including everything would dilute it. Choose which to include in full, which only need a summary, and which to drop, with a one-sentence reason each. Finish by naming any important information that is still missing.
+
+Bộ hướng dẫn cho dự án | Project instructions
+Tôi muốn tạo một dự án trong trợ lý AI để làm lâu dài về [chủ đề dự án]. Hãy viết phần hướng dẫn chung gồm: dự án là gì, ai đọc kết quả, giọng văn, thuật ngữ phải dùng đúng, định dạng quen dùng, điều không được làm, khi nào phải hỏi lại tôi. Dưới 300 chữ, mỗi câu phải có tác dụng thật. Chỗ nào chưa biết thì để [cần điền].
+I want to create a long-running project in my AI assistant about [project topic]. Write the shared instructions covering: what the project is, who reads the results, tone, terms to use correctly, usual formats, what not to do, and when to ask me first. Under 300 words, and every sentence must earn its place. Where you do not know, write [to fill in].
+
+Bảng thuật ngữ dùng chung | A shared glossary
+Từ các tài liệu này: [dán tài liệu], hãy lập bảng thuật ngữ để AI và mọi người trong nhóm dùng giống nhau. Mỗi dòng gồm: thuật ngữ, nghĩa trong nhóm mình, từ không nên dùng thay, ví dụ một câu. Chỉ lấy từ có thể gây hiểu nhầm, bỏ từ thông dụng. Đánh dấu thuật ngữ đang được dùng với hai nghĩa.
+From these documents: [paste documents], build a glossary so the AI and everyone on my team use words the same way. Each row has: term, its meaning for us, words not to use instead, and one example sentence. Include only terms that may cause confusion and skip common words. Mark any term currently used with two meanings.
+
+Dạy AI giọng văn của tôi | Teach the AI my writing voice
+Đây là 3-5 bài tôi tự viết: [dán bài]. Hãy phân tích giọng văn của tôi: độ dài câu, từ hay dùng, từ không bao giờ dùng, cách mở đầu, cách kết, mức độ hài hước, cách xưng hô. Viết thành hướng dẫn ngắn mà AI khác đọc vào là bắt chước được. Sau đó viết thử một đoạn về [chủ đề] để tôi xem đã giống chưa.
+Here are 3-5 pieces I wrote myself: [paste them]. Analyze my voice: sentence length, words I favor, words I never use, how I open and close, level of humor, how I address the reader. Turn it into a short guide another AI could follow. Then write a sample paragraph about [topic] so I can judge the match.
+
+Dọn sạch dữ liệu nhạy cảm | Remove sensitive data first
+Tôi muốn nhờ AI xử lý văn bản có thông tin riêng tư. Hãy viết quy tắc thay thế để tôi tự làm trước khi dán: tên người, số điện thoại, email, địa chỉ, số tài khoản, tên công ty, giá trị hợp đồng. Mỗi loại đổi thành ký hiệu gì để vẫn hiểu được văn bản. Kèm danh sách kiểm tra cuối. Loại văn bản của tôi: [mô tả, không dán nội dung thật].
+I want an AI to process a text with private information. Write replacement rules I can apply before pasting: names, phone numbers, emails, addresses, account numbers, company names, contract values. Say what placeholder to use for each so the text still makes sense. Add a final checklist. My type of document: [describe it, without pasting real content].
+
+Nhật ký quyết định | A decision log
+Chúng ta sẽ làm việc nhiều lần về [dự án]. Hãy lập mẫu nhật ký quyết định để tôi lưu và dán lại mỗi khi bắt đầu. Mỗi mục có: ngày, quyết định, các phương án đã loại, lý do, điều kiện nào thì xem xét lại. Điền thử với các quyết định này: [liệt kê]. Khi sau này tôi đề nghị điều trái với nhật ký, hãy nhắc tôi.
+We will work on [project] many times. Create a decision log template I can save and paste at the start of each session. Each entry has: date, decision, rejected options, reason, and the condition for revisiting it. Fill it in with these decisions: [list]. If I later ask for something that contradicts the log, remind me.
+
+Tóm tắt nhiều lớp cho tài liệu dài | Layered summary of a long document
+Tài liệu này dài: [dán hoặc đính kèm]. Hãy tóm tắt thành 3 lớp để tôi và AI khác dùng lại: lớp 1 là một câu, lớp 2 là một đoạn 100 chữ, lớp 3 là danh sách theo từng phần kèm vị trí trong tài liệu để quay lại đọc. Ghi rõ thông tin nào bị lược bỏ ở lớp 1 mà có thể làm người đọc hiểu sai.
+This document is long: [paste or attach]. Summarize it in 3 layers that I and other AIs can reuse: layer 1 is one sentence, layer 2 is a 100-word paragraph, layer 3 is a section-by-section list with locations so I can go back to the source. Note what layer 1 leaves out that could mislead a reader.
+
+Kiểm tra AI có hiểu đúng ngữ cảnh | Check the AI understood the context
+Trước khi bắt đầu, hãy nói lại bằng lời của bạn: tôi là ai, tôi muốn đạt điều gì, giới hạn là gì, và thế nào là kết quả tệ. Dựa trên thông tin này: [dán ngữ cảnh]. Sau đó nêu 2 cách hiểu khác nhau có thể có về yêu cầu của tôi và hỏi tôi chọn cách nào. Chưa làm việc chính cho tới khi tôi xác nhận.
+Before you start, tell me in your own words: who I am, what I want to achieve, what the limits are, and what a bad result looks like. Base it on this: [paste context]. Then give 2 different ways my request could be understood and ask me which one is right. Do not start the main work until I confirm.
+
+@ Đo lường và tái sử dụng prompt | Measure and reuse prompts
+
+Tạo bộ thử cho một prompt | Build a test set for a prompt
+Tôi dùng prompt này nhiều lần: [dán prompt]. Hãy tạo bộ thử gồm 10 đầu vào: 5 trường hợp thường gặp, 3 trường hợp khó, 2 trường hợp sai định dạng hoặc thiếu dữ liệu. Với mỗi đầu vào, ghi kết quả tốt phải có gì và không được có gì. Trình bày bằng bảng để tôi chạy lại mỗi khi sửa prompt.
+I use this prompt often: [paste prompt]. Create a test set of 10 inputs: 5 typical cases, 3 hard cases, 2 with bad format or missing data. For each input, state what a good result must contain and must not contain. Present it as a table I can rerun whenever I change the prompt.
+
+Thang điểm chấm kết quả AI | A rubric for AI output
+Tôi cần chấm chất lượng kết quả AI cho việc [mô tả việc]. Hãy lập thang điểm gồm 4-5 tiêu chí không trùng nhau, mỗi tiêu chí có mức 1, 3, 5 mô tả bằng dấu hiệu quan sát được, tránh các từ như "tốt" hay "hay". Nêu tiêu chí nào chỉ cần rớt là loại ngay. Chấm thử ví dụ này để tôi xem thang điểm có hợp lý không: [dán ví dụ].
+I need to grade AI output for [describe the task]. Create a rubric with 4-5 criteria that do not overlap, each with levels 1, 3 and 5 described by observable signs, avoiding words like "good". Name any criterion where failing means instant rejection. Grade this example so I can see whether the rubric is sensible: [paste example].
+
+Biến prompt hay thành mẫu | Turn a good prompt into a template
+Prompt này vừa cho kết quả rất tốt: [dán prompt]. Hãy biến nó thành mẫu dùng lại: thay chi tiết riêng bằng chỗ điền trong ngoặc vuông có tên rõ ràng, giữ phần tạo nên chất lượng, thêm một dòng nói khi nào nên dùng và khi nào không. Kèm 2 ví dụ đã điền cho hai tình huống khác nhau.
+This prompt just gave me a great result: [paste prompt]. Turn it into a reusable template: replace specific details with clearly named square-bracket placeholders, keep the parts that create the quality, and add one line on when to use it and when not to. Include 2 filled-in examples for different situations.
+
+Tìm vì sao prompt lúc được lúc không | Find why a prompt is inconsistent
+Cùng một prompt nhưng kết quả mỗi lần một khác: [dán prompt]. Đây là một lần tốt: [dán]. Đây là một lần tệ: [dán]. So sánh hai kết quả, chỉ ra câu nào trong prompt cho phép hiểu nhiều cách. Đề xuất sửa ít nhất có thể để kết quả ổn định hơn, và cho biết phần nào vốn không thể ổn định hoàn toàn.
+The same prompt gives different results each time: [paste prompt]. Here is a good run: [paste]. Here is a bad run: [paste]. Compare them and point to the sentence in the prompt that allows more than one reading. Suggest the smallest change that makes results steadier, and tell me which part can never be fully consistent.
+
+Thư viện prompt cá nhân | A personal prompt library
+Đây là các prompt tôi hay dùng: [dán danh sách]. Hãy sắp xếp thành thư viện: nhóm theo công việc, đặt tên ngắn bắt đầu bằng động từ, viết một câu mô tả, gộp prompt gần giống nhau, loại prompt không còn cần. Đề xuất nơi lưu đơn giản và quy tắc đặt phiên bản khi sửa. Trả lời bằng bảng.
+These are the prompts I use often: [paste list]. Organize them into a library: group by job, give each a short name starting with a verb, write a one-sentence description, merge near duplicates and drop ones I no longer need. Suggest a simple place to store them and a versioning rule for edits. Answer with a table.
+
+Bắt đầu ra đúng khuôn để máy đọc | Strict output a program can read
+Tôi cần đưa kết quả AI vào phần mềm khác. Từ văn bản sau: [dán văn bản], trả về đúng một khối JSON với các trường: [liệt kê trường và kiểu dữ liệu]. Trường nào không có thông tin thì để null, không đoán. Ngày viết dạng YYYY-MM-DD, số không kèm đơn vị. Không viết thêm chữ nào ngoài khối JSON.
+I need to feed AI output into another program. From this text: [paste text], return exactly one JSON block with these fields: [list fields and data types]. Use null when information is missing and do not guess. Write dates as YYYY-MM-DD and numbers without units. Write nothing outside the JSON block.
+
+Prompt để AI viết prompt | A prompt that writes prompts
+Bạn sẽ viết prompt cho một AI khác, AI đó không thấy cuộc trò chuyện này. Việc cần làm: [mô tả]. Người dùng cuối: [mô tả]. Hãy viết prompt có đủ bối cảnh, mục tiêu, cách xử lý trường hợp mơ hồ và dạng đầu ra. Sau đó đóng vai AI kia, chỉ đọc prompt đó và liệt kê điều vẫn chưa rõ, rồi sửa lần cuối.
+You will write a prompt for another AI that cannot see this chat. The task: [describe]. The end user: [describe]. Write a prompt with full context, goal, how to handle unclear cases, and output format. Then act as that other AI, read only the prompt, list what is still unclear, and revise it one last time.
+
+Chọn việc đáng giao cho AI | Choose what to hand to AI
+Đây là các việc tôi làm trong một tuần, kèm thời gian: [liệt kê]. Hãy chấm từng việc theo: lặp lại nhiều không, dễ mô tả không, sai có nguy hiểm không, tôi có thích tự làm không. Chia thành 4 nhóm: giao hẳn cho AI, AI làm nháp tôi duyệt, làm cùng nhau, tự làm. Chọn 1 việc để bắt đầu ngay và viết prompt cho nó.
+These are my tasks in a week with the time they take: [list]. Score each one on: how repetitive it is, how easy it is to describe, how dangerous a mistake is, and whether I enjoy doing it. Sort them into 4 groups: hand to AI, AI drafts and I approve, do together, do myself. Pick 1 to start with now and write its prompt.
+
+Đo thời gian AI thật sự tiết kiệm | Measure time saved for real
+Tôi muốn biết AI có thật sự giúp mình không. Việc tôi đang dùng AI: [mô tả]. Hãy thiết kế phép đo trong 2 tuần: ghi gì, ghi lúc nào, so với cách cũ ra sao, tính cả thời gian sửa lỗi và kiểm tra. Cho tôi một bảng ghi chép không quá 5 cột và ngưỡng để quyết định tiếp tục, đổi cách dùng, hay bỏ.
+I want to know whether AI really helps me. What I use it for: [describe]. Design a 2-week measurement: what to log, when, how to compare with the old way, including time spent fixing and checking. Give me a log table of at most 5 columns and the thresholds for continuing, changing how I use it, or stopping.
+
+Ôn lại sau một lần dùng AI | Review a session with AI
+Chúng ta vừa làm xong [việc]. Hãy nhìn lại cả cuộc trò chuyện và nói thẳng: tôi đã đưa thiếu thông tin gì lúc đầu, bạn đã hiểu sai chỗ nào, lượt nào là thừa. Viết lại một prompt duy nhất mà nếu tôi gửi từ đầu thì sẽ ra kết quả cuối này nhanh nhất. Cho tôi một thói quen cần đổi ở lần sau.
+We just finished [task]. Look back over the whole chat and be frank: what information did I leave out at the start, where did you misunderstand, and which turns were wasted? Write one single prompt that, if I had sent it first, would have reached this final result fastest. Give me one habit to change next time.

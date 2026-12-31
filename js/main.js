@@ -11,10 +11,10 @@
     vi: {
       navAbout: "Giới thiệu", navSkills: "Kỹ năng", navProjects: "Dự án", navRoadmap: "Lộ trình", navAch: "Thành tích", navContact: "Liên hệ",
       ctaProjects: "Xem dự án", ctaContact: "Liên hệ", ctaHandbook: "Tải cẩm nang",
-      noticeTag: "Mới", navSkillsFree: "Skill miễn phí", navAit: "AI Templates", noticeTitle: "Cẩm nang 200 Prompt AI", noticeText: "Tải miễn phí bản PDF",
+      noticeTag: "Mới", navSkillsFree: "Skill miễn phí", navAit: "AI Templates", noticeTitle: "Cẩm nang 1000 Prompt AI", noticeText: "Song ngữ, chép một chạm",
       heroLead: "Học [Điện tử – Viễn thông],", heroLine2: "làm sản phẩm với AI.",
       projectsIntro: "Những thứ tôi đã làm và đang làm, từ cẩm nang đến ứng dụng.",
-      quick: { camnang: ["Cẩm nang 200 Prompt AI", "Tải bản PDF miễn phí"], mam: ["App Mâm", "Chụp món ăn, AI đếm calo"], ait: ["AI Templates", "2.000+ agent, skill, MCP cho Claude Code"], skills: ["Skill AI miễn phí", "77 skill cho Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Theo dõi và nhắn tin"], email: ["Gửi email", "Hẹn trao đổi, thực tập"] },
+      quick: { camnang: ["Cẩm nang 1000 Prompt AI", "Tìm, chép một chạm, có PDF"], mam: ["App Mâm", "Chụp món ăn, AI đếm calo"], ait: ["AI Templates", "2.000+ agent, skill, MCP cho Claude Code"], skills: ["Skill AI miễn phí", "77 skill cho Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Theo dõi và nhắn tin"], email: ["Gửi email", "Hẹn trao đổi, thực tập"] },
       fSchool: "Trường", fProgram: "Ngành", fYears: "Khoá", fFocus: "Định hướng",
       aboutTitle: "Giới thiệu", interestsTitle: "Bài toán tôi quan tâm",
       skillsTitle: "Kỹ năng", projectsTitle: "Dự án", roadmapTitle: "Lộ trình 4 năm",
@@ -42,10 +42,10 @@
     en: {
       navAbout: "About", navSkills: "Skills", navProjects: "Projects", navRoadmap: "Roadmap", navAch: "Achievements", navContact: "Contact",
       ctaProjects: "See projects", ctaContact: "Contact", ctaHandbook: "Get the handbook",
-      noticeTag: "New", navSkillsFree: "Free skills", navAit: "AI Templates", noticeTitle: "200 practical AI prompts", noticeText: "Free PDF handbook",
+      noticeTag: "New", navSkillsFree: "Free skills", navAit: "AI Templates", noticeTitle: "1000 AI prompts", noticeText: "Vietnamese and English, one-tap copy",
       heroLead: "Studying [electronics & telecom],", heroLine2: "building products with AI.",
       projectsIntro: "What I have built and what I am building, from a handbook to an app.",
-      quick: { camnang: ["200 AI prompts handbook", "Free PDF download"], mam: ["Mâm app", "Snap a meal, AI counts calories"], ait: ["AI Templates", "2,000+ agents, skills, MCPs for Claude Code"], skills: ["Free AI skills", "77 skills for Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Follow and message me"], email: ["Email me", "Internships and chats"] },
+      quick: { camnang: ["1000 AI prompts handbook", "Search, one-tap copy, free PDF"], mam: ["Mâm app", "Snap a meal, AI counts calories"], ait: ["AI Templates", "2,000+ agents, skills, MCPs for Claude Code"], skills: ["Free AI skills", "77 skills for Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Follow and message me"], email: ["Email me", "Internships and chats"] },
       fSchool: "School", fProgram: "Programme", fYears: "Class of", fFocus: "Focus",
       aboutTitle: "About", interestsTitle: "Problems I care about",
       skillsTitle: "Skills", projectsTitle: "Projects", roadmapTitle: "Four-year roadmap",
@@ -278,7 +278,7 @@
   function drawHandbook(s) {
     let g = `<rect x="70" y="58" width="260" height="184" rx="10" fill="#0d2234" stroke="#5fd4f5" stroke-opacity=".5"/>`;
     g += `<line x1="200" y1="58" x2="200" y2="242" stroke="#5fd4f5" stroke-opacity=".5"/>`;
-    g += `<text x="135" y="140" text-anchor="middle" font-family="Montserrat,Inter,sans-serif" font-weight="800" font-size="50" fill="#5fd4f5" filter="url(#gl)">200</text>`;
+    g += `<text x="135" y="140" text-anchor="middle" font-family="Montserrat,Inter,sans-serif" font-weight="800" font-size="42" fill="#5fd4f5" filter="url(#gl)">1000</text>`;
     g += `<text x="135" y="170" text-anchor="middle" font-family="Montserrat,Inter,sans-serif" font-weight="700" font-size="15" letter-spacing="4" fill="#cfe9f7">PROMPT AI</text>`;
     for (let i = 0; i < 7; i++) {
       const y = 90 + i * 21, w = [92, 70, 100, 60, 88, 76, 50][i];

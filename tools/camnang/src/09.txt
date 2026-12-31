@@ -1,0 +1,212 @@
+# Lập trình nâng cao và làm sản phẩm số | Advanced coding and digital products
+> Kiến trúc, web, ứng dụng, vận hành và những việc biến code thành sản phẩm có người dùng. | Architecture, web, apps, operations and the work that turns code into a product people use.
+
+@ Kiến trúc và thiết kế | Architecture and design
+
+Ghi lại quyết định kiến trúc | Record an architecture decision
+Nhóm tôi vừa quyết định [quyết định kỹ thuật]. Hãy viết bản ghi quyết định gồm: bối cảnh, các phương án đã xét, lý do chọn, hệ quả tốt và xấu, điều kiện nào thì xem lại. Dưới một trang, viết cho người vào nhóm sau 1 năm. Hỏi tôi nếu lý do chưa đủ rõ, đừng tự nghĩ ra lý do.
+My team just decided [technical decision]. Write a decision record with context, options considered, why we chose it, good and bad consequences, and when to revisit it. Under one page, written for someone joining a year from now. Ask me if the reasoning is unclear and do not invent reasons.
+
+Vẽ kiến trúc bằng Mermaid | Draw architecture with Mermaid
+Hệ thống của tôi: [mô tả các phần và cách chúng gọi nhau]. Vẽ sơ đồ bằng mã Mermaid: một sơ đồ tổng quan tối đa 8 khối, một sơ đồ tuần tự cho luồng [tên luồng]. Đặt tên khối theo chức năng, ghi giao thức trên mũi tên. Sau đó chỉ ra điểm hỏng một chỗ là sập cả hệ thống.
+My system: [describe the parts and how they call each other]. Draw it in Mermaid: one overview diagram with at most 8 boxes and one sequence diagram for the flow [flow name]. Name boxes by function and label arrows with protocols. Then point out any single point of failure.
+
+Một khối hay nhiều dịch vụ | Monolith or microservices
+Ứng dụng [mô tả] có [số] lập trình viên và [số] người dùng. Có người đề nghị tách thành nhiều dịch vụ nhỏ. Hãy phản biện công bằng: vấn đề nào hiện tại thật sự cần tách, vấn đề nào chỉ cần tổ chức lại code. Tính thêm chi phí vận hành. Nếu nên tách, chỉ đúng một phần đầu tiên và cách làm không dừng hệ thống.
+The app [describe] has [number] developers and [number] users. Someone proposes splitting it into microservices. Argue fairly: which current problems truly need a split and which only need better code structure? Include the operating cost. If a split is right, name the one part to extract first and how to do it without downtime.
+
+Thiết kế API dễ dùng | Design a pleasant API
+Thiết kế REST API cho [chức năng] phục vụ [ai dùng]. Liệt kê tài nguyên, đường dẫn, phương thức, mã trạng thái, dạng lỗi thống nhất, phân trang, đánh phiên bản. Viết ví dụ yêu cầu và phản hồi cho 3 thao tác chính. Tự kiểm tra bằng cách đóng vai lập trình viên mới dùng lần đầu và nêu chỗ dễ nhầm.
+Design a REST API for [function] used by [who]. List resources, paths, methods, status codes, a consistent error format, pagination and versioning. Write sample requests and responses for the 3 main operations. Test it by acting as a developer using it for the first time and name what is confusing.
+
+Xử lý tải tăng đột ngột | Prepare for a traffic spike
+Hệ thống của tôi: [mô tả]. Sắp có sự kiện khiến lượng truy cập tăng [số] lần. Hãy tìm phần sẽ nghẽn đầu tiên, tính nhẩm bằng số liệu [yêu cầu mỗi giây, kết nối cơ sở dữ liệu]. Đề xuất việc làm được trong [số] ngày theo thứ tự hiệu quả: bộ nhớ đệm, hàng đợi, giới hạn, trang tĩnh. Kèm cách thử tải trước.
+My system: [describe]. An event will multiply traffic by [number]. Find what will choke first, using rough math from [requests per second, database connections]. Suggest what can be done in [number] days ordered by effect: caching, queues, limits, static pages. Include how to load test beforehand.
+
+Bộ nhớ đệm đúng chỗ | Caching in the right place
+Chức năng [tên] bị gọi [số] lần mỗi phút, dữ liệu đổi mỗi [thời gian]. Nên đặt bộ nhớ đệm ở đâu: trình duyệt, CDN, ứng dụng hay cơ sở dữ liệu? Giải thích lựa chọn, thời gian sống, cách xoá khi dữ liệu đổi, và hậu quả khi người dùng thấy dữ liệu cũ. Nêu lỗi hay gặp nhất với bộ nhớ đệm trong trường hợp này.
+The feature [name] is called [number] times a minute and its data changes every [interval]. Where should I cache: browser, CDN, application or database? Explain the choice, lifetime, invalidation, and what happens when users see old data. Name the most likely caching bug in this case.
+
+Thiết kế cho lúc hỏng | Design for failure
+Luồng này gọi tới các dịch vụ bên ngoài: [mô tả luồng]. Với mỗi điểm gọi, cho biết điều gì xảy ra khi nó chậm, lỗi, hoặc trả dữ liệu sai. Đề xuất thời gian chờ, số lần thử lại có giãn cách, cách tránh làm hai lần, và phương án dự phòng người dùng vẫn chấp nhận được. Trình bày bằng bảng.
+This flow calls external services: [describe]. For each call, say what happens when it is slow, fails or returns wrong data. Suggest timeouts, retries with backoff, how to avoid doing things twice, and a fallback users would still accept. Present it as a table.
+
+Phân quyền người dùng | User roles and permissions
+Ứng dụng có các vai: [liệt kê] và dữ liệu: [liệt kê]. Hãy lập ma trận ai được xem, tạo, sửa, xoá gì. Chỉ ra trường hợp mập mờ như người dùng thuộc hai vai hoặc dữ liệu dùng chung. Đề xuất cách cài đặt kiểm tra quyền ở máy chủ, không dựa vào việc ẩn nút. Viết 6 ca kiểm thử cho quyền bị từ chối.
+The app has these roles: [list] and data: [list]. Build a matrix of who can view, create, edit and delete what. Point out unclear cases such as users with two roles or shared data. Suggest server-side permission checks that do not depend on hiding buttons. Write 6 test cases where access must be denied.
+
+Nhiều khách hàng trên một hệ thống | Multi-tenant design
+Sản phẩm của tôi sẽ phục vụ nhiều công ty trên cùng hệ thống. Quy mô: [số khách, dữ liệu mỗi khách]. So sánh 3 cách tách dữ liệu: chung bảng có cột mã khách, riêng schema, riêng cơ sở dữ liệu. Chọn theo giai đoạn hiện tại. Nêu biện pháp chặn lộ dữ liệu chéo và cách xoá sạch khi một khách rời đi.
+My product will serve many companies on one system. Scale: [number of clients, data per client]. Compare 3 ways to separate data: shared tables with a tenant column, separate schemas, separate databases. Choose for the current stage. Cover how to prevent data leaking between clients and how to delete everything when one leaves.
+
+Đánh giá hệ thống cũ trước khi viết lại | Rewrite or improve
+Hệ thống cũ [mô tả, tuổi, công nghệ] ngày càng khó sửa. Nhóm muốn viết lại từ đầu. Hãy đặt câu hỏi để tôi thấy rõ chi phí ẩn, rồi so sánh viết lại với thay dần từng phần. Nêu dấu hiệu nào thật sự cần viết lại. Nếu thay dần, đề xuất phần đầu tiên và cách chạy song song hai bản.
+The old system [describe, age, technology] is getting hard to change and the team wants to rewrite it. Ask questions that expose hidden costs, then compare a rewrite with gradual replacement. Say which signs truly call for a rewrite. If gradual, suggest the first part and how to run both versions side by side.
+
+@ Web và giao diện | Web and interface
+
+Trang giới thiệu một trang | A one-page landing site
+Viết HTML và CSS cho trang giới thiệu [sản phẩm/dịch vụ], một file, không dùng thư viện. Người xem: [mô tả]. Mục tiêu duy nhất: [hành động]. Bố cục riêng cho nội dung này, tránh kiểu mẫu ba thẻ giống nhau. Dùng tốt trên điện thoại, có giao diện tối, đạt tương phản dễ đọc. Dùng nội dung thật tôi đưa: [dán nội dung].
+Write HTML and CSS for a landing page about [product/service] in one file with no libraries. Visitors: [describe]. Single goal: [action]. Design the layout for this content and avoid the generic three identical cards. It must work on phones, support dark mode and have readable contrast. Use my real content: [paste content].
+
+Sửa giao diện vỡ trên điện thoại | Fix a layout that breaks on phones
+Trang của tôi hiển thị đúng trên máy tính nhưng trên điện thoại [mô tả lỗi]. HTML và CSS: [dán]. Tìm nguyên nhân gốc, đừng thêm media query để che lỗi. Giải thích vì sao phần tử tràn ra ngoài và cách tìm nó bằng công cụ của trình duyệt. Đưa bản sửa nhỏ nhất và 3 bề rộng cần thử lại.
+My page looks right on desktop but on phones [describe the problem]. HTML and CSS: [paste]. Find the root cause and do not hide it with a media query. Explain why the element overflows and how to find it with browser tools. Give the smallest fix and 3 widths to retest.
+
+Tăng tốc tải trang | Make a page load faster
+Trang [địa chỉ hoặc mô tả] tải chậm. Kết quả đo Lighthouse hoặc PageSpeed: [dán]. Hãy chọn 5 việc có tác động lớn nhất, giải thích chỉ số nào sẽ cải thiện và vì sao, kèm code hoặc cấu hình cụ thể. Bỏ qua lời khuyên chung không áp dụng cho trang này. Nói cách đo lại cho công bằng.
+The page [address or description] loads slowly. Lighthouse or PageSpeed results: [paste]. Pick the 5 changes with the largest effect, explain which metric improves and why, with exact code or settings. Skip generic advice that does not apply to this page. Say how to measure again fairly.
+
+Kiểm tra trợ năng cho trang web | Check web accessibility
+Rà soát trợ năng cho đoạn giao diện này: [dán HTML hoặc mô tả]. Kiểm tra bàn phím, nhãn cho trình đọc màn hình, tương phản, thứ tự tiêu đề, trạng thái lỗi của biểu mẫu, chữ thay ảnh. Với mỗi lỗi nói ai bị ảnh hưởng và cho code sửa. Xếp theo mức cản trở người dùng, không theo thứ tự trong code.
+Review the accessibility of this interface: [paste HTML or describe]. Check keyboard use, screen reader labels, contrast, heading order, form error states and image alternatives. For each issue, say who is affected and give the fixed code. Order by how much it blocks people and not by position in the code.
+
+Biểu mẫu dễ điền | A form people finish
+Biểu mẫu của tôi có các trường: [liệt kê], mục đích [mô tả], tỷ lệ hoàn thành [nếu biết]. Hãy cắt trường không cần, sắp lại thứ tự, viết nhãn, gợi ý và thông báo lỗi bằng lời dễ hiểu. Chọn kiểu ô nhập đúng cho điện thoại. Viết HTML có kiểm tra dữ liệu, và nêu trường nào nên hỏi sau.
+My form has these fields: [list], for [purpose], completion rate [if known]. Remove unneeded fields, reorder them, and write labels, hints and error messages in plain words. Choose the right input types for phones. Write the HTML with validation and say which fields to ask later.
+
+Hệ thống màu và chữ cho sản phẩm | Colors and type for a product
+Tạo hệ thống màu và chữ cho [sản phẩm], cảm giác mong muốn: [3 tính từ], màu thương hiệu: [mã màu nếu có]. Cho biến CSS với tên theo vai trò, không theo màu. Mỗi cặp chữ và nền phải đủ tương phản trong cả giao diện sáng và tối, ghi tỷ lệ ước tính. Chọn cỡ chữ theo một thang rõ ràng và giải thích ngắn gọn.
+Create a color and type system for [product], with this feel: [3 adjectives], brand color: [code, if any]. Give CSS variables named by role and not by color. Every text and background pair must have enough contrast in light and dark mode, with estimated ratios. Choose sizes on a clear scale and explain briefly.
+
+Trạng thái rỗng, chờ và lỗi | Empty, loading and error states
+Màn hình này của tôi mới chỉ thiết kế cho lúc có dữ liệu: [mô tả]. Hãy thiết kế thêm: lần đầu chưa có gì, đang tải, không tìm thấy, mất mạng, không có quyền, lỗi máy chủ. Mỗi trạng thái có câu chữ dưới 20 từ nói chuyện gì xảy ra và làm gì tiếp, kèm một nút. Tránh đổ lỗi cho người dùng.
+This screen is designed only for when data exists: [describe]. Design the rest: first use with nothing yet, loading, no results, offline, no permission, server error. Each state has under 20 words saying what happened and what to do next, plus one button. Never blame the user.
+
+Chuyển ảnh thiết kế thành code | Turn a design image into code
+Tôi gửi kèm ảnh một màn hình thiết kế. Hãy viết code [HTML CSS/React/Flutter] giống ảnh: trước hết liệt kê các khối, khoảng cách, cỡ chữ, màu bạn đọc được và mức chắc chắn. Dùng phần tử đúng ngữ nghĩa. Chỗ không nhìn rõ thì hỏi. Cuối cùng nêu trạng thái ảnh không thể hiện mà tôi cần quyết định.
+I am attaching an image of a screen design. Write [HTML CSS/React/Flutter] code that matches it: first list the blocks, spacing, font sizes and colors you can read and how sure you are. Use semantic elements. Ask about anything unclear. End with states the image does not show that I must decide.
+
+Đa ngôn ngữ cho ứng dụng | Add multiple languages to an app
+Ứng dụng [công nghệ] của tôi đang viết cứng chữ tiếng Việt, cần thêm [ngôn ngữ]. Hãy lập kế hoạch: tách chuỗi, đặt tên khoá, số nhiều, ngày tháng, tiền tệ, chữ dài hơn làm vỡ giao diện, địa chỉ trang cho từng ngôn ngữ. Viết code cho phần chuyển ngôn ngữ và một script tìm chuỗi chưa dịch.
+My [technology] app has hard-coded text in one language and needs [language]. Plan it: extracting strings, naming keys, plurals, dates, currency, longer text breaking the layout, and URLs per language. Write the language switch and a script that finds untranslated strings.
+
+Tiện ích nhỏ chạy ngay trên trình duyệt | A small browser tool
+Viết một tiện ích trong một file HTML để [chức năng, ví dụ đếm từ, chia tiền nhóm, đổi đơn vị]. Chạy không cần mạng, không gửi dữ liệu đi đâu, nhớ lựa chọn lần trước nếu trình duyệt cho phép. Dùng được bằng bàn phím và trên điện thoại. Thử với đầu vào sai và nói bạn đã xử lý thế nào.
+Write a tool in a single HTML file that does [function, e.g. word count, split a bill, convert units]. It works offline, sends no data anywhere, and remembers the last choices if the browser allows. It is usable by keyboard and on phones. Test with bad input and tell me how you handled it.
+
+@ Ứng dụng và backend | Apps and backend
+
+Chọn cách làm ứng dụng di động | Choose how to build a mobile app
+Tôi muốn làm ứng dụng [mô tả] cho [iOS/Android/cả hai], ngân sách [mức], biết [ngôn ngữ]. So sánh web chạy như ứng dụng, Flutter, React Native và làm riêng từng nền tảng theo đúng nhu cầu này: thông báo, camera, ngoại tuyến, đăng cửa hàng. Chọn một và nói điều tôi sẽ hối tiếc nhất về lựa chọn đó.
+I want to build [describe] for [iOS/Android/both] with a [level] budget; I know [languages]. Compare an installable web app, Flutter, React Native and fully native for exactly these needs: notifications, camera, offline, store publishing. Choose one and tell me what I am most likely to regret about it.
+
+Đăng nhập an toàn | Secure sign-in
+Thêm đăng nhập vào ứng dụng [công nghệ]. Hãy ưu tiên dùng dịch vụ hoặc thư viện đã được kiểm chứng thay vì tự viết. Trình bày luồng đăng ký, đăng nhập, quên mật khẩu, đăng xuất mọi thiết bị. Nêu cách lưu phiên, chống thử mật khẩu hàng loạt, thông báo lỗi không lộ email có tồn tại hay không. Kèm danh sách kiểm tra.
+Add sign-in to a [technology] app. Prefer a proven service or library over writing it myself. Lay out sign-up, sign-in, password reset and sign out of all devices. Cover session storage, protection against password guessing, and error messages that do not reveal whether an email exists. Include a checklist.
+
+Nhận thanh toán đúng cách | Accept payments correctly
+Tôi muốn nhận thanh toán bằng [cổng thanh toán] cho [sản phẩm]. Hãy vẽ luồng từ lúc bấm mua tới lúc giao hàng: tạo đơn, chuyển hướng, webhook xác nhận, đối soát, hoàn tiền. Giải thích vì sao không được tin kết quả từ trình duyệt. Xử lý webhook gửi trùng và gửi trễ. Nhắc dùng môi trường thử và không lưu số thẻ.
+I want to accept payments with [payment provider] for [product]. Map the flow from the buy button to delivery: create order, redirect, confirming webhook, reconciliation, refund. Explain why the browser result must not be trusted. Handle duplicate and late webhooks. Remind me to use the test environment and never store card numbers.
+
+Hàng đợi cho việc nặng | Background jobs
+Người dùng phải chờ [giây] vì máy chủ làm [việc nặng] ngay trong yêu cầu. Hãy chuyển sang chạy nền với [công nghệ hiện có]: đưa vào hàng đợi, xử lý, báo tiến độ, thử lại, xử lý việc hỏng nhiều lần. Bảo đảm chạy hai lần không gây hại. Đề xuất cách đơn giản nhất không cần thêm hệ thống mới nếu được.
+Users wait [seconds] because the server does [heavy work] inside the request. Move it to the background with [current technology]: enqueue, process, report progress, retry, handle jobs that keep failing. Running a job twice must be harmless. Suggest the simplest approach that avoids adding a new system if possible.
+
+Tải file lên an toàn | Safe file uploads
+Ứng dụng cho người dùng tải lên [loại file], tối đa [dung lượng]. Viết phần xử lý ở máy chủ bằng [công nghệ]: kiểm tra loại thật của file, giới hạn kích thước, đổi tên, lưu ngoài thư mục web, quyền xem, dọn file bỏ dở. Giải thích mỗi biện pháp ngăn rủi ro nào. Thêm hiển thị tiến độ và lỗi ở giao diện.
+Users can upload [file types] up to [size]. Write the server side in [technology]: verify the real file type, limit size, rename, store outside the web folder, control access, clean up abandoned files. Explain what risk each measure prevents. Add progress and error display in the interface.
+
+Thông báo đẩy và email tự động | Notifications people welcome
+Ứng dụng của tôi: [mô tả]. Hãy thiết kế hệ thống thông báo: sự kiện nào đáng báo, kênh nào, gộp ra sao để không làm phiền, giờ yên lặng, cách người dùng tắt từng loại. Viết nội dung cho 5 thông báo quan trọng nhất, mỗi cái dưới 100 ký tự. Nêu cấu trúc bảng lưu tuỳ chọn và cách tránh gửi trùng.
+My app: [describe]. Design its notifications: which events deserve one, which channel, how to group them, quiet hours, and how users turn off each type. Write the 5 most important messages, each under 100 characters. Give the preferences table structure and how to avoid sending twice.
+
+Tìm kiếm trong ứng dụng | Search inside an app
+Người dùng cần tìm trong [số] [bài viết/sản phẩm] bằng tiếng Việt, có khi gõ không dấu hoặc sai chính tả. Hãy so sánh tìm kiếm có sẵn của cơ sở dữ liệu, công cụ tìm kiếm riêng và tìm theo nghĩa. Chọn cách phù hợp quy mô. Viết phần xử lý chữ không dấu, xếp hạng kết quả và gợi ý khi không có kết quả.
+Users need to search [number] [articles/products] in [language], sometimes with missing accents or typos. Compare built-in database search, a dedicated search engine and semantic search. Choose for this scale. Write the accent-insensitive handling, result ranking and suggestions when nothing matches.
+
+Bot Telegram, Zalo hoặc Discord | A chat bot
+Viết bot [Telegram/Discord/Zalo] bằng [ngôn ngữ] làm: [chức năng]. Chia rõ phần nhận tin, xử lý, trả lời. Khoá bí mật đọc từ biến môi trường, có giới hạn mỗi người dùng, có lệnh trợ giúp, không sập khi nhận tin lạ. Hướng dẫn tạo bot, chạy thử trên máy và đưa lên máy chủ miễn phí. Nhắc kiểm tra chính sách mới nhất của nền tảng.
+Write a [Telegram/Discord/other] bot in [language] that does: [function]. Separate receiving, processing and replying. Read secrets from environment variables, limit each user, include a help command, and survive unexpected messages. Explain creating the bot, local testing and free hosting. Remind me to check the platform's latest policy.
+
+Thời gian thực cho nhiều người dùng | Real-time features
+Tôi muốn thêm [trò chuyện/cùng chỉnh sửa/bảng điểm trực tiếp] vào ứng dụng [công nghệ]. So sánh hỏi lại định kỳ, sự kiện từ máy chủ và WebSocket cho đúng nhu cầu. Chọn cách nhẹ nhất đáp ứng được. Xử lý mất kết nối, tin đến sai thứ tự và người dùng mở nhiều thẻ. Viết code mẫu cho cả hai đầu.
+I want to add [chat/co-editing/live scores] to a [technology] app. Compare polling, server-sent events and WebSockets for this exact need. Choose the lightest that works. Handle lost connections, out-of-order messages and several open tabs. Write sample code for both sides.
+
+Nhập dữ liệu từ Excel của khách | Import customer spreadsheets
+Người dùng muốn nhập file Excel vào ứng dụng, mà mỗi người một kiểu cột. Các trường cần: [liệt kê]. Thiết kế luồng: tải lên, tự đoán cột, cho người dùng sửa ghép cột, xem trước, báo lỗi theo từng dòng, nhập phần đúng, tải về phần sai. Viết quy tắc kiểm tra từng trường và câu chữ cho màn hình lỗi.
+Users want to import Excel files with differing columns. Fields needed: [list]. Design the flow: upload, guess the columns, let users fix the mapping, preview, report errors per row, import the valid rows, download the invalid ones. Write validation rules per field and the wording of the error screen.
+
+@ Chất lượng và vận hành | Quality and operations
+
+Chiến lược kiểm thử vừa đủ | A testing strategy that fits
+Dự án [mô tả], nhóm [số] người, hiện có [tình trạng test]. Hãy đề xuất nên kiểm thử phần nào trước, dựa trên hậu quả khi hỏng và tần suất thay đổi. Chia giữa test đơn vị, test tích hợp và test toàn luồng. Nói phần nào không đáng viết test. Cho kế hoạch 2 tuần và ví dụ một test cho phần quan trọng nhất.
+Project: [describe], team of [number], current tests: [status]. Recommend what to test first based on the damage when it breaks and how often it changes. Split between unit, integration and end-to-end tests. Say what is not worth testing. Give a 2-week plan and an example test for the most critical part.
+
+Thiết lập CI cho dự án | Set up CI
+Viết cấu hình CI bằng [GitHub Actions/GitLab CI] cho dự án [ngôn ngữ, cách chạy test]. Gồm: kiểm tra định dạng, test, dựng bản phát hành, lưu bộ nhớ đệm để chạy dưới [số] phút. Dùng quyền tối thiểu và không in bí mật ra log. Giải thích từng khối cho người chưa biết CI và cách xem lỗi khi thất bại.
+Write a CI configuration with [GitHub Actions/GitLab CI] for a [language, how tests run] project. Include format checks, tests, a release build and caching so it runs under [number] minutes. Use least privilege and never print secrets. Explain each block to someone new to CI and how to read a failure.
+
+Đóng gói bằng Docker | Package with Docker
+Viết Dockerfile cho ứng dụng [ngôn ngữ, cách chạy]. Ảnh cuối nhỏ, chạy bằng người dùng thường, không chứa bí mật, tận dụng bộ nhớ đệm khi dựng. Thêm file compose để chạy cùng [cơ sở dữ liệu]. Giải thích từng dòng trong một câu. Kèm lệnh dựng, chạy, xem log và dọn dẹp.
+Write a Dockerfile for a [language, how it runs] app. The final image is small, runs as a non-root user, holds no secrets and uses build caching. Add a compose file to run it with [database]. Explain each line in one sentence. Include commands to build, run, view logs and clean up.
+
+Ghi log để còn tìm được lỗi | Logs that help you debug
+Ứng dụng của tôi khi lỗi thì log không giúp gì: [dán ví dụ log và code]. Hãy sửa thành log có cấu trúc: mức độ, mã yêu cầu xuyên suốt, dữ kiện cần thiết, không chứa mật khẩu hay dữ liệu cá nhân. Nói sự kiện nào nên ghi, sự kiện nào chỉ gây nhiễu. Viết 3 cảnh báo đáng đánh thức người trực.
+When my app fails, the logs do not help: [paste sample logs and code]. Turn them into structured logs: level, a request ID that follows through, the necessary facts, no passwords or personal data. Say which events to log and which are noise. Write 3 alerts worth waking someone for.
+
+Xử lý sự cố đang diễn ra | Handle a live incident
+Hệ thống đang gặp sự cố: [triệu chứng, bắt đầu lúc nào, thay đổi gần đây]. Hãy dẫn tôi từng bước: đánh giá mức ảnh hưởng, làm giảm thiệt hại trước, rồi mới tìm nguyên nhân. Mỗi lượt đưa một việc cụ thể và chờ kết quả. Song song, viết thông báo ngắn cho người dùng. Không đề xuất lệnh không thể hoàn tác mà chưa cảnh báo.
+The system is having an incident: [symptoms, start time, recent changes]. Lead me step by step: assess impact, reduce harm first, then look for the cause. Give one concrete action per turn and wait for the result. Meanwhile write a short notice for users. Never suggest an irreversible command without a warning.
+
+Báo cáo sau sự cố không đổ lỗi | Blameless postmortem
+Sự cố đã xử lý xong: [dòng thời gian, nguyên nhân, cách sửa]. Viết báo cáo sau sự cố không đổ lỗi cá nhân: tóm tắt, ảnh hưởng, dòng thời gian, nguyên nhân sâu xa, điều gì đã giúp, điều gì làm chậm. Đề xuất tối đa 5 việc phòng ngừa, mỗi việc có người phụ trách và hạn. Đánh dấu chỗ thiếu dữ kiện.
+The incident is resolved: [timeline, cause, fix]. Write a blameless postmortem: summary, impact, timeline, underlying causes, what helped, what slowed us. Propose at most 5 preventive actions, each with an owner and a date. Mark where facts are missing.
+
+Đổi cấu trúc cơ sở dữ liệu không gián đoạn | Migrate a database without downtime
+Tôi cần [thêm cột/đổi kiểu/tách bảng] trên bảng [tên, số dòng] đang chạy thật. Hãy chia thành các bước an toàn: thêm mới, ghi song song, chuyển dữ liệu cũ theo lô, chuyển đọc, dọn cũ. Với mỗi bước nói có khoá bảng không, cách kiểm tra và cách quay lại. Viết lệnh cho [PostgreSQL/MySQL].
+I need to [add a column/change a type/split a table] on the live table [name, number of rows]. Break it into safe steps: add new, write to both, backfill in batches, switch reads, clean up. For each step say whether it locks the table, how to verify and how to roll back. Write the commands for [PostgreSQL/MySQL].
+
+Sao lưu và thử khôi phục | Backups you have tested
+Dữ liệu của tôi: [loại, dung lượng, nơi lưu]. Chấp nhận mất tối đa [thời gian] dữ liệu và ngừng tối đa [thời gian]. Thiết kế lịch sao lưu, nơi giữ bản sao tách biệt, mã hoá, thời gian giữ. Quan trọng nhất: quy trình thử khôi phục hằng quý theo từng bước và cách biết bản khôi phục là đầy đủ.
+My data: [type, size, where it lives]. I accept losing at most [time] of data and being down at most [time]. Design the backup schedule, separate storage, encryption and retention. Most important: a step-by-step quarterly restore test and how to know the restored copy is complete.
+
+Chọn nơi chạy ứng dụng | Choose where to host
+Ứng dụng: [công nghệ, có cơ sở dữ liệu không, lượng truy cập]. Ngân sách: [số tiền] mỗi tháng. Kinh nghiệm quản trị máy chủ: [mức]. So sánh hosting tĩnh, nền tảng tự triển khai, máy chủ ảo và dịch vụ đám mây lớn. Chọn một cho bây giờ và nói khi nào cần chuyển. Nhắc tôi kiểm tra bảng giá hiện tại.
+App: [technology, database or not, traffic]. Budget: [amount] a month. Server admin experience: [level]. Compare static hosting, deploy platforms, a virtual server and a large cloud. Choose one for now and say when to move. Remind me to check current pricing.
+
+Rà soát phụ thuộc và giấy phép | Audit dependencies and licenses
+Đây là danh sách thư viện của dự án: [dán package.json hoặc requirements.txt]. Hãy chỉ ra thư viện trùng chức năng, có vẻ ít được bảo trì, hoặc có thể thay bằng vài dòng code. Giải thích loại giấy phép nào cần để ý khi bán sản phẩm. Cho lệnh quét lỗ hổng chính thức. Đừng khẳng định tình trạng bảo trì nếu chưa tra.
+These are my project's dependencies: [paste package.json or requirements.txt]. Point out libraries that overlap, seem poorly maintained or could be replaced with a few lines. Explain which license types matter when selling the product. Give the official vulnerability scan command. Do not claim maintenance status without checking.
+
+@ Làm sản phẩm và nghề lập trình | Shipping and developer career
+
+Bản MVP trong hai tuần | An MVP in two weeks
+Ý tưởng sản phẩm: [mô tả]. Tôi có 2 tuần và [số] giờ mỗi ngày. Hãy cắt còn một luồng duy nhất chứng minh giá trị. Liệt kê thứ không làm và lý do. Lập kế hoạch từng ngày, có mốc cho người dùng thật thử vào ngày thứ [số]. Chỗ nào có thể làm tay phía sau thay vì viết code thì nói rõ.
+Product idea: [describe]. I have 2 weeks and [number] hours a day. Cut it to one flow that proves the value. List what we will not build and why. Plan day by day with real users trying it on day [number]. Say where work can be done by hand behind the scenes and not coded.
+
+Viết yêu cầu tính năng rõ ràng | Write a clear feature request
+Tính năng muốn có: [mô tả sơ]. Hãy viết yêu cầu cho lập trình viên: vấn đề người dùng gặp, ai dùng, luồng chính, các trường hợp đặc biệt, điều không thuộc phạm vi, tiêu chí nghiệm thu dạng "khi... thì...". Hỏi tôi tối đa 5 câu trước nếu cần. Giữ dưới một trang và không quy định cách cài đặt.
+Desired feature: [rough description]. Write the request for developers: the user problem, who uses it, main flow, special cases, out of scope, and acceptance criteria as "when... then...". Ask me at most 5 questions first if needed. Keep it under a page and do not dictate the implementation.
+
+Báo lỗi đầy đủ | File a useful bug report
+Tôi gặp lỗi: [kể lại tự nhiên]. Hãy chuyển thành báo cáo lỗi: tiêu đề nêu đúng hiện tượng, các bước lặp lại, kết quả mong đợi, kết quả thực tế, môi trường, mức ảnh hưởng, ảnh hoặc log cần đính kèm. Hỏi tôi phần còn thiếu. Tách rõ điều tôi quan sát được với điều tôi suy đoán.
+I ran into a bug: [tell it naturally]. Turn it into a bug report: a title naming the exact symptom, steps to reproduce, expected result, actual result, environment, impact, and screenshots or logs to attach. Ask me for what is missing. Separate what I observed from what I guess.
+
+Ghi chú phát hành cho người dùng | Release notes for users
+Các thay đổi kỹ thuật trong bản này: [dán commit hoặc danh sách]. Viết ghi chú phát hành cho người dùng thường: có gì mới và giúp ích gì, điều gì đổi cách dùng, lỗi đã sửa. Bỏ thay đổi nội bộ. Nếu có việc người dùng phải làm thì đưa lên đầu. Viết thêm bản 2 câu cho cửa hàng ứng dụng.
+Technical changes in this version: [paste commits or list]. Write release notes for ordinary users: what is new and how it helps, what changes in how they use it, what was fixed. Leave out internal changes. Put anything users must do at the top. Add a 2-sentence version for the app store.
+
+Đọc code lạ thật nhanh | Read unfamiliar code fast
+Tôi phải sửa một phần trong dự án lạ: [dán cấu trúc thư mục và file liên quan]. Việc cần làm: [mô tả]. Hãy chỉ đường đọc ngắn nhất: bắt đầu từ đâu, theo dấu dữ liệu nào, bỏ qua thư mục nào. Tóm tắt mô hình trong đầu tôi cần có bằng 5 câu. Nêu một thử nghiệm nhỏ để kiểm tra tôi hiểu đúng.
+I must change part of an unfamiliar project: [paste folder structure and relevant files]. Task: [describe]. Give me the shortest reading path: where to start, which data to follow, which folders to ignore. Summarize the mental model I need in 5 sentences. Suggest a small experiment to check my understanding.
+
+Phản hồi review code không căng thẳng | Respond to code review calmly
+Đồng nghiệp góp ý về code của tôi: [dán góp ý]. Tôi [đồng ý/không đồng ý] vì [lý do]. Hãy giúp tôi viết phản hồi: nhận phần đúng, giải thích phần khác biệt bằng dữ kiện, đề xuất cách thử nếu hai bên chưa thống nhất. Ngắn, thân thiện, không phòng thủ. Nếu góp ý đó đúng hơn tôi, hãy nói thẳng với tôi trước.
+A colleague commented on my code: [paste comments]. I [agree/disagree] because [reason]. Help me reply: accept what is right, explain differences with facts, and propose a test if we still disagree. Short, friendly, not defensive. If the comment is right and I am wrong, tell me frankly first.
+
+Phỏng vấn thiết kế hệ thống | System design interview practice
+Đóng vai người phỏng vấn thiết kế hệ thống cho vị trí [cấp bậc]. Đề bài: thiết kế [hệ thống, ví dụ rút gọn link]. Để tôi dẫn dắt, chỉ chen vào khi tôi bỏ sót yêu cầu, chưa ước lượng tải hoặc chọn công nghệ mà không nêu lý do. Sau 40 phút hoặc khi tôi nói "xong", chấm theo từng phần và chỉ ra 2 điều cần luyện.
+Act as a system design interviewer for a [level] position. Task: design [system, e.g. a link shortener]. Let me lead and step in only when I miss requirements, skip load estimates or choose technology without a reason. After 40 minutes or when I say "done", score each part and give me 2 things to practise.
+
+Kế hoạch lên bậc lập trình viên | Grow to the next developer level
+Tôi là lập trình viên [cấp bậc], [số] năm, đang làm [mô tả]. Muốn lên [cấp bậc mới]. Hãy so sánh khác biệt thật giữa hai bậc về phạm vi ảnh hưởng, tự chủ, giao tiếp. Hỏi tôi 5 câu để tìm khoảng thiếu, rồi lập kế hoạch 6 tháng gắn với công việc thật, không phải danh sách khoá học. Kèm cách ghi lại thành quả.
+I am a [level] developer with [number] years, working on [describe]. I want to reach [next level]. Compare the real differences in scope of impact, autonomy and communication. Ask me 5 questions to find gaps, then make a 6-month plan tied to real work and not a list of courses. Include how to record achievements.
+
+Bán ý tưởng kỹ thuật cho sếp | Pitch technical work to management
+Tôi muốn dành [thời gian] để [trả nợ kỹ thuật/nâng cấp/viết test] nhưng sếp chỉ quan tâm tính năng. Tình trạng hiện tại: [mô tả, số liệu]. Hãy viết lời thuyết phục trong một trang bằng ngôn ngữ kinh doanh: đang mất gì, nếu không làm thì sao, phần nhỏ nhất đáng làm trước, đo bằng gì. Không phóng đại rủi ro.
+I want [time] for [paying technical debt/an upgrade/tests] but my manager only cares about features. Current situation: [describe, with data]. Write a one-page pitch in business language: what we are losing, what happens if we do nothing, the smallest part worth doing first, how to measure it. Do not exaggerate the risk.
+
+Trang cá nhân cho lập trình viên | A developer portfolio site
+Tôi là [vai trò, kinh nghiệm], muốn trang cá nhân thu hút [đối tượng]. Dự án: [liệt kê kèm kết quả thật]. Hãy đề xuất cấu trúc trang, chọn tối đa 3 dự án nên đưa lên trước và vì sao, viết lời giới thiệu dưới 40 chữ, và mẫu trình bày dự án gồm vấn đề, việc tôi làm, kết quả, điều học được. Không thổi phồng vai trò.
+I am a [role, experience] and want a personal site that attracts [audience]. Projects: [list with real results]. Suggest the page structure, choose at most 3 projects to lead with and why, write an intro under 40 words, and a project template with problem, what I did, result, what I learned. Do not inflate my role.

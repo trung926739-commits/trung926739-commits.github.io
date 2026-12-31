@@ -1,0 +1,212 @@
+# Văn phòng: bảng tính, slide, báo cáo | Office work: spreadsheets, slides, reports
+> Công thức chạy được, slide có thông điệp, văn bản người bận đọc hết. | Formulas that work, slides with a point, documents busy people finish.
+
+@ Bảng tính | Spreadsheets
+
+Công thức từ mô tả bằng lời | A formula from plain words
+Tôi dùng [Excel/Google Sheets], bản [phiên bản nếu biết]. Cột A là [nội dung], cột B là [nội dung], dữ liệu từ dòng 2. Tôi muốn: [mô tả kết quả]. Viết công thức, nói đặt vào ô nào, giải thích từng phần bằng một câu. Cho 2 ví dụ đầu vào và kết quả để tôi thử. Xử lý ô trống và ô có chữ lẫn số.
+I use [Excel/Google Sheets], version [if known]. Column A holds [content], column B holds [content], data starts at row 2. I want: [describe result]. Write the formula, say which cell it goes in, and explain each part in one sentence. Give 2 sample inputs with results to test. Handle blank cells and text mixed with numbers.
+
+Sửa công thức báo lỗi | Fix a broken formula
+Công thức này trả về [#N/A, #VALUE!, #REF! hoặc sai số]: [dán công thức]. Dữ liệu mẫu 5 dòng: [dán]. Kết quả đúng phải là [kết quả]. Hãy nêu nguyên nhân khả dĩ nhất, cách kiểm tra trong 1 phút, rồi đưa công thức đã sửa. Đừng che lỗi bằng IFERROR khi chưa biết lỗi do đâu.
+This formula returns [#N/A, #VALUE!, #REF! or a wrong number]: [paste formula]. 5 sample rows: [paste]. The right answer should be [result]. Give the most likely cause, a 1-minute check, then the corrected formula. Do not hide the error with IFERROR before we know where it comes from.
+
+Dò tìm giữa hai bảng | Look up across two tables
+Bảng 1 có cột [cột], bảng 2 có cột [cột], nối nhau bằng [mã chung]. Tôi muốn đưa [cột cần lấy] từ bảng 2 sang bảng 1. Hãy chọn giữa XLOOKUP, INDEX MATCH, VLOOKUP theo phiên bản [phiên bản] và nói lý do. Viết công thức, cách báo khi không tìm thấy, cách phát hiện mã bị trùng hoặc có khoảng trắng thừa.
+Table 1 has columns [columns], table 2 has [columns], linked by [shared key]. I want to bring [column] from table 2 into table 1. Choose between XLOOKUP, INDEX MATCH and VLOOKUP for version [version] and say why. Write the formula, a message for missing matches, and a check for duplicate keys or extra spaces.
+
+Bảng tổng hợp bằng PivotTable | Summarize with a pivot table
+Dữ liệu của tôi có các cột: [liệt kê], khoảng [số] dòng. Tôi cần trả lời: [câu hỏi 1], [câu hỏi 2], [câu hỏi 3]. Với mỗi câu, chỉ cách dựng PivotTable: kéo cột nào vào hàng, cột, giá trị, bộ lọc và chọn phép tính gì. Nhắc cách nhóm theo tháng và cách làm mới khi có dữ liệu mới.
+My data has columns: [list], about [number] rows. I need to answer: [question 1], [question 2], [question 3]. For each, show how to build the pivot table: which field goes to rows, columns, values and filters, and which calculation. Explain grouping by month and refreshing when new data arrives.
+
+Thiết kế file theo dõi từ đầu | Design a tracking sheet
+Tôi cần file theo dõi [công việc] cho [số] người cùng nhập. Hãy thiết kế: các sheet, tên cột, kiểu dữ liệu, danh sách chọn sẵn, ô nào khoá, ô nào tự tính. Mỗi dòng là một bản ghi, không gộp ô. Viết công thức cho phần tổng hợp. Cho 5 dòng mẫu và 4 quy tắc nhập liệu dán ở đầu file.
+I need a sheet to track [work] with [number] people entering data. Design the tabs, column names, data types, dropdown lists, which cells to lock and which calculate themselves. One record per row and no merged cells. Write the summary formulas. Give 5 sample rows and 4 data entry rules for the top of the file.
+
+Tô màu có điều kiện hữu ích | Useful conditional formatting
+Bảng của tôi: [mô tả cột]. Tôi muốn nhìn vào là thấy ngay [việc trễ hạn, số bất thường, ô còn thiếu]. Viết từng quy tắc định dạng có điều kiện: vùng áp dụng, công thức, màu, thứ tự ưu tiên. Dùng tối đa 3 màu và không dựa chỉ vào đỏ với xanh vì có người khó phân biệt màu. Nói quy tắc nào nên bỏ cho đỡ rối.
+My table: [describe columns]. I want to spot [overdue tasks, odd numbers, missing cells] at a glance. Write each conditional formatting rule: range, formula, color, priority order. Use at most 3 colors and do not rely only on red and green, since some people cannot tell them apart. Say which rules to drop to reduce clutter.
+
+Kiểm tra bảng tính trước khi gửi | Audit a spreadsheet before sending
+Tôi sắp gửi file này cho [người nhận], có các công thức chính: [dán công thức và mô tả sheet]. Hãy soi như kiểm toán viên: số gõ cứng trong công thức, vùng tính thiếu dòng, đơn vị lẫn lộn, tham chiếu lệch, tổng không khớp. Lập bảng: vị trí, rủi ro, cách kiểm tra, cách sửa. Gợi ý 3 phép đối chiếu nhanh.
+I am about to send this file to [recipient]. Main formulas: [paste formulas and describe tabs]. Inspect it like an auditor: numbers typed inside formulas, ranges missing rows, mixed units, shifted references, totals that do not match. Make a table of location, risk, how to check, how to fix. Suggest 3 quick cross-checks.
+
+Mô hình kịch bản giả định | A what-if model
+Tôi muốn dựng bảng tính trả lời câu "nếu [biến số] thay đổi thì [kết quả] ra sao". Dữ kiện: [liệt kê]. Tách riêng vùng giả định, vùng tính, vùng kết quả. Viết công thức cho 3 kịch bản xấu, vừa, tốt. Chỉ ra biến nào ảnh hưởng mạnh nhất và cách làm bảng độ nhạy hai chiều.
+I want a spreadsheet that answers "if [variable] changes, what happens to [result]". Facts: [list]. Separate assumptions, calculations and outputs. Write formulas for bad, middle and good scenarios. Show which variable matters most and how to build a two-way sensitivity table.
+
+Tách và làm sạch chữ trong ô | Split and clean text in cells
+Cột của tôi chứa dữ liệu lộn xộn như: [dán 8 ô mẫu]. Tôi cần tách thành [các cột mong muốn] và viết thống nhất. Đưa hai cách: dùng công thức và dùng công cụ có sẵn như Flash Fill hoặc Power Query. Nói cách nào hợp khi dữ liệu còn thêm mỗi tuần. Liệt kê các ô mẫu mà cách này sẽ xử lý sai.
+My column holds messy data such as: [paste 8 sample cells]. I need to split it into [desired columns] with consistent formatting. Give two ways: formulas, and built-in tools such as Flash Fill or Power Query. Say which suits data that grows weekly. List the sample cells this approach would get wrong.
+
+Biểu đồ gọn cho báo cáo | A clean chart for a report
+Số liệu: [dán]. Thông điệp tôi muốn người xem nhớ: [một câu]. Hướng dẫn tôi làm biểu đồ trong [Excel/Google Sheets] theo từng bước: loại biểu đồ, sắp thứ tự, bỏ đường kẻ thừa, ghi nhãn trực tiếp, chỉ tô màu phần quan trọng. Viết tiêu đề biểu đồ là câu kết luận, không phải tên số liệu.
+Data: [paste]. The message viewers should remember: [one sentence]. Walk me through the chart in [Excel/Google Sheets] step by step: chart type, sort order, removing extra lines, direct labels, coloring only what matters. Write the chart title as a conclusion and not as the name of the data.
+
+@ Slide và trình bày | Slides and presenting
+
+Dàn ý slide theo thông điệp | A message-first slide outline
+Tôi trình bày về [chủ đề] cho [người nghe] trong [phút]. Sau buổi này tôi muốn họ [hành động]. Hãy viết dàn ý mỗi slide một dòng, dạng câu khẳng định trọn vẹn. Đọc riêng các dòng đó phải thành một câu chuyện hợp lý. Ghi bằng chứng cần cho từng slide và đánh dấu slide có thể bỏ khi thiếu giờ.
+I present [topic] to [audience] for [minutes]. Afterwards I want them to [action]. Write an outline with one line per slide, each a complete claim. Read alone, those lines must tell a logical story. Note the evidence each slide needs and mark which can be dropped if time runs short.
+
+Cứu slide nhiều chữ | Rescue a wordy slide
+Slide này quá nhiều chữ: [dán nội dung]. Hãy tìm một ý duy nhất cần giữ, viết thành tiêu đề dưới 12 chữ, đề xuất hình hoặc sơ đồ thay cho phần gạch đầu dòng. Phần giải thích còn lại chuyển thành lời nói trong ghi chú người trình bày. Nếu slide có hai ý thì tách làm hai và nói vì sao.
+This slide has too much text: [paste]. Find the single idea worth keeping, write it as a title under 12 words, and suggest a picture or diagram to replace the bullets. Move the remaining explanation into speaker notes as spoken words. If it holds two ideas, split it and say why.
+
+Mở đầu bài trình bày | Open a presentation well
+Bài của tôi về [chủ đề], người nghe là [ai], họ đang [tâm trạng, mối quan tâm]. Viết 4 cách mở trong 45 giây: bằng con số bất ngờ có nguồn, bằng một câu chuyện ngắn, bằng câu hỏi thật, bằng cảnh trước và sau. Không mở bằng xin lỗi hay đọc mục lục. Chọn cách hợp nhất và nói vì sao.
+My talk is on [topic] for [audience], who currently feel or care about [mood, concern]. Write 4 openings of 45 seconds: a surprising sourced number, a short story, a genuine question, a before-and-after scene. Do not open with an apology or an agenda. Pick the best fit and explain why.
+
+Trình bày cho lãnh đạo bận rộn | Present to busy executives
+Tôi có [phút] trình bày [đề xuất] cho [cấp lãnh đạo]. Hãy sắp lại nội dung này: [dán] theo thứ tự: điều cần họ quyết, lý do trong 3 ý, chi phí và rủi ro, phương án khác. Viết bản nói 60 giây phòng khi bị cắt giờ. Liệt kê 6 câu họ dễ hỏi và câu trả lời ngắn, chỗ nào thiếu số liệu thì ghi rõ.
+I have [minutes] to present [proposal] to [executives]. Reorder this content: [paste] as: the decision needed, 3 reasons, cost and risk, alternatives. Write a 60-second version in case my time is cut. List 6 likely questions with short answers, and note where data is missing.
+
+Sơ đồ thay cho đoạn văn | Turn text into a diagram
+Đoạn này đang giải thích bằng chữ: [dán]. Hãy xác định nó là quy trình, vòng lặp, thứ bậc, so sánh hay dòng thời gian. Mô tả sơ đồ phù hợp: các khối, mũi tên, nhãn ngắn, thứ tự mắt nhìn. Viết để tôi tự vẽ được trong [PowerPoint/Google Slides/Canva]. Tối đa 7 khối, ý nào không vừa thì bỏ ra ngoài.
+This passage explains something in words: [paste]. Decide whether it is a process, cycle, hierarchy, comparison or timeline. Describe a fitting diagram: blocks, arrows, short labels, reading order. Write it so I can draw it in [PowerPoint/Google Slides/Canva]. At most 7 blocks; leave out what does not fit.
+
+Trả lời câu hỏi khó khi trình bày | Handle tough questions live
+Tôi sắp trình bày [chủ đề], sợ bị hỏi về [điểm yếu]. Hãy đóng vai người nghe khó tính, hỏi từng câu một, chờ tôi trả lời rồi góp ý. Dạy tôi cách xử lý 4 tình huống: không biết câu trả lời, câu hỏi lạc đề, câu hỏi công kích, một người hỏi mãi. Mỗi tình huống cho một câu nói mẫu tự nhiên.
+I will present [topic] and fear questions about [weak point]. Play a demanding listener, ask one question at a time, wait for my answer, then give feedback. Teach me to handle 4 situations: not knowing the answer, off-topic questions, hostile questions, one person who keeps asking. Give a natural sample line for each.
+
+Báo cáo tiến độ một slide | A one-slide status update
+Dự án [tên], kỳ này: [việc xong, việc trễ, rủi ro, cần hỗ trợ]. Gói vào một slide người xem hiểu trong 20 giây: tình trạng chung một câu, 3 mốc gần nhất với trạng thái, rủi ro lớn nhất, điều cần quyết. Nói thẳng nếu đang trễ, kèm kế hoạch bù. Mô tả bố cục và viết đủ chữ cho từng ô.
+Project [name], this period: [done, late, risks, help needed]. Fit it into one slide understood in 20 seconds: overall status in one sentence, the 3 nearest milestones with status, the biggest risk, the decision needed. Say plainly if we are late and how we will recover. Describe the layout and write the exact text for each box.
+
+Bản đọc trước cho cuộc họp | A pre-read document
+Thay vì trình chiếu, tôi muốn gửi trước tài liệu 2 trang về [vấn đề] để mọi người đọc rồi thảo luận. Từ ghi chú này: [dán], viết tài liệu gồm: bối cảnh, dữ kiện, các lựa chọn, đề xuất, câu hỏi cần bàn. Viết thành đoạn văn có lập luận, không gạch đầu dòng tràn lan. Cuối tài liệu ghi 3 câu hỏi để mở thảo luận.
+Instead of slides, I want to send a 2-page document on [issue] for people to read before discussing. From these notes: [paste], write context, facts, options, recommendation and questions to debate. Use reasoned paragraphs and not endless bullets. End with 3 questions that open the discussion.
+
+Tập nói trước buổi trình bày | Rehearse a talk
+Đây là nội dung tôi sẽ nói: [dán]. Thời gian cho phép: [phút]. Hãy ước tính thời lượng, đánh dấu câu khó đọc, câu quá dài, chỗ nên dừng, chỗ nên nhấn. Đề xuất lịch tập 3 lần, mỗi lần chú ý một thứ. Viết thẻ nhắc gồm từ khoá cho mỗi phần để tôi không đọc nguyên văn. Chỉ ra phần nên cắt nếu quá giờ.
+This is what I will say: [paste]. Time allowed: [minutes]. Estimate the length and mark sentences that are hard to say or too long, places to pause and to stress. Suggest 3 rehearsals, each focused on one thing. Write cue cards with keywords so I do not read word for word. Show what to cut if I run over.
+
+Nhận xét cả bộ slide | Critique a whole deck
+Nội dung bộ slide của tôi: [dán chữ từng trang hoặc gửi file]. Đọc như [người nghe] và nhận xét: thông điệp chính có rõ ở 3 trang đầu không, trang nào thừa, chỗ nào nhảy ý, số liệu nào thiếu nguồn, tiêu đề nào chỉ là nhãn. Trả lời bằng bảng theo số trang. Kết bằng 3 sửa đổi đáng làm nhất trong 30 phút.
+Content of my deck: [paste text by slide or send the file]. Read it as [audience] and review: is the main message clear in the first 3 slides, which slides are extra, where does logic jump, which numbers lack sources, which titles are only labels? Answer in a table by slide number. End with the 3 most valuable fixes for 30 minutes of work.
+
+@ Báo cáo và tài liệu | Reports and documents
+
+Tóm tắt điều hành | An executive summary
+Báo cáo đầy đủ: [dán]. Viết tóm tắt dưới 200 chữ cho người chỉ đọc phần này: kết luận trước, 3 dữ kiện quan trọng nhất có số, điều cần quyết định, hạn chót. Không viết kiểu "báo cáo này trình bày về". Giữ nguyên con số trong bản gốc. Báo cho tôi nếu bản đầy đủ thiếu kết luận rõ ràng.
+Full report: [paste]. Write a summary under 200 words for someone who will read nothing else: conclusion first, the 3 most important facts with numbers, the decision needed, the deadline. Never write "this report presents". Keep numbers exactly as in the original. Tell me if the full report lacks a clear conclusion.
+
+Báo cáo tháng từ số liệu thô | A monthly report from raw numbers
+Số liệu tháng này: [dán], tháng trước: [dán], mục tiêu: [dán]. Người đọc: [ai]. Viết báo cáo một trang: điều gì thay đổi, vì sao theo bằng chứng có trong dữ liệu, điều gì chưa rõ nguyên nhân, việc sẽ làm. Tính phần trăm và ghi cách tính. Không tự nghĩ ra lý do cho đủ câu.
+This month's numbers: [paste]; last month's: [paste]; targets: [paste]. Reader: [who]. Write a one-page report: what changed, why according to evidence in the data, what remains unexplained, what we will do. Calculate percentages and show how. Do not invent reasons to fill a sentence.
+
+Tờ trình xin phê duyệt | A request for approval
+Tôi cần [cấp trên] duyệt [đề nghị], kinh phí [số tiền]. Dữ kiện: [lý do, lợi ích, phương án đã xét]. Viết tờ trình theo văn phong hành chính nhưng dễ đọc: căn cứ, nội dung đề nghị, dự toán, tác động nếu không làm, kiến nghị. Để trống số hiệu văn bản và căn cứ pháp lý mà tôi chưa cung cấp, không tự điền.
+I need [superior] to approve [request] with a budget of [amount]. Facts: [reasons, benefits, options considered]. Write a formal but readable proposal: basis, what is requested, cost estimate, effect of not acting, recommendation. Leave blank any document number or legal basis I have not given and never fill it in yourself.
+
+Quy trình làm việc chuẩn | A standard operating procedure
+Viết quy trình chuẩn cho việc [công việc] trong [bộ phận]. Cách đang làm: [mô tả]. Gồm: mục đích, phạm vi, ai làm bước nào, các bước đánh số, điểm kiểm tra, xử lý khi có sự cố, biểu mẫu liên quan. Mỗi bước bắt đầu bằng động từ. Đánh dấu chỗ hai người đang hiểu khác nhau để tôi thống nhất trước.
+Write a standard procedure for [task] in [department]. Current practice: [describe]. Include purpose, scope, who does each step, numbered steps, checkpoints, what to do when things go wrong, and related forms. Start each step with a verb. Mark points people may understand differently so I can settle them first.
+
+Kế hoạch dự án vừa đủ | A right-sized project plan
+Dự án: [mô tả], hạn [ngày], [số] người, ngân sách [số tiền]. Lập kế hoạch vừa đủ để làm: kết quả cuối cùng, mốc chính, việc nào phụ thuộc việc nào, người chịu trách nhiệm, rủi ro lớn, nhịp họp. Trình bày bằng bảng. Chỉ ra đường găng và nơi kế hoạch lạc quan quá. Không vẽ thêm giấy tờ không ai dùng.
+Project: [describe], due [date], [number] people, budget [amount]. Build a plan that is just enough: final outcome, key milestones, dependencies, owners, major risks, meeting rhythm. Use a table. Point out the critical path and where the plan is too optimistic. Add no paperwork nobody will use.
+
+Sửa văn bản hành chính khô cứng | Humanize a stiff document
+Văn bản này đúng nhưng khó đọc: [dán]. Người nhận là [ai]. Viết lại: câu ngắn hơn, bỏ cụm từ rỗng, nói rõ ai phải làm gì trước ngày nào. Giữ nguyên thuật ngữ pháp lý, số liệu, tên gọi chính thức và mọi nghĩa vụ. Sau đó lập bảng những câu đã đổi có thể ảnh hưởng tới nghĩa để tôi kiểm tra.
+This document is correct but hard to read: [paste]. Recipients: [who]. Rewrite it with shorter sentences, no empty phrases, and a clear statement of who must do what by when. Keep legal terms, figures, official names and every obligation. Then list any changed sentence that could affect meaning so I can check it.
+
+So sánh hai phiên bản tài liệu | Compare two versions
+Bản cũ: [dán]. Bản mới: [dán]. Liệt kê mọi thay đổi có ý nghĩa: thêm, bớt, sửa. Với mỗi thay đổi: trích đoạn trước và sau, ảnh hưởng tới ai, mức quan trọng. Bỏ qua thay đổi chỉ về dấu câu. Đặc biệt soi con số, ngày tháng, từ "phải" và "có thể". Kết bằng 3 điểm tôi cần hỏi lại người soạn.
+Old version: [paste]. New version: [paste]. List every meaningful change: added, removed, edited. For each, quote before and after, who it affects and how important it is. Ignore punctuation-only changes. Look closely at numbers, dates and the words "must" and "may". End with 3 points to ask the author about.
+
+Biên bản nghiệm thu, bàn giao | A handover record
+Tôi bàn giao [công việc/tài sản/dự án] cho [người nhận] ngày [ngày]. Danh sách: [liệt kê]. Soạn biên bản bàn giao: thông tin hai bên, bảng hạng mục kèm số lượng và tình trạng, việc còn dang dở, tài khoản cần đổi chủ, chữ ký. Không ghi mật khẩu vào biên bản, thay bằng cách chuyển an toàn. Thêm danh sách kiểm tra trước khi ký.
+I am handing over [work/assets/project] to [recipient] on [date]. Items: [list]. Draft a handover record: both parties' details, an itemized table with quantity and condition, unfinished work, accounts to transfer, signatures. Never write passwords in it; describe a safe way to pass them on. Add a checklist before signing.
+
+Sổ tay cho người mới vào nhóm | A handbook for newcomers
+Nhóm tôi làm [công việc], có [số] người. Từ thông tin này: [dán ghi chú, đường dẫn, quy ước], viết sổ tay 2 trang cho người mới: nhóm làm gì, ai phụ trách gì, công cụ, quy ước ngầm mà không ai nói ra, việc nên làm trong tuần đầu, hỏi ai khi kẹt. Giọng thân thiện. Liệt kê thông tin còn thiếu để tôi bổ sung.
+My team does [work] with [number] people. From this information: [paste notes, links, conventions], write a 2-page guide for newcomers: what the team does, who owns what, tools, the unwritten rules nobody mentions, what to do in week one, who to ask when stuck. Friendly tone. List missing information for me to add.
+
+Biểu mẫu thu thập thông tin | A form people fill in correctly
+Tôi cần thu thập [thông tin] từ [ai] để làm [mục đích]. Thiết kế biểu mẫu ngắn nhất có thể: từng câu hỏi, kiểu trả lời, bắt buộc hay không, câu hướng dẫn. Bỏ câu nào không dùng tới. Viết lời giới thiệu nói rõ mất bao lâu, dữ liệu dùng làm gì và ai xem được. Chỉ ra câu dễ bị hiểu sai.
+I need to collect [information] from [whom] for [purpose]. Design the shortest possible form: each question, answer type, required or not, help text. Drop anything we will not use. Write an introduction saying how long it takes, what the data is for and who can see it. Point out questions likely to be misread.
+
+@ Hành chính và phối hợp | Admin and coordination
+
+Xếp lịch cho nhiều người | Schedule across many people
+Cần tìm giờ họp cho [số] người. Lịch rảnh của từng người: [dán]. Thời lượng [phút], hạn chót [ngày], múi giờ: [liệt kê nếu khác]. Đưa 3 lựa chọn tốt nhất, nói ai bị bất tiện ở mỗi lựa chọn. Nếu không có giờ chung, đề xuất ai bắt buộc phải có mặt, ai có thể gửi ý kiến trước. Viết tin nhắn chốt lịch.
+I need a meeting time for [number] people. Availability: [paste]. Length [minutes], deadline [date], time zones: [list if different]. Give the 3 best options and who is inconvenienced by each. If no slot works, suggest who must attend and who can send input beforehand. Write the message confirming the time.
+
+Họp hay chỉ cần nhắn tin | Meeting or message
+Tôi định mời [số] người họp [phút] về [nội dung]. Hãy đánh giá cuộc họp này có cần không: cần quyết định, cần tranh luận hay chỉ thông báo. Tính tổng giờ công bỏ ra. Nếu không cần, viết tin nhắn thay thế có câu hỏi rõ và hạn trả lời. Nếu cần, rút xuống ít người và ít phút nhất có thể.
+I plan to invite [number] people to a [minutes] meeting about [content]. Judge whether it is needed: does it require a decision, a debate or only an announcement? Calculate total hours spent. If not needed, write a replacement message with a clear question and deadline. If needed, cut it to the fewest people and minutes.
+
+Theo việc sau cuộc họp | Follow up on action items
+Từ biên bản này: [dán], lập bảng việc cần làm: việc, một người chịu trách nhiệm duy nhất, hạn, kết quả nhìn thấy được. Việc nào không rõ ai làm hoặc hạn nào thì đánh dấu, đừng đoán. Viết tin nhắn gửi nhóm và tin nhắc riêng cho từng người, mỗi tin dưới 40 chữ. Đề xuất ngày kiểm tra lại.
+From these minutes: [paste], make an action table: task, exactly one owner, due date, visible result. Where the owner or date is unclear, flag it and do not guess. Write a message to the group and a private reminder for each person, each under 40 words. Suggest a follow-up date.
+
+Tổ chức chuyến công tác | Organize a business trip
+Chuyến công tác của [ai] tới [nơi], từ [ngày] tới [ngày], mục đích [mục đích], hạn mức [số tiền]. Lập danh sách chuẩn bị theo thời gian: giấy tờ, đi lại, chỗ ở, lịch gặp, tài liệu, tạm ứng. Thêm phương án khi chuyến bay trễ. Tạo mẫu theo dõi chi phí để quyết toán. Ghi rõ thông tin nào tôi phải tự tra giá mới nhất.
+Business trip for [whom] to [place], [date] to [date], purpose [purpose], budget [amount]. Make a time-ordered checklist: documents, transport, lodging, meetings, materials, advance payment. Add a plan for a delayed flight. Create an expense log for reimbursement. Note which prices I must look up myself.
+
+Sắp xếp lại thư mục chung | Reorganize a shared drive
+Ổ chung của nhóm đang lộn xộn: [mô tả hoặc dán cây thư mục]. Đề xuất cấu trúc tối đa 3 cấp theo cách mọi người tìm file, quy tắc đặt tên có ngày và phiên bản, chỗ lưu trữ file cũ. Lập kế hoạch chuyển trong 1 tuần không làm gãy đường dẫn đang dùng. Viết hướng dẫn nửa trang để cả nhóm theo.
+Our shared drive is messy: [describe or paste the folder tree]. Suggest a structure of at most 3 levels based on how people look for files, a naming rule with date and version, and an archive. Plan a 1-week move without breaking links in use. Write a half-page guide for the team.
+
+Hỏi thông tin từ bộ phận khác | Ask another department for something
+Tôi cần [thông tin/hỗ trợ] từ [bộ phận] trước [ngày] để [mục đích]. Họ đang rất bận và không báo cáo cho tôi. Viết tin nhắn dưới 90 chữ: nói cần gì chính xác, vì sao quan trọng với cả hai bên, làm sẵn phần tôi làm được, dễ trả lời nhất có thể. Thêm bản nhắc lại sau 2 ngày và cách nhờ cấp trên mà không gây mất lòng.
+I need [information/help] from [department] by [date] for [purpose]. They are busy and do not report to me. Write a message under 90 words: exactly what I need, why it matters to both sides, with my part already done, as easy to answer as possible. Add a reminder for 2 days later and a tactful way to escalate.
+
+Bàn giao trước khi nghỉ phép | Hand off before a vacation
+Tôi nghỉ từ [ngày] tới [ngày]. Việc đang chạy: [liệt kê]. Soạn bản bàn giao cho [người thay]: mỗi việc gồm tình trạng, bước tiếp theo, người liên hệ, chuyện có thể xảy ra và cách xử lý. Phân loại: phải làm, chờ tôi về, bỏ qua được. Viết thư trả lời tự động ngắn gọn có người liên hệ thay.
+I am away from [date] to [date]. Ongoing work: [list]. Prepare a handoff for [cover person]: for each item give status, next step, contact, what might happen and how to respond. Sort into must do, wait for me, can be skipped. Write a short auto-reply naming the replacement contact.
+
+Mua sắm và so sánh báo giá | Compare supplier quotes
+Tôi có [số] báo giá cho [hàng hoá/dịch vụ]: [dán]. Quy về cùng một cách tính: số lượng, thuế, vận chuyển, bảo hành, thời hạn. Lập bảng so sánh tổng chi phí thật và điều khoản bất lợi. Nêu câu hỏi cần gửi lại từng bên. Đề xuất lựa chọn theo tiêu chí [tiêu chí] và ghi rõ giả định bạn đã dùng.
+I have [number] quotes for [goods/service]: [paste]. Convert them to the same basis: quantity, tax, shipping, warranty, validity. Compare true total cost and unfavorable terms in a table. List questions to send back to each supplier. Recommend one by [criteria] and state your assumptions.
+
+Làm việc với đồng nghiệp nước ngoài | Work with international colleagues
+Tôi sắp làm việc với đồng nghiệp ở [quốc gia], giao tiếp bằng [ngôn ngữ], lệch [số] giờ. Hãy nêu những khác biệt có thể gặp về cách nói thẳng, phản hồi, hạn chót, giờ làm, và nhắc rằng mỗi người mỗi khác. Đề xuất quy ước làm việc chung một trang. Viết tin nhắn chào đầu tiên tự nhiên, không khách sáo quá.
+I will work with colleagues in [country], in [language], with a [number]-hour time difference. Describe possible differences in directness, feedback, deadlines and hours, remembering that individuals vary. Propose a one-page working agreement. Write a natural first message that is not overly formal.
+
+Giữ đầu óc trong ngày quá nhiều việc | Triage an overloaded day
+Hôm nay tôi có: [dán mọi việc, tin nhắn, cuộc họp]. Chỉ còn [số] giờ. Hãy chọn tối đa 3 việc phải xong, nói hậu quả nếu dời từng việc còn lại. Viết giúp tin nhắn dời hẹn hoặc xin thêm thời gian cho những việc đó. Xếp thứ tự làm, có 15 phút đệm. Đừng khuyên chung chung về quản lý thời gian.
+Today I have: [paste all tasks, messages, meetings]. Only [number] hours remain. Pick at most 3 things that must be finished and state the consequence of postponing each of the others. Write the messages to reschedule or ask for time. Give a working order with a 15-minute buffer. No generic time management advice.
+
+@ Tự động hoá văn phòng | Office automation
+
+Tìm việc lặp lại nên tự động | Find repetitive work to automate
+Một tuần làm việc của tôi: [kể các việc và thời gian]. Tìm việc lặp lại theo quy tắc rõ. Với mỗi việc: thời gian mất mỗi tháng, công sức tự động hoá, rủi ro khi chạy sai. Xếp hạng và chọn một việc làm trước trong 2 giờ. Ưu tiên tính năng có sẵn của phần mềm tôi đang dùng: [liệt kê]. Nói việc nào không nên tự động.
+My typical week: [describe tasks and time]. Find repetitive work with clear rules. For each: monthly time spent, effort to automate, risk if it fails. Rank them and choose one to do first within 2 hours. Prefer built-in features of software I use: [list]. Say what should not be automated.
+
+Macro cho Excel | An Excel macro
+Viết macro VBA cho Excel để [mô tả việc]. File có sheet [tên], dữ liệu ở [vùng]. Yêu cầu: tự tìm dòng cuối, không chạy nếu thiếu sheet, báo khi xong, không xoá dữ liệu gốc. Chú thích từng khối bằng lời dễ hiểu. Hướng dẫn cách dán, chạy, lưu file đúng định dạng và nhắc sao lưu trước khi thử.
+Write an Excel VBA macro to [describe task]. The file has a sheet named [name] with data in [range]. Requirements: find the last row automatically, stop if the sheet is missing, report when done, never delete original data. Comment each block in plain words. Explain how to paste, run and save in the right format, and remind me to back up first.
+
+Google Apps Script cho công việc hằng ngày | Google Apps Script for daily work
+Viết Apps Script cho Google Sheets: khi [sự kiện], tự động [hành động, ví dụ gửi email nhắc, tạo file Docs]. Cấu trúc bảng: [mô tả cột]. Có cột đánh dấu đã xử lý để không gửi hai lần. Thêm chế độ chạy thử chỉ ghi nhật ký. Hướng dẫn đặt lịch chạy, cấp quyền và giải thích quyền đó cho phép script làm gì.
+Write an Apps Script for Google Sheets: when [event], automatically [action, e.g. send a reminder email, create a Doc]. Sheet structure: [describe columns]. Include a processed column so nothing is sent twice. Add a dry-run mode that only logs. Explain how to schedule it, grant permission and what that permission allows the script to do.
+
+Trộn thư hàng loạt | A mail merge
+Tôi cần gửi [loại thư] cho [số] người, thông tin riêng nằm trong bảng gồm cột [các cột]. Viết mẫu thư với chỗ trộn, xử lý trường hợp thiếu tên hoặc chức danh. Hướng dẫn trộn bằng [Word và Excel/Gmail và Sheets]. Lập danh sách kiểm tra: gửi thử cho mình, xem 5 bản ngẫu nhiên, kiểm tra giới hạn gửi mỗi ngày.
+I need to send [type of letter] to [number] people, with details in a table with columns [columns]. Write the template with merge fields and handle missing names or titles. Show how to merge with [Word and Excel/Gmail and Sheets]. Make a checklist: send to myself first, inspect 5 random copies, check daily sending limits.
+
+Đổi tên và gom file hàng loạt | Rename and sort files in bulk
+Thư mục của tôi có [số] file tên lộn xộn như: [dán 10 tên]. Tôi muốn đổi thành dạng [mẫu tên] và chia vào thư mục theo [tiêu chí]. Viết script [PowerShell/Python] có bước xem trước, chỉ đổi thật khi tôi xác nhận, lưu nhật ký để hoàn tác, không ghi đè file trùng tên. Hướng dẫn chạy cho người không rành máy tính.
+My folder has [number] files with messy names such as: [paste 10 names]. I want them renamed as [name pattern] and sorted into folders by [criterion]. Write a [PowerShell/Python] script with a preview, real changes only after I confirm, a log for undoing, and no overwriting. Explain how to run it to a non-technical person.
+
+Bảng điều khiển tự cập nhật | A self-updating dashboard
+Tôi cập nhật số liệu [nguồn] mỗi [tuần/tháng] rồi chép tay vào báo cáo. Thiết kế file để chỉ cần dán dữ liệu mới vào một sheet là mọi biểu đồ tự đổi. Nêu cấu trúc sheet, công thức vùng động, cách xử lý khi cột đổi thứ tự, ô hiện ngày cập nhật gần nhất, cảnh báo khi dữ liệu bất thường.
+I update numbers from [source] every [week/month] and copy them by hand into a report. Design a file where pasting new data into one sheet updates every chart. Give the sheet structure, dynamic range formulas, how to survive reordered columns, a last-updated cell and a warning for abnormal data.
+
+Biến file PDF thành dữ liệu | Turn PDFs into data
+Tôi có [số] file PDF [hoá đơn/phiếu/biên bản] và cần lấy [các trường] vào bảng tính. Đề xuất cách làm theo mức kỹ thuật của tôi: [mức]. Viết prompt để AI đọc từng file và trả về đúng các cột, trường nào không thấy thì để trống. Thêm bước kiểm tra: tổng tiền khớp, ngày hợp lệ, soát lại ngẫu nhiên 10%.
+I have [number] PDF [invoices/forms/minutes] and need [fields] in a spreadsheet. Suggest an approach for my skill level: [level]. Write a prompt for an AI to read each file and return exactly those columns, leaving missing fields blank. Add checks: totals match, dates are valid, a random 10% is reviewed.
+
+Mẫu tài liệu dùng chung | Shared document templates
+Nhóm tôi hay viết: [liệt kê loại tài liệu], mỗi người một kiểu. Tạo mẫu cho [loại tài liệu] gồm tiêu đề mục cố định, câu gợi ý trong ngoặc vuông, độ dài tối đa mỗi mục, ví dụ một mục viết tốt. Kèm quy tắc đặt tên file và danh sách tự soát 6 điểm. Mẫu phải ngắn tới mức mọi người muốn dùng.
+My team often writes: [list document types], each in their own way. Create a template for [document type] with fixed headings, prompts in square brackets, a maximum length per section and one well-written example. Add a file naming rule and a 6-point self-check. Keep it short enough that people want to use it.
+
+Phím tắt và mẹo cho phần mềm hay dùng | Shortcuts for the software I use
+Mỗi ngày tôi dùng [phần mềm] trên [Windows/Mac] để làm: [các thao tác hay làm]. Liệt kê 12 phím tắt hoặc tính năng tiết kiệm thời gian nhất đúng cho các thao tác đó, không liệt kê cho đủ. Ước tính giây tiết kiệm mỗi lần. Lập kế hoạch học 3 cái mỗi tuần. Ghi chú cái nào khác nhau giữa các phiên bản.
+Every day I use [software] on [Windows/Mac] to: [frequent actions]. List the 12 shortcuts or features that save the most time for those actions, with no filler. Estimate seconds saved each time. Plan to learn 3 a week. Note any that differ between versions.
+
+Kiểm tra trước khi giao việc cho AI ở công ty | Check before using AI at work
+Tôi muốn dùng AI cho việc [công việc] ở [loại công ty], dữ liệu gồm [loại dữ liệu]. Giúp tôi kiểm tra: dữ liệu nào không được đưa ra ngoài, quy định công ty cần hỏi, cách ẩn thông tin nhạy cảm, ai chịu trách nhiệm khi AI sai, bước người duyệt. Viết tin nhắn hỏi ý kiến quản lý dưới 100 chữ.
+I want to use AI for [task] at a [type of company], with data including [data types]. Help me check which data must not leave the company, which policies to ask about, how to mask sensitive details, who is responsible when AI is wrong, and where a human reviews. Write a message under 100 words asking my manager.

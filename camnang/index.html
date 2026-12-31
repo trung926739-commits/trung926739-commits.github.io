@@ -3,15 +3,79 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cẩm nang 200 Prompt AI thực chiến · Nguyễn Minh Trung</title>
-  <meta property="og:title" content="Cẩm nang 200 Prompt AI thực chiến">
-  <meta property="og:description" content="Tải miễn phí cẩm nang 200 prompt AI của Nguyễn Minh Trung.">
+  <title>Cẩm nang 1000 Prompt AI song ngữ · Nguyễn Minh Trung</title>
+  <meta name="description" content="1000 prompt AI bằng tiếng Việt và tiếng Anh, chia 20 chủ đề. Tìm, bấm chép và dán vào Claude, ChatGPT, Gemini. Có bản PDF miễn phí.">
+  <meta name="theme-color" content="#050a12">
+  <link rel="canonical" href="https://trungbuilds.id.vn/camnang/">
+  <link rel="icon" type="image/png" sizes="48x48" href="../img/favicon.png">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trungbuilds.id.vn/camnang/">
+  <meta property="og:title" content="Cẩm nang 1000 Prompt AI song ngữ Việt - Anh">
+  <meta property="og:description" content="Tìm, bấm chép và dán vào trợ lý AI của bạn. Có bản PDF miễn phí.">
   <meta property="og:image" content="https://trungbuilds.id.vn/img/og.jpg">
-  <!-- Link ngắn trungbuilds.id.vn/camnang chuyển thẳng tới file PDF trên Google Drive -->
-  <meta http-equiv="refresh" content="0; url=https://drive.google.com/file/d/1YKi015P-HTx7OO0zJvFfwJ3_V3Is6Bed/view">
-  <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#07111c;color:#cfe9f7;font:16px system-ui,sans-serif}a{color:#5fd4f5}</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=21">
+  <link rel="stylesheet" href="../css/camnang.css?v=1">
 </head>
-<body>
-  <p>Đang mở cẩm nang… Nếu không tự chuyển, <a href="https://drive.google.com/file/d/1YKi015P-HTx7OO0zJvFfwJ3_V3Is6Bed/view">bấm vào đây</a>.</p>
+<body class="skills-page">
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <nav aria-label="Chính">
+    <div class="wrap">
+      <a class="brand" href="../"><img class="mono" src="../img/logo.png" width="34" height="34" alt=""><span id="brandName">Nguyễn Minh Trung</span></a>
+      <ul class="menu" id="menu">
+        <li><a href="../#about" data-t="about">Giới thiệu</a></li>
+        <li><a href="../#projects" data-t="projects">Dự án</a></li>
+        <li><a href="../skills/" data-t="skills">Skill miễn phí</a></li>
+        <li><a href="../ai-templates/">AI Templates</a></li>
+        <li><a href="./" aria-current="page" data-t="book">Cẩm nang</a></li>
+      </ul>
+      <div class="tools">
+        <a class="btn pri sm navcta" href="../#contact" data-t="contact">Liên hệ</a>
+        <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Prompt được mở từ nút chép trong file PDF: /camnang/?p=12&l=vi -->
+  <section class="pr-focus" id="focus" hidden aria-live="polite"></section>
+
+  <header class="sk-hero">
+    <div class="wrap">
+      <h1 data-t="h1">1000 prompt AI, chép là dùng được.</h1>
+      <p class="tagline" data-t="tagline">Mỗi prompt có bản tiếng Việt và tiếng Anh. Bấm Chép, dán vào Claude, ChatGPT hay Gemini, rồi thay phần trong [ngoặc vuông] bằng thông tin của bạn.</p>
+      <p class="pr-dl"><a class="btn pri" href="cam-nang-1000-prompt-ai.pdf" download data-t="dl">Tải bản PDF (9 MB)</a><a class="btn sec" href="../skills/" data-t="skillsBtn">Xem 77 skill miễn phí</a></p>
+    </div>
+  </header>
+
+  <main class="band sk-main">
+    <div class="wrap">
+      <div class="sk-tools">
+        <label class="sk-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Tìm: email, SQL, phỏng vấn, số 512…" aria-label="Tìm prompt"></label>
+        <div class="pr-pick">
+          <label class="sk-sort"><span data-t="chapter">Chủ đề</span><select id="chap"></select></label>
+          <div class="chips2" id="lang" role="group" aria-label="Ngôn ngữ prompt"><button type="button" data-l="vi">Tiếng Việt</button><button type="button" data-l="en">English</button></div>
+        </div>
+        <div class="chips2" id="secs" role="group" aria-label="Mục nhỏ" hidden></div>
+      </div>
+      <p class="sk-count" id="count" aria-live="polite"></p>
+      <div class="pr-list" id="list"></div>
+      <p class="pr-more"><button type="button" class="btn sec" id="more" hidden></button></p>
+      <p class="sk-note" data-t="note">AI có thể trả lời sai. Với y tế, pháp lý và tiền bạc, hãy kiểm tra lại ở nguồn chính thức. Đừng dán mật khẩu, số tài khoản hay CCCD vào AI. Bản 1000 prompt được biên soạn cùng AI.</p>
+      <noscript><p class="loaderr">Trang này cần JavaScript để tìm và chép. Bạn vẫn có thể <a href="cam-nang-1000-prompt-ai.pdf">tải bản PDF</a>.</p></noscript>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap"><span>© 2026 Nguyễn Minh Trung · TP. Hồ Chí Minh</span><a href="../" data-t="home">Về trang chủ</a></div>
+  </footer>
+
+  <script src="../js/bg.js?v=20"></script>
+  <script src="../js/camnang.js?v=1"></script>
 </body>
 </html>

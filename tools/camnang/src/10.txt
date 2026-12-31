@@ -1,0 +1,212 @@
+# Tạo ảnh bằng AI | AI image making
+> Dán vào công cụ tạo ảnh bạn đang dùng. Tả ánh sáng, chất liệu, bố cục, rồi mới tới phong cách. | Paste into the image tool you use. Describe light, material and composition before style.
+
+@ Ảnh sản phẩm | Product images
+
+Sản phẩm nền trơn cho sàn bán hàng | Clean product shot for marketplaces
+Ảnh chụp sản phẩm [tên, chất liệu, màu] đặt giữa khung trên nền trắng tinh, nhìn thẳng ngang tầm sản phẩm. Ánh sáng mềm từ hai bên, bóng đổ nhẹ ngay dưới chân. Rõ từng chi tiết bề mặt, màu trung thực, không thêm chữ, không thêm đạo cụ. Khung vuông 1:1, sản phẩm chiếm khoảng 80% khung hình.
+Product photo of [name, material, color] centered on a pure white background, shot straight on at product level. Soft light from both sides with a faint contact shadow underneath. Every surface detail sharp, true colors, no added text, no props. Square 1:1 frame, the product filling about 80% of it.
+
+Đồ uống có giọt nước mát lạnh | Cold drink with condensation
+Cận cảnh ly [đồ uống] trong suốt, thành ly phủ những giọt nước li ti, đá viên trong veo, một lát [trái cây] cài miệng ly. Ánh nắng xiên từ phía sau làm chất lỏng sáng rực. Nền [màu] mờ dịu. Ống kính macro, nét ở giọt nước phía trước. Cảm giác mát lạnh giữa trưa hè. Khung dọc 4:5.
+Close-up of a clear glass of [drink], its side covered in tiny water droplets, crystal clear ice cubes, a slice of [fruit] on the rim. Slanting sunlight from behind makes the liquid glow. Soft blurred [color] background. Macro lens, focus on the front droplets. The feeling of cold relief at summer noon. Vertical 4:5.
+
+Món ăn Việt trên bàn gỗ | Food on a wooden table
+Ảnh món [tên món] vừa bưng ra, khói bốc nhẹ, đặt trong [loại bát đĩa] trên bàn gỗ cũ có vân rõ. Xung quanh là [nguyên liệu tươi] bày tự nhiên, không quá ngay ngắn. Ánh sáng cửa sổ buổi sáng từ bên trái, tông ấm. Góc chụp 45 độ. Màu món ăn thật, không bóng nhựa. Khung ngang 3:2.
+Photo of freshly served [dish] with light steam, in a [type of bowl or plate] on an old wooden table with visible grain. [Fresh ingredients] placed around it casually, not too neat. Morning window light from the left, warm tones. 45-degree angle. Natural food colors, not plastic. Horizontal 3:2.
+
+Mỹ phẩm và chất kem | Cosmetics with texture
+Chai [sản phẩm] thuỷ tinh mờ đặt trên phiến đá [màu], bên cạnh là một vệt kem quệt mịn cho thấy độ đặc. Vài cánh [hoa hoặc lá] và mặt nước gợn nhẹ phản chiếu. Ánh sáng khuếch tán, tông [màu chủ đạo] nhạt. Bố cục nhiều khoảng trống bên phải để đặt chữ. Phong cách ảnh quảng cáo làm đẹp, sạch và yên tĩnh.
+A frosted glass bottle of [product] on a [color] stone slab beside a smooth smear of cream showing its thickness. A few [flower or leaf] petals and gently rippling water with reflections. Diffused light in pale [main color] tones. Plenty of empty space on the right for text. Beauty advertising style, clean and calm.
+
+Thời trang trải phẳng | Flat lay outfit
+Ảnh chụp từ trên xuống bộ trang phục gồm [các món đồ] xếp ngay ngắn trên nền [màu, chất liệu]. Mỗi món được là phẳng, giữ nếp vải tự nhiên. Thêm [phụ kiện] ở góc. Ánh sáng đều, bóng rất nhẹ. Khoảng cách giữa các món bằng nhau, nhìn cân đối nhưng không cứng. Khung vuông, không có người và không có chữ.
+Top-down photo of an outfit with [items] neatly arranged on a [color, material] surface. Each piece pressed flat with natural fabric folds. [Accessories] in one corner. Even light with very faint shadows. Equal spacing, balanced but not stiff. Square frame, no people and no text.
+
+Đồ công nghệ trong bóng tối | Tech product in the dark
+[Thiết bị] lơ lửng trên nền đen sâu, viền được vẽ bằng một dải sáng mảnh màu [màu]. Bề mặt [kim loại/nhựa mờ/kính] bắt sáng tinh tế, thấy rõ cổng kết nối và nút bấm. Góc nghiêng ba phần tư từ dưới lên tạo cảm giác lớn. Không khói, không hạt bay, không chữ. Ảnh quảng cáo tối giản, khung ngang 16:9.
+[Device] floating against deep black, its edge drawn by a thin strip of [color] light. The [metal/matte plastic/glass] surface catches light subtly, with ports and buttons clearly visible. Three-quarter angle from below for a sense of scale. No smoke, no particles, no text. Minimal advertising photo, horizontal 16:9.
+
+Hàng thủ công và bàn tay người làm | Handmade goods and the maker's hands
+Đôi bàn tay đang [đan/nặn gốm/khâu/khắc gỗ] để làm ra [sản phẩm], lấm chút bụi hoặc bột tự nhiên. Trên bàn có dụng cụ đã dùng lâu năm. Ánh sáng cửa sổ một bên, phần nền chìm vào bóng ấm. Nét ở đầu ngón tay, không thấy mặt người. Cảm giác kiên nhẫn và thật, như ảnh phóng sự. Khung dọc 4:5.
+Hands [weaving/shaping clay/sewing/carving wood] to make [product], with a little natural dust or powder on them. Well-worn tools on the table. Window light from one side, the background falling into warm shadow. Focus on the fingertips, no face visible. Patient and real, like documentary photography. Vertical 4:5.
+
+Sản phẩm giữa khung cảnh đời thường | Product in daily life
+[Sản phẩm] đang được dùng trong [bối cảnh, ví dụ góc bếp nhỏ buổi sáng], có dấu vết sinh hoạt thật: khăn lau, cốc cà phê uống dở, ánh nắng qua rèm. Sản phẩm nằm ở một phần ba khung hình, nét nhất, mọi thứ khác mờ dần. Màu tự nhiên, không dàn dựng quá mức. Khung ngang 3:2, chừa chỗ trống phía trên.
+[Product] in use in [setting, e.g. a small kitchen corner in the morning], with real signs of life: a dish towel, a half-finished coffee, sun through curtains. The product sits on a third of the frame in sharpest focus while everything else softens. Natural color, not overly staged. Horizontal 3:2 with empty space above.
+
+Bộ ảnh nhiều góc cùng ánh sáng | Consistent multi-angle set
+Tạo 4 ảnh của cùng một [sản phẩm, mô tả kỹ hình dáng, màu, logo]: chính diện, góc ba phần tư, mặt sau và cận cảnh [chi tiết]. Giữ nguyên hình dáng, tỷ lệ và màu giữa các ảnh. Cùng nền [màu], cùng hướng sáng từ trái, cùng độ cao máy ảnh. Không thêm chi tiết không có trong mô tả.
+Create 4 images of the same [product, describe shape, color and logo in detail]: front, three-quarter, back, and a close-up of [detail]. Keep shape, proportions and color identical across images. Same [color] background, same light from the left, same camera height. Add nothing that is not in the description.
+
+Quà tặng cho dịp lễ | Holiday gift scene
+Hộp quà [sản phẩm] thắt ruy băng [màu] đặt giữa khung cảnh [Tết/Trung thu/Giáng sinh] với [đồ trang trí đặc trưng] ở hậu cảnh, đèn nhỏ mờ thành đốm tròn. Ánh sáng ấm như ánh nến. Tông màu gói gọn trong [2 màu]. Sang mà gần gũi, tránh trang trí dày đặc. Chừa một phần ba bên trái để đặt lời chúc.
+A gift box of [product] tied with [color] ribbon in a [Lunar New Year/Mid-Autumn/Christmas] scene, with [typical decorations] behind and small lights blurred into soft circles. Warm light like candles. Palette limited to [2 colors]. Elegant yet cozy, never crowded. Leave the left third empty for a greeting.
+
+@ Con người và khung cảnh | People and places
+
+Chân dung ánh sáng cửa sổ | Window light portrait
+Chân dung một [nghề nghiệp, độ tuổi, nét nhận dạng] ngồi cạnh cửa sổ, ánh sáng dịu rọi nửa khuôn mặt, nửa kia chìm nhẹ. Nhìn ra ngoài, vẻ mặt [cảm xúc]. Da có kết cấu thật, tóc vài sợi rối. Trang phục [mô tả]. Ống kính 85mm, hậu cảnh mờ. Nhân vật hư cấu, không giống người nổi tiếng nào. Khung dọc 4:5.
+Portrait of a [profession, age, distinguishing features] sitting by a window, gentle light on half of the face with the other half in soft shadow. Looking outside with a [emotion] expression. Real skin texture, a few loose hairs. Wearing [describe]. 85mm lens, blurred background. A fictional person resembling no celebrity. Vertical 4:5.
+
+Đường phố Việt Nam sau mưa | A street after the rain
+Con phố nhỏ ở [thành phố] ngay sau cơn mưa chiều, mặt đường loang ánh đèn vàng và biển hiệu. Một người bán [món hàng] đang [hành động], vài chiếc xe máy lướt qua để lại vệt nhoè. Dây điện chằng chịt, mái tôn còn nhỏ nước. Ảnh phóng sự đời thường, ống kính 35mm, màu phim hơi ngả xanh. Khung ngang 3:2.
+A small street in [city] right after an afternoon rain, the road reflecting yellow lamps and shop signs. A vendor of [goods] is [action], motorbikes pass with slight motion blur. Tangled wires, tin roofs still dripping. Everyday documentary photo, 35mm lens, film colors leaning slightly green. Horizontal 3:2.
+
+Ảnh hồ sơ công việc | Professional headshot
+Dựa trên ảnh tôi tải lên, tạo ảnh hồ sơ công việc: giữ nguyên khuôn mặt, tuổi và nét riêng, không làm mịn da quá mức. Đổi nền thành [màu trơn hoặc văn phòng mờ], ánh sáng mềm phía trước. Trang phục [mô tả, lịch sự]. Khung ngực trở lên, mắt nhìn ống kính, nụ cười nhẹ. Trông như ảnh chụp thật.
+From the photo of me that I upload, create a professional headshot: keep my face, age and features unchanged, without over-smoothing the skin. Change the background to [plain color or blurred office] with soft front light. Outfit: [describe, professional]. Chest-up framing, eyes to the camera, a slight smile. It should look like a real photograph.
+
+Nhóm làm việc không gượng gạo | A team at work, not staged
+Nhóm [số] người đa dạng tuổi tác đang [hoạt động, ví dụ sửa bản vẽ trên bàn lớn] trong [không gian]. Mỗi người làm một việc khác nhau, không ai nhìn ống kính. Bàn có giấy nháp, bút, cốc nước. Ánh sáng tự nhiên từ trần. Tránh kiểu ảnh mẫu bắt tay và cười rạng rỡ. Khung ngang 16:9.
+A team of [number] people of mixed ages [activity, e.g. correcting drawings on a large table] in [space]. Each does something different and nobody looks at the camera. Scrap paper, pens and glasses on the table. Natural light from above. Avoid stock photo handshakes and beaming smiles. Horizontal 16:9.
+
+Phong cảnh giờ vàng | Landscape at golden hour
+Toàn cảnh [địa điểm] lúc mặt trời vừa chạm đường chân trời, ánh sáng xiên làm nổi từng lớp [núi/ruộng/sóng]. Tiền cảnh có [chi tiết], trung cảnh là [chủ thể], hậu cảnh mờ hơi sương. Một người rất nhỏ để thấy độ lớn. Màu tự nhiên, không quá rực. Ống kính góc rộng, nét sâu. Khung ngang 21:9.
+Wide view of [place] as the sun touches the horizon, slanting light revealing each layer of [mountains/fields/waves]. [Detail] in the foreground, [subject] in the middle, haze in the distance. One tiny figure for scale. Natural color, not oversaturated. Wide-angle lens, deep focus. Horizontal 21:9.
+
+Nội thất phòng nhỏ | A small room, well designed
+Phòng [chức năng] rộng khoảng [số] mét vuông, phong cách [mô tả], cho [ai ở]. Vật liệu chính: [gỗ/tre/xi măng/vải]. Nội thất vừa tỷ lệ phòng, có chỗ chứa đồ thông minh ở [vị trí]. Cửa sổ ở [hướng] cho nắng sáng. Có vài món đồ cá nhân để căn phòng như đang được sống. Nhìn từ góc phòng, ngang tầm mắt.
+A [function] room of about [number] square meters in [style] style for [who lives there]. Main materials: [wood/bamboo/concrete/fabric]. Furniture in proportion to the room, with clever storage at [location]. A window facing [direction] with morning sun. A few personal items so it looks lived in. View from a corner at eye level.
+
+Kiến trúc ngoại thất nhà phố | A townhouse exterior
+Mặt tiền nhà phố [số] tầng, ngang [số] mét ở [thành phố nhiệt đới], phong cách [mô tả]. Có lam che nắng, cây xanh ở ban công, mái hiên tránh mưa. Vật liệu [mô tả]. Hai nhà bên cạnh vẽ mờ để thấy bối cảnh. Chụp từ bên kia đường lúc chạng vạng, đèn trong nhà vừa bật. Tỷ lệ cửa và tầng hợp lý, xây được thật.
+Facade of a [number]-storey townhouse, [number] meters wide, in a [tropical city], in [style]. Sun louvers, plants on balconies, a rain canopy. Materials: [describe]. Neighboring houses faint for context. Seen from across the street at dusk with the indoor lights just on. Door and floor proportions realistic enough to build.
+
+Động vật có tính cách | An animal with personality
+[Con vật, giống, màu lông] đang [hành động ngộ nghĩnh] ở [bối cảnh]. Biểu cảm [cảm xúc] thấy rõ ở mắt và tai. Chụp ngang tầm mắt con vật, nét ở mắt, lông rõ từng sợi. Ánh sáng [mô tả]. Đúng giải phẫu: số chân, móng, râu. Vui nhưng vẫn như ảnh thật, không hoạt hình.
+A [animal, breed, coat color] [doing something funny] in [setting]. A [emotion] expression visible in the eyes and ears. Shot at the animal's eye level, focus on the eyes, individual hairs visible. [Describe] light. Correct anatomy: legs, claws, whiskers. Playful but photographic, not a cartoon.
+
+Khoảnh khắc gia đình | A family moment
+Một gia đình [mô tả các thành viên] đang [hoạt động, ví dụ gói bánh chưng] ở [nơi]. Mỗi người có tương tác riêng, tay đang làm việc, có tiếng cười tự nhiên. Đồ đạc quen thuộc của nhà [vùng miền]. Ánh đèn vàng trong nhà pha ánh xanh ngoài cửa. Nhân vật hư cấu, ăn mặc giản dị. Ảnh như người nhà chụp vội.
+A family [describe members] [activity, e.g. wrapping rice cakes] at [place]. Everyone interacts in their own way, hands busy, natural laughter. Familiar household things from [region]. Yellow indoor lamps mixing with blue light from the door. Fictional people in simple clothes. It looks like a quick photo by a relative.
+
+Bầu trời và khoa học viễn tưởng | Science fiction with a human scale
+[Địa điểm quen thuộc ở quê bạn] vào năm [năm tương lai]: công nghệ [mô tả] đã hoà vào đời sống, nhưng vẫn còn [chi tiết xưa cũ]. Một người dân đang làm việc thường ngày ở tiền cảnh. Ánh sáng bình minh, không khí trong. Chi tiết kỹ thuật có lý, có dấu mòn vì sử dụng. Tranh ý tưởng cho phim, khung ngang 21:9.
+[A familiar place in your hometown] in the year [future year]: [describe] technology has blended into life, yet [an old detail] remains. A local does an everyday chore in the foreground. Dawn light, clear air. Plausible engineering with wear from use. Film concept art, horizontal 21:9.
+
+@ Thiết kế đồ hoạ | Graphic design
+
+Poster sự kiện có chữ | Event poster with text
+Poster cho [sự kiện] kích thước A3 dọc. Ý tưởng hình ảnh: [một hình ảnh ẩn dụ duy nhất]. Chữ cần có, viết đúng nguyên văn: "[tên sự kiện]", "[ngày giờ]", "[địa điểm]". Tên sự kiện lớn nhất, đọc được từ xa 5 mét. Bảng 3 màu: [màu]. Bố cục có một điểm nhìn chính, nhiều khoảng thở. Không thêm chữ nào khác.
+Vertical A3 poster for [event]. Visual idea: [one single metaphor]. Required text, exactly as written: "[event name]", "[date and time]", "[place]". The name is largest and readable from 5 meters. Three colors: [colors]. One main focal point with generous space. Add no other text.
+
+Logo đơn giản nhớ được | A simple memorable logo
+Logo cho [tên thương hiệu], lĩnh vực [lĩnh vực], tính cách [3 tính từ]. Kết hợp ý [hình ảnh A] với [hình ảnh B] thành một hình duy nhất. Nét phẳng, tối đa 2 màu, không đổ bóng, không chuyển màu. Vẫn nhận ra khi thu nhỏ còn 16 điểm ảnh và khi in đen trắng. Trình bày trên nền trắng, chỉ có biểu tượng, không chữ.
+Logo for [brand name] in [field], personality [3 adjectives]. Merge the idea of [image A] with [image B] into one shape. Flat, at most 2 colors, no shadows or gradients. Recognizable at 16 pixels and in black and white. Shown on white, symbol only, no text.
+
+Bộ biểu tượng đồng bộ | A consistent icon set
+Bộ [số] biểu tượng cho [ứng dụng/chủ đề]: [liệt kê từng biểu tượng]. Tất cả cùng nét dày 2 điểm ảnh, đầu nét tròn, cùng khung vuông 24, cùng góc nhìn thẳng. Một màu [màu] trên nền trong. Hình đơn giản nhất mà vẫn nhận ra ngay. Xếp thành lưới đều nhau, không chữ, không khung viền.
+A set of [number] icons for [app/topic]: [list each icon]. All share a 2-pixel stroke, round caps, the same 24-unit square and a straight front view. One [color] on a transparent background. The simplest shape that is still recognized at once. Arranged in an even grid, no text, no borders.
+
+Ảnh bìa video thu hút | A video thumbnail
+Ảnh bìa ngang 16:9 cho video về [chủ đề]. Một chủ thể duy nhất: [mô tả] chiếm nửa phải, biểu cảm hoặc trạng thái [mô tả]. Nửa trái để trống nền [màu đậm] cho tối đa 4 chữ. Tương phản mạnh, vẫn hiểu được khi nhỏ bằng con tem. Không mũi tên đỏ, không khuôn mặt há hốc, không gây hiểu lầm nội dung.
+Horizontal 16:9 thumbnail for a video about [topic]. One subject: [describe] filling the right half with a [describe] expression or state. The left half is empty [strong color] for up to 4 words. High contrast, still clear at stamp size. No red arrows, no gaping faces, nothing misleading about the content.
+
+Bao bì sản phẩm | Product packaging
+Thiết kế bao bì [loại: hộp, túi, chai] cho [sản phẩm] tên "[tên]", bán cho [khách hàng], giá [phân khúc]. Mặt trước chỉ có tên, một hình minh hoạ [mô tả] và một dòng mô tả. Màu lấy cảm hứng từ [nguyên liệu/vùng miền]. Hiển thị dạng 3D đặt cạnh nhau: mặt trước và mặt nghiêng. Chất liệu [giấy mờ/kraft].
+Packaging design ([box, pouch, bottle]) for [product] named "[name]", for [customers], [price segment]. The front has only the name, one [describe] illustration and a one-line description. Colors inspired by [ingredient/region]. Shown in 3D side by side: front and angled view. Material: [matte paper/kraft].
+
+Mẫu hoạ tiết lặp lại | A seamless pattern
+Hoạ tiết lặp liền mạch từ [các hình, ví dụ hoa sen, lá tre, cá chép], vẽ theo lối [khắc gỗ/nét mảnh/cắt giấy]. Bảng 4 màu: [màu]. Mật độ vừa phải, hình lớn nhỏ xen kẽ, xoay nhiều hướng để không thấy đường ghép. Dùng in trên [vải/giấy gói]. Mép trái khớp mép phải, mép trên khớp mép dưới.
+A seamless repeating pattern of [shapes, e.g. lotus, bamboo leaves, carp] in a [woodcut/fine line/paper-cut] style. Four colors: [colors]. Medium density, mixed sizes and rotations so the seams disappear. For printing on [fabric/wrapping paper]. Left edge matches right, top matches bottom.
+
+Infographic một ý | A one-idea infographic
+Infographic dọc giải thích [quy trình hoặc khái niệm] trong [số] bước. Mỗi bước là một hình minh hoạ đơn giản kèm nhãn ngắn: [liệt kê nhãn nguyên văn]. Đường dẫn mắt chạy liền từ trên xuống. Một màu nhấn [màu] trên nền sáng. Chữ to, thưa, không đoạn văn. Hình phải đúng về mặt kỹ thuật, không trang trí thừa.
+Vertical infographic explaining [process or concept] in [number] steps. Each step is one simple illustration with a short label: [list exact labels]. A continuous path leads the eye downward. One [color] accent on a light background. Large, sparse text, no paragraphs. Drawings must be technically correct with no extra decoration.
+
+Bìa sách | A book cover
+Bìa sách [thể loại] tên "[tên sách]" của "[tác giả]". Truyền cảm giác [cảm xúc] bằng một hình ảnh gợi mở: [ý tưởng], không minh hoạ thẳng cốt truyện. Chữ tên sách hoà vào hình ảnh. Bảng màu hạn chế. Tham khảo tinh thần bìa in thủ công, có chất giấy. Tỷ lệ 2:3, đọc rõ tên khi thu nhỏ trên điện thoại.
+Cover for a [genre] book titled "[title]" by "[author]". Convey [emotion] through one suggestive image: [idea], without illustrating the plot directly. The title is integrated with the image. Limited palette. The spirit of hand-printed covers with paper texture. 2:3 ratio, title readable at phone thumbnail size.
+
+Nền cho slide thuyết trình | Slide background
+Hình nền ngang 16:9 cho bài thuyết trình về [chủ đề]. Hoạ tiết trừu tượng gợi [ý tưởng] nằm gọn ở góc dưới phải, phần còn lại gần như trơn để đặt chữ. Màu [màu tối/màu sáng] đủ tương phản với chữ [màu]. Không đường nét sắc ở vùng đặt chữ, không chữ, không logo. Tạo 3 biến thể cùng bộ cho bìa, nội dung, kết.
+Horizontal 16:9 background for a presentation about [topic]. An abstract motif suggesting [idea] sits in the lower right corner while the rest stays almost plain for text. [Dark/light] color with enough contrast for [color] text. No sharp lines where text goes, no text, no logo. Make 3 matching variants for cover, content and closing.
+
+Sticker cho ứng dụng nhắn tin | Messaging stickers
+Bộ 9 sticker nhân vật [mô tả con vật hoặc đồ vật] với 9 cảm xúc: vui, buồn, giận, ngại, mệt, cảm ơn, xin lỗi, đồng ý, ngủ ngon. Cùng một nhân vật, cùng tỷ lệ, cùng bảng màu. Nét viền đậm, viền trắng ngoài cùng. Dáng cường điệu để đọc được khi nhỏ. Nền trong, xếp lưới 3x3, không chữ.
+A set of 9 stickers of a [animal or object] character with 9 moods: happy, sad, angry, shy, tired, thank you, sorry, agree, good night. Same character, proportions and palette throughout. Bold outlines with a white outer border. Exaggerated poses readable at small size. Transparent background, 3x3 grid, no text.
+
+@ Minh hoạ và phong cách | Illustration and style
+
+Tranh màu nước nhẹ nhàng | Gentle watercolor
+Tranh màu nước vẽ [cảnh], màu loang tự nhiên ở rìa, chừa giấy trắng làm ánh sáng. Bảng màu [màu]. Nét chì mờ còn thấy bên dưới. Chi tiết tập trung ở [điểm chính], xung quanh để lỏng. Cảm giác [cảm xúc], như trang sổ ký hoạ của người đi du lịch. Có vân giấy, không viền đen.
+Watercolor of [scene], colors bleeding naturally at the edges, white paper left as light. Palette: [colors]. Faint pencil lines still visible underneath. Detail concentrated on [main point], loose elsewhere. A [emotion] mood, like a page from a traveler's sketchbook. Paper grain, no black outlines.
+
+Minh hoạ phẳng cho website | Flat illustration for a website
+Minh hoạ phẳng về [ý tưởng] cho trang [loại trang]. Một câu chuyện rõ: [nhân vật] đang [hành động] để [kết quả]. Hình khối đơn giản, dáng người có tỷ lệ tự nhiên, bảng 4 màu [màu]. Tránh kiểu nhân vật tay chân dài và cây cối bay lơ lửng thường thấy. Nền trong, khung ngang.
+Flat illustration of [idea] for a [type of page]. One clear story: [character] is [action] to [result]. Simple shapes, natural body proportions, a 4-color palette [colors]. Avoid the common long-limbed people and floating leaves. Transparent background, horizontal.
+
+Tranh khắc gỗ dân gian | Folk woodblock print
+Tranh theo lối khắc gỗ dân gian Việt Nam vẽ [đề tài hiện đại, ví dụ người giao hàng bằng xe máy]. Mảng màu phẳng [màu], nét đen to chắc, nền giấy dó hơi vàng. Bố cục đơn giản, nhân vật lớn nhỏ theo vai trò chứ không theo phối cảnh. Hóm hỉnh, có vài hoạ tiết mây và hoa lấp chỗ trống. Không sao chép tranh có sẵn.
+A picture in the manner of Vietnamese folk woodblock prints showing [modern subject, e.g. a delivery rider on a motorbike]. Flat [colors], thick confident black lines, slightly yellow handmade paper. Simple composition with figures sized by importance and not perspective. Witty, with clouds and flowers filling gaps. Do not copy an existing print.
+
+Hình đồng mức cho kỹ thuật | Isometric technical illustration
+Minh hoạ góc nhìn đẳng trục cho [hệ thống hoặc quy trình, ví dụ trạm phát sóng tới điện thoại]. Các phần: [liệt kê]. Mỗi phần là một khối riêng, nối bằng đường chỉ hướng dữ liệu. Màu trung tính, một màu nhấn cho phần [quan trọng]. Đúng tỷ lệ tương đối, không trang trí. Chừa chỗ cạnh mỗi khối để tôi thêm nhãn sau.
+Isometric illustration of [system or process, e.g. a cell tower to a phone]. Parts: [list]. Each part is a separate block, connected by lines showing data direction. Neutral colors with one accent for [the key part]. Correct relative scale, no decoration. Leave room beside each block so I can add labels later.
+
+Truyện tranh bốn khung | A four-panel comic
+Truyện tranh 4 khung về [tình huống]. Khung 1: [mở]. Khung 2: [phát triển]. Khung 3: [bất ngờ]. Khung 4: [kết hài]. Nhân vật: [mô tả ngoại hình, trang phục], giống hệt nhau ở cả 4 khung. Nét mực đơn giản, một màu phụ. Bóng thoại để trống cho tôi điền chữ. Biểu cảm rõ, bố cục khung khác nhau.
+A 4-panel comic about [situation]. Panel 1: [opening]. Panel 2: [development]. Panel 3: [twist]. Panel 4: [funny ending]. Character: [describe looks and clothes], identical in all 4 panels. Simple ink lines with one extra color. Leave speech bubbles empty for me to fill. Clear expressions and varied framing.
+
+Nhân vật nhất quán qua nhiều ảnh | A consistent character sheet
+Bảng thiết kế nhân vật [tên]: [tuổi, dáng người, khuôn mặt, tóc, trang phục, phụ kiện đặc trưng]. Vẽ cùng một nhân vật ở 4 góc: trước, nghiêng, sau, ba phần tư, và 6 biểu cảm khuôn mặt. Phong cách [mô tả]. Giữ đúng tỷ lệ và chi tiết ở mọi hình. Nền trắng, không chữ, dùng làm ảnh tham chiếu cho các cảnh sau.
+Character sheet for [name]: [age, build, face, hair, outfit, signature accessory]. Draw the same character from 4 angles, front, side, back and three-quarter, plus 6 facial expressions. Style: [describe]. Keep proportions and details identical in every drawing. White background, no text, to be used as reference for later scenes.
+
+Mô hình đất sét | Clay model scene
+Cảnh [mô tả] làm bằng đất sét nặn tay: thấy dấu vân tay, mép hơi méo, màu [màu] mờ. Nhân vật [mô tả] có mắt là hai hạt nhỏ. Đồ vật xung quanh làm từ len, giấy bìa, que gỗ. Ánh sáng như chụp mô hình thật trên bàn, nét nông. Cảm giác ấm, ngộ nghĩnh, như một khung hình phim tĩnh vật.
+A scene of [describe] made from hand-shaped clay: visible fingerprints, slightly uneven edges, matte [colors]. The [describe] character has two small beads for eyes. Props made of yarn, cardboard and wooden sticks. Lit like a real miniature on a table with shallow focus. Warm and quirky, like a frame from a stop-motion film.
+
+Bản đồ minh hoạ | An illustrated map
+Bản đồ minh hoạ [khu vực] cho [mục đích, ví dụ khách du lịch đi bộ]. Các điểm cần có: [liệt kê], đặt đúng vị trí tương đối với nhau. Mỗi điểm một hình vẽ nhỏ đặc trưng. Đường đi rõ, sông và cây đơn giản hoá. Màu [màu], nền giấy cũ. Để trống nhãn tên cho tôi tự thêm. Không vẽ thêm địa danh không có trong danh sách.
+Illustrated map of [area] for [purpose, e.g. walking tourists]. Places to include: [list], in correct relative positions. One small characteristic drawing per place. Clear paths, simplified rivers and trees. [Colors] on aged paper. Leave name labels blank for me to add. Do not add places that are not on the list.
+
+Áp phích phong cách cổ điển | A vintage travel poster
+Áp phích du lịch kiểu cổ điển quảng bá [địa danh]. Mảng màu phẳng lớn, bóng đổ dứt khoát, tối đa 6 màu như in lưới. Chủ thể [cảnh đặc trưng] nhìn từ góc thấp hoặc xa. Dòng chữ duy nhất, viết đúng: "[TÊN ĐỊA DANH]" ở chân áp phích. Có hạt in nhẹ. Khung dọc 2:3.
+A vintage travel poster for [place]. Large flat color areas, decisive shadows, at most 6 colors like a screen print. The subject, [signature view], seen from low down or far away. The only text, exactly: "[PLACE NAME]" at the bottom. Light print grain. Vertical 2:3.
+
+Minh hoạ sách thiếu nhi | Children's book illustration
+Minh hoạ trang đôi cho sách thiếu nhi [độ tuổi]: [nhân vật] đang [hành động] ở [bối cảnh]. Nét mềm, màu [màu] tươi mà dịu mắt, nhiều chi tiết nhỏ vui để bé tìm như [chi tiết]. Biểu cảm rõ, không gì đáng sợ. Chừa khoảng trống phía trên bên trái cho 2 dòng chữ. Khung ngang 2:1.
+A double-page illustration for a children's book, ages [age]: [character] is [action] in [setting]. Soft lines, bright but gentle [colors], small fun details to find such as [details]. Clear expressions, nothing scary. Leave space at the upper left for 2 lines of text. Horizontal 2:1.
+
+@ Chỉnh ảnh và quy trình | Editing and workflow
+
+Viết prompt ảnh từ ý tưởng | Turn an idea into an image prompt
+Ý tưởng của tôi: [mô tả sơ]. Dùng cho: [nơi đăng, kích thước]. Hãy viết 3 prompt tạo ảnh theo 3 hướng nghệ thuật khác nhau. Mỗi prompt nêu chủ thể, hành động, bối cảnh, ánh sáng, góc máy, màu, chất liệu, tỷ lệ khung, điều cần tránh. Viết bằng tiếng Anh kèm bản dịch. Nói hướng nào hợp mục đích nhất và vì sao.
+My idea: [rough description]. Used for: [where, size]. Write 3 image prompts in 3 different artistic directions. Each states subject, action, setting, light, camera angle, color, material, aspect ratio and what to avoid. Say which direction fits the purpose best and why.
+
+Đọc ngược prompt từ ảnh | Reverse-engineer an image
+Hãy phân tích ảnh tôi gửi như một giám đốc hình ảnh: bố cục, nguồn sáng, ống kính, bảng màu kèm mã màu ước lượng, chất liệu, cảm xúc, phong cách. Sau đó viết một prompt để tạo ảnh có tinh thần tương tự nhưng với chủ thể [chủ thể mới]. Học kỹ thuật, không sao chép nguyên bố cục hay nhân vật của tác giả khác.
+Analyze the image I send as an art director would: composition, light sources, lens, palette with estimated color codes, materials, mood, style. Then write a prompt for an image with a similar spirit but with [new subject]. Learn the technique; do not copy another artist's exact composition or characters.
+
+Sửa một chỗ, giữ nguyên phần còn lại | Change one thing, keep the rest
+Trong ảnh tôi tải lên, chỉ thay đổi: [mô tả thay đổi]. Giữ nguyên tuyệt đối mọi thứ khác: bố cục, khuôn mặt, tư thế, ánh sáng, màu, nền, độ nét. Phần mới phải khớp hướng sáng, bóng đổ và độ hạt của ảnh gốc. Không cắt cúp, không đổi tỷ lệ khung.
+In the image I upload, change only this: [describe the change]. Keep everything else exactly the same: composition, faces, poses, light, color, background, sharpness. The new part must match the original's light direction, shadows and grain. Do not crop or change the aspect ratio.
+
+Xoá vật thừa khỏi ảnh | Remove unwanted objects
+Xoá [vật cần xoá, vị trí] khỏi ảnh tôi tải lên. Lấp vùng đó bằng nền xung quanh sao cho đường nét, hoạ tiết và bóng nối liền tự nhiên. Không để lại vệt mờ hay hoạ tiết lặp lộ liễu. Không đụng tới [chủ thể chính]. Giữ nguyên độ phân giải và màu.
+Remove [object, location] from the image I upload. Fill the area with the surrounding background so lines, textures and shadows continue naturally. Leave no blur marks or obvious repeating texture. Do not touch [main subject]. Keep the same resolution and color.
+
+Đổi nền cho ảnh sản phẩm | Replace a product background
+Tách [sản phẩm] trong ảnh tôi tải lên và đặt vào [bối cảnh mới]. Giữ nguyên hình dáng, nhãn, chữ và màu của sản phẩm. Điều chỉnh bóng tiếp xúc và phản chiếu cho hợp bề mặt mới. Hướng sáng của bối cảnh phải trùng với hướng sáng trên sản phẩm. Tỷ lệ sản phẩm so với đồ vật xung quanh phải đúng thực tế.
+Cut out the [product] in the image I upload and place it in [new setting]. Keep its shape, label, text and color unchanged. Adjust contact shadows and reflections to the new surface. The scene's light must match the light already on the product. Its size relative to nearby objects must be realistic.
+
+Phục chế ảnh gia đình cũ | Restore an old family photo
+Phục chế ảnh cũ tôi tải lên: xoá vết xước, ố, nếp gấp, cân lại tương phản. Giữ nguyên khuôn mặt, tuổi tác và biểu cảm của mọi người, không đoán thêm nét mặt ở vùng đã mất mà để mềm tự nhiên. Giữ chất ảnh thời đó. Làm một bản đen trắng sạch và một bản tô màu nhẹ, ghi rõ màu chỉ là phỏng đoán.
+Restore the old photo I upload: remove scratches, stains and creases, and rebalance contrast. Keep every person's face, age and expression, and leave lost areas naturally soft without guessing features. Preserve the character of the period. Make one clean black and white version and one lightly colored version, noting that the colors are guesses.
+
+Mở rộng khung ảnh | Extend the frame
+Mở rộng ảnh tôi tải lên từ tỷ lệ hiện tại sang [tỷ lệ mới] để dùng cho [nơi dùng]. Vẽ thêm phần [trên/dưới/hai bên] nối liền với cảnh gốc về phối cảnh, ánh sáng và chất liệu. Không thay đổi phần ảnh gốc, không thêm người hay vật mới gây chú ý. Phần thêm nên đơn giản để tôi đặt chữ.
+Extend the image I upload from its current ratio to [new ratio] for [use]. Draw more on the [top/bottom/sides] so perspective, light and materials continue from the original. Do not alter the original area or add attention-grabbing people or objects. Keep the new area simple so I can place text.
+
+Giữ phong cách cho cả chiến dịch | One style for a whole campaign
+Tôi cần [số] ảnh cho chiến dịch [tên], tất cả trông như cùng một bộ. Hãy viết phần mô tả phong cách cố định gồm ánh sáng, màu, ống kính, chất liệu, bố cục để ghép vào mọi prompt, rồi viết phần riêng cho từng ảnh: [liệt kê nội dung]. Kèm danh sách kiểm tra để loại ảnh lạc tông.
+I need [number] images for the campaign [name], all looking like one set. Write a fixed style description covering light, color, lens, materials and composition to include in every prompt, then the specific part for each image: [list content]. Add a checklist for rejecting images that do not fit.
+
+Sửa ảnh AI bị lỗi | Fix flawed AI images
+Ảnh AI này có lỗi: [mô tả, ví dụ tay sai, chữ sai, vật thể dính nhau]. Prompt đã dùng: [dán]. Hãy giải thích câu nào trong prompt dễ gây lỗi, viết lại prompt để tránh, và đề xuất nên tạo lại hay chỉ sửa vùng lỗi. Cho câu lệnh sửa vùng cụ thể. Liệt kê 6 chỗ cần soi kỹ trước khi đăng ảnh.
+This AI image has flaws: [describe, e.g. wrong hands, wrong text, merged objects]. Prompt used: [paste]. Explain which part of the prompt likely causes it, rewrite it to avoid the problem, and say whether to regenerate or fix only that area. Give the exact edit instruction. List 6 places to inspect before publishing.
+
+Dùng ảnh AI đúng mực | Use AI images responsibly
+Tôi định dùng ảnh AI cho [mục đích, ví dụ quảng cáo, báo tường, bán sản phẩm]. Hãy rà soát: có gây hiểu lầm về sản phẩm thật không, có giống người thật hay nhân vật có bản quyền không, có cần ghi chú là ảnh AI không, điều khoản công cụ cho dùng thương mại không. Cho kết luận từng mục và câu ghi chú mẫu. Nhắc tôi đọc điều khoản chính thức.
+I plan to use an AI image for [purpose, e.g. ads, a school paper, selling a product]. Review it: could it mislead about the real product, does it resemble a real person or copyrighted character, should it be labelled as AI, do the tool's terms allow commercial use? Give a verdict for each and a sample label. Remind me to read the official terms.

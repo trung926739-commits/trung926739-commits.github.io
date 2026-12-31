@@ -1,0 +1,212 @@
+# Dữ liệu và AI ứng dụng | Data and applied AI
+> Từ đặt câu hỏi đúng cho dữ liệu tới xây hệ thống dùng LLM và đánh giá nó tử tế. | From asking data the right question to building LLM systems and evaluating them properly.
+
+@ Hỏi đúng câu hỏi với dữ liệu | Ask data the right question
+
+Biến câu hỏi kinh doanh thành phân tích | Turn a business question into analysis
+Sếp hỏi: [câu hỏi, ví dụ vì sao doanh số giảm]. Dữ liệu tôi có: [mô tả bảng]. Hãy chuyển thành 3-5 câu hỏi cụ thể trả lời được bằng dữ liệu, mỗi câu ghi: cần cột nào, tính gì, kết quả nào sẽ dẫn tới hành động nào. Bỏ câu hỏi thú vị nhưng không đổi quyết định. Nói phần nào dữ liệu hiện có không trả lời được.
+My manager asks: [question, e.g. why sales fell]. Data I have: [describe tables]. Turn it into 3-5 specific questions the data can answer, each with the columns needed, the calculation, and which result leads to which action. Drop questions that are interesting but change nothing. Say what the current data cannot answer.
+
+Khám phá bộ dữ liệu mới | Explore a new dataset
+Tôi vừa nhận bộ dữ liệu: [mô tả cột, số dòng, vài dòng mẫu]. Viết code pandas để khám phá theo thứ tự: ý nghĩa mỗi dòng, khoá trùng, giá trị thiếu, phân bố, giá trị vô lý, quan hệ giữa các cột. Sau mỗi bước nói tôi nên nhìn vào đâu và điều gì đáng lo. Chưa kết luận gì trước khi thấy kết quả chạy.
+I just received a dataset: [columns, number of rows, sample rows]. Write pandas code to explore it in this order: what one row means, duplicate keys, missing values, distributions, impossible values, relations between columns. After each step say where to look and what is worrying. Draw no conclusions before seeing the output.
+
+Từ điển dữ liệu | A data dictionary
+Từ các bảng này: [dán cấu trúc và vài dòng mẫu], hãy viết từ điển dữ liệu: tên cột, ý nghĩa bằng lời thường, kiểu, đơn vị, giá trị hợp lệ, nguồn, lưu ý khi dùng. Cột nào bạn chỉ đoán nghĩa thì đánh dấu "cần xác nhận" và viết câu hỏi cho người quản lý dữ liệu.
+From these tables: [paste schema and sample rows], write a data dictionary: column name, plain meaning, type, unit, valid values, source, usage notes. Mark any column whose meaning you are guessing as "to confirm" and write the question for the data owner.
+
+Phân biệt tương quan và nguyên nhân | Correlation or causation
+Tôi thấy [chỉ số A] và [chỉ số B] cùng tăng nên định kết luận A gây ra B. Bối cảnh: [mô tả]. Hãy liệt kê các cách giải thích khác: nguyên nhân chung, chiều ngược lại, trùng hợp, cách chọn mẫu. Với mỗi cách, nói dữ liệu nào sẽ giúp loại trừ. Đề xuất một thử nghiệm nhỏ để kiểm tra nhân quả.
+I see [metric A] and [metric B] rising together and want to conclude A causes B. Context: [describe]. List other explanations: a common cause, the reverse direction, coincidence, how the sample was chosen. For each, say what data would rule it out. Suggest a small experiment to test causation.
+
+Thiết kế thử nghiệm A/B | Design an A/B test
+Tôi muốn thử [thay đổi] trên [trang/ứng dụng], hiện có [số] người dùng mỗi ngày, tỷ lệ [chỉ số] là [%]. Hãy thiết kế: giả thuyết, một chỉ số chính, chỉ số cần giữ không xấu đi, cỡ mẫu và số ngày chạy, cách chia nhóm. Nêu quy tắc dừng để tránh nhìn kết quả sớm rồi kết luận vội. Viết rõ phép tính cỡ mẫu.
+I want to test [change] on [page/app], with [number] users a day and a [metric] rate of [%]. Design it: hypothesis, one primary metric, metrics that must not get worse, sample size and duration, how to split groups. Give stopping rules so I do not peek early and conclude too soon. Show the sample size calculation.
+
+Chọn biểu đồ đúng | Choose the right chart
+Tôi muốn cho [người xem] thấy điều này: [thông điệp]. Dữ liệu gồm: [mô tả]. Hãy chọn đúng một loại biểu đồ và nói vì sao hơn hai loại khác. Viết tiêu đề dạng kết luận, nêu trục, đơn vị, điểm cần tô nổi, thứ nên bỏ. Viết code [matplotlib/Google Sheets/Excel] để vẽ.
+I want to show [audience] this: [message]. The data is: [describe]. Choose exactly one chart type and say why it beats two others. Write a title that states the conclusion, and specify axes, units, what to highlight and what to remove. Write the [matplotlib/Google Sheets/Excel] steps to draw it.
+
+Kể chuyện bằng số liệu | Tell a story with data
+Kết quả phân tích của tôi: [dán số liệu và phát hiện]. Người nghe: [ai], họ có [số] phút. Hãy sắp thành câu chuyện: tình hình, điều bất ngờ, vì sao, nên làm gì. Mỗi phần chỉ một con số chính. Bỏ chi tiết kỹ thuật xuống phụ lục. Nói rõ điều chưa chắc để người nghe không hiểu quá mức.
+My analysis results: [paste numbers and findings]. Audience: [who], with [number] minutes. Arrange them into a story: situation, surprise, why, what to do. Only one key number per part. Move technical detail to an appendix. State what is uncertain so the audience does not over-read it.
+
+Phân tích theo nhóm khách hàng | Cohort analysis
+Bảng giao dịch của tôi có: [cột mã khách, ngày, số tiền]. Hãy phân tích theo nhóm khách bắt đầu cùng tháng: tỷ lệ quay lại sau 1, 2, 3 tháng và doanh thu tích luỹ. Viết [SQL/pandas], vẽ bảng nhiệt, và hướng dẫn cách đọc. Cảnh báo nhóm quá nhỏ hoặc chưa đủ thời gian để so sánh.
+My transactions table has: [customer id, date, amount]. Analyze by cohorts of customers who started in the same month: retention after 1, 2 and 3 months and cumulative revenue. Write the [SQL/pandas], draw a heat map, and explain how to read it. Warn about cohorts too small or too young to compare.
+
+Tìm nguyên nhân chỉ số thay đổi | Explain a metric change
+Chỉ số [tên] đổi từ [giá trị] sang [giá trị] giữa [hai thời điểm]. Các chiều có thể tách: [vùng, kênh, sản phẩm, thiết bị]. Hãy lập trình tự kiểm tra: lỗi đo trước, rồi thay đổi cơ cấu, rồi thay đổi thật trong từng nhóm. Viết truy vấn cho từng bước và cách tính mỗi nhóm đóng góp bao nhiêu vào thay đổi.
+The metric [name] moved from [value] to [value] between [two dates]. Dimensions I can split by: [region, channel, product, device]. Give the order of checks: measurement errors first, then mix changes, then real changes within groups. Write the query for each step and how to compute each group's contribution to the change.
+
+Phản biện bản phân tích | Challenge an analysis
+Đây là bản phân tích của tôi: [dán]. Hãy đóng vai người đọc khó tính trong 10 phút trước cuộc họp: số nào không cộng khớp, so sánh nào không công bằng, kết luận nào đi xa hơn dữ liệu, câu hỏi đầu tiên sếp sẽ hỏi là gì. Chỉ nêu tối đa 5 điểm quan trọng nhất, kèm cách sửa.
+This is my analysis: [paste]. Act as a demanding reader 10 minutes before the meeting: which numbers do not add up, which comparison is unfair, which conclusion goes beyond the data, and what will the manager ask first? Give at most the 5 most important points, each with a fix.
+
+@ Kỹ thuật dữ liệu | Data engineering
+
+Thiết kế luồng dữ liệu nhỏ | Design a small data pipeline
+Tôi cần đưa dữ liệu từ [nguồn] vào [đích] mỗi [chu kỳ], khoảng [số] dòng. Hãy thiết kế luồng đơn giản nhất: lấy, kiểm tra, biến đổi, ghi. Chạy lại hai lần không được sinh dữ liệu trùng. Nêu cách phát hiện dữ liệu thiếu và ai được báo. Chỉ đề xuất công cụ nặng khi khối lượng thật sự cần.
+I need to move data from [source] to [destination] every [interval], about [number] rows. Design the simplest pipeline: extract, validate, transform, load. Running it twice must not create duplicates. Explain how to detect missing data and who is notified. Suggest heavy tools only if the volume truly needs them.
+
+Quy tắc kiểm tra chất lượng dữ liệu | Data quality rules
+Bảng [tên] có các cột: [liệt kê kèm ý nghĩa]. Hãy viết bộ quy tắc kiểm tra tự động: khoá duy nhất, không rỗng, khoảng giá trị, quan hệ giữa các cột, độ mới, số dòng bất thường. Mỗi quy tắc có mức cảnh báo hay chặn. Viết bằng [SQL/Python] và giải thích quy tắc nào bắt được lỗi nào từng xảy ra: [mô tả lỗi].
+The table [name] has columns: [list with meanings]. Write automatic checks: unique key, not null, value ranges, relations between columns, freshness, unusual row counts. Each rule either warns or blocks. Write them in [SQL/Python] and explain which rule would catch this past problem: [describe the problem].
+
+Tối ưu câu truy vấn chậm | Speed up a slow query
+Câu truy vấn này chạy mất [thời gian] trên bảng [số] dòng: [dán SQL]. Kết quả EXPLAIN: [dán]. Hãy đọc kế hoạch thực thi, chỉ ra bước tốn nhất và lý do. Đề xuất sửa câu truy vấn trước, rồi mới tới chỉ mục. Nói chỉ mục mới ảnh hưởng tốc độ ghi ra sao. Bảo đảm kết quả không đổi.
+This query takes [time] on a table with [number] rows: [paste SQL]. EXPLAIN output: [paste]. Read the plan, point to the costliest step and why. Suggest changes to the query first and indexes second. Say how a new index affects write speed. The results must stay the same.
+
+Gộp dữ liệu lệch tên | Match messy records
+Tôi có hai danh sách cùng nói về [khách hàng/sản phẩm/trường học] nhưng tên viết khác nhau: [dán vài dòng mỗi bên]. Hãy đề xuất cách ghép: chuẩn hoá chữ, bỏ dấu, so độ giống nhau, dùng thêm cột phụ. Viết code Python, chia kết quả thành chắc chắn, cần người xem, không khớp. Không tự gộp khi còn nghi ngờ.
+I have two lists about the same [customers/products/schools] with names written differently: [paste a few rows from each]. Suggest how to match them: normalize text, remove accents, compare similarity, use extra columns. Write Python code and split results into certain, needs review and no match. Never merge when in doubt.
+
+Lấy dữ liệu từ trang web đúng phép | Collect web data responsibly
+Tôi muốn lấy [loại dữ liệu] từ [trang web] để [mục đích]. Trước khi viết code, hãy kiểm tra cùng tôi: có API hoặc bộ dữ liệu công khai không, điều khoản và robots.txt cho phép gì, có dữ liệu cá nhân không. Nếu được phép, viết code Python có giới hạn tốc độ, lưu tạm và xử lý lỗi. Nếu không, đề xuất nguồn thay thế.
+I want to collect [type of data] from [website] for [purpose]. Before writing code, check with me: is there an API or public dataset, what do the terms and robots.txt allow, and is personal data involved? If allowed, write Python with rate limiting, caching and error handling. If not, suggest alternative sources.
+
+Ẩn danh dữ liệu | Anonymize a dataset
+Tôi cần chia sẻ bộ dữ liệu này cho [ai, mục đích]: [liệt kê cột]. Hãy đánh giá cột nào định danh trực tiếp, cột nào ghép lại có thể lộ người. Với mỗi cột đề xuất: xoá, băm, gom nhóm, làm tròn hoặc giữ. Nêu rủi ro còn lại sau khi xử lý và viết code Python. Nhắc tôi kiểm tra quy định về dữ liệu cá nhân.
+I need to share this dataset with [whom, purpose]: [list columns]. Assess which columns identify people directly and which could in combination. For each, recommend: delete, hash, group, round or keep. State the remaining risk and write the Python code. Remind me to check personal data regulations.
+
+Từ file Excel rối tới bảng sạch | From messy Excel to a clean table
+File Excel của tôi có: ô gộp, nhiều bảng trong một sheet, tiêu đề hai dòng, số lẫn chữ. Mô tả: [mô tả hoặc đính kèm]. Hãy thiết kế bảng sạch mỗi dòng một quan sát, rồi viết code pandas chuyển đổi. In ra số dòng trước và sau, tổng các cột số trước và sau để tôi chắc không mất dữ liệu.
+My Excel file has merged cells, several tables on one sheet, two-row headers and numbers mixed with text. Description: [describe or attach]. Design a clean table with one observation per row, then write the pandas code to convert it. Print row counts and numeric totals before and after so I know nothing was lost.
+
+Viết SQL bằng tiếng Việt thường ngày | Ask in plain words, get SQL
+Cấu trúc cơ sở dữ liệu: [dán tên bảng, cột, quan hệ]. Tôi sẽ hỏi bằng lời thường, bạn viết SQL cho [PostgreSQL/MySQL/BigQuery]. Trước mỗi câu lệnh, nói lại bạn hiểu câu hỏi thế nào, gồm cả định nghĩa dễ nhầm như "khách hoạt động". Chỉ viết câu lệnh đọc dữ liệu. Câu hỏi đầu tiên: [câu hỏi].
+Database schema: [paste tables, columns, relations]. I will ask in plain language and you write SQL for [PostgreSQL/MySQL/BigQuery]. Before each query, restate how you understood the question, including tricky definitions such as "active customer". Write read-only queries. First question: [question].
+
+Lịch sử thay đổi của dữ liệu | Track changes over time
+Bảng [khách hàng/sản phẩm/giá] của tôi chỉ giữ giá trị mới nhất nên mất lịch sử. Hãy so sánh 3 cách lưu lịch sử: chụp ảnh theo ngày, thêm dòng mới có thời gian hiệu lực, bảng nhật ký thay đổi. Chọn cách hợp với [nhu cầu truy vấn]. Viết cấu trúc bảng và câu truy vấn lấy giá trị tại một ngày bất kỳ.
+My [customer/product/price] table keeps only the latest value, so history is lost. Compare 3 ways to keep it: daily snapshots, new rows with validity dates, a change log. Choose the one that fits [query needs]. Write the table structure and a query that returns the value on any given date.
+
+Tài liệu cho một báo cáo tự động | Document an automated report
+Báo cáo [tên] được tạo bằng [mô tả luồng, dán SQL hoặc code]. Người làm ra nó sắp nghỉ. Hãy viết tài liệu một trang để người khác tiếp quản: báo cáo trả lời câu hỏi gì, dữ liệu từ đâu, chạy khi nào, định nghĩa chỉ số, lỗi hay gặp và cách sửa. Liệt kê câu hỏi tôi nên hỏi người đó trước khi họ đi.
+The report [name] is produced by [describe the flow, paste SQL or code]. Its author is leaving. Write a one-page handover: what question the report answers, data sources, schedule, metric definitions, common failures and fixes. List the questions I should ask the author before they go.
+
+@ Ứng dụng dùng LLM | LLM applications
+
+Chọn RAG, tinh chỉnh hay chỉ cần prompt | RAG, fine-tuning or just prompting
+Tôi muốn mô hình ngôn ngữ làm được: [mô tả]. Dữ liệu riêng: [loại, số lượng, hay thay đổi không]. Hãy giúp tôi chọn giữa viết prompt tốt hơn, đưa tài liệu vào ngữ cảnh, RAG và tinh chỉnh. Đi từ cách rẻ nhất. Với mỗi cách nói dấu hiệu nào cho thấy nó không đủ và phải lên cách sau.
+I want a language model to do: [describe]. My data: [type, amount, how often it changes]. Help me choose between better prompting, putting documents in the context, RAG and fine-tuning. Start from the cheapest. For each, say which sign shows it is not enough and I should move to the next.
+
+Thiết kế hệ thống RAG | Design a RAG system
+Thiết kế hệ thống hỏi đáp trên [số] tài liệu [loại, ngôn ngữ]. Trình bày: cách chia đoạn và lý do, thông tin kèm theo mỗi đoạn, tìm theo nghĩa kết hợp từ khoá, xếp hạng lại, cách trích nguồn, xử lý khi không tìm thấy. Bắt đầu với bản đơn giản chạy được trong 2 ngày, rồi nói cải tiến nào đáng làm tiếp và đo bằng gì.
+Design a question-answering system over [number] documents [type, language]. Cover: how to split them and why, metadata per chunk, semantic plus keyword search, reranking, citations, and what to do when nothing is found. Start with a simple version buildable in 2 days, then say which improvements come next and how to measure them.
+
+Tìm lỗi khi RAG trả lời sai | Debug wrong RAG answers
+Hệ thống RAG của tôi trả lời sai câu này: [câu hỏi]. Câu trả lời: [dán]. Các đoạn được lấy ra: [dán]. Đáp án đúng nằm ở: [vị trí]. Hãy xác định lỗi ở khâu nào: không tìm thấy đoạn đúng, tìm thấy nhưng xếp thấp, hay có đủ mà mô hình đọc sai. Đề xuất một thay đổi cho đúng khâu đó và cách kiểm tra lại.
+My RAG system answered this wrongly: [question]. Its answer: [paste]. Retrieved passages: [paste]. The right answer is in: [location]. Determine which stage failed: the right passage was not found, was ranked too low, or was present but misread. Suggest one change for that stage and how to recheck.
+
+Bộ câu hỏi chuẩn để đánh giá | Build a golden evaluation set
+Tôi có ứng dụng AI làm việc [mô tả]. Hãy giúp tạo bộ đánh giá chuẩn từ dữ liệu thật: cần bao nhiêu mẫu để bắt đầu, lấy mẫu thế nào cho đủ loại tình huống, ai viết đáp án, cách ghi các trường hợp có nhiều đáp án đúng. Cho khuôn bảng và điền thử 5 mẫu từ ví dụ này: [dán ví dụ].
+I have an AI application that [describe]. Help me build a golden evaluation set from real data: how many samples to start with, how to sample for variety, who writes the answers, and how to record cases with several correct answers. Give the table format and fill in 5 samples from this: [paste examples].
+
+Dùng AI chấm AI cho đúng cách | Use an AI judge properly
+Tôi muốn dùng một mô hình để chấm câu trả lời của mô hình khác cho việc [mô tả]. Hãy viết prompt giám khảo: tiêu chí cụ thể, yêu cầu nêu bằng chứng trước khi cho điểm, thang đạt hoặc không đạt. Sau đó hướng dẫn tôi so điểm của máy với điểm người trên [số] mẫu, và cảnh báo thiên lệch như thích câu dài.
+I want one model to grade another's answers for [describe the task]. Write the judge prompt: concrete criteria, evidence required before the score, a pass or fail scale. Then show me how to compare machine scores with human scores on [number] samples, and warn about biases such as favoring long answers.
+
+Trích thông tin có cấu trúc | Extract structured data at scale
+Tôi cần trích thông tin từ hàng nghìn [hoá đơn/email/hồ sơ] thành bảng. Các trường: [liệt kê]. Hãy viết prompt và cấu trúc JSON, xử lý trường thiếu, trường mâu thuẫn, nhiều giá trị. Thêm bước kiểm tra bằng code như tổng tiền phải khớp. Đề xuất ngưỡng chuyển cho người xem lại. Mẫu dữ liệu: [dán 2 mẫu đã che thông tin riêng].
+I need to extract data from thousands of [invoices/emails/records] into a table. Fields: [list]. Write the prompt and JSON structure, handling missing, conflicting and multiple values. Add checks in code, such as totals that must match. Suggest when to send items to a person. Sample data: [paste 2 samples with private details masked].
+
+Phân loại văn bản với nhãn rõ ràng | Classify text with clear labels
+Tôi cần phân loại [loại văn bản] vào các nhãn: [liệt kê nhãn]. Hãy viết định nghĩa cho từng nhãn, kèm một ví dụ đúng và một ví dụ dễ nhầm với nhãn khác. Đề xuất quy tắc khi văn bản thuộc hai nhãn và khi không thuộc nhãn nào. Phân loại thử các mẫu sau và nêu mẫu nào khó quyết định: [dán mẫu].
+I need to classify [type of text] into these labels: [list]. Write a definition for each with one correct example and one easily confused example. Suggest rules for text that fits two labels or none. Classify these samples and say which were hard to decide: [paste samples].
+
+Giảm chi phí và độ trễ | Cut cost and latency
+Ứng dụng của tôi gọi mô hình ngôn ngữ [số] lần mỗi ngày, mỗi lần khoảng [số] từ vào và [số] từ ra, phản hồi mất [giây]. Luồng xử lý: [mô tả]. Hãy tìm chỗ lãng phí: ngữ cảnh lặp lại, gọi thừa, dùng mô hình mạnh cho việc dễ, đầu ra dài quá. Xếp đề xuất theo mức tiết kiệm và nói cách đo chất lượng không giảm.
+My app calls a language model [number] times a day with about [number] words in and [number] words out, taking [seconds]. Flow: [describe]. Find waste: repeated context, unnecessary calls, a strong model on easy work, output that is too long. Rank suggestions by savings and say how to confirm quality has not dropped.
+
+Hàng rào an toàn cho chatbot | Guardrails for a chatbot
+Chatbot của tôi phục vụ [đối tượng] về [chủ đề]. Hãy lập danh sách tình huống phải xử lý riêng: hỏi ngoài phạm vi, xin lời khuyên y tế hoặc pháp lý, người dùng đang khủng hoảng, cố moi thông tin hệ thống, ngôn từ xúc phạm. Với mỗi tình huống: cách nhận ra, câu trả lời mẫu tử tế, khi nào chuyển cho người thật.
+My chatbot serves [audience] on [topic]. List the situations that need special handling: out-of-scope questions, medical or legal advice, a user in crisis, attempts to extract system details, abusive language. For each: how to recognize it, a kind sample reply, and when to hand over to a person.
+
+Theo dõi ứng dụng AI sau khi ra mắt | Monitor an AI app after launch
+Ứng dụng AI của tôi sắp có người dùng thật: [mô tả]. Hãy lập kế hoạch theo dõi: ghi nhật ký gì mà không xâm phạm riêng tư, 5 chỉ số xem hằng ngày, cách lấy mẫu đọc tay mỗi tuần, dấu hiệu chất lượng tụt dần, cách biến phản hồi xấu thành ca kiểm thử mới. Nêu ngưỡng để tắt tính năng.
+My AI app is about to have real users: [describe]. Create a monitoring plan: what to log without invading privacy, 5 daily metrics, how to sample and read conversations weekly, signs of slow quality decline, and how to turn bad feedback into new test cases. Give the threshold for switching the feature off.
+
+@ Huấn luyện và nghiên cứu | Training and research
+
+Gán nhãn dữ liệu nhất quán | Consistent data labelling
+Tôi cần [số] người gán nhãn cho dữ liệu [loại] với các nhãn [liệt kê]. Hãy viết hướng dẫn gán nhãn: định nghĩa, ví dụ đúng và sai, trường hợp biên, khi nào chọn "không chắc". Đề xuất cách đo độ đồng thuận giữa người gán, ngưỡng chấp nhận và cách xử lý bất đồng. Giữ hướng dẫn trong hai trang.
+I need [number] people to label [type] data with the labels [list]. Write the labelling guide: definitions, right and wrong examples, edge cases, when to choose "unsure". Suggest how to measure agreement between annotators, an acceptable threshold and how to resolve disagreements. Keep the guide within two pages.
+
+Viết phản hồi mẫu để huấn luyện AI | Write training examples as an AI trainer
+Tôi làm AI trainer và cần viết phản hồi mẫu cho câu hỏi: [câu hỏi của người dùng]. Quy định dự án: [dán]. Hãy phân tích người dùng thật sự cần gì, viết một phản hồi tốt, một phản hồi trông ổn nhưng có lỗi khó thấy, và giải thích sự khác nhau theo từng tiêu chí. Tôi sẽ tự viết lại bằng lời của mình.
+I work as an AI trainer and must write a model response to: [user question]. Project rules: [paste]. Analyze what the user really needs, write one good response, one that looks fine but hides a flaw, and explain the difference by criterion. I will rewrite it in my own words.
+
+So sánh hai câu trả lời AI | Compare two AI responses
+Câu hỏi: [dán]. Trả lời A: [dán]. Trả lời B: [dán]. Hãy so sánh theo: đúng sự thật, làm đúng yêu cầu, đầy đủ, rõ ràng, an toàn. Trích câu cụ thể làm bằng chứng. Kết luận A hơn, B hơn hay ngang nhau và mức chênh. Viết lời giải thích dưới 80 chữ như trong báo cáo chấm. Đừng để độ dài hay giọng tự tin đánh lừa.
+Question: [paste]. Response A: [paste]. Response B: [paste]. Compare them on factual accuracy, following instructions, completeness, clarity and safety. Quote specific sentences as evidence. Conclude A, B or tie and by how much. Write the justification in under 80 words as in a rating report. Do not be fooled by length or a confident tone.
+
+Xử lý dữ liệu mất cân bằng | Handle imbalanced data
+Bài toán phân loại của tôi có [số] mẫu lớp thường và [số] mẫu lớp hiếm. Bỏ sót lớp hiếm gây hậu quả [mô tả]. Hãy giải thích vì sao độ chính xác tổng gây hiểu lầm, chọn thước đo phù hợp, so sánh đổi trọng số, lấy mẫu lại và chỉnh ngưỡng. Viết code scikit-learn và cách chọn ngưỡng theo chi phí sai lầm.
+My classification problem has [number] common samples and [number] rare ones. Missing a rare case causes [describe]. Explain why overall accuracy misleads, choose suitable metrics, and compare class weights, resampling and threshold tuning. Write scikit-learn code and show how to pick a threshold from the cost of errors.
+
+Giải thích vì sao mô hình dự đoán vậy | Explain a model's prediction
+Mô hình [loại] của tôi dự đoán [kết quả] cho trường hợp [mô tả]. Người cần hiểu là [vai trò, không rành kỹ thuật]. Hãy chọn cách giải thích phù hợp như mức quan trọng đặc trưng hoặc SHAP, viết code, rồi viết lời giải thích 3 câu dễ hiểu. Nói rõ giải thích này cho biết điều gì và không chứng minh điều gì.
+My [type] model predicted [result] for this case: [describe]. The person who needs to understand is [role, non-technical]. Choose a suitable method such as feature importance or SHAP, write the code, then a 3-sentence plain explanation. State what this explanation shows and what it does not prove.
+
+Kiểm tra mô hình có thiên lệch | Test a model for bias
+Mô hình của tôi dùng để [mục đích], ảnh hưởng tới [nhóm người]. Dữ liệu có các cột: [liệt kê]. Hãy chỉ ra nguồn thiên lệch có thể có, nhóm nào nên so sánh, chỉ số công bằng nào hợp với bối cảnh và đánh đổi giữa chúng. Viết code so sánh theo nhóm. Nói khi nào không nên dùng mô hình cho việc này.
+My model is used for [purpose] and affects [groups of people]. The data has columns: [list]. Identify possible sources of bias, which groups to compare, which fairness metric fits the context and the trade-offs. Write code to compare groups. Say when a model should not be used for this at all.
+
+Ghi chép thí nghiệm học máy | Keep an ML experiment log
+Tôi chạy nhiều thí nghiệm mà không nhớ cái nào ra kết quả nào. Hãy thiết kế cách ghi chép tối giản: mỗi lần chạy lưu gì để người khác lặp lại được, cách đặt tên, bảng so sánh, kết luận rút ra sau mỗi lần. Viết đoạn code Python tự ghi vào file CSV. Nói khi nào nên chuyển sang MLflow hoặc công cụ tương tự.
+I run many experiments and forget which gave which result. Design a minimal log: what to save per run so others can reproduce it, naming, a comparison table, and the lesson after each run. Write Python that records automatically to a CSV file. Say when to move to MLflow or a similar tool.
+
+Tái hiện kết quả bài báo | Reproduce a paper
+Tôi muốn làm lại kết quả của bài báo: [tên, dán phần phương pháp và thí nghiệm]. Tài nguyên: [GPU, thời gian]. Hãy liệt kê mọi chi tiết cần có: dữ liệu, tiền xử lý, siêu tham số, cách đo. Đánh dấu chi tiết bài báo không nói rõ và đề xuất giá trị hợp lý. Lập kế hoạch từ bản thu nhỏ, kèm kết quả nào thì coi là đạt.
+I want to reproduce this paper: [title, paste method and experiments]. Resources: [GPU, time]. List every detail needed: data, preprocessing, hyperparameters, evaluation. Mark details the paper leaves out and suggest reasonable values. Plan starting from a small-scale version, with what result counts as success.
+
+Học sâu bằng cách tự viết lại | Learn deep learning by rebuilding it
+Tôi muốn hiểu [mạng nơ-ron/CNN/attention/transformer] bằng cách tự viết bằng NumPy. Hãy chia thành các bước nhỏ. Mỗi bước: giải thích một ý, cho khung hàm trống để tôi điền, một phép thử để biết đúng hay sai. Chỉ đưa lời giải khi tôi xin. Trình độ toán và Python của tôi: [mô tả].
+I want to understand [neural networks/CNN/attention/transformers] by writing them in NumPy. Break it into small steps. Each step: explain one idea, give an empty function for me to fill in, and a test to check it. Show solutions only when I ask. My math and Python level: [describe].
+
+Chọn và đọc bài báo đúng thứ tự | Choose papers and read in order
+Tôi muốn nắm chủ đề [chủ đề] trong [số] tuần, trình độ [mô tả]. Hãy đề xuất thứ tự đọc: bài tổng quan trước, bài nền tảng, bài gần đây. Với mỗi bài nói vì sao cần đọc và nên đọc phần nào. Bạn có thể nhớ sai tên hoặc năm, nên cho tôi từ khoá để tự tìm xác nhận. Kèm mẫu ghi chú một trang cho mỗi bài.
+I want to grasp [topic] in [number] weeks; my level is [describe]. Suggest a reading order: surveys first, then foundations, then recent work. For each, say why to read it and which sections. You may misremember titles or years, so give me search terms to confirm. Add a one-page note template per paper.
+
+@ AI trong đời thật | AI in the real world
+
+Đánh giá một ý tưởng dùng AI | Judge an AI idea
+Ý tưởng: dùng AI để [mô tả]. Hãy đánh giá thẳng: vấn đề có thật không, có cách không cần AI mà rẻ hơn không, dữ liệu có sẵn không, sai 5% thì ai chịu, người dùng có tin không. Cho điểm từng mục và kết luận nên làm, thử nhỏ, hay bỏ. Nếu thử nhỏ, mô tả bản thử làm được trong một tuần.
+Idea: use AI to [describe]. Judge it bluntly: is the problem real, is there a cheaper way without AI, is the data available, who suffers when it is wrong 5% of the time, will users trust it? Score each point and conclude: build, small trial, or drop. If a trial, describe one that takes a week.
+
+Nhận diện hình ảnh cho sản xuất nhỏ | Computer vision for a small factory
+Tôi muốn dùng camera để [phát hiện lỗi sản phẩm/đếm hàng/kiểm tra đồ bảo hộ]. Điều kiện: [ánh sáng, tốc độ, số loại lỗi]. Hãy tư vấn: chụp thế nào cho dễ nhận diện, cần bao nhiêu ảnh, thử mô hình có sẵn trước ra sao, sai số chấp nhận được, chạy tại chỗ hay trên mạng. Nhắc các vấn đề riêng tư nếu có người trong ảnh.
+I want to use a camera to [detect product defects/count items/check protective gear]. Conditions: [lighting, speed, defect types]. Advise me: how to shoot for easy recognition, how many images, how to try an existing model first, acceptable error, run on site or online. Mention privacy issues if people appear.
+
+Dự báo nhu cầu bán hàng | Forecast sales demand
+Tôi có dữ liệu bán hàng theo ngày trong [số] tháng của [số] sản phẩm. Cần dự báo [số] tuần tới để nhập hàng. Hãy bắt đầu bằng cách tính tay hoặc Excel đơn giản, rồi mới tới mô hình. Tính ảnh hưởng của lễ, khuyến mãi, hết hàng. Cho dự báo dạng khoảng thay vì một con số, và nói cách đổi thành số lượng nên nhập.
+I have [number] months of daily sales for [number] products and need a forecast for the next [number] weeks to plan stock. Start with a simple hand or Excel method before any model. Account for holidays, promotions and stockouts. Give a range and not a single number, and explain how to turn it into an order quantity.
+
+Chuyển giọng nói cuộc họp thành dữ liệu | Turn meeting audio into data
+Tôi có file ghi âm [cuộc họp/phỏng vấn] dài [phút], [số] người nói, tiếng [ngôn ngữ]. Hãy cho quy trình: công cụ chuyển chữ phù hợp, cách tách người nói, cách sửa tên riêng, trích quyết định và việc cần làm. Nêu độ tin cậy từng bước. Nhắc xin phép người được ghi âm và cách lưu file an toàn.
+I have a [meeting/interview] recording of [minutes], with [number] speakers in [language]. Give me a process: a suitable transcription tool, how to separate speakers, correct names, and extract decisions and tasks. State how reliable each step is. Remind me to get consent and store the file safely.
+
+Tính lợi ích của một dự án AI | Estimate the return of an AI project
+Dự án AI: [mô tả]. Hiện nay việc này tốn [giờ/người/tiền]. Hãy lập mô hình lợi ích đơn giản: chi phí làm, chi phí chạy hằng tháng, công sức kiểm tra, tỷ lệ dùng thật, thời gian hoàn vốn. Tính 3 kịch bản. Chỉ ra giả định mong manh nhất. Dùng số tôi đưa, số còn thiếu ghi [cần điền].
+AI project: [describe]. Today this costs [hours/people/money]. Build a simple benefit model: build cost, monthly running cost, checking effort, real adoption, payback time. Calculate 3 scenarios. Identify the most fragile assumption. Use my numbers and write [to fill in] for missing ones.
+
+Giải thích AI cho người lớn tuổi | Explain AI to an older relative
+Hãy giúp tôi giải thích AI cho [ông bà/bố mẹ] [tuổi], quen dùng [thiết bị]. Dùng lời thường, ví dụ trong nhà, không từ tiếng Anh. Nói AI giúp được gì ngay cho họ, 3 việc để thử hôm nay, và cách nhận ra cuộc gọi hay video giả mạo giọng nói người thân. Kèm một quy ước gia đình đơn giản để xác minh khi có người xin chuyển tiền.
+Help me explain AI to my [grandparents/parents], age [age], who are used to [device]. Use everyday words and examples from home. Say what AI can do for them now, 3 things to try today, and how to recognize fake calls or videos imitating a relative. Add a simple family rule for verifying anyone who asks for money.
+
+Viết chính sách dùng AI | Write an AI usage policy
+Tổ chức của tôi: [loại, quy mô, lĩnh vực]. Viết chính sách dùng AI dài một trang: việc được khuyến khích, việc cần duyệt, việc cấm, dữ liệu không được nhập, trách nhiệm kiểm tra kết quả, khi nào phải nói rõ là có dùng AI. Viết dễ hiểu, có ví dụ cho từng mục. Đánh dấu phần cần người phụ trách pháp lý xem lại.
+My organization: [type, size, field]. Write a one-page AI usage policy: what is encouraged, what needs approval, what is banned, data that must not be entered, who checks results, and when AI use must be disclosed. Keep it plain with an example per item. Mark the parts that need legal review.
+
+Chọn mô hình AI cho công việc | Pick an AI model for the job
+Việc cần làm: [mô tả]. Yêu cầu: [chất lượng, tốc độ, ngân sách, riêng tư, ngôn ngữ]. Hãy cho tôi cách tự chọn mô hình: tiêu chí loại nhanh, 10 đầu vào thử, bảng chấm mù để không bị tên tuổi ảnh hưởng. Đừng dựa vào trí nhớ về giá hay thứ hạng vì chúng thay đổi nhanh; chỉ cho tôi nơi kiểm tra thông tin chính thức.
+Task: [describe]. Requirements: [quality, speed, budget, privacy, language]. Show me how to choose a model myself: quick elimination criteria, 10 test inputs, a blind scoring sheet so brand names do not influence me. Do not rely on memory for prices or rankings because they change fast; point me to official sources.
+
+Chạy mô hình trên máy cá nhân | Run a model on my own computer
+Máy tôi có [CPU, RAM, card đồ hoạ, VRAM], hệ điều hành [tên]. Tôi muốn chạy mô hình ngôn ngữ tại máy để [mục đích]. Hãy ước lượng cỡ mô hình và mức lượng tử hoá vừa sức, giải thích cách tính bộ nhớ. Hướng dẫn cài công cụ phổ biến, cách kiểm tra tốc độ, và nói thật khi nào dùng dịch vụ trên mạng hợp lý hơn.
+My computer has [CPU, RAM, graphics card, VRAM] running [operating system]. I want to run a language model locally for [purpose]. Estimate the model size and quantization it can handle and explain the memory calculation. Guide me through a common tool and a speed check, and be honest about when an online service makes more sense.
+
+Dự án AI đầu tiên cho hồ sơ | A first AI portfolio project
+Tôi là [sinh viên năm, ngành], biết [kỹ năng], có [số] giờ mỗi tuần. Hãy đề xuất 3 dự án AI nhỏ giải quyết vấn đề có thật quanh tôi, dùng dữ liệu công khai hoặc tự thu thập, làm xong trong 4 tuần. Với mỗi dự án: người dùng là ai, mốc so sánh đơn giản, sản phẩm trưng bày được, điều nhà tuyển dụng học được về tôi.
+I am a [year, major] student who knows [skills] and has [number] hours a week. Suggest 3 small AI projects that solve real problems around me with public or self-collected data and finish in 4 weeks. For each: who uses it, a simple baseline, something I can show, and what a recruiter learns about me.

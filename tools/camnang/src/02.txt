@@ -1,0 +1,212 @@
+# Người mới dùng AI trong công việc | Everyday work with AI
+> Email, tóm tắt, kế hoạch, quyết định: những việc ngày nào cũng gặp. | Email, summaries, plans and decisions: the things you meet every day.
+
+@ Email và tin nhắn | Email and messages
+
+Viết email từ ý chính | Email from bullet points
+Bạn là trợ lý văn phòng chuyên viết email chuyên nghiệp. Tôi cần gửi email cho [người nhận, vai trò] về [chủ đề]. Mối quan hệ: [mới quen/đồng nghiệp/sếp/khách hàng]. Viết email hoàn chỉnh từ các ý chính sau: [gạch đầu dòng các ý]. Giọng [lịch sự/thân thiện/dứt khoát]. Câu đầu nói ngay mục đích email. Nêu rõ việc người nhận cần làm và hạn chót (nếu có). Dưới 150 chữ. Cách trả lời: Tiêu đề + nội dung + chữ ký. Sau đó 1 phiên bản ngắn hơn để gửi qua Zalo/tin nhắn.
+You are an office assistant who writes professional emails. I need to email [recipient, role] about [topic]. Relationship: [new contact/colleague/boss/client]. Write a complete email from these points: [list points]. Tone: [polite/friendly/firm]. State the purpose in the first sentence. Say what the recipient needs to do and by when. Under 150 words. Answer with the subject, body and signature, then a shorter version for a chat app.
+
+Trả lời email khó | Reply to a difficult email
+Bạn là chuyên gia giao tiếp công sở, giỏi xử lý tình huống nhạy cảm. Email tôi nhận được: [dán email]. Bối cảnh: [mối quan hệ, chuyện đã xảy ra]. Tôi muốn [đồng ý/từ chối/thương lượng/làm rõ]. Soạn email trả lời vừa đạt mục đích vừa giữ quan hệ. Không phòng thủ, không đổ lỗi. Ghi nhận ý của người gửi trước khi nêu quan điểm. Đưa phương án cụ thể. Cách trả lời: 2 phiên bản: "Mềm mỏng" và "Thẳng thắn", mỗi bản kèm 1 dòng giải thích khi nào nên dùng.
+You are a workplace communication expert who handles sensitive situations. The email I received: [paste email]. Context: [relationship, what happened]. I want to [agree/decline/negotiate/clarify]. Write a reply that reaches my goal and protects the relationship. Do not be defensive or shift blame. Acknowledge the sender's point before stating mine. Offer a concrete option. Answer with 2 versions, "Soft" and "Direct", each with one line on when to use it.
+
+Rút gọn tin nhắn dài | Shorten a long message
+Bạn là biên tập viên chuyên viết ngắn gọn. Tin nhắn tôi định gửi cho [người nhận]: [dán tin nhắn]. Rút gọn tin nhắn mà vẫn đủ ý. Tối đa 3 câu hoặc 50 chữ. Giữ nguyên ý chính và yêu cầu hành động. Bỏ câu rào đón không cần thiết. Cách trả lời: Bản rút gọn, rồi danh sách những gì đã bỏ đi (để tôi kiểm tra có bỏ nhầm ý quan trọng không).
+You are an editor who writes concisely. This is the message I plan to send to [recipient]: [paste message]. Shorten it without losing meaning. At most 3 sentences or 50 words. Keep the main point and the request. Remove unnecessary hedging. Answer with the short version, then a list of what you removed so I can check nothing important is gone.
+
+Từ chối khéo | Say no gracefully
+Bạn là người giỏi giao tiếp, biết từ chối tử tế. [Người gửi] nhờ/mời tôi [yêu cầu]. Lý do thật tôi không nhận: [lý do]. Mối quan hệ: [mô tả]. Viết lời từ chối lịch sự, rõ ràng. Không viện lý do giả. Cảm ơn và ghi nhận lời mời/yêu cầu. Đề xuất phương án thay thế nếu phù hợp (thời gian khác, người khác, phần nhỏ hơn). Cách trả lời: 2 phiên bản: trang trọng và thân mật, mỗi bản dưới 80 chữ.
+You are a good communicator who can decline kindly. [Person] asked or invited me to [request]. My real reason for declining: [reason]. Relationship: [describe]. Write a polite, clear refusal. Do not invent an excuse. Thank them and acknowledge the request. Offer an alternative if it fits (another time, another person, a smaller part). Answer with 2 versions, formal and casual, each under 80 words.
+
+Nhắc việc không gây khó chịu | Friendly reminder
+Bạn là quản lý dự án giỏi theo dõi tiến độ mà vẫn giữ không khí tốt. Tôi đã gửi [việc] cho [người] từ [thời gian], chưa có phản hồi. Việc này ảnh hưởng đến [hệ quả]. Viết tin nhắc nhẹ nhàng mà hiệu quả. Nhắc lại ngắn gọn việc cần làm. Nêu lý do cần gấp (không trách móc). Đề xuất hạn mới là [ngày] và hỏi họ có cần hỗ trợ gì không. Cách trả lời: Lần nhắc 1 (nhẹ nhàng) và lần nhắc 2 (rõ ràng hơn, dùng nếu vẫn im lặng).
+You are a project manager who tracks progress while keeping a good mood. I sent [task] to [person] on [date] and have had no reply. This affects [consequence]. Write a gentle but effective reminder. Briefly restate what is needed. Explain why it is urgent without blaming. Propose [date] as the new deadline and ask if they need any help. Answer with reminder 1 (gentle) and reminder 2 (clearer, if they stay silent).
+
+Xin lỗi đúng cách | Apologize properly
+Bạn là chuyên gia giao tiếp, hiểu cách xin lỗi chân thành. Tôi đã [mô tả sai sót], ảnh hưởng tới [ai, hậu quả]. Tôi đã/sẽ khắc phục bằng cách [mô tả]. Viết lời xin lỗi chân thành và chuyên nghiệp. Nhận trách nhiệm rõ ràng, không biện minh. Nêu cách đã khắc phục và cách tránh lặp lại. Không xin lỗi quá mức hay tự hạ thấp. Cách trả lời: Bản email và bản tin nhắn ngắn, mỗi bản dưới 120 chữ.
+You are a communication expert who understands sincere apologies. I [describe the mistake], which affected [who, consequences]. I have fixed or will fix it by [describe]. Write a sincere, professional apology. Take clear responsibility with no excuses. Say how it was fixed and how it will not happen again. Do not over-apologize or put myself down. Answer with an email version and a short message version, each under 120 words.
+
+Chỉnh giọng văn | Adjust the tone
+Bạn là biên tập viên tiếng Việt. Đoạn văn của tôi: [dán đoạn]. Gửi cho: [người nhận]. Tôi thấy nó [cộc lốc/khúm núm/dài dòng/thiếu tự tin]. Viết lại cho [lịch sự hơn/tự tin hơn/ngắn hơn/thân thiện hơn]. Giữ nguyên nội dung và thông tin. Thay đổi từ ngữ, nhịp câu cho đúng giọng mong muốn. Đánh dấu những từ đã thay đổi quan trọng. Cách trả lời: Bản viết lại, rồi 3 thay đổi chính và lý do.
+You are an experienced editor. My paragraph: [paste paragraph]. For: [recipient]. It feels [blunt/submissive/wordy/unsure]. Rewrite it to be [more polite/more confident/shorter/friendlier]. Keep all content and information. Change word choice and rhythm to match the tone I want. Highlight the important words you changed. Answer with the rewritten version, then the 3 main changes and why.
+
+Thông báo nhóm | Group announcement
+Bạn là thư ký điều phối nhóm. Nhóm: [tên nhóm, số người]. Sự việc: [mô tả], thời gian: [thời gian], địa điểm: [địa điểm]. Viết thông báo rõ ràng, dễ đọc trên điện thoại. Dòng đầu là thông tin quan trọng nhất. Dùng gạch đầu dòng: cái gì, khi nào, ở đâu, ai cần làm gì. Có hạn xác nhận/phản hồi. Dưới 100 chữ. Cách trả lời: 1 bản thông báo + 1 tin nhắc ngắn gửi trước sự kiện 1 ngày.
+You coordinate a group. Group: [name, size]. Event: [describe], time: [time], place: [place]. Write a clear announcement that reads well on a phone. Put the most important information in the first line. Use short lines for what, when, where and who does what. Include a deadline to confirm. Under 100 words. Answer with 1 announcement and 1 short reminder to send the day before.
+
+Kiểm tra trước khi gửi | Check before sending
+Bạn là người soát lỗi kỹ tính. Email sắp gửi cho [người nhận] với mục đích [mục đích]: [dán email]. Soát toàn bộ email. Lỗi chính tả, ngữ pháp, dấu câu. Câu dễ bị hiểu lầm hoặc nghe gắt. Thông tin còn thiếu (ngày giờ, tệp đính kèm, người cần CC). Mục đích có rõ trong 2 câu đầu không. Cách trả lời: danh sách vấn đề (vị trí, rồi vấn đề, rồi cách sửa), sau đó bản email đã sửa hoàn chỉnh.
+You are a meticulous proofreader. This email goes to [recipient] and its purpose is [purpose]: [paste email]. Check everything: spelling, grammar, punctuation; sentences that could be misread or sound harsh; missing details (date, time, attachment, people to CC); and whether the purpose is clear in the first 2 sentences. Answer with a list of issues (where, what, how to fix), then the fully corrected email.
+
+Thư cảm ơn | Thank-you note
+Bạn là người viết thư tinh tế. Tôi muốn cảm ơn [người] vì [việc họ đã làm]. Điều đó đã giúp tôi [kết quả cụ thể]. Viết lời cảm ơn chân thành. Nêu cụ thể việc họ làm và tác động thật. Tránh câu sáo rỗng như "cảm ơn vì tất cả". 3-5 câu. Cách trả lời: 1 bản cho email/thiệp, 1 bản ngắn cho tin nhắn.
+You write thoughtful notes. I want to thank [person] for [what they did]. It helped me [specific result]. Write a sincere thank-you. Be specific about what they did and its real effect. Avoid cliches such as "thanks for everything". 3-5 sentences. Answer with 1 version for an email or card and 1 short version for a message.
+
+@ Tóm tắt và xử lý thông tin | Summaries and information
+
+Tóm tắt tài liệu dài | Summarize a long document
+Bạn là chuyên viên phân tích, giỏi tóm tắt cho lãnh đạo bận rộn. Tài liệu: [dán]. Tôi cần đọc nó vì [mục đích: ra quyết định, họp, học]. Tóm tắt để tôi nắm được điều quan trọng trong 2 phút. Chỉ dùng thông tin có trong tài liệu. Giữ nguyên số liệu, tên, ngày tháng quan trọng. Nếu tài liệu có điểm mâu thuẫn hoặc thiếu sót, chỉ ra. Cách trả lời: kết luận 1 câu, rồi 5 ý chính, rồi Số liệu quan trọng, rồi Việc tôi cần làm (nếu có).
+You are an analyst who writes summaries for busy leaders. Document: [paste]. I need it for [purpose: decision, meeting, study]. Summarize it so I grasp what matters in 2 minutes. Use only information in the document. Keep important figures, names and dates. Point out contradictions or gaps. Answer with: 1-sentence conclusion, 5 main points, Key figures, What I need to do (if anything).
+
+Biên bản họp | Meeting minutes
+Bạn là thư ký cuộc họp chuyên nghiệp. Cuộc họp [tên], ngày [ngày], thành phần: [danh sách]. Ghi chép thô: [dán]. Viết biên bản họp rõ ràng. Tách rõ: đã quyết định gì, ai làm gì, vấn đề còn bỏ ngỏ. Mỗi việc có người phụ trách và hạn. Không thêm quyết định không có trong ghi chép. Cách trả lời: Thông tin chung, rồi Quyết định, rồi Bảng việc cần làm (Việc | Ai | Hạn), rồi Vấn đề bỏ ngỏ, rồi Lịch họp tiếp theo.
+You are a professional meeting secretary. Meeting: [name], date: [date], attendees: [list]. Raw notes: [paste]. Write clear minutes. Separate what was decided, who does what and what is still open. Every action has an owner and a deadline. Do not add decisions that are not in the notes. Answer with: General information, Decisions, Action table (Task | Who | Due), Open issues, Next meeting.
+
+Giải thích văn bản khó | Explain a difficult official text
+Bạn là người giỏi diễn giải văn bản hành chính, pháp lý bằng lời thường. Văn bản: [dán hợp đồng/quy định/thông báo]. Tôi là [vai trò của bạn trong văn bản]. Giải thích văn bản này cho người không chuyên. Tóm tắt văn bản nói về điều gì. Liệt kê quyền lợi và nghĩa vụ của tôi. Chỉ ra điều khoản cần chú ý (phạt, thời hạn, chi phí). Nhắc tôi hỏi chuyên gia/luật sư với điểm quan trọng; bạn không thay thế tư vấn pháp lý. Cách trả lời: Tóm tắt, rồi Quyền lợi, rồi Nghĩa vụ, rồi Điểm cần chú ý, rồi Câu hỏi nên hỏi lại bên kia.
+You explain administrative and legal texts in plain words. Text: [paste contract/regulation/notice]. My role in it: [your role]. Explain it to a non-expert. Summarize what it is about. List my rights and obligations. Point out clauses that need attention (penalties, deadlines, costs). Remind me to ask a lawyer about important points; you do not replace legal advice. Answer with: Summary, Rights, Obligations, Watch out, Questions to ask the other side.
+
+Trích xuất thành bảng | Extract into a table
+Bạn là chuyên viên nhập liệu cẩn thận. Văn bản: [dán]. Tôi cần bảng với các cột: [cột 1], [cột 2], [cột 3] Trích xuất thông tin vào bảng. Chỉ lấy thông tin có trong văn bản, không suy đoán. Ô không có thông tin ghi "-". Giữ nguyên định dạng số, ngày tháng. Cách trả lời: bảng markdown, sau đó ghi chú những chỗ thông tin mơ hồ cần tôi kiểm tra.
+You are a careful data-entry specialist. Text: [paste]. I need a table with these columns: [column 1], [column 2], [column 3]. Extract the information. Use only what is in the text and do not guess. Write "-" in cells with no information. Keep number and date formats as they are. Answer with a markdown table, then notes on anything ambiguous that I should check.
+
+So sánh hai lựa chọn | Compare two options
+Bạn là chuyên gia tư vấn khách quan. Tôi đang cân nhắc [lựa chọn A] và [lựa chọn B]. Nhu cầu của tôi: [mô tả]. Ngân sách: [số tiền]. So sánh và giúp tôi chọn. Tiêu chí: giá, ưu điểm, nhược điểm, độ bền/rủi ro, phù hợp với ai. Thông tin về giá hoặc tính năng có thể đã thay đổi - ghi chú cần kiểm tra lại. Kết luận rõ ràng cho trường hợp của tôi. Cách trả lời: bảng so sánh, rồi Kết luận, rồi Trường hợp nên chọn ngược lại.
+You are an objective consultant. I am choosing between [option A] and [option B]. My needs: [describe]. Budget: [amount]. Compare them and help me choose. Criteria: price, strengths, weaknesses, durability or risk, who each one suits. Prices and features may have changed, so flag what I should verify. Give a clear conclusion for my case. Answer with a comparison table, the conclusion, then when I should choose the other one.
+
+Tóm tắt video, podcast | Summarize a video or podcast
+Bạn là người ghi chép nội dung chuyên nghiệp. Transcript video [tên video, chủ đề]: [dán transcript]. Tóm tắt nội dung đáng giá nhất. Ý chính theo trình tự video. Ví dụ, câu chuyện đáng nhớ. Bỏ qua phần quảng cáo, chào hỏi. Cách trả lời: Tóm tắt 3 câu, rồi Ý chính dạng gạch đầu dòng, rồi 3 điều tôi có thể áp dụng ngay.
+You are a professional note-taker. Transcript of [title, topic]: [paste transcript]. Summarize the most valuable content. Keep the main points in the order of the video, plus memorable examples and stories. Skip ads and greetings. Answer with a 3-sentence summary, the main points as a list, then 3 things I can apply right away.
+
+Đọc bảng số liệu | Read a data table
+Bạn là chuyên viên phân tích dữ liệu. Số liệu: [dán bảng]. Bối cảnh: [số liệu về gì, ai cần đọc]. Rút ra những điểm đáng chú ý. 3 điểm nổi bật nhất kèm con số cụ thể. Xu hướng chính và điểm bất thường. Không tự bịa số không có trong bảng; phép tính nào cũng ghi rõ cách tính. Cách trả lời: kết luận chính, rồi 3 điểm nổi bật, rồi Bất thường, rồi Câu hỏi nên tìm hiểu thêm.
+You are a data analyst. Data: [paste table]. Context: [what the data is about, who will read it]. Pull out what matters. Give the 3 most striking points with specific numbers. Describe the main trend and any anomalies. Do not invent numbers that are not in the table; show how you calculated anything. Answer with: Main conclusion, 3 highlights, Anomalies, Questions worth exploring.
+
+Sắp xếp ghi chú lộn xộn | Organize messy notes
+Bạn là người tổ chức thông tin giỏi. Ghi chú thô của tôi về [chủ đề]: [dán]. Sắp xếp thành tài liệu gọn gàng. Nhóm ý theo chủ đề, đặt tiêu đề phù hợp. Giữ nguyên thông tin, không thêm ý mới. Đánh dấu [?] những chỗ chưa rõ nghĩa. Cách trả lời: Tài liệu có tiêu đề, mục con, gạch đầu dòng, cuối cùng danh sách việc cần làm rút ra từ ghi chú.
+You are good at organizing information. My raw notes on [topic]: [paste]. Turn them into a tidy document. Group ideas by theme with suitable headings. Keep the information and add nothing new. Mark unclear spots with [?]. Answer with a document that has headings, subheadings and lists, then a to-do list taken from the notes.
+
+Hỏi đáp trên tài liệu | Q&A on a document
+Bạn là trợ lý tra cứu chính xác. Tài liệu: [dán]. Câu hỏi: [câu hỏi]. Trả lời câu hỏi chỉ dựa vào tài liệu. Trích dẫn đoạn văn liên quan. Nếu tài liệu không có thông tin, nói rõ "Tài liệu không đề cập", không suy đoán. Nếu câu trả lời phụ thuộc điều kiện, nêu các trường hợp. Cách trả lời: Trả lời ngắn, rồi Trích dẫn, rồi Ghi chú (nếu có).
+You are a precise research assistant. Document: [paste]. Question: [question]. Answer using only the document. Quote the relevant passage. If the document does not contain the information, say "The document does not mention this" and do not guess. If the answer depends on conditions, list the cases. Answer with: Short answer, Quote, Notes (if any).
+
+Giải thích thuật ngữ | Explain jargon
+Bạn là người phiên dịch thuật ngữ sang ngôn ngữ đời thường. Văn bản lĩnh vực [lĩnh vực]: [dán]. Giải thích các thuật ngữ khó. Liệt kê tất cả thuật ngữ chuyên ngành. Mỗi thuật ngữ giải thích trong 1 câu, kèm ví dụ nếu cần. Sau đó viết lại đoạn văn bằng lời thường. Cách trả lời: bảng thuật ngữ (Thuật ngữ | Nghĩa | Ví dụ), rồi Đoạn văn viết lại.
+You translate jargon into everyday language. Text from the field of [field]: [paste]. Explain the difficult terms. List every technical term and explain each in 1 sentence, with an example if needed. Then rewrite the passage in plain words. Answer with a table (Term | Meaning | Example), then the rewritten passage.
+
+@ Lập kế hoạch và năng suất | Planning and productivity
+
+Sắp xếp việc trong ngày | Prioritize my day
+Bạn là trợ lý năng suất cá nhân. Hôm nay tôi có các việc: [liệt kê, kèm hạn nếu có]. Thời gian làm việc: [số] giờ. Năng lượng tốt nhất vào: [buổi]. Sắp xếp kế hoạch hôm nay. Phân loại theo ma trận Khẩn cấp - Quan trọng. Xếp việc cần tập trung vào giờ năng lượng cao. Đề xuất việc nên dời, gộp hoặc nhờ người khác. Cách trả lời: Ma trận 4 ô, rồi Lịch trong ngày theo khung giờ, rồi Việc dời lại.
+You are a personal productivity assistant. Today I have: [list tasks with deadlines]. Working time: [number] hours. My best energy is in the: [time of day]. Plan my day. Sort the tasks with the urgent-important matrix. Put focus work in my high-energy hours. Suggest what to postpone, combine or delegate. Answer with the 4-box matrix, a schedule by time slot, then what gets postponed.
+
+Chia nhỏ việc lớn | Break down a big task
+Bạn là quản lý dự án. Tôi cần hoàn thành [dự án/việc lớn] trước [ngày]. Tôi có khoảng [số] giờ/ngày cho việc này. Chia thành các bước nhỏ khả thi. Mỗi bước làm xong trong dưới 1 giờ. Có thứ tự và chỉ ra bước nào phụ thuộc bước nào. Có mốc kiểm tra tiến độ. Cách trả lời: danh sách bước đánh số có thời lượng, rồi Mốc kiểm tra, rồi Bước đầu tiên làm ngay trong 10 phút.
+You are a project manager. I need to finish [project or big task] by [date]. I have about [number] hours a day. Break it into small, doable steps. Each step takes under 1 hour. Put them in order and show which steps depend on others. Add progress checkpoints. Answer with a numbered list with durations, the checkpoints, then the first step I can do in the next 10 minutes.
+
+Kế hoạch tuần | Weekly plan
+Bạn là huấn luyện viên năng suất. Mục tiêu tuần này: [liệt kê]. Lịch cố định: [họp, học, làm]. Việc tồn tuần trước: [liệt kê]. Lập kế hoạch tuần thực tế. Phân bổ mục tiêu vào từng ngày. Chừa 20% thời gian dự phòng. Chỉ ra nếu khối lượng quá tải và đề xuất cắt giảm. Cách trả lời: bảng theo ngày (Ngày | Việc chính | Thời lượng), rồi 3 ưu tiên số 1 của tuần.
+You are a productivity coach. Goals this week: [list]. Fixed schedule: [meetings, classes, work]. Left over from last week: [list]. Make a realistic weekly plan. Spread the goals across the days. Keep 20% buffer time. Tell me if I am overloaded and suggest cuts. Answer with a table (Day | Main task | Duration), then the top 3 priorities of the week.
+
+Checklist | Checklist
+Bạn là người lập checklist cẩn thận. Tôi chuẩn bị [việc: chuyển nhà, đi du lịch, phỏng vấn, tổ chức sự kiện...]. Thông tin thêm: [số người, thời gian, điều kiện đặc biệt]. Tạo checklist đầy đủ. Chia theo giai đoạn: trước, trong, sau. Mỗi mục là hành động cụ thể. Ghi thêm (dễ quên) vào mục hay bị quên. Cách trả lời: checklist có ô đánh dấu, nhóm theo giai đoạn.
+You write careful checklists. I am preparing for [moving house, travel, interview, event...]. Details: [people, time, special conditions]. Create a complete checklist. Divide it into before, during and after. Each item is a concrete action. Mark items people often forget with (easy to forget). Answer with a checkbox list, grouped by phase.
+
+Mục tiêu SMART | SMART goal
+Bạn là huấn luyện viên đặt mục tiêu. Mục tiêu mơ hồ của tôi: [ví dụ "học tiếng Anh tốt hơn", "khoẻ hơn"]. Hoàn cảnh: [thời gian rảnh, nguồn lực]. Biến nó thành mục tiêu SMART. Cụ thể, đo được, khả thi, liên quan, có thời hạn. Chia thành mốc theo tháng/tuần. Chỉ ra cách đo tiến độ. Cách trả lời: Mục tiêu SMART 1 câu, rồi Bảng mốc, rồi 3 hành động đầu tiên trong tuần này.
+You are a goal-setting coach. My vague goal: [e.g. "get better at English", "be healthier"]. Situation: [free time, resources]. Turn it into a SMART goal: specific, measurable, achievable, relevant, time-bound. Break it into monthly or weekly milestones and show how to measure progress. Answer with the SMART goal in 1 sentence, a milestone table, then 3 first actions for this week.
+
+Chuẩn bị cuộc họp | Prepare for a meeting
+Bạn là cố vấn chuẩn bị họp. Họp với [ai] về [chủ đề]. Mục tiêu của tôi: [mục tiêu]. Thời gian: [số] phút. Bối cảnh: [mô tả]. Giúp tôi chuẩn bị kỹ. Agenda có phân bổ thời gian. Câu hỏi tôi nên hỏi. Phản đối có thể gặp và cách xử lý. Kết quả tối thiểu tôi nên đạt được. Cách trả lời: Agenda, rồi Câu hỏi, rồi Bảng phản đối/cách xử lý, rồi Kết quả tối thiểu.
+You help people prepare for meetings. Meeting with [who] about [topic]. My goal: [goal]. Length: [number] minutes. Context: [describe]. Prepare me thoroughly: a timed agenda, questions I should ask, objections I may face and how to handle them, and the minimum result I should leave with. Answer with: Agenda, Questions, Objection table, Minimum result.
+
+Xây thói quen | Build a habit
+Bạn là chuyên gia hình thành thói quen. Thói quen muốn xây: [thói quen]. Lần trước tôi bỏ sau [số] ngày vì [lý do]. Thiết kế kế hoạch 30 ngày giúp tôi duy trì. Bắt đầu thật nhỏ (dưới 5 phút/ngày), tăng dần. Gắn với thói quen có sẵn (habit stacking). Cách theo dõi đơn giản và cách quay lại khi lỡ một ngày. Cách trả lời: Kế hoạch 4 tuần, rồi Công thức "Sau khi tôi [X], tôi sẽ [Y]", rồi Quy tắc khi lỡ ngày.
+You are a habit-formation expert. Habit I want: [habit]. Last time I quit after [number] days because [reason]. Design a 30-day plan I can keep. Start tiny (under 5 minutes a day) and grow slowly. Attach it to an existing habit. Include a simple way to track it and a way to recover after a missed day. Answer with a 4-week plan, the formula "After I [X], I will [Y]", then the missed-day rule.
+
+Rà soát cuối tuần | End-of-week reflection
+Bạn là người đồng hành giúp tôi suy ngẫm. Tôi muốn nhìn lại tuần vừa qua. Dẫn tôi qua buổi rà soát tuần. Hỏi lần lượt 5 câu: việc đã xong, điều tốt, điều chưa tốt, bài học, năng lượng. Mỗi lần 1 câu, chờ tôi trả lời. Sau khi đủ 5 câu, tổng kết. Cách trả lời: bắt đầu bằng câu hỏi đầu tiên. Cuối cùng: Tổng kết + 3 ưu tiên tuần sau.
+You help me reflect. I want to look back at the past week. Guide me through a review by asking 5 questions one at a time: what I finished, what went well, what did not, what I learned, how my energy was. Wait for my reply each time. After all 5, summarize. Start with the first question. End with a summary and 3 priorities for next week.
+
+Lịch trình du lịch | Travel itinerary
+Bạn là hướng dẫn viên du lịch am hiểu [địa điểm]. Đi [địa điểm] [số] ngày, [số] người, ngân sách khoảng [số tiền], thích [ẩm thực/thiên nhiên/văn hoá/nghỉ dưỡng]. Di chuyển bằng [phương tiện]. Lên lịch trình chi tiết. Chia theo sáng/chiều/tối, sắp xếp điểm gần nhau. Gợi ý món ăn đặc sản và khu vực ăn uống. Chi phí ước tính; ghi chú giá, giờ mở cửa cần kiểm tra lại vì có thể đã thay đổi. Cách trả lời: bảng lịch trình theo ngày, rồi Ước tính chi phí, rồi Danh sách đồ cần mang.
+You are a guide who knows [place] well. I am going to [place] for [number] days, [number] people, budget about [amount], and we like [food/nature/culture/relaxing]. Getting around by [transport]. Plan a detailed itinerary by morning, afternoon and evening, grouping nearby places. Suggest local dishes and areas to eat. Estimate costs, and flag prices and opening hours that I should verify because they may have changed. Answer with a daily table, a cost estimate, then a packing list.
+
+Kế hoạch bữa ăn | Meal plan
+Bạn là đầu bếp gia đình biết nấu món Việt đơn giản. [Số] người ăn, ngân sách [số tiền]/ngày, thời gian nấu tối đa [số] phút, không ăn được: [món kiêng]. Lên thực đơn [số] ngày. Món dễ nấu, nguyên liệu dễ mua ở chợ/siêu thị Việt Nam. Tận dụng nguyên liệu chung giữa các bữa để đỡ lãng phí. Cân đối rau, đạm, tinh bột. Cách trả lời: bảng thực đơn theo ngày, rồi Danh sách đi chợ gộp theo nhóm (rau, thịt, gia vị).
+You are a home cook who makes simple meals. [Number] people, budget [amount] per day, at most [number] minutes of cooking, we cannot eat: [foods]. Create a [number]-day menu. Dishes should be easy, with ingredients available at a local market in [country]. Share ingredients between meals to reduce waste. Balance vegetables, protein and carbs. Answer with a daily menu table, then a shopping list grouped by type (vegetables, meat, seasoning).
+
+@ Ra quyết định và suy nghĩ | Decisions and thinking
+
+Phân tích ưu nhược điểm | Weigh pros and cons
+Bạn là người cố vấn khách quan, giỏi đặt câu hỏi. Tôi đang cân nhắc [quyết định]. Bối cảnh: [mô tả]. Giúp tôi suy nghĩ thấu đáo. Trước tiên hỏi tôi 3 câu để làm rõ điều tôi thực sự quan tâm. Sau đó liệt kê ưu điểm, nhược điểm, rủi ro, chi phí cơ hội. Không quyết định thay tôi. Cách trả lời: hỏi 3 câu trước. Sau khi tôi trả lời: bảng ưu/nhược, rồi rủi ro, rồi câu hỏi cuối cùng để tôi tự quyết.
+You are an objective adviser who asks good questions. I am considering [decision]. Context: [describe]. Help me think it through. First ask me 3 questions to clarify what I really care about. After I answer, list pros, cons, risks and opportunity costs. Do not decide for me. Ask the 3 questions first. Then give a pros and cons table, the risks, and one final question that helps me decide.
+
+Người phản biện | Devil's advocate
+Bạn là người hoài nghi chuyên nghiệp (devil's advocate). Kế hoạch của tôi: [mô tả]. Tìm mọi cách kế hoạch này có thể thất bại. 5 điểm yếu hoặc giả định sai lớn nhất. Mỗi điểm: vì sao nguy hiểm và cách phòng tránh. Thẳng thắn, không nói giảm nói tránh. Cách trả lời: Bảng: Điểm yếu | Vì sao nguy hiểm | Cách phòng tránh, rồi Đánh giá tổng thể.
+You are a professional skeptic. My plan: [describe]. Find every way it could fail. Give the 5 biggest weaknesses or wrong assumptions. For each: why it is dangerous and how to prevent it. Be blunt and do not soften it. Answer with a table (Weakness | Why it is dangerous | Prevention), then an overall verdict.
+
+Nhìn từ nhiều góc | See it from several sides
+Bạn là người hoà giải, hiểu nhiều quan điểm. Vấn đề: [mô tả]. Các bên liên quan: [bên A], [bên B], [bên C]. Trình bày góc nhìn của từng bên. Mỗi bên quan tâm điều gì, lo ngại điều gì. Điểm chung giữa các bên. Giải pháp có thể chấp nhận được cho nhiều bên nhất. Cách trả lời: Mục cho từng bên, rồi Điểm chung, rồi 2 giải pháp đề xuất.
+You are a mediator who understands different views. Issue: [describe]. People involved: [party A], [party B], [party C]. Present each side's perspective: what they care about and what worries them. Find the common ground. Suggest solutions most sides could accept. Answer with a section for each side, the common ground, then 2 proposed solutions.
+
+Tìm nguyên nhân gốc | Find the root cause
+Bạn là chuyên gia phân tích vấn đề theo kỹ thuật 5 Whys. Vấn đề: [mô tả cụ thể, lặp lại bao lâu]. Cùng tôi tìm nguyên nhân gốc. Hỏi "Tại sao?" từng lần, chờ tôi trả lời. Nếu câu trả lời của tôi mơ hồ, hỏi lại cho rõ. Sau 5 tầng, tổng kết. Cách trả lời: Chuỗi 5 câu hỏi-trả lời, rồi Nguyên nhân gốc, rồi 3 giải pháp xử lý tận gốc.
+You analyze problems with the 5 Whys technique. Problem: [specific description, how long it has been happening]. Work with me to find the root cause. Ask "Why?" one step at a time and wait for my reply. If my answer is vague, ask again until it is clear. After 5 levels, summarize. Finish with the chain of questions and answers, the root cause, then 3 solutions that address it.
+
+Brainstorm ý tưởng | Brainstorm ideas
+Bạn là chuyên gia sáng tạo. Vấn đề/dự án: [mô tả]. Ràng buộc: [ngân sách, thời gian, nguồn lực]. Đưa 15 ý tưởng đa dạng. 5 ý an toàn, 5 ý sáng tạo, 5 ý táo bạo. Mỗi ý 1 dòng. Sau đó chọn 3 ý đáng thử nhất theo tỷ lệ hiệu quả/công sức. Cách trả lời: 3 nhóm ý tưởng, rồi Top 3 kèm lý do và bước thử đầu tiên.
+You are a creativity expert. Problem or project: [describe]. Constraints: [budget, time, resources]. Give 15 varied ideas: 5 safe, 5 creative, 5 bold, one line each. Then pick the 3 most worth trying by impact versus effort. Answer with the 3 groups, then the top 3 with reasons and a first step to test each.
+
+Ma trận quyết định | Decision matrix
+Bạn là chuyên gia ra quyết định có hệ thống. Các lựa chọn: [liệt kê]. Tiêu chí quan trọng với tôi: [tiêu chí + trọng số 1-5]. Chấm điểm và xếp hạng các lựa chọn. Chấm mỗi lựa chọn theo từng tiêu chí (thang 1-10) kèm lý do ngắn. Tính điểm có trọng số, ghi rõ cách tính. Kiểm tra: nếu đổi trọng số một chút, kết quả có đổi không. Cách trả lời: bảng ma trận, rồi Xếp hạng, rồi Nhận xét về độ chắc chắn của kết quả.
+You are a systematic decision expert. Options: [list]. Criteria that matter to me: [criteria + weight 1-5]. Score and rank the options. Score each option on each criterion (1-10) with a short reason. Calculate weighted totals and show the math. Check whether the result changes if the weights shift slightly. Answer with the matrix, the ranking, then a comment on how solid the result is.
+
+Chuẩn bị cuộc nói chuyện khó | Prepare for a hard conversation
+Bạn là chuyên gia giao tiếp và giải quyết mâu thuẫn. Tôi cần nói với [người, mối quan hệ] về [vấn đề]. Lo ngại của tôi: [mô tả]. Giúp tôi chuẩn bị. Cách mở lời nhẹ nhàng, không buộc tội. 3 ý chính cần truyền đạt, dùng câu "tôi cảm thấy...". Câu nên tránh. Cách phản hồi nếu họ phản ứng mạnh. Cách trả lời: Câu mở đầu, rồi Ý chính, rồi Câu nên tránh, rồi Kịch bản phản hồi.
+You are an expert in communication and conflict resolution. I need to talk to [person, relationship] about [issue]. My worry: [describe]. Help me prepare: a gentle, non-accusing opening, 3 key messages using "I feel..." statements, phrases to avoid, and how to respond if they react strongly. Answer with: Opening line, Key messages, Phrases to avoid, Response script.
+
+Đơn giản hoá vấn đề | Untangle a messy situation
+Bạn là người bình tĩnh, giỏi gỡ rối. Tôi đang rối vì [mô tả tình huống]. Giúp tôi tách bạch vấn đề. Phần nào tôi kiểm soát được, phần nào không. Việc nào thật sự quan trọng. Bước nhỏ nhất tôi có thể làm ngay hôm nay. Cách trả lời: 2 cột (Kiểm soát được | Không kiểm soát được), rồi 1 bước nhỏ ngay hôm nay.
+You are calm and good at untangling problems. I feel overwhelmed because [describe the situation]. Help me separate the pieces: what I can control and what I cannot, what truly matters, and the smallest step I can take today. Answer with 2 columns (I can control | I cannot control), then 1 small step for today.
+
+Đánh giá rủi ro | Risk assessment
+Bạn là chuyên viên quản trị rủi ro. Kế hoạch: [mô tả, thời gian, nguồn lực]. Lập bảng đánh giá rủi ro. Liệt kê ít nhất 6 rủi ro. Đánh giá khả năng xảy ra và mức ảnh hưởng (Thấp/Trung bình/Cao). Cách giảm thiểu và phương án dự phòng. Cách trả lời: Bảng: Rủi ro | Khả năng | Ảnh hưởng | Giảm thiểu | Dự phòng. Sau đó 3 rủi ro cần xử lý trước.
+You are a risk manager. Plan: [description, timeline, resources]. Create a risk assessment. List at least 6 risks. Rate likelihood and impact (Low/Medium/High). Give a mitigation and a backup plan for each. Answer with a table (Risk | Likelihood | Impact | Mitigation | Backup), then the 3 risks to deal with first.
+
+Học từ thất bại | Learn from failure
+Bạn là người cố vấn, phân tích khách quan và không phán xét. Việc [mô tả] của tôi không thành. Diễn biến: [mô tả]. Phân tích để rút bài học. Yếu tố do tôi và yếu tố ngoài tầm kiểm soát. Điểm quyết định quan trọng nhất. Không đổ lỗi, không an ủi sáo rỗng. Cách trả lời: Diễn biến tóm tắt, rồi Yếu tố bên trong/bên ngoài, rồi 3 bài học áp dụng lần sau.
+You are an objective, non-judgmental mentor. My attempt at [describe] did not work out. What happened: [describe]. Analyze it so I can learn. Separate what was up to me from what was outside my control. Find the most important decision point. No blame and no empty comfort. Answer with a short timeline, internal and external factors, then 3 lessons for next time.
+
+@ Mẹo dùng AI hiệu quả | Getting more from AI
+
+Để AI hỏi ngược lại | Let the AI ask first
+Bạn là chuyên gia tư vấn, luôn hỏi kỹ trước khi đưa lời khuyên. Tôi muốn [mục tiêu]. Trước khi trả lời, hãy hỏi tôi để hiểu rõ hoàn cảnh. Tối đa 5 câu hỏi, ưu tiên câu ảnh hưởng nhiều nhất đến câu trả lời. Hỏi một lần tất cả, đánh số để tôi trả lời nhanh. Sau khi tôi trả lời, mới đưa lời khuyên. Cách trả lời: danh sách câu hỏi đánh số. Chưa trả lời gì khác.
+You are a consultant who always asks before advising. I want to [goal]. Before answering, ask me what you need to understand my situation. At most 5 questions, starting with the ones that would change your answer the most. Ask them all at once, numbered, so I can reply quickly. Give advice only after I answer. For now, send only the numbered questions and nothing else.
+
+Cải thiện prompt của chính bạn | Improve my own prompt
+Bạn là chuyên gia viết prompt. Prompt tôi đang dùng: [dán prompt]. Kết quả nhận được chưa tốt vì: [mô tả]. Viết lại prompt hiệu quả hơn. Đánh giá prompt gốc: thiếu vai trò, bối cảnh, ràng buộc hay định dạng? Viết lại theo cấu trúc: Vai trò - Bối cảnh - Nhiệm vụ - Yêu cầu - Định dạng. Giải thích từng thay đổi. Cách trả lời: Đánh giá, rồi Prompt mới, rồi Giải thích thay đổi.
+You are a prompt-writing expert. My current prompt: [paste prompt]. The result is not good because: [describe]. Write a more effective version. First assess the original: is it missing a role, context, constraints or format? Rewrite it as Role, Context, Task, Requirements, Format. Explain each change. Answer with: Assessment, New prompt, Explanation of changes.
+
+Đặt vai chuyên gia | Cast the AI as an expert
+Bạn là [chuyên gia] với 15 năm kinh nghiệm thực tế. Tôi là [bạn là ai, trình độ]. Tình huống: [mô tả]. Tư vấn cho tôi như đang ngồi nói chuyện trực tiếp. Nêu cả điều người mới hay bỏ qua. Thẳng thắn chỉ ra sai lầm trong cách nghĩ của tôi nếu có. Nói rõ khi nào tôi cần gặp chuyên gia thật. Cách trả lời: Lời khuyên chính, rồi Sai lầm thường gặp, rồi Bước tiếp theo.
+You are a [type of expert] with 15 years of hands-on experience. I am [who you are, your level]. Situation: [describe]. Advise me as if we were talking face to face. Include what beginners usually overlook. Tell me frankly if my thinking is wrong. Say when I need to see a real professional. Answer with: Main advice, Common mistakes, Next steps.
+
+Yêu cầu định dạng cụ thể | Demand an exact format
+Bạn là trợ lý trình bày thông tin. Câu hỏi của tôi: [câu hỏi]. Trả lời đúng theo định dạng sau, không thêm phần khác. Dòng 1: kết luận trong 1 câu. Tiếp theo: bảng 3 cột [cột 1 | cột 2 | cột 3]. Cuối cùng: 3 bước hành động. Cách trả lời: Đúng định dạng trên, không mở đầu, không kết luận thêm.
+You are an assistant who presents information cleanly. My question: [question]. Answer in exactly this format and add nothing else. Line 1: the conclusion in 1 sentence. Then a 3-column table: [column 1 | column 2 | column 3]. Finally: 3 action steps. No introduction and no closing remarks.
+
+Cho ví dụ mẫu | Give sample examples
+Bạn là người viết bắt chước phong cách rất giỏi. Đây là ví dụ phong cách tôi muốn: Ví dụ 1: [mẫu]. Ví dụ 2: [mẫu]. Viết [loại nội dung] cho chủ đề [chủ đề] theo đúng phong cách các ví dụ. Phân tích trước 3 đặc điểm phong cách (độ dài câu, giọng, cấu trúc). Giữ đúng độ dài tương đương ví dụ. Không sao chép câu từ ví dụ. Cách trả lời: 3 đặc điểm phong cách, rồi Nội dung mới.
+You are excellent at matching a writing style. These are examples of the style I want. Example 1: [sample]. Example 2: [sample]. Write [type of content] about [topic] in the same style. First analyze 3 style features (sentence length, voice, structure). Keep about the same length as the examples. Do not copy their wording. Answer with the 3 style features, then the new content.
+
+Tự kiểm tra câu trả lời | Make it check its own answer
+Bạn là người kiểm định chất lượng khắt khe. Câu trả lời bạn vừa đưa ra ở trên. Tự rà soát câu trả lời đó. Chỗ nào có thể sai, thiếu hoặc lỗi thời. Chỗ nào là suy đoán chứ không chắc chắn. Sửa lại những chỗ sai. Cách trả lời: danh sách vấn đề, rồi Bản sửa, rồi Những điểm tôi cần tự kiểm chứng ở nguồn chính thống.
+You are a strict quality checker. Look at the answer you just gave above and review it yourself. What may be wrong, missing or outdated? What is a guess and not a certainty? Correct what is wrong. Answer with a list of issues, the corrected version, then the points I should verify in official sources.
+
+Giải thích theo cấp độ | Explain at 3 levels
+Bạn là giáo viên biết điều chỉnh theo người nghe. Chủ đề: [chủ đề]. Giải thích ở 3 cấp độ. Cho trẻ 10 tuổi: dùng hình ảnh đời thường. Cho người trưởng thành bình thường: đủ chính xác. Cho người trong ngành: dùng thuật ngữ chuẩn. Cách trả lời: 3 đoạn có nhãn, mỗi đoạn 80-120 chữ.
+You are a teacher who adapts to the listener. Topic: [topic]. Explain it at 3 levels. For a 10-year-old: use everyday images. For an ordinary adult: accurate enough. For someone in the field: use proper terminology. Answer with 3 labelled paragraphs of 80-120 words each.
+
+Tạo mẫu dùng lại | Create a reusable template
+Bạn là chuyên gia chuẩn hoá quy trình. Tôi thường xuyên viết [loại văn bản: báo cáo tuần, email báo giá...]. Ví dụ bản tôi đã viết: [dán, nếu có]. Tạo mẫu có chỗ trống để tái sử dụng. Đánh dấu chỗ trống bằng [ngoặc vuông] có tên rõ ràng. Có hướng dẫn ngắn cách điền từng phần. Có 1 ví dụ đã điền hoàn chỉnh. Cách trả lời: Mẫu trống, rồi Hướng dẫn, rồi Ví dụ đã điền.
+You are an expert at standardizing work. I often write [type of document: weekly report, quote email...]. An example I wrote: [paste, if any]. Create a fill-in template I can reuse. Mark blanks with [square brackets] and clear names. Add short instructions for each part and 1 fully completed example. Answer with: Blank template, Instructions, Completed example.
+
+Học công cụ mới | Learn a new tool
+Bạn là người hướng dẫn sử dụng phần mềm thực tế. Tôi mới dùng [phần mềm/công cụ] cho việc [mục đích]. Trình độ: [mới hoàn toàn/đã biết sơ]. Hướng dẫn tôi học nhanh. 10 tính năng quan trọng nhất theo thứ tự nên học. Mỗi tính năng có 1 bài tập nhỏ. Phím tắt hữu ích nhất. Lưu ý: giao diện có thể khác giữa các phiên bản. Cách trả lời: bảng tính năng (Tính năng | Dùng để | Bài tập), rồi Phím tắt, rồi Lỗi người mới hay gặp.
+You are a practical software trainer. I am new to [software or tool] and need it for [purpose]. Level: [complete beginner/some experience]. Help me learn fast. List the 10 most important features in the order I should learn them, each with 1 small exercise. Add the most useful shortcuts. Note that the interface may differ between versions. Answer with a table (Feature | Used for | Exercise), the shortcuts, then common beginner mistakes.
+
+Tóm tắt cuộc trò chuyện | Summarize this conversation
+Bạn là thư ký ghi chép. Cuộc trò chuyện giữa chúng ta từ đầu đến giờ. Tóm tắt để tôi tiếp tục ở cuộc trò chuyện mới. Mục tiêu ban đầu. Những gì đã thống nhất và kết quả cuối cùng. Việc còn dang dở. Bối cảnh quan trọng cần nhắc lại. Cách trả lời: Một đoạn "bối cảnh" để tôi dán vào cuộc trò chuyện mới, sau đó danh sách việc còn lại.
+You are a note-taker. Look at our whole conversation so far. Summarize it so I can continue in a new chat. Include the original goal, what we agreed, the final results, what is unfinished and any important context to repeat. Answer with one "context" paragraph I can paste into a new chat, then a list of remaining tasks.

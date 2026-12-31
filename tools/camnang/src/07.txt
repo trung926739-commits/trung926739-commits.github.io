@@ -1,0 +1,212 @@
+# Điện tử, viễn thông và phần cứng | Electronics, telecom and hardware
+> Cho sinh viên và kỹ sư: học lý thuyết có trực giác, làm mạch, đo đạc, mạng và 5G. | For students and engineers: theory with intuition, circuits, measurement, networks and 5G.
+
+@ Học lý thuyết cho hiểu | Theory with intuition
+
+Trực giác về biến đổi Fourier | Intuition for the Fourier transform
+Tôi biết công thức biến đổi Fourier nhưng không thấy nó có nghĩa gì. Hãy giải thích bằng âm thanh: vì sao một tín hiệu bất kỳ tách được thành các sóng sin. Đi từ chuỗi Fourier sang biến đổi Fourier rồi DFT, mỗi bước nói điều gì thay đổi. Viết đoạn Python 20 dòng với tín hiệu [tín hiệu] để tôi vẽ phổ và tự đổi tần số.
+I know the Fourier transform formula but it means nothing to me. Explain it with sound: why any signal can be split into sine waves. Go from Fourier series to the Fourier transform to the DFT, saying what changes at each step. Write 20 lines of Python with the signal [signal] so I can plot its spectrum and change frequencies myself.
+
+Lấy mẫu và chồng phổ | Sampling and aliasing
+Giải thích định lý lấy mẫu cho tín hiệu có tần số cao nhất [tần số]. Cho tôi thấy bằng số điều xảy ra khi lấy mẫu ở [tần số lấy mẫu], tần số giả xuất hiện ở đâu và vì sao. Nêu vai trò của bộ lọc chống chồng phổ trước ADC. Kết thúc bằng 3 bài tập tính nhanh, chưa cho đáp án.
+Explain the sampling theorem for a signal whose highest frequency is [frequency]. Show with numbers what happens when it is sampled at [sampling rate], where the false frequency appears and why. Describe the role of the anti-aliasing filter before the ADC. End with 3 quick calculation exercises, without answers.
+
+Phân tích mạch theo từng bước | Analyze a circuit step by step
+Mạch của tôi: [mô tả linh kiện, giá trị, cách nối]. Cần tìm: [đại lượng]. Hãy chọn phương pháp phù hợp nhất giữa điện thế nút, dòng mắt lưới, Thevenin và chồng chất, nói vì sao. Viết hệ phương trình, giải từng bước có đơn vị, rồi kiểm tra bằng cân bằng công suất. Nếu mô tả mạch thiếu, hỏi lại trước khi giải.
+My circuit: [describe components, values, connections]. Find: [quantity]. Choose the best method among node voltage, mesh current, Thevenin and superposition, and say why. Write the equations, solve step by step with units, then check with a power balance. If the description is incomplete, ask before solving.
+
+Transistor làm việc ở vùng nào | Which region is the transistor in
+Mạch transistor [BJT/MOSFET] của tôi có thông số: [điện áp, điện trở, beta hoặc Vth]. Hãy xác định vùng làm việc bằng cách giả sử rồi kiểm tra lại giả sử. Tính điểm làm việc, nói biên độ tín hiệu tối đa trước khi méo. Giải thích bằng lời vì sao mỗi vùng dùng cho mục đích khác nhau: khuếch đại hay đóng cắt.
+My [BJT/MOSFET] circuit has these values: [voltages, resistors, beta or Vth]. Determine the operating region by assuming one and then verifying the assumption. Calculate the operating point and the largest signal swing before distortion. Explain in words why each region suits a different purpose: amplifying or switching.
+
+Bộ lọc số FIR và IIR | FIR and IIR filters
+Tôi cần lọc tín hiệu [mô tả] lấy mẫu ở [tần số], giữ dải [dải tần], bỏ [dải tần]. So sánh FIR và IIR cho trường hợp này theo pha, khối lượng tính, độ ổn định. Chọn một loại, đề xuất bậc và cửa sổ hoặc kiểu thiết kế. Viết code SciPy thiết kế, vẽ đáp ứng tần số và thử trên tín hiệu mẫu.
+I need to filter a signal [describe] sampled at [rate], keeping [band] and removing [band]. Compare FIR and IIR for this case on phase, computation and stability. Choose one and suggest the order and window or design type. Write SciPy code that designs it, plots the frequency response and tests it on a sample signal.
+
+Điều chế số qua biểu đồ chòm sao | Digital modulation through constellations
+Giải thích BPSK, QPSK, 16QAM và 64QAM bằng biểu đồ chòm sao vẽ bằng chữ hoặc bảng toạ độ. Vì sao điểm càng dày thì tốc độ càng cao nhưng dễ lỗi hơn. Liên hệ với việc điện thoại đổi kiểu điều chế khi sóng yếu. Cho bảng số bit mỗi ký hiệu và 3 câu hỏi kiểm tra ở mức [năm học].
+Explain BPSK, QPSK, 16QAM and 64QAM using constellation diagrams drawn in text or as coordinate tables. Why do denser points give higher speed but more errors? Connect this to phones changing modulation when the signal is weak. Give a table of bits per symbol and 3 check questions at [year] level.
+
+Trường điện từ không còn trừu tượng | Make electromagnetics concrete
+Tôi đang học trường điện từ và kẹt ở [phương trình hoặc khái niệm]. Hãy giải thích ý nghĩa vật lý trước: mỗi vế nói điều gì về thực tế. Dùng ví dụ anten, cuộn dây hoặc lò vi sóng. Sau đó mới viết toán và làm một bài mẫu số cụ thể. Chỉ ra lỗi sinh viên hay mắc khi chọn mặt hoặc đường tích phân.
+I am studying electromagnetics and stuck on [equation or concept]. Explain the physical meaning first: what each side says about reality. Use an antenna, a coil or a microwave oven as an example. Only then write the math and work one numeric example. Point out common student errors in choosing the surface or path of integration.
+
+Xác suất trong truyền thông | Probability for communications
+Tôi yếu xác suất nhưng cần hiểu nhiễu, tỷ lệ lỗi bit và dung lượng kênh. Hãy chọn đúng những phần xác suất cần cho các chủ đề đó, dạy theo thứ tự, mỗi phần một ví dụ về truyền tin. Trình độ hiện tại: [mô tả]. Bỏ những gì chưa cần. Cuối mỗi phần có một bài tập nhỏ để tôi làm trước khi học tiếp.
+I am weak in probability but need to understand noise, bit error rate and channel capacity. Pick only the probability topics those require, teach them in order, each with an example from data transmission. My current level: [describe]. Skip what is not needed yet. End each part with a small exercise I must do before continuing.
+
+Đọc đồ thị trong giáo trình | Read a graph from the textbook
+Tôi gửi kèm một đồ thị về [chủ đề]. Hãy giúp tôi đọc: hai trục là gì, thang tuyến tính hay logarit, mỗi đường biểu diễn điều gì, điểm nào quan trọng, vì sao đường cong có hình như vậy. Sau đó hỏi tôi 3 câu buộc tôi lấy số từ đồ thị. Nếu ảnh mờ chỗ nào thì nói rõ, đừng đoán số.
+I am attaching a graph about [topic]. Help me read it: what the axes are, whether the scale is linear or logarithmic, what each line represents, which points matter, and why the curve has that shape. Then ask me 3 questions that make me take values from it. If part of the image is unclear, say so and do not guess numbers.
+
+Ôn thi môn mạch hoặc tín hiệu | Revise for a circuits or signals exam
+Tôi thi môn [Lý thuyết mạch/Tín hiệu và hệ thống/Điện tử số] sau [số] ngày. Đề cương: [dán đề cương]. Hãy xếp các dạng bài theo khả năng ra thi và mức dễ lấy điểm. Với mỗi dạng cho quy trình giải 4-5 bước để nhớ, lỗi hay mất điểm, và 1 bài luyện. Lập lịch ôn theo ngày, buổi cuối làm đề thử.
+My [Circuit Theory/Signals and Systems/Digital Electronics] exam is in [number] days. Syllabus: [paste]. Rank problem types by how likely they are and how easily they earn marks. For each, give a 4-5 step method to remember, the usual lost marks, and 1 practice problem. Build a daily schedule with a mock exam in the last session.
+
+@ Thiết kế và làm mạch | Design and build circuits
+
+Chọn linh kiện theo yêu cầu | Choose components for a requirement
+Tôi cần [loại linh kiện: MOSFET, op-amp, cảm biến, ổn áp] cho mạch: [điện áp, dòng, tần số, môi trường, ngân sách]. Liệt kê thông số quan trọng nhất phải xem trong datasheet, ngưỡng tối thiểu kèm hệ số an toàn, và thông số dễ bị bỏ qua. Gợi ý vài họ linh kiện phổ biến, nhắc tôi kiểm tra datasheet và tình trạng hàng.
+I need a [component type: MOSFET, op-amp, sensor, regulator] for this circuit: [voltage, current, frequency, environment, budget]. List the most important datasheet parameters, minimum values with a safety margin, and the parameter people overlook. Suggest a few common part families and remind me to verify the datasheet and availability.
+
+Đọc datasheet lấy đúng thông tin | Extract what matters from a datasheet
+Đây là phần datasheet của [mã linh kiện]: [dán hoặc đính kèm]. Tôi dùng nó để [mục đích]. Hãy rút ra: giới hạn tuyệt đối không được vượt, điều kiện làm việc khuyến nghị, sơ đồ chân, mạch ứng dụng tối thiểu, linh kiện phụ bắt buộc. Ghi trang hoặc bảng nguồn cho mỗi số. Không có trong tài liệu thì nói không có.
+This is part of the datasheet for [part number]: [paste or attach]. I use it for [purpose]. Extract the absolute maximum ratings, recommended operating conditions, pinout, minimal application circuit and required external parts. Cite the page or table for every number. If something is not in the document, say so.
+
+Thiết kế nguồn cho mạch | Design a power supply
+Mạch của tôi cần [điện áp] và [dòng tối đa], nguồn vào là [pin/adapter/USB]. So sánh ổn áp tuyến tính và nguồn xung theo hiệu suất, nhiệt, nhiễu, giá. Tính công suất toả nhiệt của từng cách. Chọn một, liệt kê linh kiện kèm giá trị tụ và cuộn cảm, và lưu ý bảo vệ ngược cực, quá dòng.
+My circuit needs [voltage] at up to [maximum current] from [battery/adapter/USB]. Compare a linear regulator and a switching supply on efficiency, heat, noise and price. Calculate the heat dissipated by each. Choose one, list the parts with capacitor and inductor values, and cover reverse polarity and overcurrent protection.
+
+Tính thời lượng pin | Estimate battery life
+Thiết bị dùng pin [loại, dung lượng]. Các chế độ: [ngủ, đo, gửi dữ liệu] với dòng và thời gian mỗi chu kỳ: [số liệu]. Hãy tính dòng trung bình và thời lượng pin, viết rõ công thức. Tính thêm tự xả và mất mát ở ổn áp. Chỉ ra phần tốn nhất và 4 cách giảm, ước lượng mỗi cách kéo dài được bao nhiêu.
+A device runs on a [type, capacity] battery. Modes: [sleep, measure, transmit] with current and time per cycle: [values]. Calculate the average current and battery life, showing the formula. Include self-discharge and regulator losses. Identify the biggest consumer and 4 ways to reduce it, with an estimate of the gain from each.
+
+Soi sơ đồ nguyên lý trước khi làm PCB | Review a schematic before PCB
+Đây là sơ đồ nguyên lý của tôi: [mô tả hoặc đính kèm ảnh]. Hãy rà như kỹ sư đi trước: thiếu tụ lọc, chân thả nổi, điện trở kéo, mức điện áp giao tiếp không khớp, bảo vệ đầu vào, chân nạp chương trình, điểm đo thử. Xếp theo mức nguy hiểm. Mỗi lỗi nói hậu quả và cách sửa. Chỗ nhìn không rõ thì hỏi.
+This is my schematic: [describe or attach an image]. Review it like a senior engineer: missing decoupling capacitors, floating pins, pull resistors, mismatched logic levels, input protection, programming header, test points. Order by danger. For each issue, give the consequence and the fix. Ask about anything unclear.
+
+Bố trí PCB cho người mới | PCB layout for beginners
+Tôi sắp vẽ PCB [số lớp] cho mạch [mô tả], có phần [nguồn xung/RF/analog/USB]. Hãy cho thứ tự đặt linh kiện, quy tắc đi dây quan trọng nhất cho từng phần, cách làm mặt đất, độ rộng đường mạch theo dòng [dòng]. Giải thích lý do vật lý của mỗi quy tắc. Kèm danh sách kiểm tra trước khi gửi nhà máy.
+I am about to lay out a [number]-layer PCB for [describe circuit] with a [switching supply/RF/analog/USB] section. Give the placement order, the most important routing rules per section, how to handle ground, and trace width for [current]. Explain the physical reason for each rule. Add a checklist before sending it to the factory.
+
+Mạch không chạy, tìm lỗi thế nào | My circuit does not work
+Mạch [mô tả] không hoạt động. Triệu chứng: [mô tả]. Dụng cụ tôi có: [đồng hồ, máy hiện sóng...]. Hãy hướng dẫn tìm lỗi theo thứ tự: nguồn, đất, xung nhịp, tín hiệu, phần mềm. Mỗi bước nói đo ở đâu, giá trị mong đợi, và nếu sai thì nghĩa là gì. Mỗi lần chỉ đưa một phép đo rồi chờ kết quả của tôi.
+My circuit [describe] does not work. Symptoms: [describe]. Tools I have: [multimeter, oscilloscope...]. Guide me in order: power, ground, clock, signals, software. For each step, say where to measure, the expected value, and what a wrong value means. Give one measurement at a time and wait for my result.
+
+Danh sách linh kiện và chi phí | Bill of materials and cost
+Từ thiết kế này: [mô tả hoặc dán danh sách linh kiện], hãy lập bảng BOM: ký hiệu, giá trị, kiểu chân, số lượng, linh kiện thay thế, ghi chú. Gom giá trị gần nhau để giảm số loại. Chỉ ra linh kiện khó mua hoặc dễ bị hàng giả. Để cột giá trống cho tôi điền và thêm công thức tổng cho [số] mạch.
+From this design: [describe or paste the parts list], build a BOM table: reference, value, package, quantity, substitute, notes. Merge near-equal values to reduce part types. Point out parts that are hard to source or often counterfeit. Leave the price column blank for me and add a formula for the total of [number] boards.
+
+Mô phỏng mạch trước khi hàn | Simulate before soldering
+Tôi muốn mô phỏng mạch này bằng [LTspice/ngspice/Falstad]: [mô tả mạch]. Hãy viết netlist hoặc hướng dẫn dựng mạch, chọn loại phân tích phù hợp, nói đồ thị nào cần xem và kết quả đúng trông ra sao. Cảnh báo điểm mà mô phỏng khác thực tế, như linh kiện lý tưởng hoặc điện trở dây dẫn.
+I want to simulate this circuit in [LTspice/ngspice/Falstad]: [describe]. Write the netlist or the steps to build it, choose the right analysis type, and tell me which plots to look at and what correct results look like. Warn me where simulation differs from reality, such as ideal parts or wire resistance.
+
+An toàn khi làm việc với điện | Electrical safety check
+Tôi sắp làm việc với [điện lưới/pin lithium/tụ điện áp cao/hàn mạch] cho dự án [mô tả]. Hãy liệt kê nguy hiểm thật sự, dụng cụ bảo hộ, thứ tự ngắt và kiểm tra điện, điều tuyệt đối không làm, và cách xử lý khi có sự cố. Nói thẳng phần nào người chưa có kinh nghiệm không nên tự làm.
+I am about to work with [mains voltage/lithium batteries/high-voltage capacitors/soldering] for this project: [describe]. List the real hazards, protective gear, the order for disconnecting and checking for voltage, what never to do, and how to respond to an accident. Say frankly which parts a beginner should not do alone.
+
+@ Nhúng và IoT | Embedded and IoT
+
+Chọn vi điều khiển cho dự án | Choose a microcontroller
+Dự án: [mô tả]. Yêu cầu: [số chân, tốc độ, kết nối, pin, giá, thời gian]. Kinh nghiệm: [đã dùng gì]. So sánh 3 lựa chọn trong số ESP32, STM32, Arduino, RP2040, nRF52 theo yêu cầu này. Nói lựa chọn nào nhanh có sản phẩm nhất và lựa chọn nào dễ lên quy mô. Nhắc tôi kiểm tra phiên bản chip cụ thể.
+Project: [describe]. Requirements: [pins, speed, connectivity, battery, price, time]. Experience: [what you have used]. Compare 3 options among ESP32, STM32, Arduino, RP2040 and nRF52 for these needs. Say which gets a working product fastest and which scales best. Remind me to check the exact chip version.
+
+Thay delay bằng máy trạng thái | Replace delays with a state machine
+Code vi điều khiển của tôi dùng delay nên bị đứng: [dán code]. Hãy viết lại bằng máy trạng thái không chặn, dùng bộ đếm thời gian. Vẽ bảng trạng thái trước: trạng thái, điều kiện chuyển, hành động. Giữ nguyên chức năng. Giải thích cho người mới vì sao cách này cho phép làm nhiều việc cùng lúc.
+My microcontroller code uses delay and freezes: [paste code]. Rewrite it as a non-blocking state machine using a timer. First draw the state table: state, transition condition, action. Keep the behavior the same. Explain to a beginner why this lets the chip do several things at once.
+
+Giao tiếp I2C, SPI, UART bị lỗi | Debug I2C, SPI or UART
+Tôi nối [vi điều khiển] với [linh kiện] qua [I2C/SPI/UART] nhưng [triệu chứng]. Cách đấu: [mô tả]. Code khởi tạo: [dán]. Liệt kê nguyên nhân theo khả năng: địa chỉ, điện trở kéo, mức điện áp, tốc độ, chế độ xung, chéo TX RX. Mỗi nguyên nhân cho một phép thử nhanh. Viết code quét hoặc thử tối thiểu.
+I connected [microcontroller] to [device] over [I2C/SPI/UART] but [symptom]. Wiring: [describe]. Setup code: [paste]. List causes by likelihood: address, pull-ups, voltage levels, speed, clock mode, swapped TX and RX. Give one quick test for each. Write a minimal scan or test program.
+
+Gửi dữ liệu cảm biến qua MQTT | Send sensor data over MQTT
+Viết chương trình cho [ESP32/loại khác] đọc [cảm biến] và gửi qua MQTT mỗi [thời gian]. Đặt cấu trúc topic hợp lý, dữ liệu dạng JSON có mốc thời gian, tự kết nối lại khi mất Wi-Fi, giữ tạm dữ liệu khi mất mạng, dùng kết nối có mã hoá. Không ghi mật khẩu trong code. Kèm cách xem dữ liệu để thử.
+Write a program for [ESP32/other] that reads [sensor] and publishes over MQTT every [interval]. Use a sensible topic structure, JSON payloads with timestamps, automatic Wi-Fi reconnection, a buffer for offline periods, and an encrypted connection. Do not hard-code passwords. Include how to view the data for testing.
+
+Hiệu chỉnh cảm biến | Calibrate a sensor
+Cảm biến [loại] của tôi cho số liệu lệch so với thực tế. Dữ liệu đo so với chuẩn: [dán các cặp giá trị]. Hãy xác định sai số do lệch gốc, sai hệ số hay phi tuyến. Tính công thức hiệu chỉnh, cho thấy sai số trước và sau. Đề xuất cách lọc nhiễu phù hợp và nói cần đo thêm ở điểm nào.
+My [type] sensor gives readings that differ from reality. Measured against reference: [paste value pairs]. Determine whether the error is offset, gain or nonlinearity. Compute a calibration formula and show the error before and after. Suggest suitable noise filtering and say where more measurements are needed.
+
+Cập nhật firmware từ xa | Over-the-air firmware updates
+Thiết kế cơ chế cập nhật firmware từ xa cho [số] thiết bị [loại] đặt tại [môi trường]. Bao gồm: kiểm tra chữ ký, hai vùng nhớ để quay lại khi lỗi, cập nhật dần theo nhóm, xử lý mất điện giữa chừng, theo dõi phiên bản. Trình bày luồng từng bước và danh sách tình huống phải thử trước khi triển khai.
+Design over-the-air firmware updates for [number] [type] devices deployed in [environment]. Cover signature checks, two memory slots for rollback, gradual rollout by group, power loss midway and version tracking. Present the flow step by step and a list of situations to test before release.
+
+Tối ưu bộ nhớ cho vi điều khiển | Save memory on a microcontroller
+Chương trình của tôi báo hết [RAM/Flash] trên [vi điều khiển]. Đây là kết quả biên dịch và code chính: [dán]. Chỉ ra chỗ tốn nhất: chuỗi, bộ đệm, thư viện, cấp phát động. Đề xuất cách giảm theo thứ tự lợi nhiều công ít. Nói rõ cách đo trước và sau. Không đổi tính năng nếu chưa hỏi tôi.
+My program runs out of [RAM/flash] on [microcontroller]. Here are the build output and main code: [paste]. Point out the biggest users: strings, buffers, libraries, dynamic allocation. Suggest reductions ordered by gain versus effort. Explain how to measure before and after. Do not change features without asking me.
+
+Bảng điều khiển cho dữ liệu IoT | A dashboard for IoT data
+Tôi có dữ liệu từ [số] thiết bị gồm: [các trường]. Người xem là [vai trò], cần quyết định [quyết định]. Thiết kế màn hình theo dõi: con số nào hiện to nhất, biểu đồ nào, ngưỡng cảnh báo, cách hiện thiết bị mất kết nối. Đề xuất công cụ miễn phí phù hợp và cấu trúc bảng dữ liệu theo thời gian.
+I have data from [number] devices with these fields: [fields]. The viewer is [role] who must decide [decision]. Design the monitoring screen: which number is largest, which charts, alert thresholds, and how to show offline devices. Suggest a suitable free tool and a time-series table structure.
+
+Bảo mật thiết bị IoT | Secure an IoT device
+Thiết bị IoT của tôi: [mô tả phần cứng, kết nối, dữ liệu]. Hãy rà soát phòng thủ: mật khẩu mặc định, cổng gỡ lỗi còn mở, kết nối không mã hoá, khoá nằm trong firmware, cập nhật không kiểm chữ ký, dữ liệu thừa. Xếp theo mức rủi ro và công sức sửa. Đề xuất 5 việc làm trước khi đưa cho người khác dùng.
+My IoT device: [describe hardware, connectivity, data]. Review its defenses: default passwords, open debug ports, unencrypted connections, keys in firmware, unsigned updates, unnecessary data collection. Rank by risk and effort to fix. Recommend 5 things to do before giving it to other people.
+
+Đồ án IoT từ ý tưởng tới demo | An IoT project from idea to demo
+Ý tưởng đồ án: [mô tả]. Thời gian: [số] tuần, nhóm [số] người, ngân sách [số tiền]. Hãy cắt xuống bản nhỏ nhất vẫn chứng minh được ý tưởng. Lập kế hoạch theo tuần, linh kiện cần mua sớm, phần rủi ro nhất phải thử trước, kịch bản demo 3 phút và phương án khi demo hỏng tại chỗ.
+Project idea: [describe]. Time: [number] weeks, team of [number], budget [amount]. Cut it down to the smallest version that still proves the idea. Plan by week, parts to buy early, the riskiest piece to test first, a 3-minute demo script and a backup for when the demo fails on the spot.
+
+@ Mạng và viễn thông | Networks and telecom
+
+Hành trình của một gói tin | The journey of a packet
+Khi tôi mở [trang web] trên [Wi-Fi/4G], điều gì xảy ra từ lúc gõ địa chỉ tới lúc thấy trang? Hãy kể theo trình tự qua các lớp: DNS, TCP hoặc QUIC, TLS, định tuyến, vô tuyến. Ở mỗi bước nói tên giao thức, thông tin được thêm vào, lỗi hay gặp. Kèm lệnh để tôi tự quan sát trên máy của mình.
+When I open [website] on [Wi-Fi/4G], what happens between typing the address and seeing the page? Tell it in order through the layers: DNS, TCP or QUIC, TLS, routing, radio. At each step name the protocol, what information is added and common failures. Include commands I can run to observe it on my own computer.
+
+Chia mạng con không nhầm | Subnetting without mistakes
+Tôi có dải địa chỉ [dải mạng] và cần chia cho các phòng: [tên và số máy]. Hãy chia bằng VLSM, bắt đầu từ nhóm lớn nhất. Lập bảng: tên, địa chỉ mạng, mặt nạ, dải dùng được, quảng bá, số địa chỉ dư. Viết rõ cách tính một dòng để tôi tự làm các dòng khác. Kiểm tra không chồng lấn.
+I have the address range [network] and must divide it among: [names and number of hosts]. Use VLSM starting with the largest group. Make a table: name, network address, mask, usable range, broadcast, spare addresses. Show the full calculation for one row so I can do the others. Verify that nothing overlaps.
+
+Tìm nguyên nhân mạng chậm | Find out why the network is slow
+Mạng [nhà/văn phòng] chậm khi [mô tả]. Thiết bị: [modem, router, số máy]. Hãy hướng dẫn tôi khoanh vùng: do nhà mạng, Wi-Fi, thiết bị hay ứng dụng. Mỗi bước một phép thử với lệnh cụ thể và cách đọc kết quả. Bắt đầu với phép thử loại trừ được nhiều khả năng nhất. Chờ kết quả của tôi trước khi sang bước sau.
+My [home/office] network is slow when [describe]. Equipment: [modem, router, number of devices]. Help me isolate the cause: provider, Wi-Fi, device or application. One test per step with the exact command and how to read the result. Start with the test that rules out the most. Wait for my result before the next step.
+
+Kiến trúc 5G cho người mới | 5G architecture for beginners
+Giải thích kiến trúc mạng 5G cho sinh viên năm [số]: máy đầu cuối, trạm gNB, mạng lõi với các chức năng chính như AMF, SMF, UPF. Theo chân một chiếc điện thoại từ lúc bật máy tới lúc xem video. So với 4G thì khác gì và khác để làm gì. Tránh đổ một loạt chữ viết tắt; mỗi chữ mới phải giải thích ngay.
+Explain 5G architecture to a year [number] student: the device, the gNB base station, and the core with main functions such as AMF, SMF and UPF. Follow a phone from power-on to watching a video. What is different from 4G and for what purpose? Avoid a flood of acronyms; explain each new one at once.
+
+Quỹ đường truyền vô tuyến | Radio link budget
+Tính quỹ đường truyền cho liên kết: tần số [tần số], khoảng cách [km], công suất phát [dBm], độ lợi anten [dBi], suy hao cáp [dB], độ nhạy thu [dBm], môi trường [mô tả]. Viết từng dòng theo dB, tính độ dự trữ, nói liên kết có đáng tin không. Chọn mô hình suy hao phù hợp và nêu giới hạn của mô hình đó.
+Calculate a link budget: frequency [frequency], distance [km], transmit power [dBm], antenna gain [dBi], cable loss [dB], receiver sensitivity [dBm], environment [describe]. Write each line in dB, compute the margin and say whether the link is reliable. Choose a suitable path loss model and state its limits.
+
+Dự báo lưu lượng mạng | Forecast network traffic
+Tôi muốn dự báo lưu lượng mạng [theo giờ/theo ngày] từ dữ liệu: [mô tả cột, thời gian, số trạm]. Hãy bắt đầu bằng mốc so sánh đơn giản như giá trị cùng giờ tuần trước. Sau đó đề xuất đặc trưng về thời gian, ngày lễ, độ trễ và 2 mô hình nên thử. Chia dữ liệu theo thời gian, không xáo trộn. Viết code cho mốc so sánh và cách tính sai số.
+I want to forecast [hourly/daily] network traffic from this data: [columns, period, number of cells]. Start with a simple baseline such as the same hour last week. Then suggest features for time, holidays and lags, and 2 models to try. Split the data by time without shuffling. Write code for the baseline and the error metric.
+
+Phát hiện bất thường trong mạng | Detect network anomalies
+Dữ liệu KPI của trạm phát sóng gồm: [các chỉ số, chu kỳ đo]. Tôi muốn phát hiện bất thường sớm. So sánh cách dùng ngưỡng cố định, ngưỡng theo giờ trong ngày và mô hình học máy. Nêu cách đánh giá khi hầu như không có nhãn sự cố. Đề xuất cách giảm báo động giả và cách trình bày cảnh báo cho người trực.
+Base station KPI data includes: [metrics, interval]. I want to detect anomalies early. Compare fixed thresholds, time-of-day thresholds and machine learning. Explain how to evaluate when incidents are barely labelled. Suggest how to reduce false alarms and how to present an alert to the person on duty.
+
+Đọc file cấu hình thiết bị mạng | Read a network device config
+Đây là cấu hình [router/switch, hãng]: [dán, đã xoá mật khẩu và IP công cộng]. Hãy giải thích từng khối cho người mới: nó làm gì, ảnh hưởng tới ai. Chỉ ra chỗ đáng ngờ, chỗ thiếu bảo mật, chỗ thừa. Nếu tôi muốn [thay đổi], cho lệnh cụ thể, cách kiểm tra và cách quay lại. Nhắc sao lưu trước.
+This is a [router/switch, vendor] configuration: [paste, with passwords and public IPs removed]. Explain each block to a beginner: what it does and who it affects. Point out anything suspicious, insecure or redundant. If I want to [change], give the exact commands, how to verify, and how to roll back. Remind me to back up first.
+
+So sánh công nghệ kết nối không dây | Compare wireless technologies
+Tôi cần kết nối [số] thiết bị ở [môi trường, khoảng cách], gửi [lượng dữ liệu] mỗi [chu kỳ], dùng [nguồn điện]. So sánh Wi-Fi, BLE, Zigbee, LoRaWAN, NB-IoT và 4G cho đúng trường hợp này. Loại nhanh phương án không đạt, giải thích lý do. Với 2 phương án còn lại, nêu chi phí ẩn và rủi ro phủ sóng.
+I need to connect [number] devices in [environment, distance], each sending [data amount] every [interval], powered by [source]. Compare Wi-Fi, BLE, Zigbee, LoRaWAN, NB-IoT and 4G for exactly this case. Quickly eliminate options that fail and say why. For the 2 that remain, name hidden costs and coverage risks.
+
+Giải thích sự cố mạng cho khách hàng | Explain an outage to customers
+Sự cố: [mô tả kỹ thuật, thời gian, khu vực]. Viết 3 bản thông báo: cho khách hàng phổ thông, cho khách doanh nghiệp, cho ban quản lý. Nói đúng sự thật, không đổ lỗi, không hứa thời điểm chưa chắc. Mỗi bản nêu: chuyện gì, ai bị ảnh hưởng, đang làm gì, khi nào cập nhật tiếp. Đánh dấu thông tin tôi cần xác nhận trước khi gửi.
+Incident: [technical description, time, area]. Write 3 notices: for general customers, for business customers, for management. Be truthful, avoid blame, and do not promise uncertain times. Each says what happened, who is affected, what is being done, and when the next update comes. Mark information I must confirm before sending.
+
+@ Phòng thí nghiệm và nghề nghiệp | Lab work and career
+
+Chuẩn bị trước buổi thí nghiệm | Prepare for a lab session
+Bài thí nghiệm: [tên, mục tiêu, dán hướng dẫn]. Hãy giúp tôi chuẩn bị: lý thuyết tối thiểu, giá trị tính trước để so sánh, sơ đồ đấu, bảng ghi số liệu trống, lỗi hay gặp, 3 câu giảng viên có thể hỏi. Đừng viết sẵn kết quả đo; tôi sẽ tự đo.
+Lab: [title, goal, paste instructions]. Help me prepare: the minimum theory, pre-calculated values for comparison, wiring diagram, an empty data table, common mistakes, and 3 questions the instructor may ask. Do not write any measured results; I will measure them myself.
+
+Viết báo cáo thí nghiệm trung thực | Write an honest lab report
+Số liệu tôi đo được: [dán bảng]. Lý thuyết dự đoán: [giá trị]. Hãy giúp viết phần phân tích: tính sai số, vẽ đồ thị nào, giải thích sai lệch bằng nguyên nhân cụ thể kiểm tra được, tránh câu chung chung như "do sai số dụng cụ". Không sửa số liệu cho đẹp. Nếu số liệu có vẻ sai hẳn, chỉ ra và đề nghị đo lại.
+My measurements: [paste table]. Theory predicts: [values]. Help me write the analysis: compute errors, choose plots, and explain deviations with specific checkable causes, avoiding vague lines such as "due to instrument error". Do not adjust data to look better. If some data looks plainly wrong, point it out and suggest measuring again.
+
+Dùng máy hiện sóng | Use an oscilloscope
+Tôi mới dùng máy hiện sóng [loại] và muốn đo [tín hiệu]. Hướng dẫn từng nút cần chỉnh theo thứ tự: que đo, ghép AC hay DC, thang điện áp, thang thời gian, trigger. Nói hình nhìn thấy nên trông ra sao, và nếu thấy [hiện tượng lạ] thì nguyên nhân có thể là gì. Lưu ý an toàn khi nối đất que đo.
+I am new to the [model] oscilloscope and want to measure [signal]. Guide me through the settings in order: probe, AC or DC coupling, voltage scale, time scale, trigger. Describe what I should see, and what may cause [odd effect]. Include the safety note about the probe's ground clip.
+
+Chọn đề tài đồ án tốt nghiệp | Choose a graduation project
+Tôi học [ngành], mạnh về [kỹ năng], thích [lĩnh vực], có [số] tháng và [thiết bị, ngân sách]. Đề xuất 5 đề tài vừa sức, mỗi đề tài có: câu hỏi cần trả lời, phần mới so với bài có sẵn trên mạng, dữ liệu hoặc phần cứng cần có, rủi ro lớn nhất. Chọn 1 đề tài và viết đoạn thuyết phục giảng viên trong 150 chữ.
+I study [major], am strong in [skills], like [field], and have [number] months and [equipment, budget]. Suggest 5 feasible topics, each with the question to answer, what is new compared with projects already online, required data or hardware, and the biggest risk. Choose 1 and write a 150-word pitch to my supervisor.
+
+Bảo vệ đồ án trước hội đồng | Defend a project before a panel
+Đồ án của tôi: [tóm tắt]. Kết quả: [số liệu]. Điểm yếu tôi biết: [liệt kê]. Hãy đóng vai hội đồng gồm một người chuyên lý thuyết, một người làm thực tế và một người ngoài ngành. Mỗi lượt hỏi một câu, chờ tôi trả lời, rồi nhận xét câu trả lời và gợi ý cách nói tốt hơn. Bắt đầu từ câu khó nhất.
+My project: [summary]. Results: [data]. Weaknesses I know: [list]. Act as a panel with a theorist, a practitioner and an outsider to the field. Ask one question per turn, wait for my answer, then comment on it and suggest a better way to say it. Start with the hardest question.
+
+Phỏng vấn vị trí kỹ sư viễn thông | Telecom engineer interview
+Tôi phỏng vấn vị trí [kỹ sư vô tuyến/truyền dẫn/lõi/vận hành mạng] tại [loại công ty]. Mô tả công việc: [dán]. Hãy đưa 12 câu hỏi chia theo: nền tảng, tình huống xử lý sự cố, công cụ, thái độ. Với mỗi câu nói người hỏi muốn biết điều gì. Sau đó hỏi thử tôi từng câu và chấm điểm.
+I am interviewing for a [radio/transmission/core/network operations] engineer role at [type of company]. Job description: [paste]. Give 12 questions grouped as fundamentals, troubleshooting situations, tools and attitude. For each, say what the interviewer wants to learn. Then ask me one at a time and score my answers.
+
+Học MATLAB hoặc Python cho ngành | MATLAB or Python for engineers
+Tôi học ngành điện tử viễn thông và cần dùng [MATLAB/Python] cho [môn học, đồ án]. Lập lộ trình 6 tuần, mỗi tuần một bài toán thật của ngành như vẽ phổ, thiết kế bộ lọc, mô phỏng kênh. Mỗi tuần: hàm cần biết, bài làm, cách tự kiểm tra kết quả đúng. Trình độ lập trình hiện tại: [mô tả].
+I study electronics and telecom and need [MATLAB/Python] for [courses, project]. Create a 6-week roadmap, each week built on a real problem such as plotting a spectrum, designing a filter or simulating a channel. For each week: functions to know, a task, and how to check the result is right. Current programming level: [describe].
+
+Dịch tài liệu kỹ thuật giữ đúng thuật ngữ | Translate technical text accurately
+Dịch đoạn tài liệu điện tử viễn thông này sang [ngôn ngữ đích]: [dán]. Giữ nguyên ký hiệu, đơn vị, tên chuẩn. Thuật ngữ nào trong ngành quen dùng tiếng Anh thì giữ tiếng Anh và chú thích lần đầu. Sau bản dịch, lập bảng thuật ngữ đã chọn. Chỗ nào nguyên văn mơ hồ thì ghi chú, không tự sửa nội dung.
+Translate this electronics and telecom text into [target language]: [paste]. Keep symbols, units and standard names unchanged. For terms the field normally uses in English, keep the English and explain on first use. After the translation, list the terms you chose. Note any ambiguous source text and do not alter its content.
+
+Kế hoạch thi chứng chỉ mạng | Plan for a network certification
+Tôi muốn thi [CCNA/chứng chỉ khác] trong [số] tháng, học [số] giờ mỗi tuần, nền tảng: [mô tả]. Lập kế hoạch theo tuần, xen lý thuyết với bài lab trên phần mềm mô phỏng miễn phí. Có mốc tự kiểm tra và ngưỡng để quyết định đăng ký thi. Nhắc tôi xem đề cương mới nhất trên trang chính thức vì nội dung hay thay đổi.
+I want to take [CCNA/other certification] in [number] months, studying [number] hours a week. Background: [describe]. Plan by week, mixing theory with labs in free simulation software. Include self-check milestones and the threshold for booking the exam. Remind me to check the latest syllabus on the official site because it changes.
+
+Đi thực tập kỹ thuật cho đáng | Make an engineering internship count
+Tôi sắp thực tập [số] tuần ở [bộ phận, loại công ty], ngành [ngành]. Hãy cho kế hoạch: tuần đầu hỏi gì và quan sát gì, cách xin việc thật thay vì ngồi chờ, ghi chép ra sao để sau viết báo cáo, một dự án nhỏ có ích cho nhóm, và cách xin nhận xét khi kết thúc. Nhấn mạnh quy định bảo mật thông tin.
+I am about to intern for [number] weeks in [department, type of company] as a [major] student. Give me a plan: what to ask and observe in week one, how to ask for real work and not just wait, how to take notes for the report, a small project useful to the team, and how to ask for feedback at the end. Stress confidentiality rules.

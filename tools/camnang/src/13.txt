@@ -1,0 +1,212 @@
+# Marketing, SEO và tìm kiếm bằng AI | Marketing, SEO and AI search
+> Hiểu thị trường, viết đúng thông điệp, được tìm thấy trên Google lẫn trong câu trả lời của AI. | Know the market, say the right thing, and be found on Google and in AI answers.
+
+@ Chiến lược và thông điệp | Strategy and messaging
+
+Kế hoạch marketing một trang | A one-page marketing plan
+Sản phẩm: [mô tả]. Mục tiêu quý này: [con số]. Ngân sách: [số tiền], người làm: [số]. Viết kế hoạch marketing một trang: khách hàng ưu tiên, thông điệp chính, tối đa 3 kênh, hoạt động theo tháng, cách đo. Nêu những việc cố ý không làm. Chỉ ra giả định rủi ro nhất và cách thử rẻ nhất.
+Product: [describe]. Goal this quarter: [number]. Budget: [amount], people: [number]. Write a one-page marketing plan: priority customer, core message, at most 3 channels, monthly activities, how to measure. State what we deliberately will not do. Name the riskiest assumption and the cheapest way to test it.
+
+Câu định vị sản phẩm | A positioning statement
+Khách hàng: [mô tả]. Họ đang giải quyết bằng: [cách hiện tại]. Sản phẩm của tôi: [mô tả]. Hãy viết câu định vị theo mẫu: dành cho ai, đang gặp gì, sản phẩm là gì, khác gì so với lựa chọn hiện tại, vì sao tin được. Viết 3 phiên bản nhắm 3 nhóm khách khác nhau. Nói nhóm nào nên chọn trước và vì sao.
+Customers: [describe]. They currently use: [current solution]. My product: [describe]. Write a positioning statement: for whom, with what problem, what it is, how it differs from the current choice, why believe it. Give 3 versions for 3 different customer groups. Say which group to choose first and why.
+
+Khách mua để làm được việc gì | Jobs to be done
+Đây là lời kể thật của khách về lần mua gần nhất: [dán]. Phân tích theo cách nhìn "khách thuê sản phẩm để làm một việc": tình huống nào khiến họ tìm, điều gì đẩy họ rời cách cũ, điều gì hút họ, nỗi lo và thói quen giữ họ lại. Viết 3 câu "Khi..., tôi muốn..., để...". Rút ra thông điệp quảng cáo.
+These are customers' real accounts of their last purchase: [paste]. Analyze the job they hired the product to do: what situation triggered the search, what pushed them from the old way, what pulled them in, which worries and habits held them back. Write 3 lines as "When..., I want to..., so I can...". Derive ad messages.
+
+Hành trình khách hàng | Map the customer journey
+Khách của tôi là [mô tả], mua [sản phẩm]. Vẽ hành trình từ chưa biết tới giới thiệu cho bạn bè. Mỗi giai đoạn: họ nghĩ gì, hỏi gì, ở đâu, chỗ nào dễ bỏ đi, ta nên có nội dung gì. Trình bày bằng bảng. Đánh dấu 2 chỗ rò rỉ lớn nhất dựa trên số liệu tôi có: [số liệu].
+My customer is [describe] buying [product]. Map the journey from unaware to recommending to friends. For each stage: what they think, ask, where they are, where they drop off, what content we need. Use a table. Mark the 2 biggest leaks based on my data: [data].
+
+Kiểm tra thông điệp có rõ không | Test whether the message is clear
+Trang hoặc quảng cáo của tôi viết: [dán]. Hãy đọc như người chưa biết gì trong 5 giây rồi trả lời: đây là gì, dành cho ai, tôi được gì, phải làm gì tiếp. Chỗ nào bạn phải đoán thì ghi rõ. Sau đó viết lại tiêu đề, câu phụ và nút bấm cho hết phải đoán. Không thêm lời hứa mới.
+My page or ad says: [paste]. Read it as a stranger for 5 seconds, then answer: what is this, who is it for, what do I get, what do I do next? Note where you had to guess. Then rewrite the headline, subheading and button so no guessing is needed. Add no new promises.
+
+Thông điệp cho từng nhóm khách | Messages per segment
+Sản phẩm [mô tả] có các nhóm khách: [liệt kê]. Lập bảng thông điệp: mỗi nhóm quan tâm điều gì nhất, lời hứa chính, bằng chứng, phản đối thường gặp và cách trả lời, từ nên dùng và từ nên tránh. Giữ một ý thương hiệu chung xuyên suốt. Nhóm nào cần sản phẩm khác chứ không phải lời khác thì nói thẳng.
+The product [describe] has these customer groups: [list]. Build a message table: what each cares about most, main promise, proof, common objection and answer, words to use and avoid. Keep one shared brand idea. If a group needs a different product and not different words, say so.
+
+Chọn số liệu nên theo dõi | Choose metrics that matter
+Tôi làm marketing cho [mô hình kinh doanh], đang theo dõi: [liệt kê số liệu]. Hãy chọn một chỉ số chính phản ánh giá trị thật và 4 chỉ số dẫn tới nó. Bỏ số liệu chỉ để khoe. Với mỗi chỉ số: cách tính, nguồn dữ liệu, bao lâu xem một lần, con số nào thì cần hành động.
+I market a [business model] and track: [list metrics]. Choose one main metric that reflects real value and 4 that lead to it. Drop vanity metrics. For each: formula, data source, how often to check, and the value that calls for action.
+
+Ngân sách cho nhiều kênh | Split a budget across channels
+Tôi có [số tiền] mỗi tháng để tìm khách cho [sản phẩm], giá trị mỗi khách khoảng [số tiền]. Kênh đã thử và kết quả: [mô tả]. Phân bổ ngân sách: phần cho kênh đã hiệu quả, phần thử nghiệm, phần dự phòng. Viết phép tính chi phí tối đa cho một khách. Đặt quy tắc khi nào tăng, giảm hoặc dừng từng kênh.
+I have [amount] a month to win customers for [product], each worth about [amount]. Channels tried and results: [describe]. Split the budget between proven channels, experiments and reserve. Show the maximum cost per customer. Set rules for when to raise, cut or stop each channel.
+
+Chiến dịch ra mắt | A launch campaign
+Sắp ra mắt [sản phẩm] ngày [ngày]. Khán giả hiện có: [mô tả]. Lập kế hoạch 4 tuần: hé lộ, nhận đăng ký sớm, ngày ra mắt, sau ra mắt. Mỗi giai đoạn có mục tiêu, nội dung, kênh, người làm. Viết sẵn bài ngày ra mắt. Chuẩn bị phương án nếu ngày đầu ít người mua. Không tạo khan hiếm giả.
+[Product] launches on [date]. Current audience: [describe]. Plan 4 weeks: teaser, early sign-ups, launch day, after launch. Each phase has a goal, content, channel and owner. Write the launch day post. Prepare a response if day one is slow. No fake scarcity.
+
+Phân tích quảng cáo của đối thủ | Read competitors' ads
+Đây là quảng cáo của đối thủ đang chạy: [mô tả hoặc dán chữ, ảnh]. Phân tích: họ nhắm vào ai, lời hứa chính, nỗi đau được chọn, bằng chứng, lời kêu gọi. Chạy lâu thường là dấu hiệu gì và không chứng minh điều gì. Tìm khoảng trống họ chưa nói. Đề xuất 3 góc của riêng tôi, không sao chép.
+These are competitor ads currently running: [describe or paste text and images]. Analyze the target, main promise, chosen pain, proof and call to action. What does a long-running ad suggest and what does it not prove? Find what they leave unsaid. Suggest 3 angles of my own without copying.
+
+@ SEO | Search engine optimization
+
+Nghiên cứu từ khoá theo ý định | Keyword research by intent
+Website của tôi về [chủ đề], bán hoặc cung cấp [gì]. Hãy liệt kê 30 cụm từ người ta có thể tìm, chia theo ý định: muốn biết, muốn so sánh, muốn mua, tìm nơi gần đây. Bạn không có số lượt tìm thật nên đừng bịa; chỉ cho tôi cách tra bằng công cụ miễn phí. Chọn 5 cụm nên viết trước.
+My website covers [topic] and offers [what]. List 30 phrases people may search, grouped by intent: learn, compare, buy, find nearby. You have no real search volumes, so do not invent any; show me how to check with free tools. Choose 5 to write first.
+
+Dàn ý bài chuẩn SEO mà vẫn đáng đọc | An SEO outline worth reading
+Từ khoá chính: [từ khoá]. Người tìm muốn [ý định]. Lập dàn ý bài viết trả lời đúng câu hỏi ngay đoạn đầu, rồi đi sâu. Mỗi mục nói sẽ cung cấp thông tin gì mà bài khác thiếu, lấy từ kinh nghiệm này của tôi: [mô tả]. Đề xuất tiêu đề trang, mô tả, đường dẫn. Không nhồi từ khoá.
+Main keyword: [keyword]. Searchers want [intent]. Outline an article that answers the question in the first paragraph, then goes deeper. For each section, say what it offers that other articles lack, based on my experience: [describe]. Suggest a page title, description and URL. No keyword stuffing.
+
+Kiểm tra SEO kỹ thuật cơ bản | Basic technical SEO check
+Website: [địa chỉ], làm bằng [nền tảng]. Hướng dẫn tôi tự kiểm tra 12 mục kỹ thuật ảnh hưởng tới việc được lập chỉ mục: sitemap, robots, canonical, trang lỗi, tốc độ, di động, tiêu đề trùng, dữ liệu có cấu trúc. Mỗi mục: kiểm tra bằng cách nào, thế nào là đạt, sửa ra sao. Xếp theo mức quan trọng.
+Website: [address], built with [platform]. Guide me through 12 technical checks that affect indexing: sitemap, robots, canonical, error pages, speed, mobile, duplicate titles, structured data. For each: how to check, what passes, how to fix. Order by importance.
+
+Làm mới bài cũ | Refresh an old article
+Bài này từng có nhiều lượt xem nay giảm: [dán bài]. Số liệu từ Search Console: [dán truy vấn, vị trí, lượt nhấp]. Hãy chỉ ra thông tin lỗi thời cần tra lại, câu hỏi người tìm muốn mà bài chưa trả lời, phần nên cắt. Đề xuất sửa cụ thể theo đoạn. Giữ đường dẫn cũ và nói lý do.
+This article used to get traffic but is falling: [paste article]. Search Console data: [paste queries, positions, clicks]. Point out outdated facts to verify, questions searchers have that it does not answer, and parts to cut. Suggest specific edits by section. Keep the old URL and explain why.
+
+Liên kết nội bộ | Internal linking
+Danh sách trang trên website: [dán tiêu đề và đường dẫn]. Trang quan trọng nhất: [trang]. Nhóm các trang theo chủ đề, đề xuất liên kết nội bộ từ trang nào sang trang nào với câu chữ liên kết tự nhiên. Chỉ ra trang mồ côi và các trang tranh nhau cùng từ khoá. Trả lời bằng bảng để tôi làm lần lượt.
+Pages on my site: [paste titles and URLs]. Most important page: [page]. Group pages by topic and suggest internal links from which page to which with natural link text. Point out orphan pages and pages competing for the same keyword. Answer in a table I can work through.
+
+SEO cho cửa hàng địa phương | Local SEO
+Tôi có [loại cửa hàng] ở [khu vực]. Lập kế hoạch để người ở gần tìm thấy: hồ sơ doanh nghiệp trên Google, ảnh, danh mục, giờ mở cửa, đánh giá thật, trang riêng cho khu vực, thông tin thống nhất ở mọi nơi. Viết mô tả doanh nghiệp dưới 750 ký tự. Nói cách xin đánh giá đúng quy định.
+I run a [type of shop] in [area]. Plan how nearby people can find me: Google business profile, photos, categories, hours, real reviews, an area page, consistent details everywhere. Write a business description under 750 characters. Explain how to ask for reviews within the rules.
+
+Tiêu đề và mô tả trang | Titles and meta descriptions
+Viết tiêu đề và mô tả cho các trang sau: [dán danh sách trang kèm nội dung chính]. Tiêu đề dưới 60 ký tự, mô tả dưới 155 ký tự, nói đúng nội dung, có lý do để bấm, không trang nào giống trang nào. Trả lời bằng bảng có đếm ký tự. Đánh dấu trang mà nội dung quá mỏng nên gộp.
+Write titles and meta descriptions for these pages: [paste pages with main content]. Titles under 60 characters, descriptions under 155, accurate, with a reason to click and no two alike. Answer in a table with character counts. Mark pages so thin they should be merged.
+
+Dữ liệu có cấu trúc | Structured data markup
+Trang của tôi là [loại trang: bài viết, sản phẩm, câu hỏi thường gặp, sự kiện] với nội dung: [dán]. Viết JSON-LD theo schema.org chỉ với thông tin thật sự hiện trên trang. Giải thích từng trường, trường nào bắt buộc. Hướng dẫn chỗ đặt và cách kiểm tra bằng công cụ chính thức. Không thêm điểm đánh giá không có thật.
+My page is a [type: article, product, FAQ, event] with this content: [paste]. Write schema.org JSON-LD using only information visible on the page. Explain each field and which are required. Show where to place it and how to test with official tools. Never add ratings that do not exist.
+
+Kế hoạch liên kết từ trang khác | Earn links honestly
+Website về [chủ đề] còn mới, ít trang khác liên kết tới. Đề xuất 8 cách kiếm liên kết tử tế: công cụ miễn phí, số liệu tự khảo sát, bài khách mời, hợp tác trường học hoặc hội nhóm. Mỗi cách: công sức, khả năng thành công, việc đầu tiên. Viết email mẫu dưới 100 chữ. Loại mọi cách mua bán liên kết.
+A new site about [topic] has few links. Suggest 8 honest ways to earn them: free tools, original survey data, guest posts, partnerships with schools or groups. For each: effort, chance of success, first step. Write a sample email under 100 words. Exclude any buying or selling of links.
+
+Đọc dữ liệu Search Console | Read Search Console data
+Dữ liệu Search Console 3 tháng: [dán truy vấn, hiển thị, nhấp, vị trí]. Tìm: truy vấn hiển thị nhiều mà ít người nhấp, truy vấn đứng vị trí 5 tới 15 dễ đẩy lên, truy vấn lạ gợi ý bài mới. Mỗi nhóm nêu 3 việc cụ thể. Nói cách loại nhiễu do mùa vụ hoặc tên thương hiệu.
+Three months of Search Console data: [paste queries, impressions, clicks, positions]. Find queries with many impressions but few clicks, queries at positions 5 to 15 that could rise, and odd queries suggesting new articles. Give 3 specific actions per group. Explain how to remove noise from seasons or brand names.
+
+@ Được AI nhắc tới | Being found by AI
+
+Viết để AI trích dẫn được | Write so AI can quote you
+Bài viết của tôi: [dán]. Sửa để cả người đọc và trợ lý AI dễ trích dẫn: trả lời thẳng ở đầu mỗi mục, câu độc lập đọc riêng vẫn đủ nghĩa, định nghĩa rõ, số liệu kèm nguồn và ngày, tên tác giả. Không viết thêm đoạn chỉ để cho máy đọc. Cho xem 5 câu đáng trích nhất sau khi sửa.
+My article: [paste]. Edit it so both readers and AI assistants can quote it: a direct answer at the start of each section, sentences that stand alone, clear definitions, data with source and date, an author name. Do not add passages just for machines. Show the 5 most quotable sentences after editing.
+
+Kiểm tra AI nói gì về thương hiệu | What does AI say about my brand
+Tôi muốn biết các trợ lý AI trả lời ra sao về [thương hiệu, lĩnh vực]. Hãy soạn 15 câu hỏi mà khách thật có thể hỏi AI, từ chung tới cụ thể. Cho bảng ghi kết quả: có được nhắc không, nói đúng hay sai, nguồn nào, đối thủ nào xuất hiện. Hướng dẫn đọc kết quả và nhắc rằng câu trả lời thay đổi theo lần hỏi.
+I want to know how AI assistants answer about [brand, field]. Write 15 questions real customers might ask an AI, from general to specific. Give a results table: mentioned or not, accurate or not, sources, competitors shown. Explain how to read it and note that answers vary between runs.
+
+Trang trả lời câu hỏi thật | An answer page
+Khách hay hỏi: [câu hỏi]. Viết trang trả lời: câu trả lời ngắn 50 chữ ngay đầu, giải thích, ví dụ có số, trường hợp ngoại lệ, câu hỏi liên quan. Chỉ dùng thông tin tôi đưa: [dán thông tin]. Ghi ngày cập nhật. Nêu rõ chỗ cần chuyên gia kiểm tra trước khi đăng.
+Customers often ask: [question]. Write an answer page: a 50-word direct answer first, then explanation, an example with numbers, exceptions and related questions. Use only what I provide: [paste]. Add an updated date. Mark what an expert should check before publishing.
+
+Thông tin thương hiệu nhất quán | Consistent brand facts
+Đây là cách thương hiệu của tôi được mô tả ở nhiều nơi: [dán từ website, mạng xã hội, danh bạ]. Tìm chỗ không khớp về tên, địa chỉ, năm thành lập, sản phẩm, con số. Viết một bản thông tin chuẩn ngắn, trung lập, dễ kiểm chứng để dùng mọi nơi. Lập danh sách nơi cần sửa theo thứ tự.
+This is how my brand is described in several places: [paste from website, social media, directories]. Find mismatches in name, address, founding year, products and numbers. Write one short, neutral, verifiable fact sheet to use everywhere. List the places to correct in order.
+
+Bài so sánh công bằng | A fair comparison page
+Viết trang so sánh [sản phẩm của tôi] với [lựa chọn khác]. Thông tin tôi đã kiểm chứng: [dán]. Nói rõ trường hợp nên chọn bên kia. Bảng tiêu chí giống nhau cho cả hai, ghi ngày kiểm tra và nguồn. Không dùng từ hạ thấp. Chỗ nào chưa có thông tin về đối thủ thì ghi là chưa rõ, không đoán.
+Write a page comparing [my product] with [alternative]. Verified information: [paste]. Say clearly when the other is the better choice. Use the same criteria for both, with check dates and sources. No belittling words. Where competitor information is missing, write that it is unknown and do not guess.
+
+Nghiên cứu gốc quy mô nhỏ | Small original research
+Tôi muốn có số liệu riêng về [chủ đề] để người khác và AI trích dẫn. Nguồn lực: [số khách, thời gian, công cụ]. Thiết kế khảo sát hoặc phân tích nhỏ mà trung thực: câu hỏi, cỡ mẫu, cách chọn người, giới hạn phải công bố. Phác bài công bố kết quả gồm bảng chính và phần phương pháp.
+I want original data on [topic] that people and AI can cite. Resources: [customers, time, tools]. Design a small but honest survey or analysis: questions, sample size, selection, limits to disclose. Outline the results article with the main table and a method section.
+
+Chính sách cho bot AI trên website | AI crawler policy for my site
+Website của tôi: [loại, nội dung]. Tôi muốn [cho phép/hạn chế] các bot AI. Giải thích sự khác nhau giữa bot tìm kiếm, bot lấy dữ liệu huấn luyện và bot truy cập theo yêu cầu người dùng. Viết robots.txt mẫu và nói giới hạn của nó. Nhắc tôi tra tên bot hiện hành ở tài liệu chính thức của từng hãng.
+My website: [type, content]. I want to [allow/limit] AI bots. Explain the difference between search bots, training data bots and bots acting on a user's request. Write a sample robots.txt and state its limits. Remind me to look up current bot names in each company's official docs.
+
+Chuyên mục hỏi đáp chuyên gia | An expert Q and A series
+Trong nhóm tôi có [chuyên gia, kinh nghiệm]. Lập kế hoạch chuỗi bài hỏi đáp để thể hiện kiến thức thật: 12 câu hỏi khó mà bài chung chung không trả lời được, cách phỏng vấn chuyên gia trong 20 phút, khuôn bài viết, phần tiểu sử chứng minh năng lực. Không gán lời cho chuyên gia khi họ chưa duyệt.
+My team includes [expert, experience]. Plan a Q and A series that shows real knowledge: 12 hard questions generic articles cannot answer, how to interview the expert in 20 minutes, an article template, and a bio proving expertise. Never attribute words the expert has not approved.
+
+Theo dõi khách đến từ AI | Track visitors from AI tools
+Tôi dùng [Google Analytics/công cụ khác]. Hướng dẫn cách nhận ra khách đến từ các trợ lý AI: nguồn giới thiệu, bộ lọc, nhóm kênh riêng, câu hỏi "bạn biết chúng tôi từ đâu" ở biểu mẫu. Nêu phần không thể đo được. Cho mẫu báo cáo tháng một trang và cách so chất lượng khách với kênh khác.
+I use [Google Analytics/other tool]. Show me how to identify visitors from AI assistants: referrers, filters, a custom channel group, and a "how did you hear about us" form field. State what cannot be measured. Give a one-page monthly report and a way to compare visitor quality with other channels.
+
+Sửa thông tin sai về mình | Correct wrong information online
+Một [trang web/trợ lý AI] đang nói sai về [tôi/thương hiệu]: [nội dung sai]. Thông tin đúng: [nội dung, bằng chứng]. Lập kế hoạch sửa: tìm nguồn gốc cái sai, liên hệ ai, viết thư đề nghị đính chính lịch sự, đăng thông tin chuẩn ở đâu, gửi phản hồi cho công cụ. Nói thật là việc này có thể mất thời gian.
+A [website/AI assistant] states something wrong about [me/my brand]: [error]. Correct facts: [content, evidence]. Plan the fix: trace the source, whom to contact, a polite correction request, where to publish the right information, and how to send feedback to the tool. Be honest that it may take time.
+
+@ Quảng cáo và chuyển đổi | Ads and conversion
+
+Trang đích cho một chiến dịch | A campaign landing page
+Quảng cáo nói: [dán]. Người bấm vào là [mô tả], mong [điều gì]. Viết nội dung trang đích: tiêu đề khớp lời quảng cáo, lợi ích, bằng chứng thật, trả lời 3 nghi ngại, một lời kêu gọi duy nhất, câu hỏi thường gặp. Ghi thứ tự khối và lý do. Chỗ cần bằng chứng mà tôi chưa có thì để [cần bổ sung].
+The ad says: [paste]. Visitors are [describe] hoping for [what]. Write the landing page: a headline matching the ad, benefits, real proof, answers to 3 doubts, one single call to action, FAQ. Give the block order and why. Where proof is missing, write [to add].
+
+Tìm vì sao trang ít người mua | Why does the page not convert
+Trang [địa chỉ hoặc nội dung dán] có [số] lượt xem mỗi tháng nhưng chỉ [%] hành động. Hãy kiểm tra theo thứ tự: đúng người chưa, hiểu trong 5 giây không, có tin không, có dễ làm không, có lý do làm ngay không. Mỗi vấn đề nêu bằng chứng trên trang. Chọn 3 thay đổi để thử trước.
+The page [address or pasted content] gets [number] views a month but only [%] act. Check in order: right visitors, clear in 5 seconds, trustworthy, easy to act, a reason to act now. Cite evidence on the page for each problem. Choose 3 changes to test first.
+
+Quảng cáo tìm kiếm | Search ads
+Tạo nhóm quảng cáo tìm kiếm cho [sản phẩm] ở [khu vực]. Gồm: nhóm từ khoá theo ý định, từ khoá loại trừ, 10 tiêu đề dưới 30 ký tự, 4 mô tả dưới 90 ký tự, đường dẫn bổ sung. Tiêu đề phải ghép được với nhau theo bất kỳ thứ tự nào. Đếm ký tự từng dòng. Nhắc kiểm tra giới hạn hiện tại của nền tảng.
+Create search ad groups for [product] in [area]. Include keyword groups by intent, negative keywords, 10 headlines under 30 characters, 4 descriptions under 90 characters, and sitelinks. Headlines must work in any order. Count characters per line. Remind me to check the platform's current limits.
+
+Kịch bản thử mẫu quảng cáo | A creative testing plan
+Tôi chi [số tiền] mỗi ngày cho quảng cáo [sản phẩm]. Lập kế hoạch thử trong 3 tuần: thử góc thông điệp trước, rồi hình ảnh, rồi câu chữ. Mỗi vòng bao nhiêu mẫu, chạy bao lâu, cần bao nhiêu chuyển đổi để kết luận, khi nào tắt. Cho bảng ghi kết quả và cách đặt tên mẫu. Tránh kết luận từ số quá nhỏ.
+I spend [amount] a day advertising [product]. Plan 3 weeks of tests: message angles first, then visuals, then wording. For each round: how many ads, how long, how many conversions before concluding, when to stop. Give a results table and naming scheme. Avoid conclusions from tiny numbers.
+
+Chuỗi email chào mừng | A welcome email sequence
+Người đăng ký nhận [quà tặng, bản tin] từ [thương hiệu]. Viết chuỗi 4 email trong 10 ngày: trao đúng thứ đã hứa, giúp họ dùng được ngay, kể vì sao chúng tôi làm việc này, lời mời mua nhẹ nhàng. Mỗi email có tiêu đề, dưới 150 chữ, một việc cần làm. Có cách huỷ nhận dễ thấy.
+People sign up for [gift, newsletter] from [brand]. Write 4 emails over 10 days: deliver what was promised, help them use it right away, tell why we do this, a gentle offer. Each has a subject, under 150 words, and one action. Make unsubscribing easy to find.
+
+Nhắc giỏ hàng bỏ quên | Abandoned cart messages
+Khách bỏ giỏ hàng [sản phẩm] ở bước [bước]. Lý do hay gặp: [phí ship, chưa tin, so giá]. Viết 3 tin nhắc qua [email/Zalo/SMS] sau 1 giờ, 1 ngày, 3 ngày. Tin đầu chỉ giúp đỡ, chưa giảm giá. Không tạo áp lực giả. Đề xuất một thay đổi trên trang để ít người bỏ giỏ hơn từ đầu.
+Customers abandon carts with [product] at the [step] step. Common reasons: [shipping fee, trust, price comparison]. Write 3 reminders by [email/chat/SMS] after 1 hour, 1 day and 3 days. The first only helps, with no discount. No fake pressure. Suggest one page change so fewer people leave in the first place.
+
+Lời chứng thực thuyết phục | Testimonials that convince
+Lời khen của khách: [dán nguyên văn]. Chọn câu đáng tin nhất vì cụ thể, và chỉ được cắt bớt chứ không thêm chữ. Gợi ý mỗi câu nên đặt cạnh nghi ngại nào trên trang. Viết 5 câu hỏi để lần sau xin được lời chứng thực có tình huống trước, sau và con số. Nhắc xin phép dùng tên và ảnh.
+Customer praise: [paste exact words]. Choose the most credible lines because they are specific; you may trim but never add words. Suggest which doubt on the page each should sit beside. Write 5 questions that will earn testimonials with before, after and numbers. Remind me to get permission for names and photos.
+
+Bài toán lợi nhuận quảng cáo | Ad profitability math
+Giá bán [số], giá vốn [số], phí khác [số], tỷ lệ mua lại [%]. Chi quảng cáo tháng trước [số], được [số] đơn. Tính: lãi mỗi đơn trước quảng cáo, chi phí một đơn, ROAS, ROAS hoà vốn, giá trị khách sau 6 tháng. Viết công thức từng bước. Kết luận nên tăng, giữ hay cắt ngân sách và điều kiện nào.
+Price [amount], cost [amount], other fees [amount], repeat rate [%]. Last month I spent [amount] on ads for [number] orders. Calculate profit per order before ads, cost per order, ROAS, break-even ROAS and 6-month customer value. Show every formula. Conclude whether to raise, hold or cut the budget and under what conditions.
+
+Trang giá dễ chọn | A pricing page that helps people choose
+Các gói của tôi: [liệt kê gói, giá, tính năng]. Khách thường phân vân ở [điểm]. Viết lại trang giá: tên gói theo người dùng chứ không theo kích cỡ, khác biệt chính trong một dòng, gói nên chọn cho đa số, câu trả lời cho lo ngại về huỷ và hoàn tiền. Không giấu phí. Gợi ý bỏ gói thừa.
+My plans: [list plans, prices, features]. Customers hesitate over [point]. Rewrite the pricing page: plan names by user type and not size, the key difference in one line, the plan most people should choose, answers about cancelling and refunds. Hide no fees. Suggest removing unnecessary plans.
+
+Phỏng vấn khách đã rời đi | Interview customers who left
+Khách ngừng dùng [sản phẩm] sau khoảng [thời gian]. Soạn tin nhắn mời trò chuyện 15 phút, dưới 70 chữ, không níu kéo. Soạn 8 câu hỏi về lúc họ bắt đầu nghĩ tới việc bỏ, họ chuyển sang gì. Cho mẫu ghi chép và cách gom ý sau 5 cuộc. Nhắc tôi nghe chứ không bào chữa.
+Customers stop using [product] after about [time]. Write a message inviting them to a 15-minute talk, under 70 words, with no begging. Write 8 questions about when they first thought of leaving and what they moved to. Give a note template and a way to group findings after 5 talks. Remind me to listen and not defend.
+
+@ Quan hệ và sự kiện | PR and events
+
+Thông cáo báo chí | A press release
+Tin cần công bố: [sự kiện, số liệu, người phát ngôn]. Viết thông cáo dưới 400 chữ: tiêu đề nói thẳng tin, đoạn đầu trả lời ai, gì, khi nào, ở đâu, vì sao. Một trích dẫn nghe như người thật nói, để tôi xin duyệt. Kèm thông tin liên hệ và mục giới thiệu. Bỏ từ quảng cáo. Đánh giá thật xem tin này có đáng đăng báo không.
+News to announce: [event, data, spokesperson]. Write a release under 400 words: a headline stating the news, a first paragraph with who, what, when, where, why. One quote that sounds human, for approval. Add contact details and an about section. Remove ad language. Honestly judge whether this is newsworthy.
+
+Email gửi phóng viên | Pitch a journalist
+Tôi muốn [báo hoặc phóng viên] viết về [câu chuyện]. Họ hay viết về [chủ đề]. Viết email dưới 120 chữ: vì sao độc giả của họ quan tâm, điều mới, số liệu, người có thể phỏng vấn, ảnh sẵn có. Không đính kèm file nặng. Viết 3 tiêu đề email. Thêm một tin nhắc duy nhất sau 4 ngày.
+I want [outlet or journalist] to cover [story]. They usually write about [topic]. Write an email under 120 words: why their readers care, what is new, data, who can be interviewed, available photos. No heavy attachments. Give 3 subject lines and a single follow-up for 4 days later.
+
+Kế hoạch sự kiện nhỏ | Plan a small event
+Tôi tổ chức [loại sự kiện] cho [số] người ngày [ngày], ngân sách [số tiền], mục tiêu [mục tiêu]. Lập kế hoạch ngược từ ngày diễn ra: địa điểm, khách mời, truyền thông, nhân sự, kịch bản theo phút, dự phòng mưa hoặc mất điện. Bảng chi phí có khoản phát sinh 10%. Cách đo sự kiện có đạt mục tiêu.
+I am hosting a [type of event] for [number] people on [date], budget [amount], goal [goal]. Plan backwards from the day: venue, guests, promotion, staff, minute-by-minute schedule, backup for rain or power cuts. A cost table with 10% contingency. How to measure whether it met the goal.
+
+Hội thảo trực tuyến có người ở lại | A webinar people stay for
+Tôi làm hội thảo trực tuyến [phút] về [chủ đề] để [mục tiêu]. Thiết kế: lời hứa cụ thể, kịch bản xen tương tác mỗi 7 phút, phần dạy có ích thật dù không ai mua, lời mời cuối nhẹ nhàng. Viết trang đăng ký ngắn, 3 email nhắc, email gửi bản ghi. Kế hoạch dự phòng khi mất mạng.
+I am running a [minutes] webinar on [topic] to [goal]. Design it: a specific promise, interaction every 7 minutes, teaching that is useful even if nobody buys, a gentle closing offer. Write a short sign-up page, 3 reminder emails and the recording email. Include a backup plan for connection loss.
+
+Thư mời hợp tác thương hiệu | A partnership proposal
+Tôi muốn hợp tác với [đối tác] vì khách hai bên [điểm chung]. Bên tôi có: [nguồn lực]. Bên họ có: [nguồn lực]. Đề xuất 3 hình thức từ nhỏ tới lớn, lợi ích cho họ trước. Viết email dưới 150 chữ và bản đề xuất một trang có cách đo, thời hạn thử 1 tháng, điều kiện dừng.
+I want to partner with [partner] because our customers [overlap]. We have: [resources]. They have: [resources]. Suggest 3 formats from small to large, with benefits to them first. Write an email under 150 words and a one-page proposal with metrics, a 1-month trial and exit terms.
+
+Xử lý khủng hoảng truyền thông | Handle a PR crisis
+Sự việc: [mô tả, đang lan ở đâu]. Sự thật đã xác nhận: [liệt kê]. Chưa rõ: [liệt kê]. Lập kế hoạch 24 giờ đầu: ai nói, nói gì, không nói gì, cập nhật khi nào. Viết tuyên bố đầu tiên dưới 120 chữ, nhận đúng phần mình, không đoán mò. Thêm câu trả lời cho nhân viên và khách. Nhắc hỏi luật sư khi cần.
+Situation: [describe, where it is spreading]. Confirmed facts: [list]. Unknown: [list]. Plan the first 24 hours: who speaks, what to say, what not to say, when to update. Write the first statement under 120 words, owning our part without speculation. Add answers for staff and customers. Say when to call a lawyer.
+
+Câu chuyện khách hàng thành công | A customer case study
+Dữ liệu về khách [tên hoặc ẩn danh]: [tình trạng trước, đã làm gì, kết quả, lời khách]. Viết bài dưới 500 chữ: vấn đề bằng lời của khách, lý do chọn, quá trình gồm cả trục trặc, kết quả có số và thời gian. Nói rõ kết quả này không đảm bảo cho mọi người. Liệt kê điều cần khách duyệt.
+Data on customer [name or anonymous]: [situation before, what was done, results, quotes]. Write a case study under 500 words: the problem in their words, why they chose us, the process including setbacks, results with numbers and time. State that results are not guaranteed for everyone. List what the customer must approve.
+
+Khảo sát nhận biết thương hiệu | A simple brand survey
+Tôi muốn biết [nhóm khách] biết gì về [thương hiệu]. Soạn khảo sát dưới 2 phút: câu hỏi tự nhớ trước, câu hỏi gợi ý sau, tính từ họ gắn với thương hiệu, nơi họ biết tới. Sắp thứ tự để không làm lộ đáp án. Nói cần bao nhiêu người trả lời, cách tìm người ngoài nhóm khách sẵn có, cách so lại sau 6 tháng.
+I want to know what [customer group] knows about [brand]. Write a survey under 2 minutes: unaided recall first, then prompted questions, adjectives they attach to the brand, where they heard of it. Order it so answers are not given away. Say how many responses I need, how to reach non-customers and how to compare in 6 months.
+
+Quà tặng thu hút đúng khách | A lead magnet that attracts the right people
+Tôi bán [sản phẩm] cho [khách]. Đề xuất 5 món quà miễn phí để đổi lấy email như mẫu bảng tính, danh sách kiểm tra, bài kiểm tra nhỏ. Mỗi món phải giải quyết xong một việc nhỏ và chỉ người có khả năng mua mới thấy hấp dẫn. Chọn một món, viết nội dung khung, tên gọi và trang đăng ký 60 chữ.
+I sell [product] to [customers]. Suggest 5 free gifts in exchange for an email, such as a spreadsheet, checklist or short quiz. Each must fully solve one small problem and appeal only to likely buyers. Choose one and write its outline, name and a 60-word sign-up page.
+
+Tổng kết marketing hằng tháng | A monthly marketing review
+Số liệu tháng này và tháng trước: [dán]. Việc đã làm: [liệt kê]. Viết bản tổng kết một trang cho [sếp/khách hàng]: 3 kết quả chính, điều gì tạo ra chúng và mức chắc chắn, điều không hiệu quả, bài học, 3 ưu tiên tháng tới. Nêu tin xấu trước tin tốt nếu quan trọng hơn. Không gán công cho marketing khi chưa có bằng chứng.
+This month's and last month's numbers: [paste]. Work done: [list]. Write a one-page review for [manager/client]: 3 main results, what caused them and how sure we are, what failed, lessons, 3 priorities next month. Lead with bad news if it matters more. Do not credit marketing without evidence.

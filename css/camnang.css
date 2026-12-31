@@ -1,0 +1,36 @@
+/* Trang Cẩm nang 1000 prompt (/camnang/). Màu và nút dùng chung với css/style.css */
+.pr-dl { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 28px; }
+.pr-pick { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.pr-pick .sk-sort { margin: 0; flex: 1 1 320px; }
+.pr-pick .sk-sort select { flex: 1; max-width: 460px; min-height: 42px; }
+.pr-pick .chips2 { flex: none; }
+.pr-pick .chips2 button { min-height: 42px; padding: 0 16px; }
+
+.pr-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.pr { display: flex; flex-direction: column; gap: 10px; padding: 20px; border: 1px solid var(--line); border-radius: var(--r); background: var(--panel); }
+.pr:hover { border-color: rgba(95, 212, 245, .35); }
+.pr h3 { font-size: 17px; font-weight: 700; }
+.pr h3 b { color: var(--signal); font-variant-numeric: tabular-nums; margin-right: 8px; }
+.pr small { display: block; margin-top: 4px; font-size: 13px; font-weight: 400; letter-spacing: 0; color: var(--mute); }
+.pr p { flex: 1; font-size: 15px; line-height: 1.6; color: var(--soft); overflow-wrap: anywhere; }
+.pr p mark { background: none; color: var(--signal); font-weight: 500; }
+.pr .btn { align-self: flex-start; min-height: 44px; }
+.pr .btn.done, .pr-focus .btn.done { background: #9fe3c4; border-color: #9fe3c4; color: var(--signal-ink); }
+.pr-more { display: flex; justify-content: center; margin-top: 22px; }
+.pr-more:has([hidden]) { display: none; }
+
+/* Prompt mở từ file PDF: hiện ngay đầu trang */
+.pr-focus { padding: 28px max(5vw, 18px) 0; }
+.pr-focus .in { max-width: 820px; margin: 0 auto; display: grid; gap: 16px; padding: clamp(20px, 4vw, 32px); border: 1px solid rgba(95, 212, 245, .45); border-radius: var(--r); background: var(--panel); }
+.pr-focus h2 { font-size: clamp(22px, 3vw, 30px); }
+.pr-focus h2 b { color: var(--signal); margin-right: 10px; }
+.pr-focus p { font-size: 17px; line-height: 1.65; overflow-wrap: anywhere; }
+.pr-focus p mark { background: none; color: var(--signal); font-weight: 500; }
+.pr-focus .act { display: flex; flex-wrap: wrap; gap: 10px; }
+
+@media (max-width: 800px) {
+  .pr-list { grid-template-columns: minmax(0, 1fr); }
+  .pr-pick .sk-sort { flex-basis: 100%; }
+  .pr .btn { align-self: stretch; }
+  .pr-focus .act .btn { flex: 1 1 100%; }
+}

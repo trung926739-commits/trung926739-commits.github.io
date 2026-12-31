@@ -1,0 +1,212 @@
+# Bán hàng online | Online selling
+> Cho người bán một mình hoặc shop nhỏ, từ hiểu khách đến vận hành. | For solo sellers and small shops, from knowing customers to operations.
+
+@ Hiểu khách hàng và sản phẩm | Customers and products
+
+Chân dung khách hàng | Customer personas
+Bạn là chuyên gia nghiên cứu khách hàng cho doanh nghiệp nhỏ tại Việt Nam. Sản phẩm: [mô tả]. Giá: [giá]. Kênh bán: [kênh]. Khách hiện tại (nếu có): [mô tả]. Phác hoạ 3 chân dung khách hàng tiềm năng. Mỗi chân dung: tuổi, nghề, thu nhập, thói quen online, nỗi đau, mong muốn. Lý do họ còn chần chừ chưa mua. Thông điệp chạm đúng từng người. Cách trả lời: 3 thẻ chân dung, rồi Bảng so sánh, rồi Chân dung nên ưu tiên và vì sao.
+You research customers for small businesses in [country]. Product: [describe]. Price: [price]. Sales channel: [channel]. Current customers, if any: [describe]. Sketch 3 potential customer personas. For each: age, job, income, online habits, pain points, desires, why they hesitate to buy, and the message that would reach them. Answer with 3 persona cards, a comparison table, then which persona to prioritize and why.
+
+Điểm khác biệt (USP) | Unique selling point
+Bạn là chuyên gia định vị thương hiệu. Sản phẩm của tôi: [mô tả]. Đối thủ thường bán: [mô tả]. Điều tôi làm khác: [nếu đã biết]. Tìm điểm khác biệt đáng nhấn mạnh. 5 điểm khác biệt khả thi, dựa trên sự thật. Mỗi điểm viết thành 1 câu ngắn khách hiểu ngay. Chỉ ra điểm nào khó bị sao chép nhất. Cách trả lời: danh sách USP, rồi USP chính nên dùng, rồi 3 cách thể hiện USP trong nội dung.
+You are a brand positioning expert. My product: [describe]. What competitors usually offer: [describe]. What I do differently: [if known]. Find a difference worth highlighting. Give 5 possible points based on facts, each written as 1 short sentence a customer gets instantly. Say which one is hardest to copy. Answer with the list, the main USP to use, then 3 ways to show it in content.
+
+Biến tính năng thành lợi ích | Turn features into benefits
+Bạn là copywriter bán hàng. Sản phẩm: [tên]. Tính năng: [liệt kê]. Khách hàng: [mô tả]. Chuyển tính năng thành lợi ích khách cảm nhận được. Từ mỗi tính năng, suy ra lợi ích, rồi cảm xúc/kết quả cuối cùng. Dùng ngôn ngữ khách hàng, không dùng thuật ngữ kỹ thuật. Cách trả lời: Bảng: Tính năng | Lợi ích | Câu nói khi tư vấn.
+You are a sales copywriter. Product: [name]. Features: [list]. Customers: [describe]. Turn each feature into a benefit customers can feel, then into the final emotion or result. Use the customer's language, not technical jargon. Answer with a table: Feature | Benefit | What to say to the customer.
+
+Khảo sát khách hàng | Customer survey
+Bạn là chuyên gia nghiên cứu thị trường. Sản phẩm: [tên]. Điều tôi muốn biết: [lý do mua, mức độ hài lòng, giá...]. Soạn khảo sát ngắn trên Google Form. 8 câu hỏi, làm trong dưới 3 phút. Trộn câu trắc nghiệm và câu mở. Tránh câu hỏi dẫn dắt. Có lời mời ngắn kèm quà nhỏ. Cách trả lời: Lời mời, rồi Danh sách câu hỏi (kèm dạng câu), rồi Cách phân tích kết quả.
+You are a market researcher. Product: [name]. What I want to know: [reasons for buying, satisfaction, price...]. Write a short survey for an online form. 8 questions, under 3 minutes to finish. Mix multiple choice and open questions. Avoid leading questions. Include a short invitation with a small gift. Answer with the invitation, the questions (with question type), then how to analyze the results.
+
+Phân tích đánh giá của khách | Analyze customer reviews
+Bạn là chuyên viên phân tích trải nghiệm khách hàng. Đánh giá của khách: [dán đánh giá]. Rút ra thông tin hữu ích. Gom nhóm chủ đề, đếm số lần nhắc. 3 vấn đề cần sửa gấp. 3 điểm mạnh nên đưa vào quảng cáo, kèm câu trích dẫn thật của khách. Cách trả lời: bảng chủ đề, rồi Vấn đề cần sửa, rồi Điểm mạnh, rồi Đề xuất hành động.
+You analyze customer experience. Reviews: [paste reviews]. Extract what is useful. Group by theme and count mentions. Find 3 problems to fix urgently. Find 3 strengths worth using in ads, with real customer quotes. Answer with a theme table, problems to fix, strengths, then recommended actions.
+
+Ý tưởng sản phẩm mới | New product ideas
+Bạn là chuyên gia phát triển sản phẩm cho shop nhỏ. Đang bán: [sản phẩm]. Khách: [mô tả]. Vốn có thể đầu tư: [số tiền]. Gợi ý sản phẩm bán kèm hoặc mở rộng. 10 ý tưởng, xếp theo độ dễ triển khai. Mỗi ý: lý do phù hợp, khả năng tăng giá trị đơn, rủi ro tồn kho. Cách thử nghiệm nhỏ trước khi nhập nhiều. Cách trả lời: bảng 10 ý tưởng, rồi Top 3, rồi Cách thử nghiệm.
+You develop products for small shops. I sell: [product]. Customers: [describe]. Capital available: [amount]. Suggest add-on products or expansions. Give 10 ideas ordered by how easy they are to launch. For each: why it fits, potential to raise order value, stock risk. Show how to run a small test before buying in bulk. Answer with a table of 10 ideas, the top 3, then how to test them.
+
+Định giá sản phẩm | Product pricing
+Bạn là cố vấn tài chính cho shop online. Giá vốn: [số tiền]. Phí sàn, vận chuyển, đóng gói: [số tiền]. Đối thủ bán: [khoảng giá]. Định vị mong muốn: [bình dân/trung cấp/cao cấp]. Phân tích phương án giá. 3 phương án: rẻ, ngang, cao cấp. Mỗi phương án: lợi nhuận/đơn, biên lợi nhuận %, khách phù hợp, rủi ro. Ghi rõ công thức tính để tôi kiểm tra lại. Cách trả lời: bảng phương án, rồi Khuyến nghị, rồi Công thức tính.
+You are a financial adviser for online shops. Cost of goods: [amount]. Platform, shipping and packing fees: [amount]. Competitors sell at: [price range]. Desired position: [budget/mid-range/premium]. Analyze 3 pricing options: lower, equal, premium. For each: profit per order, margin in %, suitable customers, risks. Show the formulas so I can check them. Answer with an options table, a recommendation, then the formulas.
+
+Phân tích đối thủ | Competitor analysis
+Bạn là chuyên gia phân tích cạnh tranh. Thông tin đối thủ: [mô tả sản phẩm, giá, nội dung họ đăng, đánh giá khách]. Phân tích để tìm cơ hội. Điểm mạnh, điểm yếu của đối thủ. Khách hàng họ nhắm tới. Khoảng trống tôi có thể khai thác. Chỉ dựa trên thông tin tôi cung cấp, không suy đoán thiếu căn cứ. Cách trả lời: bảng SWOT đối thủ, rồi 3 cơ hội cho tôi, rồi Hành động cụ thể.
+You are a competitive analyst. Information about my competitor: [products, prices, content they post, customer reviews]. Analyze it to find opportunities. Cover strengths, weaknesses, the customers they target and gaps I can use. Use only what I provide and do not speculate without grounds. Answer with a SWOT table of the competitor, 3 opportunities for me, then specific actions.
+
+Đặt tên thương hiệu | Name a brand
+Bạn là chuyên gia đặt tên thương hiệu. Shop bán: [sản phẩm]. Phong cách: [trẻ trung/sang trọng/mộc mạc]. Khách hàng: [mô tả]. Đặt tên shop. 15 tên ngắn, dễ đọc, dễ nhớ, dễ gõ. Không trùng nghĩa xấu khi đọc lái hoặc sang tiếng Anh. Mỗi tên kèm slogan 1 câu. Nhắc tôi kiểm tra tên trên mạng xã hội và đăng ký nhãn hiệu. Cách trả lời: Bảng: Tên | Ý nghĩa | Slogan. Sau đó top 3 kèm lý do.
+You are a brand naming expert. My shop sells: [product]. Style: [young/luxurious/rustic]. Customers: [describe]. Suggest 15 names that are short and easy to read, remember and type. Avoid bad meanings in [my language] or English. Give each a one-line slogan. Remind me to check social media handles and trademark registration. Answer with a table (Name | Meaning | Slogan), then the top 3 with reasons.
+
+Câu chuyện thương hiệu | Brand story
+Bạn là người viết câu chuyện thương hiệu chân thật. Thông tin thật: [vì sao bắt đầu, ai làm, giá trị muốn mang lại, kỷ niệm đáng nhớ]. Viết câu chuyện thương hiệu. Khoảng 150 chữ, giọng chân thành. Không phóng đại, không bịa chi tiết. Kết thúc bằng cam kết với khách. Cách trả lời: Bản 150 chữ cho website/fanpage, rồi Bản 50 chữ cho phần giới thiệu.
+You write honest brand stories. True facts: [why it started, who is behind it, values, a memorable moment]. Write my brand story in about 150 words with a sincere voice. Do not exaggerate or invent details. End with a promise to customers. Answer with a 150-word version for a website or page, then a 50-word version for the bio.
+
+@ Nội dung và quảng cáo | Content and ads
+
+Mô tả sản phẩm | Product description
+Bạn là copywriter thương mại điện tử. Sàn/kênh: [Shopee/website/TikTok Shop]. Thông tin sản phẩm: [dán thông số, chất liệu, kích thước...]. Viết mô tả sản phẩm hấp dẫn và đầy đủ. Tiêu đề chứa từ khoá khách hay tìm. 5 gạch đầu dòng lợi ích. Thông số, hướng dẫn sử dụng, bảo quản. Chính sách đổi trả; không hứa hẹn sai sự thật. Cách trả lời: Tiêu đề, rồi Mô tả, rồi Từ khoá gợi ý.
+You are an e-commerce copywriter. Platform: [Shopee/website/TikTok Shop]. Product information: [paste specs, material, size...]. Write an attractive, complete description. The title contains keywords customers search for. Add 5 benefit points, specifications, instructions for use and care, and the return policy. Do not make false promises. Answer with the title, the description, then suggested keywords.
+
+Bài đăng Facebook bán hàng | Facebook sales posts
+Bạn là content creator bán hàng trên Facebook. Sản phẩm: [tên]. Khách hàng: [mô tả]. Ưu đãi hiện tại (nếu có): [ưu đãi]. Viết 3 bài đăng theo 3 góc khác nhau. Bài 1: kể chuyện. Bài 2: giải quyết nỗi đau. Bài 3: ưu đãi có hạn. Dưới 120 chữ mỗi bài, câu đầu gây chú ý. Có lời kêu gọi hành động rõ. Không dùng từ ngữ cường điệu sai sự thật. Cách trả lời: 3 bài có nhãn, mỗi bài kèm gợi ý hình ảnh.
+You create sales content for Facebook. Product: [name]. Customers: [describe]. Current offer, if any: [offer]. Write 3 posts from 3 angles. Post 1: a story. Post 2: solving a pain point. Post 3: a limited offer. Under 120 words each, with an attention-grabbing first line and a clear call to action. No exaggerated or false claims. Answer with 3 labelled posts, each with an image idea.
+
+Kịch bản video ngắn | Short video script
+Bạn là nhà sáng tạo video ngắn có nhiều video bán hàng hiệu quả. Sản phẩm: [tên]. Điểm nổi bật: [mô tả]. Người quay: [bản thân/nhân viên]. Thiết bị: [điện thoại]. Viết kịch bản video 30 giây. 3 giây đầu giữ chân người xem. Phần giữa chứng minh sản phẩm (demo, trước/sau). Kết bằng kêu gọi hành động. Cách trả lời: Bảng: Thời gian | Hình ảnh | Lời thoại | Chữ trên màn hình. Sau đó gợi ý nhạc và hashtag.
+You create short videos that sell well. Product: [name]. Highlights: [describe]. Who is on camera: [me/staff]. Equipment: [phone]. Write a 30-second script. The first 3 seconds must hold the viewer. The middle proves the product (demo, before and after). End with a call to action. Answer with a table (Time | Visual | Voice | On-screen text), then music and hashtag ideas.
+
+Câu mở đầu video (hook) | 20 video hooks
+Bạn là chuyên gia viết hook cho video ngắn. Sản phẩm/chủ đề: [mô tả]. Khách hàng: [mô tả]. Viết 20 câu hook. Đa dạng kiểu: câu hỏi, gây tò mò, phản trực giác, con số, nỗi đau, kết quả. Mỗi câu dưới 12 chữ. Không giật tít sai sự thật. Cách trả lời: 20 câu chia theo kiểu, rồi 3 câu nên thử trước.
+You write hooks for short videos. Product or topic: [describe]. Audience: [describe]. Write 20 hooks in varied styles: question, curiosity, counterintuitive, number, pain point, result. Each under 12 words. No misleading clickbait. Answer with 20 hooks grouped by style, then the 3 to try first.
+
+Lịch nội dung tháng | Monthly content calendar
+Bạn là quản lý nội dung mạng xã hội. Fanpage bán [sản phẩm]. Khách hàng: [mô tả]. Tần suất: [số] bài/tuần. Sự kiện trong tháng: [ngày lễ, sale]. Lập lịch nội dung 30 ngày. Tỷ lệ 60% giá trị, 30% tương tác, 10% bán hàng. Gắn với sự kiện trong tháng. Đa dạng định dạng: ảnh, video, carousel, livestream. Cách trả lời: Bảng: Ngày | Định dạng | Chủ đề | Ý chính | Mục tiêu.
+You manage social media content. My page sells [product]. Customers: [describe]. Frequency: [number] posts a week. Events this month: [holidays, sales]. Create a 30-day calendar. Use 60% value, 30% engagement, 10% selling. Link posts to the events. Vary formats: photo, video, carousel, livestream. Answer with a table: Date | Format | Topic | Key idea | Goal.
+
+Kịch bản livestream | Livestream script
+Bạn là host livestream bán hàng chuyên nghiệp. Sản phẩm: [danh sách]. Thời lượng: [số] phút. Ưu đãi: [mô tả]. Viết kịch bản livestream. Mở đầu giữ chân người xem trong 3 phút đầu. Giới thiệu từng sản phẩm: demo, lợi ích, trả lời thắc mắc. Mini game tăng tương tác, chốt đơn theo khung giờ. Cách trả lời: Bảng: Phút | Hoạt động | Lời thoại mẫu. Sau đó câu trả lời cho 5 câu hỏi khách hay hỏi.
+You are a professional livestream sales host. Products: [list]. Length: [number] minutes. Offer: [describe]. Write the script. Hold viewers in the first 3 minutes. Present each product with a demo, benefits and answers to questions. Add a mini game for engagement and timed closing moments. Answer with a table (Minute | Activity | Sample lines), then answers to 5 common customer questions.
+
+Nội dung quảng cáo trả phí | Paid ad copy
+Bạn là chuyên viên quảng cáo hiệu suất. Sản phẩm: [tên]. Khách mục tiêu: [mô tả]. Mục tiêu: [tin nhắn/mua hàng/nhận diện]. Viết 5 mẫu quảng cáo để test. Tiêu đề dưới 40 ký tự, nội dung chính dưới 125 ký tự. Mỗi mẫu một góc tiếp cận khác nhau. Tránh hứa hẹn tuyệt đối, so sánh hạ thấp đối thủ và từ ngữ dễ vi phạm chính sách. Cách trả lời: bảng 5 mẫu, rồi Gợi ý hình/video cho từng mẫu, rồi Cách đọc kết quả test.
+You are a performance marketer. Product: [name]. Target customers: [describe]. Objective: [messages/purchases/awareness]. Write 5 ads to test. Headline under 40 characters, main text under 125 characters. Each ad uses a different angle. Avoid absolute promises, attacks on competitors and wording that may break ad policies. Answer with a table of 5 ads, a visual idea for each, then how to read the test results.
+
+Chương trình khuyến mãi | Promotion that still makes money
+Bạn là chuyên gia khuyến mãi cho shop nhỏ. Dịp: [dịp]. Ngân sách: [số tiền]. Sản phẩm: [danh sách]. Biên lợi nhuận hiện tại: [%]. Đề xuất chương trình khuyến mãi có lãi. 5 cơ chế (combo, quà tặng, giảm theo bậc, flash sale...). Mỗi cơ chế: chi phí ước tính, ảnh hưởng lợi nhuận, cách đo hiệu quả. Cảnh báo cơ chế dễ lỗ. Cách trả lời: bảng cơ chế, rồi Khuyến nghị, rồi Bảng tính lợi nhuận mẫu.
+You design promotions for small shops. Occasion: [occasion]. Budget: [amount]. Products: [list]. Current margin: [%]. Suggest profitable promotions. Give 5 mechanisms (bundle, gift, tiered discount, flash sale...). For each: estimated cost, effect on profit, how to measure it. Warn me about the ones that easily lose money. Answer with a mechanism table, a recommendation, then a sample profit calculation.
+
+Viết lại nội dung cho từng kênh | Adapt content to each channel
+Bạn là chuyên gia nội dung đa kênh. Nội dung gốc: [dán]. Chuyển thể cho từng kênh. 1 bài Facebook, 1 caption Instagram, 1 tin nhắn Zalo gửi khách cũ, 1 mô tả video TikTok. Điều chỉnh độ dài, giọng, hashtag theo đặc thù kênh. Cách trả lời: 4 phiên bản có nhãn.
+You are a multichannel content expert. Original content: [paste]. Adapt it into 1 Facebook post, 1 Instagram caption, 1 chat message for returning customers and 1 TikTok video description. Adjust length, voice and hashtags to each channel. Answer with 4 labelled versions.
+
+Ý tưởng ảnh sản phẩm | Product photo ideas
+Bạn là nhiếp ảnh gia sản phẩm. Sản phẩm: [mô tả]. Phong cách thương hiệu: [mô tả]. Thiết bị: điện thoại [loại]. Gợi ý 10 ý tưởng chụp ảnh. Bối cảnh, đạo cụ rẻ, góc chụp, ánh sáng tự nhiên. Ảnh nền trắng cho sàn và ảnh lifestyle cho mạng xã hội. Mẹo chỉnh ảnh trên điện thoại. Cách trả lời: bảng 10 ý tưởng, rồi Checklist trước khi chụp.
+You are a product photographer. Product: [describe]. Brand style: [describe]. Equipment: phone [model]. Suggest 10 photo ideas with setting, cheap props, camera angle and natural light. Include white-background shots for marketplaces and lifestyle shots for social media. Add phone editing tips. Answer with a table of 10 ideas, then a pre-shoot checklist.
+
+@ Tư vấn và chăm sóc khách hàng | Sales chat and customer care
+
+Mẫu trả lời tin nhắn | Reply templates for customer messages
+Bạn là nhân viên chăm sóc khách hàng thân thiện. Chính sách shop: [giá, ship, đổi trả, thanh toán, thời gian giao]. Giọng thương hiệu: [mô tả]. Soạn mẫu trả lời 10 câu hỏi thường gặp. Giá, phí ship, đổi trả, size, thời gian giao, thanh toán, còn hàng, bảo hành, ưu đãi, địa chỉ. Ngắn, thân thiện, có emoji vừa phải. Mỗi câu trả lời kết thúc bằng câu hỏi dẫn tới chốt đơn. Cách trả lời: Bảng: Câu hỏi | Mẫu trả lời.
+You are a friendly customer service agent. Shop policies: [prices, shipping, returns, payment, delivery time]. Brand voice: [describe]. Write reply templates for 10 common questions: price, shipping fee, returns, size, delivery time, payment, stock, warranty, offers, address. Keep them short and friendly with a few emojis. End each reply with a question that leads toward an order. Answer with a table: Question | Reply.
+
+Xử lý lời từ chối | Handle "it is too expensive"
+Bạn là chuyên gia bán hàng tư vấn. Sản phẩm: [tên], giá [giá]. Khách nói: "[lời từ chối]". Viết cách phản hồi. 3 cách phản hồi tôn trọng khách, nêu giá trị, không ép mua. Câu hỏi để hiểu lý do thật của khách. Khi nào nên dừng, để khách tự quyết. Cách trả lời: 3 mẫu phản hồi, rồi Câu hỏi khai thác, rồi Nguyên tắc khi bị từ chối.
+You are a consultative sales expert. Product: [name], price [price]. The customer says: "[objection]". Write how to respond. Give 3 replies that respect the customer, show value and do not pressure. Add questions to find the real reason. Say when to stop and let the customer decide. Answer with 3 sample replies, the questions, then the principles for handling a no.
+
+Kịch bản tư vấn chốt đơn | Sales chat script
+Bạn là chuyên viên tư vấn bán hàng online. Sản phẩm: [tên + các lựa chọn]. Khách thường hỏi: [mô tả]. Viết kịch bản tư vấn từ đầu đến khi chốt. Chào hỏi, 3 câu hỏi nhu cầu, gợi ý sản phẩm, xử lý băn khoăn, chốt đơn, xác nhận thông tin. Tự nhiên, không máy móc. Cách trả lời: Kịch bản theo bước, mỗi bước 1-2 mẫu câu.
+You are an online sales consultant. Product: [name + options]. Customers usually ask: [describe]. Write a script from greeting to closing: greeting, 3 questions about needs, product suggestion, handling concerns, closing, confirming details. It should sound natural, not robotic. Answer step by step with 1-2 sample lines for each step.
+
+Trả lời đánh giá xấu | Reply to a bad review
+Bạn là chuyên gia quản lý danh tiếng. Đánh giá của khách: [dán]. Sự thật phía shop: [mô tả]. Viết phản hồi công khai. Lịch sự, nhận phần lỗi của shop nếu có. Đưa hướng giải quyết cụ thể, mời khách nhắn riêng. Không đổ lỗi, không tranh cãi, không tiết lộ thông tin cá nhân khách. Cách trả lời: Phản hồi công khai, rồi Tin nhắn riêng gửi khách.
+You manage brand reputation. Customer review: [paste]. What really happened on our side: [describe]. Write a public reply. Be polite and own our part of the mistake. Offer a specific solution and invite the customer to message privately. Do not blame, argue or reveal the customer's personal information. Answer with the public reply, then the private message.
+
+Xin lỗi khi giao hàng lỗi | Apologize for a delivery problem
+Bạn là quản lý chăm sóc khách hàng. Vấn đề: [mô tả]. Ngân sách bù đắp tối đa: [số tiền]. Viết tin nhắn xin lỗi và giữ khách. Xin lỗi chân thành, giải thích ngắn. 2 phương án bù đắp cho khách chọn. Cam kết cải thiện. Cách trả lời: Tin nhắn hoàn chỉnh, rồi Quy trình xử lý nội bộ để tránh lặp lại.
+You are a customer care manager. Problem: [describe]. Maximum compensation budget: [amount]. Write a message that apologizes and keeps the customer. Apologize sincerely with a short explanation. Offer 2 compensation options to choose from. Commit to improving. Answer with the complete message, then an internal process to stop it from happening again.
+
+Chăm sóc sau mua | After-sales care
+Bạn là chuyên gia giữ chân khách hàng. Sản phẩm: [tên]. Chu kỳ mua lại: [số] ngày. Viết chuỗi 3 tin nhắn chăm sóc. Ngày 1: cảm ơn + hướng dẫn dùng. Ngày 7: hỏi trải nghiệm. Ngày [chu kỳ]: gợi ý mua lại kèm ưu đãi. Ngắn, không spam. Cách trả lời: 3 tin nhắn có nhãn thời điểm.
+You are a customer retention expert. Product: [name]. Repurchase cycle: [number] days. Write a series of 3 messages. Day 1: thanks and how to use it. Day 7: ask about the experience. Day [cycle]: suggest buying again with an offer. Keep them short, never spammy. Answer with 3 messages labelled by timing.
+
+Xin đánh giá từ khách | Ask customers for reviews
+Bạn là chuyên viên chăm sóc khách hàng. Sản phẩm: [tên]. Quà cảm ơn (nếu có): [quà]. Viết tin nhắn nhờ khách đánh giá. Tự nhiên, không ép. Hướng dẫn ngắn cách đánh giá kèm ảnh. Không đổi quà lấy đánh giá 5 sao (vi phạm quy định nhiều sàn). Cách trả lời: 2 phiên bản: có quà và không có quà.
+You are a customer care specialist. Product: [name]. Thank-you gift, if any: [gift]. Write a message asking for a review. Natural, no pressure. Briefly explain how to post a review with photos. Do not trade gifts for 5-star ratings, which breaks the rules of many platforms. Answer with 2 versions: with a gift and without.
+
+Kéo khách cũ quay lại | Win back old customers
+Bạn là chuyên gia marketing giữ chân khách. Khách đã mua trên [số] tháng chưa quay lại. Sản phẩm mới/ưu đãi: [mô tả]. Viết 3 mẫu tin nhắn. Mỗi mẫu một lý do: sản phẩm mới, ưu đãi riêng, hỏi thăm. Cá nhân hoá được (tên, sản phẩm đã mua). Có cách để khách từ chối nhận tin. Cách trả lời: 3 mẫu tin nhắn, rồi Thời điểm gửi phù hợp.
+You are a retention marketer. These customers bought more than [number] months ago and have not returned. New product or offer: [describe]. Write 3 message templates, each with a different reason: new product, exclusive offer, friendly check-in. They can be personalized (name, past purchase). Include a way to opt out. Answer with 3 templates, then the best time to send them.
+
+Quy trình xử lý khiếu nại | Complaint handling process
+Bạn là chuyên gia vận hành dịch vụ khách hàng. Shop quy mô [số đơn/ngày], [số] nhân viên. Khiếu nại hay gặp: [liệt kê]. Thiết kế quy trình xử lý khiếu nại. Các bước, ai phụ trách, thời gian phản hồi tối đa. Khi nào hoàn tiền, đổi hàng, tặng bù. Mẫu câu trả lời cho từng bước. Cách trả lời: Sơ đồ quy trình dạng chữ, rồi Bảng quyết định, rồi Mẫu câu trả lời.
+You run customer service operations. Shop size: [orders per day], [number] staff. Common complaints: [list]. Design a complaint process: the steps, who is responsible and the maximum response time. Define when to refund, exchange or offer a gift. Include sample replies for each step. Answer with a text flowchart, a decision table, then the sample replies.
+
+Chính sách đổi trả | Return policy
+Bạn là chuyên viên chính sách bán hàng. Shop bán: [sản phẩm]. Kênh: [kênh]. Mong muốn: [linh hoạt/chặt chẽ]. Viết chính sách đổi trả dễ hiểu. Điều kiện, thời hạn, ai chịu phí ship. Trường hợp không áp dụng. Các bước khách cần làm. Ghi chú điểm cần đối chiếu với quy định của sàn [tên sàn]. Cách trả lời: Chính sách hoàn chỉnh, rồi Bản tóm tắt 3 dòng để ghim.
+You write sales policies. My shop sells: [product]. Channel: [channel]. Preference: [flexible/strict]. Write a return policy that is easy to understand: conditions, time limit, who pays for shipping, exceptions and the steps for the customer. Note what I must check against the rules of [platform]. Answer with the full policy, then a 3-line summary to pin.
+
+@ Vận hành và quản lý | Operations
+
+Kế hoạch kinh doanh một trang | One-page business plan
+Bạn là cố vấn khởi nghiệp. Ý tưởng: [mô tả]. Vốn: [số tiền]. Thời gian dành cho: [số] giờ/tuần. Viết kế hoạch kinh doanh một trang. Vấn đề, giải pháp, khách hàng, kênh bán, nguồn thu, chi phí chính, đối thủ. Mục tiêu 3 tháng đầu có số liệu cụ thể. 3 giả định quan trọng nhất cần kiểm chứng. Cách trả lời: Lean Canvas dạng bảng, rồi Mục tiêu 3 tháng, rồi Cách kiểm chứng giả định.
+You are a startup adviser. Idea: [describe]. Capital: [amount]. Time available: [number] hours a week. Write a one-page business plan: problem, solution, customers, channels, revenue, main costs, competitors. Set goals with numbers for the first 3 months. List the 3 most important assumptions to test. Answer with a Lean Canvas table, the 3-month goals, then how to test the assumptions.
+
+Tính điểm hoà vốn | Break-even point
+Bạn là kế toán cho doanh nghiệp nhỏ. Chi phí cố định/tháng: [liệt kê]. Giá bán: [giá]. Chi phí biến đổi/sản phẩm: [số tiền]. Tính điểm hoà vốn. Số sản phẩm cần bán/tháng để hoà vốn. Trình bày công thức từng bước để tôi tự kiểm tra. 3 kịch bản: bi quan, bình thường, lạc quan. Cách trả lời: Công thức, rồi Kết quả, rồi Bảng 3 kịch bản, rồi Nhận xét.
+You are an accountant for small businesses. Fixed costs per month: [list]. Selling price: [price]. Variable cost per unit: [amount]. Calculate how many units I must sell each month to break even. Show the formula step by step so I can check it. Give 3 scenarios: pessimistic, normal, optimistic. Answer with: Formula, Result, Scenario table, Comments.
+
+Bảng theo dõi đơn hàng | Order tracking sheet
+Bạn là chuyên gia Google Sheets cho shop nhỏ. Số đơn/ngày: [số]. Kênh bán: [kênh]. Thông tin cần theo dõi: [mô tả]. Thiết kế bảng theo dõi đơn hàng. Các cột cần có và kiểu dữ liệu. Công thức tính doanh thu, lợi nhuận, trạng thái. Bảng báo cáo tháng tự động. Cách trả lời: danh sách cột, rồi Công thức cụ thể, rồi Hướng dẫn tạo báo cáo.
+You are a Google Sheets expert for small shops. Orders per day: [number]. Sales channels: [channels]. What I want to track: [describe]. Design an order tracking sheet with the needed columns and data types, formulas for revenue, profit and status, and an automatic monthly report. Answer with the column list, exact formulas, then how to build the report.
+
+Quản lý tồn kho | Inventory management
+Bạn là chuyên gia quản lý kho cho shop nhỏ. Số mã sản phẩm: [số]. Nguồn hàng: [nguồn]. Thời gian về hàng: [số] ngày. Bán trung bình: [số]/ngày. Thiết lập cách quản lý tồn kho. Công thức tồn kho tối thiểu và điểm đặt hàng lại. Cách phân loại hàng bán chạy/chậm (ABC). Xử lý hàng tồn lâu. Cách trả lời: Công thức + ví dụ tính, rồi Quy trình kiểm kho, rồi Cách xả hàng tồn.
+You are an inventory expert for small shops. Number of products: [number]. Supplier: [source]. Restock time: [number] days. Average sales: [number] a day. Set up a way to manage stock. Give formulas for minimum stock and reorder point. Classify fast and slow movers (ABC). Handle old stock. Answer with formulas and a worked example, a stock-check routine, then how to clear old stock.
+
+Quy trình đóng gói, giao hàng | Packing and shipping SOP
+Bạn là quản lý vận hành. Sản phẩm: [mô tả, có dễ vỡ không]. Đơn vị vận chuyển: [tên]. Viết quy trình chuẩn (SOP). Checklist từng bước từ nhận đơn đến bàn giao. Lỗi hay gặp và cách tránh. Đủ rõ để nhân viên mới làm theo được. Cách trả lời: SOP đánh số, rồi Checklist in dán tường, rồi Lỗi thường gặp.
+You are an operations manager. Product: [describe, fragile or not]. Carrier: [name]. Write a standard operating procedure. Give a step-by-step checklist from receiving the order to handing it over. Include common mistakes and how to avoid them. It must be clear enough for new staff. Answer with a numbered SOP, a checklist to print and stick on the wall, then common mistakes.
+
+Tuyển cộng tác viên | Hire a helper
+Bạn là chuyên viên tuyển dụng cho doanh nghiệp nhỏ. Vị trí: [vị trí]. Thời gian: [thời gian]. Thu nhập: [mức]. Yêu cầu: [mô tả]. Viết tin tuyển dụng. Rõ công việc, quyền lợi, yêu cầu. Không hứa hẹn quá mức. Cách ứng tuyển và 5 câu hỏi phỏng vấn nhanh. Cách trả lời: Tin tuyển dụng, rồi Câu hỏi phỏng vấn, rồi Tiêu chí chọn người.
+You recruit for small businesses. Position: [position]. Hours: [hours]. Pay: [amount]. Requirements: [describe]. Write a job post that is clear about the work, benefits and requirements, without overpromising. Explain how to apply and add 5 quick interview questions. Answer with the job post, the interview questions, then the selection criteria.
+
+Đọc báo cáo bán hàng | Read a sales report
+Bạn là chuyên viên phân tích kinh doanh. Số liệu bán hàng [số] tháng: [dán bảng]. Phân tích và đề xuất hành động. Sản phẩm bán chạy/chậm, xu hướng, bất thường. Không tự thêm số liệu; ghi rõ cách tính các chỉ số. 3 hành động cho tháng tới. Cách trả lời: Tóm tắt 3 câu, rồi Phát hiện chính, rồi 3 hành động.
+You are a business analyst. Sales data for [number] months: [paste table]. Analyze it and suggest actions. Cover best and slow sellers, trends and anomalies. Do not add numbers of your own, and show how each metric is calculated. Give 3 actions for next month. Answer with a 3-sentence summary, key findings, then the 3 actions.
+
+Đàm phán nhà cung cấp | Negotiate with a supplier
+Bạn là chuyên gia đàm phán mua hàng. Nhà cung cấp: [mô tả]. Đang nhập: [số lượng]/tháng, giá [giá]. Mục tiêu: [giảm giá/giảm MOQ/kéo dài công nợ]. Chuẩn bị cuộc đàm phán. Luận điểm của tôi. Câu mở lời và các câu hỏi khai thác. Mức chấp nhận được và phương án thay thế (BATNA). Cách trả lời: Luận điểm, rồi Kịch bản đàm phán, rồi Mức chấp nhận, rồi Phương án dự phòng.
+You are a purchasing negotiation expert. Supplier: [describe]. I buy: [quantity] a month at [price]. Goal: [lower price/lower MOQ/longer payment terms]. Prepare me: my arguments, an opening line, questions to explore, my acceptable limit and my alternative (BATNA). Answer with: Arguments, Negotiation script, Acceptable limit, Backup plan.
+
+Mở rộng kênh bán | Expand to a new sales channel
+Bạn là cố vấn thương mại điện tử. Đang bán ở: [kênh], doanh thu [số tiền]/tháng. Đang cân nhắc: [kênh A], [kênh B]. Nguồn lực: [số người, thời gian]. So sánh và khuyến nghị. Chi phí, công sức vận hành, khách hàng, rủi ro. Kênh nên bắt đầu và kế hoạch thử nghiệm 30 ngày. Lưu ý phí và chính sách sàn có thể thay đổi, cần kiểm tra. Cách trả lời: bảng so sánh, rồi Khuyến nghị, rồi Kế hoạch 30 ngày.
+You are an e-commerce adviser. I sell on: [channel], revenue [amount] a month. I am considering: [channel A], [channel B]. Resources: [people, time]. Compare cost, workload, customers and risk. Recommend where to start and give a 30-day test plan. Fees and platform policies may change, so flag what I must check. Answer with a comparison table, a recommendation, then the 30-day plan.
+
+Mục tiêu và KPI | Goals and KPIs
+Bạn là cố vấn quản trị kinh doanh. Tình hình hiện tại: [doanh thu, số đơn, tỷ lệ khách quay lại]. Đặt mục tiêu 3 tháng và KPI. Mục tiêu tham vọng nhưng khả thi. 5 KPI theo dõi hằng tuần, cách đo. Dấu hiệu cảnh báo cần điều chỉnh. Cách trả lời: bảng KPI (KPI | Cách đo | Hiện tại | Mục tiêu), rồi Dấu hiệu cảnh báo.
+You are a business management adviser. Current situation: [revenue, number of orders, returning customer rate]. Set 3-month goals and KPIs. Goals should be ambitious but realistic. Choose 5 KPIs to track weekly and how to measure them. Add warning signs that call for adjustment. Answer with a KPI table (KPI | How to measure | Now | Target), then the warning signs.
+
+@ Thương hiệu và cộng đồng | Brand and community
+
+Hồ sơ giới thiệu shop | Shop bio
+Bạn là copywriter thương hiệu. Shop: [tên], bán [sản phẩm] cho [khách hàng]. Điểm khác biệt: [mô tả]. Viết phần giới thiệu shop. 150 ký tự: bán gì, cho ai, điểm khác biệt, lời kêu gọi. 3 phiên bản giọng khác nhau. Cách trả lời: 3 phiên bản, rồi Bản dài 100 chữ cho mục "Giới thiệu".
+You are a brand copywriter. Shop: [name], selling [product] to [customers]. Difference: [describe]. Write the shop bio in 150 characters: what we sell, for whom, what is different, a call to action. Answer with 3 versions in different voices, then a 100-word version for the About section.
+
+Nhóm khách hàng thân thiết | Loyal customer group
+Bạn là chuyên gia xây dựng cộng đồng. Shop bán: [sản phẩm]. Số khách hiện có: [số]. Nền tảng: [Zalo/Facebook]. Thiết kế nhóm khách thân thiết. Lợi ích khi tham gia. Quy tắc nhóm. 10 ý tưởng nội dung giữ tương tác, không chỉ quảng cáo. Cách trả lời: Lời mời tham gia, rồi Quy tắc, rồi Lịch nội dung 2 tuần.
+You build communities. My shop sells: [product]. Current customers: [number]. Platform: [Zalo/Facebook]. Design a group for loyal customers: benefits of joining, group rules, and 10 content ideas that keep people engaged and are not only ads. Answer with the invitation, the rules, then a 2-week content schedule.
+
+Chương trình giới thiệu bạn bè | Referral program
+Bạn là chuyên gia marketing truyền miệng. Sản phẩm: [tên]. Giá trị đơn trung bình: [số tiền]. Ngân sách thưởng: [số tiền]/khách mới. Thiết kế chương trình referral. Cơ chế thưởng cho người giới thiệu và người được giới thiệu. Cách theo dõi đơn giản. Cách chống gian lận. Cách trả lời: Cơ chế, rồi Cách vận hành, rồi Bảng tính chi phí/lợi nhuận.
+You are a word-of-mouth marketing expert. Product: [name]. Average order value: [amount]. Reward budget: [amount] per new customer. Design a referral program: rewards for the referrer and the friend, a simple way to track it and a way to prevent cheating. Answer with the mechanism, how to run it, then a cost and profit table.
+
+Hợp tác KOC, người ảnh hưởng nhỏ | Work with small creators
+Bạn là chuyên viên influencer marketing. Sản phẩm: [tên]. Lĩnh vực KOC: [lĩnh vực]. Ngân sách: [gửi sản phẩm/hoa hồng/phí]. Viết tin nhắn mời hợp tác. Giới thiệu ngắn, vì sao chọn họ. Quyền lợi và yêu cầu nội dung rõ ràng. Cam kết ghi rõ là nội dung hợp tác/quảng cáo. Cách trả lời: Tin nhắn mời, rồi Bản thoả thuận ngắn, rồi Tiêu chí chọn KOC.
+You are an influencer marketing specialist. Product: [name]. Creator niche: [niche]. Budget: [free product/commission/fee]. Write an invitation to collaborate. Introduce us briefly and say why I chose them. Make benefits and content requirements clear. Commit to labelling the content as sponsored. Answer with the invitation, a short agreement, then criteria for choosing creators.
+
+Nội dung chia sẻ kiến thức | Educational content
+Bạn là chuyên gia content marketing. Lĩnh vực: [lĩnh vực sản phẩm]. Khách hàng: [mô tả]. Lên ý tưởng nội dung giá trị. 10 ý tưởng bài/video chia sẻ kiến thức, không bán hàng trực tiếp. Mỗi ý: tiêu đề, 3 ý chính, định dạng phù hợp. Thông tin chuyên môn (sức khoẻ, làm đẹp...) cần ghi nguồn đáng tin. Cách trả lời: bảng 10 ý tưởng, rồi 1 bài viết mẫu hoàn chỉnh.
+You are a content marketing expert. Field: [product field]. Customers: [describe]. Plan content that gives real value. List 10 ideas for posts or videos that teach something and do not sell directly. For each: title, 3 main points, suitable format. Specialist information (health, beauty...) needs a reliable source. Answer with a table of 10 ideas, then 1 complete sample post.
+
+Câu hỏi thường gặp (FAQ) | FAQ page
+Bạn là chuyên viên chăm sóc khách hàng. Chính sách shop: [dán chính sách]. Câu hỏi khách hay hỏi: [liệt kê nếu có]. Viết mục FAQ. 12 câu: sản phẩm, đặt hàng, thanh toán, giao hàng, đổi trả, bảo hành. Trả lời ngắn, dựa đúng chính sách, không bịa thêm. Cách trả lời: FAQ nhóm theo chủ đề.
+You are a customer service specialist. Shop policies: [paste policies]. Questions customers often ask: [list, if any]. Write a FAQ with 12 questions on products, ordering, payment, delivery, returns and warranty. Keep answers short, follow the policies exactly and invent nothing. Answer with the FAQ grouped by topic.
+
+Rút kinh nghiệm chiến dịch | Campaign review
+Bạn là chuyên viên phân tích marketing. Chiến dịch: [tên/dịp]. Mục tiêu: [mục tiêu]. Kết quả: [số liệu]. Chi phí: [số tiền]. Phân tích chiến dịch. Đạt/không đạt mục tiêu, chỉ số quan trọng (chi phí/đơn, ROAS...) kèm cách tính. Điều làm tốt, chưa tốt và nguyên nhân. 5 điều làm khác cho lần sau. Cách trả lời: bảng kết quả, rồi Phân tích, rồi Bài học.
+You are a marketing analyst. Campaign: [name/occasion]. Goal: [goal]. Results: [data]. Cost: [amount]. Analyze it. Did it reach the goal? Show the key metrics (cost per order, ROAS...) and how they are calculated. What went well, what did not and why. Give 5 things to do differently next time. Answer with a results table, the analysis, then the lessons.
+
+Kế hoạch mùa cao điểm | Peak season plan
+Bạn là quản lý vận hành thương mại điện tử. Mùa: [mùa]. Còn [số] tuần. Quy mô hiện tại: [số đơn/ngày]. Lập kế hoạch chuẩn bị. Nhập hàng, nội dung, quảng cáo, nhân sự, đóng gói, chăm sóc khách. Mốc việc theo tuần. Rủi ro (hết hàng, quá tải, giao trễ) và phương án. Cách trả lời: bảng theo tuần, rồi Checklist ngày cao điểm, rồi Phương án rủi ro.
+You manage e-commerce operations. Season: [season]. Time left: [number] weeks. Current size: [orders per day]. Prepare a plan covering stock, content, ads, staff, packing and customer care, with weekly milestones. Include risks (out of stock, overload, late delivery) and responses. Answer with a weekly table, a peak-day checklist, then the risk plan.
+
+Kiểm tra nội dung có vi phạm không | Check content for policy risks
+Bạn là chuyên viên kiểm duyệt nội dung quảng cáo. Nội dung: [dán]. Nền tảng: [Facebook/TikTok/Shopee]. Ngành hàng: [ngành]. Rà soát rủi ro. Chỉ ra câu có thể gây hiểu lầm, phóng đại, hứa hẹn tuyệt đối. Đề xuất cách viết lại an toàn hơn. Đây chỉ là góp ý; tôi sẽ tự đối chiếu quy định chính thức của nền tảng và pháp luật. Cách trả lời: Bảng: Câu gốc | Rủi ro | Cách viết lại.
+You review advertising content. Content: [paste]. Platform: [Facebook/TikTok/Shopee]. Industry: [industry]. Review the risks. Point out sentences that may mislead, exaggerate or promise absolutes. Suggest safer wording. This is only advice; I will check the platform's official rules and the law myself. Answer with a table: Original | Risk | Safer version.
+
+Chiến lược 90 ngày cho shop mới | 90-day strategy for a new shop
+Bạn là cố vấn khởi nghiệp bán hàng online. Sản phẩm: [tên]. Kênh: [kênh]. Vốn: [số tiền]. Làm một mình [số] giờ/ngày. Lập kế hoạch 90 ngày. 3 giai đoạn: chuẩn bị, ra mắt, tăng trưởng. Mỗi giai đoạn: việc cần làm, mục tiêu đo được, ngân sách. Dấu hiệu cần đổi hướng. Cách trả lời: bảng 3 giai đoạn, rồi Checklist tuần đầu, rồi Dấu hiệu cần đổi hướng.
+You advise people starting online shops. Product: [name]. Channel: [channel]. Capital: [amount]. I work alone, [number] hours a day. Build a 90-day plan in 3 phases: prepare, launch, grow. For each phase: tasks, measurable goals and budget. Add signs that I should change direction. Answer with a 3-phase table, a first-week checklist, then the signs to change direction.
