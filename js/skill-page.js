@@ -38,3 +38,6 @@
 
 /* Đếm lượt xem trang, xem js/dem.js */
 document.head.append(Object.assign(document.createElement('script'), { src: '/js/dem.js' }));
+
+/* Thanh ủng hộ ghim góc màn hình, xem js/ung-ho-nut.js */
+document.head.append(Object.assign(document.createElement('script'), { src: '/js/ung-ho-nut.js?v=40' }));

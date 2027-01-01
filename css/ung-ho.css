@@ -1,17 +1,16 @@
 /* Trang ủng hộ một ly cà phê. Màu và phông lấy từ style.css */
 .uh { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(36px, 6vw, 88px); align-items: start; max-width: 1060px; padding: clamp(44px, 7vw, 88px) 18px clamp(64px, 8vw, 104px); }
-.uh h1 { font: 600 clamp(32px, 4.4vw, 50px)/1.14 var(--title); }
+.uh h1 { font: 700 clamp(32px, 4.4vw, 50px)/1.14 var(--font); }
 .uh-loi p { margin-top: 18px; color: var(--soft); max-width: 46ch; } .uh-loi .uh-dan { font-size: 18px; color: var(--text); margin-top: 24px; }
-.uh-chua { margin-top: 24px; padding: 14px 18px; background: var(--panel2); border-radius: var(--r-sm); } .uh-chua p { margin: 0; }
-.uh-the { background: #241757; color: #fff; border-radius: var(--r); padding: clamp(20px, 3vw, 32px); }
-.uh-the h2 { font: 600 20px/1.3 var(--title); }
-.uh-the button:focus-visible, .uh-the a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
-#o-nh + #o-pp { margin-top: 28px; padding-top: 26px; border-top: 1px solid rgba(255, 255, 255, .28); } #o-pp .btn { margin-top: 16px; } .uh-the .btn.pri { background: #fff; color: #241757; } .uh-the .btn.pri:hover { background: #e6e0fb; }
+.uh-chua { margin-top: 24px; padding: 14px 18px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r-sm); } .uh-chua p { margin: 0; }
+.uh-the { background: rgba(10, 21, 34, .9); border: 1px solid var(--line2); border-radius: var(--r); padding: clamp(20px, 3vw, 32px); }
+.uh-the h2 { font: 600 20px/1.3 var(--font); }
+#o-nh + #o-pp { margin-top: 28px; padding-top: 26px; border-top: 1px solid var(--line2); } #o-pp .btn { margin-top: 16px; }
 .uh-qr { display: grid; grid-template-columns: 196px minmax(0, 1fr); gap: 20px; align-items: center; margin-top: 24px; } .uh-qr canvas { width: 196px; height: 196px; border-radius: 10px; background: #fff; }
-.uh-qr p { font-size: 15px; color: #e6e0fb; margin-bottom: 14px; } .uh-the .btn.sec { background: none; color: #fff; border-color: rgba(255, 255, 255, .5); } .uh-the .btn.sec:hover { border-color: #fff; }
-.uh dl { margin: 24px 0 0; } .uh dl > div { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 46px; border-top: 1px solid rgba(255, 255, 255, .16); }
-.uh dt { color: #cfc6f3; font-size: 15px; white-space: nowrap; } .uh dd { margin: 0; text-align: right; font-weight: 600; overflow-wrap: anywhere; } .uh dd b { font-variant-numeric: tabular-nums; }
-.uh-chep { margin-left: 12px; min-height: 32px; padding: 0 12px; border: 1px solid rgba(255, 255, 255, .5); border-radius: 8px; background: none; color: #fff; font: 600 13px var(--font); cursor: pointer; white-space: nowrap; } .uh-chep:hover { background: rgba(255, 255, 255, .12); }
-.uh-nho { margin-top: 8px; font-size: 15px; color: #cfc6f3; } .uh-cuoi { margin-top: 24px; font-size: 14px; }
+.uh-qr p { font-size: 15px; color: var(--soft); margin-bottom: 14px; }
+.uh dl { margin: 24px 0 0; } .uh dl > div { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 46px; border-top: 1px solid var(--line); }
+.uh dt { color: var(--mute); font-size: 15px; white-space: nowrap; } .uh dd { margin: 0; text-align: right; font-weight: 600; overflow-wrap: anywhere; } .uh dd b { font-variant-numeric: tabular-nums; }
+.uh-chep { margin-left: 12px; min-height: 32px; padding: 0 12px; border: 1px solid var(--line2); border-radius: 8px; background: none; color: var(--text); font: 600 13px var(--font); cursor: pointer; white-space: nowrap; } .uh-chep:hover { border-color: var(--signal); }
+.uh-nho { margin-top: 8px; font-size: 15px; color: var(--mute); } .uh-cuoi { margin-top: 24px; font-size: 14px; }
 @media (max-width: 860px) { .uh { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 440px) { .uh-chep { margin-left: 8px; padding: 0 9px; } .uh dl > div { gap: 10px; } .uh-qr { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; } .uh-qr canvas { width: 220px; height: 220px; } }

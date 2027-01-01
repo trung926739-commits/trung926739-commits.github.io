@@ -35,7 +35,6 @@
       achTypes: { competition: "Cuộc thi", certificate: "Chứng chỉ", internship: "Thực tập", activity: "Hoạt động" },
       sendMail: "Gửi email", copyMail: "Chép địa chỉ email", copied: "Đã chép địa chỉ email.", copyFail: "Không chép được, bạn hãy bôi đen địa chỉ email để chép.",
       cv: "Tải CV (PDF)", cvSoon: "CV đang được chuẩn bị", todo: "Chưa cập nhật",
-      tip: "Ủng hộ mình một ly cà phê", tipLead: "Thấy những gì tôi làm có ích?",
       toTop: "Lên đầu trang ↑", menuOpen: "Mở menu",
       theme: { auto: "Giao diện: tự động theo máy", light: "Giao diện: sáng", dark: "Giao diện: tối" },
       loadErr: "Không đọc được file trong thư mục content/. Hãy chạy trang qua một server nhỏ, ví dụ: python -m http.server, rồi mở http://localhost:8000"
@@ -67,7 +66,6 @@
       achTypes: { competition: "Competition", certificate: "Certificate", internship: "Internship", activity: "Activity" },
       sendMail: "Send an email", copyMail: "Copy email address", copied: "Email address copied.", copyFail: "Couldn't copy. Please select the email address to copy it.",
       cv: "Download CV (PDF)", cvSoon: "CV in preparation", todo: "Not yet added",
-      tip: "Buy me a coffee", tipLead: "Found my work useful?",
       toTop: "Back to top ↑", menuOpen: "Open menu",
       theme: { auto: "Theme: follow device", light: "Theme: light", dark: "Theme: dark" },
       loadErr: "Could not read the files in content/. Run the site through a small server, e.g. python -m http.server, then open http://localhost:8000"
@@ -263,12 +261,12 @@
       up += `${h === NOW ? "M" : "L"}${x(h).toFixed(1)} ${y(v + w).toFixed(1)} `;
       lo = `L${x(h).toFixed(1)} ${y(v - w).toFixed(1)} ` + lo;
     }
-    const txt = (tx, ty, str, col = "#c9c0ec", anchor = "start") => `<text x="${tx}" y="${ty}" font-size="13" font-family="Be Vietnam Pro,sans-serif" fill="${col}" text-anchor="${anchor}">${esc(str)}</text>`;
+    const txt = (tx, ty, str, col = "#8fb3c7", anchor = "start") => `<text x="${tx}" y="${ty}" font-size="13" font-family="Be Vietnam Pro,sans-serif" fill="${col}" text-anchor="${anchor}">${esc(str)}</text>`;
     let g = "";
     for (let d = 1; d <= 4; d++) g += `<line x1="${x(d * 24)}" x2="${x(d * 24)}" y1="${m.t}" y2="${H - m.b}" stroke="#fff" stroke-opacity=".07"/>`;
-    g += `<path d="${path(0, NOW, h => series[h])} L${x(NOW)} ${y(0)} L${x(0)} ${y(0)}Z" fill="#cfc4ff" fill-opacity=".1"/>`;
-    g += `<path d="${path(0, NOW, h => series[h])}" fill="none" stroke="#cfc4ff" stroke-width="2"/>`;
-    g += `<path d="${up}${lo}Z" fill="#b3a4f2" fill-opacity=".16"/>`;
+    g += `<path d="${path(0, NOW, h => series[h])} L${x(NOW)} ${y(0)} L${x(0)} ${y(0)}Z" fill="#5fd4f5" fill-opacity=".1"/>`;
+    g += `<path d="${path(0, NOW, h => series[h])}" fill="none" stroke="#5fd4f5" stroke-width="2"/>`;
+    g += `<path d="${up}${lo}Z" fill="#8f9bff" fill-opacity=".16"/>`;
     g += `<path d="${path(NOW, HOURS, traffic)}" fill="none" stroke="#a9b4ff" stroke-width="2" stroke-dasharray="5 5"/>`;
     g += `<line x1="${x(NOW)}" x2="${x(NOW)}" y1="${m.t - 14}" y2="${H - m.b}" stroke="#fff" stroke-opacity=".5"/>`;
     const ax = x(ANOM), ay = y(series[ANOM]);
@@ -285,34 +283,34 @@
     let g = "";
     for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
       const v = (Math.sin(i * 1.3) + Math.cos(j * 0.9) + 2) / 4;
-      g += `<rect x="${W / 2 - n * c / 2 + i * c}" y="${H / 2 - n * c / 2 + j * c}" width="${c - 2}" height="${c - 2}" fill="#cfc4ff" fill-opacity="${(v * .45).toFixed(2)}"/>`;
+      g += `<rect x="${W / 2 - n * c / 2 + i * c}" y="${H / 2 - n * c / 2 + j * c}" width="${c - 2}" height="${c - 2}" fill="#5fd4f5" fill-opacity="${(v * .45).toFixed(2)}"/>`;
     }
     s.innerHTML = g;
   }
-  /* Các hình minh hoạ cùng bộ màu với ảnh Circuit T: cyan #cfc4ff, xanh #9d8be6, tím #ff8f96.
+  /* Các hình minh hoạ cùng bộ màu với ảnh Circuit T: cyan #5fd4f5, xanh #6aa8ff, tím #a98bff.
      Vẽ trong khung 400×300 rồi co giãn theo khung thật (preserveAspectRatio). */
   const GLOW = '<defs><filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>';
   const fixed = (s, body) => { s.setAttribute("viewBox", "0 0 400 300"); s.setAttribute("preserveAspectRatio", "xMidYMid meet"); s.innerHTML = GLOW + body; };
   // Cẩm nang: cuốn sách mở, trang phải là các dòng prompt
   function drawHandbook(s) {
-    let g = `<rect x="70" y="58" width="260" height="184" rx="10" fill="#33237a" stroke="#cfc4ff" stroke-opacity=".5"/>`;
-    g += `<line x1="200" y1="58" x2="200" y2="242" stroke="#cfc4ff" stroke-opacity=".5"/>`;
-    g += `<text x="135" y="140" text-anchor="middle" font-family="Montserrat,Inter,sans-serif" font-weight="800" font-size="42" fill="#cfc4ff" filter="url(#gl)">1000</text>`;
+    let g = `<rect x="70" y="58" width="260" height="184" rx="10" fill="#0d2234" stroke="#5fd4f5" stroke-opacity=".5"/>`;
+    g += `<line x1="200" y1="58" x2="200" y2="242" stroke="#5fd4f5" stroke-opacity=".5"/>`;
+    g += `<text x="135" y="140" text-anchor="middle" font-family="Montserrat,Inter,sans-serif" font-weight="800" font-size="42" fill="#5fd4f5" filter="url(#gl)">1000</text>`;
     g += `<text x="135" y="170" text-anchor="middle" font-family="Montserrat,Inter,sans-serif" font-weight="700" font-size="15" letter-spacing="4" fill="#cfe9f7">PROMPT AI</text>`;
     for (let i = 0; i < 7; i++) {
       const y = 90 + i * 21, w = [92, 70, 100, 60, 88, 76, 50][i];
-      g += `<circle cx="222" cy="${y}" r="3" fill="${i % 3 === 2 ? "#ff8f96" : "#cfc4ff"}"/><rect x="232" y="${y - 3}" width="${w}" height="6" rx="3" fill="#9d8be6" fill-opacity="${.35 + (i % 2) * .2}"/>`;
+      g += `<circle cx="222" cy="${y}" r="3" fill="${i % 3 === 2 ? "#a98bff" : "#5fd4f5"}"/><rect x="232" y="${y - 3}" width="${w}" height="6" rx="3" fill="#6aa8ff" fill-opacity="${.35 + (i % 2) * .2}"/>`;
     }
     fixed(s, g);
   }
   // App Mâm: điện thoại với vòng calo
   function drawApp(s) {
-    let g = `<rect x="140" y="30" width="120" height="240" rx="20" fill="#33237a" stroke="#9d8be6" stroke-opacity=".7" stroke-width="2"/><rect x="180" y="40" width="40" height="5" rx="2.5" fill="#9d8be6" fill-opacity=".5"/>`;
+    let g = `<rect x="140" y="30" width="120" height="240" rx="20" fill="#0d2234" stroke="#6aa8ff" stroke-opacity=".7" stroke-width="2"/><rect x="180" y="40" width="40" height="5" rx="2.5" fill="#6aa8ff" fill-opacity=".5"/>`;
     const C = 2 * Math.PI * 38;
     g += `<circle cx="200" cy="120" r="38" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="10"/>`;
-    g += `<circle cx="200" cy="120" r="38" fill="none" stroke="#cfc4ff" stroke-width="10" stroke-linecap="round" stroke-dasharray="${(C * .68).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 200 120)" filter="url(#gl)"/>`;
+    g += `<circle cx="200" cy="120" r="38" fill="none" stroke="#5fd4f5" stroke-width="10" stroke-linecap="round" stroke-dasharray="${(C * .68).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 200 120)" filter="url(#gl)"/>`;
     g += `<text x="200" y="126" text-anchor="middle" font-family="Montserrat,Inter,sans-serif" font-weight="800" font-size="18" fill="#eaf6ff">kcal</text>`;
-    [["#cfc4ff", .8], ["#9d8be6", .55], ["#ff8f96", .4]].forEach(([c, w], i) => {
+    [["#5fd4f5", .8], ["#6aa8ff", .55], ["#a98bff", .4]].forEach(([c, w], i) => {
       g += `<rect x="158" y="${180 + i * 24}" width="84" height="8" rx="4" fill="#fff" fill-opacity=".07"/><rect x="158" y="${180 + i * 24}" width="${84 * w}" height="8" rx="4" fill="${c}"/>`;
     });
     fixed(s, g);
@@ -323,20 +321,20 @@
     const L = ["A", "B", "C", "?", "Hi", "★", "ABC", "?"];
     L.forEach((l, i) => {
       const x = 74 + (i % 4) * 66, y = 80 + Math.floor(i / 4) * 80, on = i === 5;
-      g += `<rect x="${x}" y="${y}" width="56" height="68" rx="9" fill="${on ? "#4a38a0" : "#33237a"}" stroke="${on ? "#ff8f96" : "#cfc4ff"}" stroke-opacity="${on ? 1 : .45}" ${on ? 'filter="url(#gl)"' : ""}/>`;
-      g += `<text x="${x + 28}" y="${y + 42}" text-anchor="middle" font-family="Montserrat,Inter,sans-serif" font-weight="800" font-size="${l.length > 2 ? 15 : 22}" fill="${on ? "#d9c9ff" : "#e2dbff"}">${l}</text>`;
+      g += `<rect x="${x}" y="${y}" width="56" height="68" rx="9" fill="${on ? "#1b3550" : "#0d2234"}" stroke="${on ? "#a98bff" : "#5fd4f5"}" stroke-opacity="${on ? 1 : .45}" ${on ? 'filter="url(#gl)"' : ""}/>`;
+      g += `<text x="${x + 28}" y="${y + 42}" text-anchor="middle" font-family="Montserrat,Inter,sans-serif" font-weight="800" font-size="${l.length > 2 ? 15 : 22}" fill="${on ? "#d9c9ff" : "#9fdcf2"}">${l}</text>`;
     });
     fixed(s, g);
   }
   // Trang web này: cửa sổ trình duyệt có logo chữ T mạch điện
   function drawWeb(s) {
-    let g = `<rect x="50" y="50" width="300" height="200" rx="12" fill="#33237a" stroke="#9d8be6" stroke-opacity=".6"/><line x1="50" y1="76" x2="350" y2="76" stroke="#9d8be6" stroke-opacity=".4"/>`;
-    ["#cfc4ff", "#9d8be6", "#ff8f96"].forEach((c, i) => { g += `<circle cx="${68 + i * 14}" cy="63" r="4" fill="${c}"/>`; });
-    g += `<rect x="120" y="56" width="170" height="14" rx="7" fill="#fff" fill-opacity=".06"/><text x="205" y="67" text-anchor="middle" font-family="Be Vietnam Pro,sans-serif" font-size="10" fill="#e2dbff">trungbuilds.id.vn</text>`;
-    g += `<g filter="url(#gl)" stroke-linecap="round"><path d="M120 120H280" stroke="#cfc4ff" stroke-width="8"/><path d="M200 120V215" stroke="#b3a4f2" stroke-width="8"/></g>`;
-    g += `<rect x="184" y="106" width="32" height="28" rx="6" fill="#33237a" stroke="#cfc4ff" stroke-width="2"/><text x="200" y="125" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="800" font-size="11" fill="#fff">AI</text>`;
-    [120, 280].forEach(x => { g += `<circle cx="${x}" cy="120" r="8" fill="#1b1045" stroke="#cfc4ff" stroke-width="3"/>`; });
-    g += `<circle cx="200" cy="218" r="8" fill="#1b1045" stroke="#ff8f96" stroke-width="3"/>`;
+    let g = `<rect x="50" y="50" width="300" height="200" rx="12" fill="#0d2234" stroke="#6aa8ff" stroke-opacity=".6"/><line x1="50" y1="76" x2="350" y2="76" stroke="#6aa8ff" stroke-opacity=".4"/>`;
+    ["#5fd4f5", "#6aa8ff", "#a98bff"].forEach((c, i) => { g += `<circle cx="${68 + i * 14}" cy="63" r="4" fill="${c}"/>`; });
+    g += `<rect x="120" y="56" width="170" height="14" rx="7" fill="#fff" fill-opacity=".06"/><text x="205" y="67" text-anchor="middle" font-family="Be Vietnam Pro,sans-serif" font-size="10" fill="#9fdcf2">trungbuilds.id.vn</text>`;
+    g += `<g filter="url(#gl)" stroke-linecap="round"><path d="M120 120H280" stroke="#5fd4f5" stroke-width="8"/><path d="M200 120V215" stroke="#8f9bff" stroke-width="8"/></g>`;
+    g += `<rect x="184" y="106" width="32" height="28" rx="6" fill="#0d2234" stroke="#5fd4f5" stroke-width="2"/><text x="200" y="125" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="800" font-size="11" fill="#fff">AI</text>`;
+    [120, 280].forEach(x => { g += `<circle cx="${x}" cy="120" r="8" fill="#07111c" stroke="#5fd4f5" stroke-width="3"/>`; });
+    g += `<circle cx="200" cy="218" r="8" fill="#07111c" stroke="#a98bff" stroke-width="3"/>`;
     fixed(s, g);
   }
   const VISUALS = { forecast: drawForecast, handbook: drawHandbook, app: drawApp, game: drawGame, web: drawWeb };

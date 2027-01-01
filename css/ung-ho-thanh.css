@@ -1,0 +1,8 @@
+/* Thanh ủng hộ ghim góc dưới bên phải. Trang chủ dùng màu cyan của style.css, trang Claristep dùng màu tím của claristep.css */
+.uh-thanh { position: fixed; right: max(20px, env(safe-area-inset-right)); bottom: calc(20px + env(safe-area-inset-bottom)); z-index: 18; display: inline-flex; align-items: center; gap: 10px; min-height: 50px; padding: 0 22px 0 18px; border-radius: 999px; background: var(--signal, #3e2a8f); color: var(--signal-ink, #fff); font: 600 15px/1.2 "Be Vietnam Pro", system-ui, sans-serif; text-decoration: none; white-space: nowrap; box-shadow: 0 8px 28px rgba(0, 0, 0, .35); transition: filter .15s; }
+.uh-thanh:hover { filter: brightness(1.12); } .uh-thanh:focus-visible { outline: 2px solid var(--signal, #3e2a8f); outline-offset: 3px; border-radius: 999px; }
+.uh-thanh svg { flex: none; width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+/* Chừa chỗ ở chân trang để thanh không che chữ */
+.co-uh footer { padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
+@media (max-width: 440px) { .uh-thanh { right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); min-height: 46px; padding: 0 18px 0 14px; font-size: 14.5px; } }
+@media print { .uh-thanh { display: none; } }

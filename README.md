@@ -18,7 +18,7 @@ content/            ← NỘI DUNG. Muốn cập nhật thông tin thì chỉ s�
   profile.json        Tên, trường, giới thiệu, email, GitHub, LinkedIn, CV
   skills.json         Kỹ năng theo 3 nhóm
   projects.json       Dự án
-  products.json       Sản phẩm tôi tự làm (dải tím dưới đầu trang chủ)
+  products.json       Sản phẩm tôi tự làm (mục ngay dưới đầu trang chủ)
   roadmap.json        Lộ trình 4 năm
   achievements.json   Thành tích, chứng chỉ, thực tập
 ```
@@ -226,7 +226,7 @@ Vì tên repository có dạng `tên-tài-khoản.github.io`, trang sẽ nằm n
 - `stars` là số sao GitHub của **repo** chứa skill, lấy từ `https://api.github.com/repos/<repo>` (trường `stargazers_count`).
   Khi cập nhật số sao, sửa luôn trường `updated` để trang hiện đúng ngày.
 - Thứ tự mặc định ("Gợi ý") là thứ tự trong file JSON.
-- Giao diện v3 (1/2027) nền trắng, không còn nền chuyển động. `js/bg.js` là của bản cũ, không trang nào tải nữa. Màu sửa ở `:root` trong `css/style.css`.
+- Nền chuyển động dùng chung: `js/bg.js`. Màu sửa ở `:root` trong `css/style.css`. Giao diện nền trắng thử ngày 1/1/2027 đã bỏ, còn trong lịch sử git (commit 0d71451).
 
 ## Claristep (`/claristep/`)
 
@@ -259,3 +259,4 @@ python3 tools/build_ai_templates.py /tmp/cct
 - `js/vietqr.js`: tạo mã QR chuyển khoản ngay trên máy khách.
 - `js/dem.js`: đếm lượt xem trang và lượt bấm tải ứng dụng, không dùng cookie. Số liệu nằm ở trang quản trị của máy chủ Claristep.
 - `tai/`: file APK của ứng dụng Android. Đổi bản thì sửa `LINK_ANDROID` trong `js/cs-may-chu.js`.
+- `js/ung-ho-nut.js` và `css/ung-ho-thanh.css`: thanh "Ủng hộ mình một ly cà phê" ghim góc dưới bên phải mọi trang.

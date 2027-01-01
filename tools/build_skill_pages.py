@@ -12,7 +12,7 @@ import shutil
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "content/free-skills.json").read_text(encoding="utf-8"))
 OUT = ROOT / "skills"
-VER = "30"
+VER = "40"
 
 VENDOR = {
     "anthropic": "Anthropic · Claude",
@@ -70,7 +70,7 @@ def page(it, related):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{e(it["title"])} · Skill miễn phí · Nguyễn Minh Trung</title>
   <meta name="description" content="{desc_meta}">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#050a12">
   <link rel="canonical" href="https://trungbuilds.id.vn/skills/{e(it["id"])}/">
   <link rel="icon" type="image/png" sizes="48x48" href="../../img/favicon.png">
   <meta property="og:type" content="article">
@@ -79,10 +79,11 @@ def page(it, related):
   <meta property="og:image" content="https://trungbuilds.id.vn/img/og.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lexend:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../css/style.css?v={VER}">
 </head>
 <body class="skills-page">
+  <canvas id="bg" aria-hidden="true"></canvas>
   <nav aria-label="Chính">
     <div class="wrap">
       <a class="brand" href="../../"><img class="mono" src="../../img/logo.png" width="34" height="34" alt=""><span id="brandName">Nguyễn Minh Trung</span></a>
@@ -190,6 +191,7 @@ def page(it, related):
     <div class="wrap"><span>© 2026 Nguyễn Minh Trung · TP. Hồ Chí Minh</span><a href="../">Tất cả skill miễn phí</a></div>
   </footer>
 
+  <script src="../../js/bg.js?v={VER}"></script>
   <script src="../../js/skill-page.js?v={VER}"></script>
 </body>
 </html>
