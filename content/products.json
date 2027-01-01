@@ -125,8 +125,8 @@
         },
         {
           "label": {
-            "vi": "Tải cho Android",
-            "en": "Download for Android"
+            "vi": "Tải APK cho Android",
+            "en": "Download APK for Android"
           },
           "url": "tai/mam-8.4.3.apk",
           "tai": true

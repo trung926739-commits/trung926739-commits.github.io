@@ -223,7 +223,7 @@
           <h3>${esc(tr(p.line))}</h3>
           <p class="sp-loi">${esc(tr(p.summary))}</p>
           <dl class="pfacts">${(p.facts || []).map(f => `<div><dt>${esc(tr(f.k))}</dt><dd>${esc(tr(f.mo && daMo[f.khi] ? f.mo : f.v))}</dd></div>`).join("")}</dl>
-          <div class="cta">${(p.links || []).filter(l => !(l.tai && may === "iphone")).map((l, i) => `<a class="btn ${i ? "sec" : "pri"}" href="${esc(l.url)}"${l.tai ? " download" : /^https?:/.test(l.url) ? ` target="_blank" rel="noopener"` : ""}>${esc(tr(may === "iphone" && l.label_iphone || l.label))}</a>`).join("")}</div>
+          <div class="cta">${(p.links || []).filter(l => !(l.tai && may === "iphone")).sort((a, b) => may === "android" ? !!b.tai - !!a.tai : 0).map((l, i) => `<a class="btn ${i ? "sec" : "pri"}${l.tai ? " tai" : ""}" href="${esc(l.url)}"${l.tai ? " download" : /^https?:/.test(l.url) ? ` target="_blank" rel="noopener"` : ""}>${l.tai ? `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>` : ""}${esc(tr(may === "iphone" && l.label_iphone || l.label))}</a>`).join("")}</div>
           ${Object.entries(p.cai || {}).filter(([m]) => !may || m === may).map(([, c]) => `<p class="pcai">${esc(tr(c))}</p>`).join("")}
           ${chiTiet(p)}
         </div>
