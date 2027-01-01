@@ -12,7 +12,7 @@
       navAbout: "Giới thiệu", navSkills: "Kỹ năng", navProducts: "Sản phẩm", productsTitle: "Sản phẩm tôi tự làm", navProjects: "Dự án", navRoadmap: "Lộ trình", navAch: "Thành tích", navContact: "Liên hệ",
       ctaProjects: "Xem dự án", ctaContact: "Liên hệ", ctaHandbook: "Tải cẩm nang",
       noticeTag: "Sắp mở", navTools: "Công cụ AI", navSkillsFree: "Skill miễn phí", navAit: "AI Templates", noticeTitle: "Claristep", noticeText: "Chụp câu đang bí, AI chỉ cách làm",
-      heroLead: "Học [Điện tử – Viễn thông],", heroLine2: "làm sản phẩm với AI.",
+      heroLead: "Tôi tự xây dựng", heroLine2: "sản phẩm với AI.",
       projectsIntro: "Những thứ tôi đã làm và đang làm, từ cẩm nang đến ứng dụng.",
       quick: { camnang: ["Cẩm nang 1000 Prompt AI", "Tìm, chép một chạm, có PDF"], tools: ["Công cụ AI", "Ghi rõ miễn phí tới đâu"], mam: ["App Mâm", "Chụp món ăn, AI đếm calo"], ait: ["AI Templates", "2.000+ agent, skill, MCP cho Claude Code"], skills: ["Skill AI miễn phí", "77 skill cho Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Theo dõi và nhắn tin"], email: ["Gửi email", "Hẹn trao đổi, thực tập"] },
       fSchool: "Trường", fProgram: "Ngành", fYears: "Khoá", fFocus: "Định hướng",
@@ -43,7 +43,7 @@
       navAbout: "About", navSkills: "Skills", navProducts: "Products", productsTitle: "Made and run by me", navProjects: "Projects", navRoadmap: "Roadmap", navAch: "Achievements", navContact: "Contact",
       ctaProjects: "See projects", ctaContact: "Contact", ctaHandbook: "Get the handbook",
       noticeTag: "Soon", navTools: "AI tools", navSkillsFree: "Free skills", navAit: "AI Templates", noticeTitle: "Claristep", noticeText: "Snap a question, AI shows the method",
-      heroLead: "Studying [electronics & telecom],", heroLine2: "building products with AI.",
+      heroLead: "I design and build", heroLine2: "products with AI.",
       projectsIntro: "What I have built and what I am building, from a handbook to an app.",
       quick: { camnang: ["1000 AI prompts handbook", "Search, one-tap copy, free PDF"], tools: ["AI tools", "What each free plan gives you"], mam: ["Mâm app", "Snap a meal, AI counts calories"], ait: ["AI Templates", "2,000+ agents, skills, MCPs for Claude Code"], skills: ["Free AI skills", "77 skills for Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Follow and message me"], email: ["Email me", "Internships and chats"] },
       fSchool: "School", fProgram: "Programme", fYears: "Class of", fFocus: "Focus",
@@ -126,7 +126,7 @@
     $("brandName").textContent = p.name;
     $("status").textContent = tr(p.status);
     $("tagline").textContent = tr(p.tagline);
-    const facts = [[t("fSchool"), p.school.short], [t("fProgram"), tr(p.program)], [t("fYears"), `${p.years.start} – ${p.years.end}`], [t("fFocus"), tr(p.focus)]];
+    const facts = [[t("fSchool"), p.school.short], [t("fProgram"), tr(p.program)], [t("fYears"), `${p.years.start} – ${p.years.end}`], ...(p.focus ? [[t("fFocus"), tr(p.focus)]] : [])];  // chưa có định hướng thì bỏ "focus" trong profile.json
     $("facts").innerHTML = facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
     renderQuick(); renderMarquee();
   }

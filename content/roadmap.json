@@ -16,8 +16,8 @@
       "status": "planned",
       "title": { "vi": "Machine learning + dự án đầu tay", "en": "Machine learning + first project" },
       "goal": {
-        "vi": "Machine learning, chuỗi thời gian, phát hiện bất thường, 4G/5G cơ bản; hoàn thành dự án dự báo lưu lượng; thử Verilog/FPGA",
-        "en": "Machine learning, time series, anomaly detection, 4G/5G basics; finish the traffic forecasting project; try Verilog/FPGA"
+        "vi": "Machine learning, chuỗi thời gian, phát hiện bất thường; hoàn thành dự án đầu tay; thử Verilog/FPGA",
+        "en": "Machine learning, time series, anomaly detection; finish the first project; try Verilog/FPGA"
       },
       "proof": { "vi": "Dự án hoàn chỉnh có README", "en": "A complete project with a README" }
     },
@@ -36,8 +36,8 @@
       "status": "planned",
       "title": { "vi": "Thực tập", "en": "Internship" },
       "goal": {
-        "vi": "Thực tập ở nhà mạng, hãng thiết bị hoặc công ty dữ liệu",
-        "en": "Internship at a network operator, equipment vendor or data company"
+        "vi": "Thực tập ở công ty công nghệ hoặc dữ liệu",
+        "en": "Internship at a technology or data company"
       },
       "proof": { "vi": "Mô tả công việc kèm số liệu", "en": "Job description with figures" }
     },

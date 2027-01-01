@@ -1,6 +1,6 @@
 # Portfolio – Nguyễn Minh Trung
 
-Trang portfolio cá nhân: sinh viên Kỹ thuật Điện tử - Viễn thông tại PTIT, định hướng AI cho mạng viễn thông.
+Trang portfolio cá nhân: sinh viên Kỹ thuật Điện tử - Viễn thông tại PTIT, tự xây dựng các sản phẩm AI.
 
 - Trang web: https://trung926739-commits.github.io
 - Công nghệ: HTML, CSS, JavaScript thuần. Không cần cài thư viện, không có bước build.

@@ -39,36 +39,6 @@
       ]
     },
     {
-      "icon": "telecom",
-      "title": {
-        "vi": "Viễn thông",
-        "en": "Telecommunications"
-      },
-      "items": [
-        {
-          "name": {
-            "vi": "Mạng máy tính",
-            "en": "Computer networking"
-          },
-          "status": "planned"
-        },
-        {
-          "name": {
-            "vi": "KPI mạng di động",
-            "en": "Mobile network KPIs"
-          },
-          "status": "planned"
-        },
-        {
-          "name": {
-            "vi": "4G/5G cơ bản",
-            "en": "4G/5G basics"
-          },
-          "status": "planned"
-        }
-      ]
-    },
-    {
       "icon": "deploy",
       "title": {
         "vi": "Làm sản phẩm",
