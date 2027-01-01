@@ -222,6 +222,8 @@
     const link = (url, label) => url
       ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>`
       : `<span class="todo">${esc(label)}: ${esc(t("noLink"))}</span>`;
+    // iPhone không cài được APK: ẩn nút tải, đổi nút đầu thành nút mở để cài. Máy tính thì hiện đủ cả hai cách.
+    const ua = navigator.userAgent, may = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? "iphone" : /Android/.test(ua) ? "android" : "";
     $("projectList").innerHTML = C.projects.projects.map((p, i) => `
       <article class="proj">
         <div class="pvis${p.image ? " has-img" : ""}${p.logo ? " has-logo" : ""}${p.shot ? " has-shot" : ""}">${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy">` : ""}${p.shot ? `<img class="pshot" src="${esc(p.shot)}" alt="${esc(t("shotAlt"))} ${esc(tr(p.title).split(":")[0])}" loading="lazy">` : ""}${p.logo ? `<img class="plogo" src="${esc(p.logo)}" alt="Logo ${esc(tr(p.title).split(":")[0])}" loading="lazy">` : ""}<svg data-visual="${esc(p.visual || "")}" data-i="${i}" aria-hidden="true"></svg>${p.visual === "forecast" ? `<span class="cap">${esc(t("illus"))}</span>` : ""}</div>
@@ -231,8 +233,8 @@
           <p>${esc(tr(p.summary))}</p>
           <dl class="pfacts">${(p.facts || []).map(f => `<div><dt>${esc(tr(f.k))}</dt><dd>${esc(tr(f.v))}</dd></div>`).join("")}</dl>
           <div class="chips">${p.stack.map(s => `<span>${esc(s)}</span>`).join("")}</div>
-          <div class="plinks">${p.links ? p.links.map(l => l.tai ? `<a href="${esc(l.url)}" download>${esc(tr(l.label))} ↓</a>` : link(l.url, tr(l.label))).join("") : link(p.github, t("pCode")) + link(p.demo, t("pDemo"))}</div>
-          ${p.cai ? `<p class="pcai">${esc(tr(p.cai))}</p>` : ""}
+          <div class="plinks">${p.links ? p.links.filter(l => !(l.tai && may === "iphone")).map(l => l.tai ? `<a href="${esc(l.url)}" download>${esc(tr(l.label))} ↓</a>` : link(l.url, tr(may === "iphone" && l.label_iphone || l.label))).join("") : link(p.github, t("pCode")) + link(p.demo, t("pDemo"))}</div>
+          ${Object.entries(p.cai || {}).filter(([m]) => !may || m === may).map(([, c]) => `<p class="pcai">${esc(tr(c))}</p>`).join("")}
           ${p.problem ? `<details>
             <summary>${esc(t("details"))}</summary>
             <div class="pdetail">

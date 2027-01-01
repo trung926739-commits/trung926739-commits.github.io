@@ -88,8 +88,8 @@
             "en": "Platform"
           },
           "v": {
-            "vi": "Web app · Ứng dụng Android",
-            "en": "Web app · Android app"
+            "vi": "Android, iPhone (bản web), máy tính",
+            "en": "Android, iPhone (web version), desktop"
           }
         }
       ],
@@ -108,7 +108,11 @@
             "vi": "Dùng thử Mâm",
             "en": "Try Mâm"
           },
-          "url": "https://mam-calo.web.app/#today"
+          "url": "https://mam-calo.web.app/#today",
+          "label_iphone": {
+            "vi": "Mở Mâm để cài trên iPhone",
+            "en": "Open Mâm to install on iPhone"
+          }
         },
         {
           "label": {
@@ -145,8 +149,14 @@
         "en": "The web app is live at mam-calo.web.app; tap the calorie ring to see each step with your own numbers. The calculation code is public in the mam-calo-core repo, with 17 tests running on GitHub Actions. No public user numbers yet."
       },
       "cai": {
-        "vi": "Android 8 trở lên. Mở file vừa tải, bật “Cho phép từ nguồn này” rồi bấm Cài đặt.",
-        "en": "Android 8 or later. Open the downloaded file, turn on “Allow from this source”, then tap Install."
+        "android": {
+          "vi": "Android 8 trở lên: mở file vừa tải, bật “Cho phép từ nguồn này” rồi bấm Cài đặt.",
+          "en": "Android 8 or later: open the downloaded file, turn on “Allow from this source”, then tap Install."
+        },
+        "iphone": {
+          "vi": "iPhone, iPad: mở Mâm bằng Safari, bấm Chia sẻ rồi chọn Thêm vào Màn hình chính. File APK không cài được trên iPhone.",
+          "en": "iPhone, iPad: open Mâm in Safari, tap Share, then Add to Home Screen. APK files cannot be installed on iPhone."
+        }
       }
     },
     {

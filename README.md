@@ -203,7 +203,8 @@ Vì tên repository có dạng `tên-tài-khoản.github.io`, trang sẽ nằm n
   - `visual`: `forecast`, `handbook`, `app`, `game`, `web`, hoặc `""` (lưới mặc định).
   - `image`: đường dẫn ảnh thật, ví dụ `"img/bia-camnang.jpg"`, sẽ thay hình vẽ.
   - `links`: các nút riêng, ví dụ `[{"label":{"vi":"Tải PDF","en":"Download PDF"},"url":"camnang/"}]`. Thêm `"tai": true` thì nút tải file về máy thay vì mở tab mới.
-  - `cai`: một dòng hướng dẫn cài, hiện ngay dưới các nút.
+Nút `tai` tự ẩn trên iPhone, và `label_iphone` là chữ thay thế của nút trên iPhone.
+  - `cai`: cách cài cho `android` và `iphone`, hiện dưới các nút. Điện thoại chỉ thấy cách của máy mình, máy tính thấy cả hai.
   - Không có `problem` thì phần "Chi tiết kỹ thuật" tự ẩn.
 - **Liên hệ** (`content/profile.json`): điền `facebook` để hiện link trang Facebook.
 - **Cẩm nang** `trungbuilds.id.vn/camnang`: xem mục "Cẩm nang 1000 prompt" bên dưới.
