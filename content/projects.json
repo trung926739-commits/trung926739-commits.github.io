@@ -88,8 +88,8 @@
             "en": "Platform"
           },
           "v": {
-            "vi": "Web app · Firebase Hosting",
-            "en": "Web app · Firebase Hosting"
+            "vi": "Web app · Ứng dụng Android",
+            "en": "Web app · Android app"
           }
         }
       ],
@@ -109,6 +109,14 @@
             "en": "Try Mâm"
           },
           "url": "https://mam-calo.web.app/#today"
+        },
+        {
+          "label": {
+            "vi": "Tải cho Android",
+            "en": "Download for Android"
+          },
+          "url": "tai/mam-8.4.3.apk",
+          "tai": true
         },
         {
           "label": {
@@ -135,6 +143,10 @@
       "result": {
         "vi": "Bản web đang chạy thật tại mam-calo.web.app, bấm vào vòng calo để xem từng bước tính với số của chính mình. Phần tính toán được tách ra repo công khai mam-calo-core, có 17 bài test tự chạy trên GitHub Actions. Chưa có số liệu người dùng công khai.",
         "en": "The web app is live at mam-calo.web.app; tap the calorie ring to see each step with your own numbers. The calculation code is public in the mam-calo-core repo, with 17 tests running on GitHub Actions. No public user numbers yet."
+      },
+      "cai": {
+        "vi": "Android 8 trở lên. Mở file vừa tải, bật “Cho phép từ nguồn này” rồi bấm Cài đặt.",
+        "en": "Android 8 or later. Open the downloaded file, turn on “Allow from this source”, then tap Install."
       }
     },
     {

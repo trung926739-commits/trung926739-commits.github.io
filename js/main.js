@@ -231,7 +231,8 @@
           <p>${esc(tr(p.summary))}</p>
           <dl class="pfacts">${(p.facts || []).map(f => `<div><dt>${esc(tr(f.k))}</dt><dd>${esc(tr(f.v))}</dd></div>`).join("")}</dl>
           <div class="chips">${p.stack.map(s => `<span>${esc(s)}</span>`).join("")}</div>
-          <div class="plinks">${p.links ? p.links.map(l => link(l.url, tr(l.label))).join("") : link(p.github, t("pCode")) + link(p.demo, t("pDemo"))}</div>
+          <div class="plinks">${p.links ? p.links.map(l => l.tai ? `<a href="${esc(l.url)}" download>${esc(tr(l.label))} ↓</a>` : link(l.url, tr(l.label))).join("") : link(p.github, t("pCode")) + link(p.demo, t("pDemo"))}</div>
+          ${p.cai ? `<p class="pcai">${esc(tr(p.cai))}</p>` : ""}
           ${p.problem ? `<details>
             <summary>${esc(t("details"))}</summary>
             <div class="pdetail">
