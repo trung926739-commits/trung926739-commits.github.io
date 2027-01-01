@@ -47,6 +47,16 @@
             "vi": "Từ 20.000đ, tiền về là cộng ngay",
             "en": "From 20,000 VND, credited on payment"
           }
+        },
+        {
+          "k": {
+            "vi": "Cập nhật",
+            "en": "Updated"
+          },
+          "v": {
+            "vi": "02/01/2027: nút dễ bấm hơn, làm lại câu sai và chép lời giải trên bản web",
+            "en": "2 Jan 2027: easier-to-tap buttons, retry a question and copy solutions on the web version"
+          }
         }
       ],
       "links": [
@@ -108,6 +118,16 @@
           "v": {
             "vi": "Đối chiếu USDA và Viện Dinh dưỡng",
             "en": "Checked against USDA and Vietnam's National Institute of Nutrition"
+          }
+        },
+        {
+          "k": {
+            "vi": "Cập nhật",
+            "en": "Updated"
+          },
+          "v": {
+            "vi": "02/01/2027: bản web bấm nhạy, tìm món và mở app nhanh hơn",
+            "en": "2 Jan 2027: the web version responds to taps faster, with quicker search and startup"
           }
         }
       ],
