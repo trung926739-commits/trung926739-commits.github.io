@@ -1,5 +1,6 @@
 {
   "_ghi_chu": "status: done (Đã hoàn thành), doing (Đang làm), planned (Dự định). from/to: năm học bắt đầu và kết thúc (1 đến 4), dùng để vẽ thanh trên biểu đồ lộ trình.",
+  "hien": false,
   "stages": [
     {
       "from": 1, "to": 1,

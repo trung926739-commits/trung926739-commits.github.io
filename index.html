@@ -15,17 +15,19 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://trungbuilds.id.vn/">
   <meta property="og:title" content="Nguyễn Minh Trung · Sản phẩm AI tự xây dựng">
-  <meta property="og:description" content="Sinh viên Kỹ thuật Điện tử - Viễn thông tại PTIT. Tự xây dựng các sản phẩm AI.">
-  <meta property="og:image" content="https://trungbuilds.id.vn/img/og.jpg">
+  <meta property="og:description" content="Nơi tra 49 công cụ AI, chép 1000 prompt song ngữ, tải 77 skill miễn phí và xem các sản phẩm tôi tự làm như Mâm và Claristep.">
+  <meta property="og:image" content="https://trungbuilds.id.vn/img/og.jpg?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Trung Builds">
+  <meta property="og:locale" content="vi_VN">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <!-- ?v=20 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
        (ở cả 2 chỗ) để trình duyệt của người xem tải file mới thay vì dùng bản cũ -->
-  <link rel="stylesheet" href="css/style.css?v=44">
+  <link rel="stylesheet" href="css/style.css?v=45">
 </head>
 <body>
   <!-- Thanh thông báo trên cùng: chữ do JS điền theo ngôn ngữ -->
@@ -41,7 +43,7 @@
         <li><a href="#products" data-ui="navProducts">Sản phẩm</a></li>
         <li><a href="#projects" data-ui="navProjects">Dự án</a></li>
         <li><a href="#skills" data-ui="navSkills">Kỹ năng</a></li>
-        <li><a href="#roadmap" data-ui="navRoadmap">Lộ trình</a></li>
+        <li id="navRoadmap" hidden><a href="#roadmap" data-ui="navRoadmap">Lộ trình</a></li>
         <li><a href="#achievements" data-ui="navAch">Thành tích</a></li>
         <li><a href="cong-cu-ai/" data-ui="navTools">Công cụ AI</a></li>
         <li><a href="skills/" data-ui="navSkillsFree">Skill miễn phí</a></li>
@@ -66,7 +68,6 @@
   <!-- 1. HERO: tên và trạng thái ở dòng nhỏ, tiêu đề nói về việc tôi làm, khung lối tắt bên dưới -->
   <header class="hero" id="top">
     <div class="wrap hero-in">
-      <p class="who"><b id="name"></b><span class="sep" aria-hidden="true"></span><span class="status"><i></i><span id="status"></span></span></p>
       <h1><span class="h1a" id="heroLead"></span><span class="h1b" id="heroLine2"></span></h1>
       <p class="tagline" id="tagline"></p>
       <div class="cta">
@@ -119,8 +120,8 @@
       </div>
     </section>
 
-    <!-- 5. LỘ TRÌNH -->
-    <section class="band" id="roadmap">
+    <!-- 5. LỘ TRÌNH: đang ẩn, muốn hiện lại thì đổi "hien" thành true trong content/roadmap.json -->
+    <section class="band" id="roadmap" hidden>
       <div class="wrap">
         <div class="head"><h2 data-ui="roadmapTitle">Lộ trình 4 năm</h2><p data-ui="roadmapIntro">Bấm vào từng mốc để xem mục tiêu và bằng chứng.</p></div>
         <div class="gantt" id="gantt"></div>
@@ -157,7 +158,7 @@
   <p class="loaderr" id="loadErr" hidden></p>
 
   <script src="js/bg.js?v=40"></script>
-  <script src="js/main.js?v=42"></script>
+  <script src="js/main.js?v=43"></script>
   <script defer src="js/ung-ho-nut.js?v=40"></script>
 </body>
 </html>

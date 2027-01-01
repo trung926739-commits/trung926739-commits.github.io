@@ -105,7 +105,9 @@ Trong `content/projects.json`, thêm một khối vào mảng `projects`, cách 
 
 ### Lộ trình (biểu đồ Gantt)
 
-Mỗi mốc trong `content/roadmap.json` có:
+Mục này đang ẩn. Muốn hiện lại, đổi `"hien"` thành `true` trong `content/roadmap.json`.
+
+Mỗi mốc trong file đó có:
 
 - `from`, `to`: năm học bắt đầu và kết thúc, từ 1 đến 4. Ví dụ `"from": 2, "to": 3` vẽ thanh trải từ năm 2 đến hết năm 3.
 - `title`: tên ngắn hiện trên biểu đồ. `goal` và `proof` hiện khi bấm vào mốc.

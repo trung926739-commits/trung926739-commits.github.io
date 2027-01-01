@@ -76,7 +76,11 @@ def page(it, related):
   <meta property="og:type" content="article">
   <meta property="og:title" content="{e(it["title"])} · skill AI miễn phí">
   <meta property="og:description" content="{desc_meta}">
-  <meta property="og:image" content="https://trungbuilds.id.vn/img/og.jpg">
+  <meta property="og:image" content="https://trungbuilds.id.vn/img/og.jpg?v=2">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Trung Builds">
+  <meta property="og:locale" content="vi_VN">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">

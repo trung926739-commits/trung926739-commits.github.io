@@ -122,9 +122,7 @@
     // Phần trong [ ] luôn nằm trên một dòng (không bị ngắt giữa cụm)
     $("heroLead").innerHTML = esc(t("heroLead")).replace(/\[(.+?)\]/, '<span class="nw">$1</span>');
     $("heroLine2").textContent = t("heroLine2");
-    $("name").textContent = p.name;
     $("brandName").textContent = p.name;
-    $("status").textContent = tr(p.status);
     $("tagline").textContent = tr(p.tagline);
     const facts = [[t("fSchool"), p.school.short], [t("fProgram"), tr(p.program)], [t("fYears"), `${p.years.start} – ${p.years.end}`], ...(p.focus ? [[t("fFocus"), tr(p.focus)]] : [])];  // chưa có định hướng thì bỏ "focus" trong profile.json
     $("facts").innerHTML = facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
@@ -347,6 +345,8 @@
      Vạch đỏ "Hôm nay" tính theo ngày hiện tại so với khoá học (bắt đầu tháng 9). */
   let selected = -1;
   function renderRoadmap() {
+    $("roadmap").hidden = $("navRoadmap").hidden = !C.roadmap.hien;
+    if (!C.roadmap.hien) return;
     const stages = C.roadmap.stages, y0 = C.profile.years.start;
     if (selected < 0) selected = Math.max(0, stages.findIndex(s => okStatus(s.status) === "doing"));
     const years = [1, 2, 3, 4].map(n => `<span><b>${esc(t("year")(n))}</b><small>${y0 + n - 1}–${String(y0 + n).slice(2)}</small></span>`).join("");
