@@ -35,7 +35,7 @@
     const gt = it.gioi_thieu;
     return `
       <article class="sk-card cc-card">
-        <div class="cc-dau"><h3><a href="${esc(gt || it.url)}" target="_blank" rel="${gt ? "sponsored " : ""}noopener">${esc(it.ten)}</a></h3><span class="sk-v cc-${esc(it.gia)}">${esc(GIA[it.gia])}</span></div>
+        <div class="cc-dau"><img class="cc-logo" src="../img/cong-cu/${esc(it.id)}.webp" width="40" height="40" alt="" decoding="sync"><h3><a href="${esc(gt || it.url)}" target="_blank" rel="${gt ? "sponsored " : ""}noopener">${esc(it.ten)}</a></h3><span class="sk-v cc-${esc(it.gia)}">${esc(GIA[it.gia])}</span></div>
         <p>${esc(it.lam)}</p>
         <dl class="sk-meta">
           <div><dt>Hợp khi</dt><dd>${esc(it.hop)}</dd></div>
@@ -60,6 +60,13 @@
         }).join("")
       : `<div class="empty"><div><b>Không có công cụ nào khớp.</b><p>Thử từ khác, hoặc chọn "Tất cả" ở hai hàng lọc.</p></div></div>`;
   }
+
+  // Chưa có file logo thì hiện chữ cái đầu của tên
+  $("ccDs").addEventListener("error", e => {
+    if (!e.target.matches(".cc-logo")) return;
+    const o = document.createElement("span"); o.className = "cc-logo"; o.setAttribute("aria-hidden", "true");
+    o.textContent = e.target.nextElementSibling.textContent.trim()[0]; e.target.replaceWith(o);
+  }, true);
 
   let cho;
   $("ccQ").addEventListener("input", e => { if (!D) return; clearTimeout(cho); cho = setTimeout(() => { chon.q = khongDau(e.target.value).trim(); chon.cum = D.items.some(it => it._tim.includes(chon.q)); ve(); }, 120); });
