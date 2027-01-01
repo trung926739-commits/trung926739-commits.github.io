@@ -5,7 +5,7 @@ export const MAY_CHU = mayNay ? 'http://localhost:8788' : 'https://claristep.tru
 // Link trang tiện ích trên Chrome Web Store. Để trống thì trang tự ghi là chưa mở tải.
 export const LINK_TIEN_ICH = '';
 // Link tải ứng dụng Android. Để trống thì trang chỉ mời cài bản web.
-export const LINK_ANDROID = '/tai/claristep-1.0.0.apk';
+export const LINK_ANDROID = '/tai/claristep-1.1.0.apk';
 // Trang web Claristep, dùng để tạo mã QR đưa mã sang máy khác
 export const TRANG_WEB = location.origin + '/claristep/';
 export const LA_TIEN_ICH = false;
