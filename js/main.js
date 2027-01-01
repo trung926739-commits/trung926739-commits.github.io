@@ -22,7 +22,7 @@
       achTitle: "Thành tích và hoạt động", contactTitle: "Liên hệ",
       contactIntro: "Rất vui được trao đổi về thực tập, làm thêm hoặc học hỏi từ anh chị trong ngành.",
       sk_done: "Đã học", sk_doing: "Đang học", sk_planned: "Dự định",
-      st_done: "Đã hoàn thành", st_doing: "Đang làm", st_planned: "Dự định",
+      st_launched: "Đã ra mắt", st_done: "Đã hoàn thành", st_doing: "Đang làm", st_planned: "Dự định",
       skCount: (a, n) => `${a}/${n} đã bắt đầu`,
       selfMade: "Trang này do tôi tự làm, nội dung lưu trong file JSON.", source: "Mã nguồn ↗", details: "Chi tiết kỹ thuật", pProblem: "Bài toán", pData: "Dữ liệu", pMethod: "Phương pháp", pResult: "Kết quả",
       noResult: "Sẽ cập nhật số liệu khi dự án hoàn thành.",
@@ -53,7 +53,7 @@
       achTitle: "Achievements and activities", contactTitle: "Contact",
       contactIntro: "Happy to talk about internships, part-time work, or learning from people in the field.",
       sk_done: "Learned", sk_doing: "Learning", sk_planned: "Planned",
-      st_done: "Completed", st_doing: "In progress", st_planned: "Planned",
+      st_launched: "Launched", st_done: "Completed", st_doing: "In progress", st_planned: "Planned",
       skCount: (a, n) => `${a}/${n} started`,
       selfMade: "I built this site; its content lives in JSON files.", source: "Source ↗", details: "Technical details", pProblem: "Problem", pData: "Data", pMethod: "Method", pResult: "Result",
       noResult: "Figures will be added when the project is finished.",
@@ -104,7 +104,7 @@
   const icon = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[k] || ICONS.forecast}</svg>`;
 
   /* ---------- Nhãn trạng thái ---------- */
-  const STATUSES = ["done", "doing", "planned"];
+  const STATUSES = ["launched", "done", "doing", "planned"];
   const okStatus = s => STATUSES.includes(s) ? s : "planned";
   const badge = (s, kind = "st") => `<span class="st ${okStatus(s)}">${esc(t(`${kind}_${okStatus(s)}`))}</span>`;
 
@@ -208,7 +208,7 @@
     $("productList").innerHTML = ds.map(p => `
       <article class="sp-o">
         <div>
-          <p class="sp-ten"><img src="${esc(p.logo)}" width="52" height="52" alt="">${esc(p.name)}</p>
+          <p class="sp-ten"><img src="${esc(p.logo)}" width="52" height="52" alt="">${esc(p.name)}${p.status ? badge(p.status) : ""}</p>
           <h3>${esc(tr(p.line))}</h3>
           <p class="sp-loi">${esc(tr(p.summary))}</p>
           <dl class="pfacts">${(p.facts || []).map(f => `<div><dt>${esc(tr(f.k))}</dt><dd>${esc(tr(f.mo && daMo[f.khi] ? f.mo : f.v))}</dd></div>`).join("")}</dl>

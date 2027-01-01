@@ -1,8 +1,9 @@
 {
-  "_ghi_chu": "Sản phẩm tôi tự làm, hiện ở dải tím ngay dưới đầu trang chủ. Nút đầu trong links là nút chính. Để mảng products rỗng thì cả mục tự ẩn. Dòng có \"khi\" tự đổi sang chữ ở \"mo\" khi máy chủ Claristep báo đã mở: \"mo_cua\" là giải được bài, \"nap\" là nạp được lượt.",
+  "_ghi_chu": "Sản phẩm tôi tự làm, hiện ở dải tím ngay dưới đầu trang chủ. Nút đầu trong links là nút chính. Để mảng products rỗng thì cả mục tự ẩn. Dòng có \"khi\" tự đổi sang chữ ở \"mo\" khi máy chủ Claristep báo đã mở: \"mo_cua\" là giải được bài, \"nap\" là nạp được lượt. status: launched hiện nhãn \"Đã ra mắt\" cạnh tên.",
   "products": [
     {
       "name": "Claristep",
+      "status": "launched",
       "line": {
         "vi": "AI giải câu hỏi và chỉ cách làm",
         "en": "An AI that solves a question and shows the method"
@@ -28,11 +29,6 @@
             "en": "Free trial"
           },
           "v": {
-            "vi": "Chưa mở, đang hoàn thiện",
-            "en": "Not open yet, still being finished"
-          },
-          "khi": "mo_cua",
-          "mo": {
             "vi": "Tặng 10 lượt khi bắt đầu",
             "en": "10 free credits to start"
           }
