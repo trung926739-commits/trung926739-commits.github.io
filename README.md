@@ -255,7 +255,7 @@ python3 tools/build_ai_templates.py /tmp/cct
 
 ## Ủng hộ một ly cà phê và lượt xem
 
-- `content/ung-ho.json`: tài khoản nhận tiền ủng hộ. Điền đủ ngân hàng, số tài khoản, chủ tài khoản thì trang `/ung-ho/` mở và các nút tự hiện. Để trống là tắt.
+- `content/ung-ho.json`: nơi nhận tiền ủng hộ. Điền tài khoản ngân hàng thì trang `/ung-ho/` hiện mã QR, điền tên PayPal.Me thì hiện nút PayPal. Để trống cả hai là tắt.
 - `js/vietqr.js`: tạo mã QR chuyển khoản ngay trên máy khách.
 - `js/dem.js`: đếm lượt xem trang và lượt bấm tải ứng dụng, không dùng cookie. Số liệu nằm ở trang quản trị của máy chủ Claristep.
 - `tai/`: file APK của ứng dụng Android. Đổi bản thì sửa `LINK_ANDROID` trong `js/cs-may-chu.js`.

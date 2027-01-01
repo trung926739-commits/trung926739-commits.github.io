@@ -1,8 +1,7 @@
 {
-  "_ghi_chu": "Tài khoản nhận tiền ủng hộ, hiện công khai ở trang /ung-ho/. Điền đủ ba dòng đầu thì trang mở và nút ủng hộ tự hiện ở các trang. Để trống so_tai_khoan là tắt. ngan_hang ghi tên quen thuộc, ví dụ: Vietcombank, MBBank, Techcombank, BIDV, VietinBank, Agribank, ACB, TPBank, VPBank, MoMo. chu_tai_khoan viết hoa không dấu như trong app ngân hàng. loi_nhan là nội dung chuyển khoản, không dấu, tối đa 25 ký tự.",
-  "ngan_hang": "",
-  "so_tai_khoan": "",
-  "chu_tai_khoan": "",
-  "loi_nhan": "Ung ho trungbuilds",
-  "muc": [20000, 50000, 100000]
+  "_ghi_chu": "Tài khoản nhận tiền ủng hộ, hiện công khai ở trang /ung-ho/. Điền đủ ngan_hang, so_tai_khoan, chu_tai_khoan thì hiện mã QR chuyển khoản. Điền paypal thì hiện nút PayPal: ghi tên PayPal.Me của bạn, ví dụ paypal.me/tenban thì ghi tenban, không ghi email. Để trống cả hai là tắt trang và ẩn các nút ủng hộ.",
+  "ngan_hang": "MB Bank",
+  "so_tai_khoan": "0867835970",
+  "chu_tai_khoan": "NGUYEN MINH TRUNG",
+  "paypal": ""
 }

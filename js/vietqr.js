@@ -17,10 +17,8 @@ export function crc16(s) {
   for (const k of s) { c ^= k.charCodeAt(0) << 8; for (let i = 0; i < 8; i++) c = (c & 0x8000 ? (c << 1) ^ 0x1021 : c << 1) & 0xffff; }
   return c.toString(16).toUpperCase().padStart(4, '0');
 }
-// soTien để 0 thì khách tự nhập số tiền trong app ngân hàng
-export function noiDungQR({ bin, soTk, soTien = 0, loiNhan = '' }) {
-  const loi = khongDau(loiNhan).replace(/[^\w .-]/g, '').slice(0, 25).trim();
-  const s = muc('00', '01') + muc('01', soTien ? '12' : '11') + muc('38', muc('00', 'A000000727') + muc('01', muc('00', bin) + muc('01', soTk)) + muc('02', 'QRIBFTTA'))
-    + muc('53', '704') + (soTien ? muc('54', String(soTien)) : '') + muc('58', 'VN') + (loi ? muc('62', muc('08', loi)) : '') + '6304';
+// Không ghi số tiền và nội dung: khách tự nhập trong app ngân hàng
+export function noiDungQR({ bin, soTk }) {
+  const s = muc('00', '01') + muc('01', '11') + muc('38', muc('00', 'A000000727') + muc('01', muc('00', bin) + muc('01', soTk)) + muc('02', 'QRIBFTTA')) + muc('53', '704') + muc('58', 'VN') + '6304';
   return s + crc16(s);
 }
