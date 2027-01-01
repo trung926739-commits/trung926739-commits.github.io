@@ -1,5 +1,5 @@
 {
-  "_ghi_chu": "Sản phẩm tôi tự làm, hiện ở dải tím ngay dưới đầu trang chủ. Nút đầu trong links là nút chính. Để mảng products rỗng thì cả mục tự ẩn.",
+  "_ghi_chu": "Sản phẩm tôi tự làm, hiện ở dải tím ngay dưới đầu trang chủ. Nút đầu trong links là nút chính. Để mảng products rỗng thì cả mục tự ẩn. Dòng có \"khi\" tự đổi sang chữ ở \"mo\" khi máy chủ Claristep báo đã mở: \"mo_cua\" là giải được bài, \"nap\" là nạp được lượt.",
   "products": [
     {
       "name": "Claristep",
@@ -30,6 +30,11 @@
           "v": {
             "vi": "Chưa mở, đang hoàn thiện",
             "en": "Not open yet, still being finished"
+          },
+          "khi": "mo_cua",
+          "mo": {
+            "vi": "Tặng 10 lượt khi bắt đầu",
+            "en": "10 free credits to start"
           }
         },
         {
@@ -40,6 +45,11 @@
           "v": {
             "vi": "Chưa mở, trang có giá dự kiến",
             "en": "Not open yet, planned prices are on the page"
+          },
+          "khi": "nap",
+          "mo": {
+            "vi": "Từ 20.000đ, tiền về là cộng ngay",
+            "en": "From 20,000 VND, credited on payment"
           }
         }
       ],
@@ -53,8 +63,8 @@
         },
         {
           "label": {
-            "vi": "Bảng giá dự kiến",
-            "en": "Planned prices"
+            "vi": "Bảng giá",
+            "en": "Prices"
           },
           "url": "claristep/#gia"
         }

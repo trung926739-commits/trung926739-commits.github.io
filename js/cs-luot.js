@@ -9,8 +9,9 @@ import { layMa, layLuot, layEmail, datMa, datLuot, donCho, nhoDon, chep, so, tie
 const $ = id => document.getElementById(id);
 const hop = $('hop-luot'), oBao = $('luot-bao'), oMa = $('luot-ma'), oNap = $('luot-nap');
 const cham = matchMedia('(pointer: coarse)').matches;
-const oDay = LA_TIEN_ICH ? 'Tiện ích' : 'Máy này';
-let hoiDongY = async () => true, dangHoi = null, chCache, coGoogle = null;   // coGoogle: máy chủ đã mở đăng nhập Google chưa, null là chưa biết
+const oDay = LA_TIEN_ICH ? 'Tiện ích' : 'Máy này', NOI = LA_TIEN_ICH ? 'bảng' : APP ? 'ứng dụng' : 'trang';
+let hoiDongY = async () => true, dangHoi = null, oTien = null,   // oTien: dòng báo tiền về của đơn đang hiện
+  chCache, coGoogle = null;   // coGoogle: máy chủ đã mở đăng nhập Google chưa, null là chưa biết
 const baoHop = (chu, o) => { hienBao(oBao, chu, o); hop.scrollTop = 0; };   // lời báo nằm trên đầu hộp nên phải cuộn lên cho khách thấy
 export const cauHinh = () => chCache ||= layCauHinh().then(ch => { coGoogle = ch.google; if (hop.open) veMa(); return ch; }, e => { chCache = null; throw e; });
 // Nút đăng nhập đặt trong hộp này. Trên trang web thì bấm là rời sang Google, trong tiện ích thì ở lại và báo ngay.
@@ -90,7 +91,6 @@ async function veNap() {
   oNap.replaceChildren(el('div', 'cs-nap', el('p', '', 'Đang tải bảng giá…')));
   let ch; try { ch = await cauHinh(); } catch (e) { return oNap.replaceChildren(el('div', 'cs-nap', el('p', '', e.message), nut('Tải lại bảng giá', 'cs-nut phu', veNap))); }
   if (ch.nap === 'lien_he') return oNap.replaceChildren(el('div', 'cs-nap', el('h3', '', 'Nạp lượt'), el('p', '', 'Phần nạp lượt chưa mở. Muốn được báo khi mở, bạn gửi email tới trungbuilds@gmail.com.'), oDaMua));
-  if (APP) return oNap.replaceChildren(el('div', 'cs-nap', el('h3', '', 'Nạp lượt'), el('p', '', layEmail() ? 'Bạn nạp trên trang Claristep, mở bằng trình duyệt. Đăng nhập ở đó bằng cùng tài khoản Google thì lượt hiện ngay trong ứng dụng.' : 'Bạn nạp trên trang Claristep, mở bằng trình duyệt. Nạp xong, quay lại đây là thấy lượt.'), nut('Mở trang nạp lượt', 'cs-nut', () => APP.moNgoai(TRANG_WEB + (layMa() && !layEmail() ? '#ma=' + layMa() : '#gia')))));
   const nhom = bangGoi(ch, 1), tao = nut('Tạo mã QR', 'cs-nut', () => napGoi(nhom.querySelector(':checked').value, tao));
   const dk = el('a', '', 'điều khoản nạp và hoàn tiền'); dk.href = TRANG_WEB + 'dieu-khoan/#nap-tien'; dk.target = '_blank'; dk.rel = 'noopener';
   oNap.replaceChildren(el('div', 'cs-nap', el('h3', '', 'Nạp lượt'), nhom,
@@ -139,6 +139,11 @@ function dongCk(ten, giaTri, saoChep) {
 async function luuQr(don, b) {
   b.disabled = true;
   try {
+    if (APP) {   // trong ứng dụng Android: phần máy ghi ảnh vào Thư viện ảnh
+      const d = new Uint8Array(await (await fetch(don.qr)).arrayBuffer()); let s = ''; for (let i = 0; i < d.length; i += 8192) s += String.fromCharCode(...d.subarray(i, i + 8192));
+      if (APP.luuAnh(`claristep-${don.ma}.png`, btoa(s))) b.textContent = 'Đã lưu vào Thư viện ảnh'; else baoHop('Máy này chưa cho lưu ảnh. Bạn chụp màn hình có mã QR, rồi mở ảnh đó trong ứng dụng ngân hàng.', { loi: true });
+      return;
+    }
     const f = new File([await (await fetch(don.qr)).blob()], `claristep-${don.ma}.png`, { type: 'image/png' });
     if (cham && navigator.canShare?.({ files: [f] })) await navigator.share({ files: [f] });   // trên điện thoại: chọn "Lưu hình ảnh"
     else { const a = el('a'); a.href = URL.createObjectURL(f); a.download = f.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }
@@ -149,7 +154,7 @@ async function luuQr(don, b) {
 function veDon(don) {
   const anh = el('img'); anh.alt = `Mã QR chuyển ${tien(don.gia)} với nội dung ${don.ma}`; anh.addEventListener('error', () => { anh.replaceWith(el('p', 'cs-luu-y', 'Không tải được ảnh QR. Bạn chuyển theo thông tin bên dưới, kết quả như nhau.')); }); anh.src = don.qr;
   const luu = nut('Lưu ảnh QR', 'cs-nut phu nho', () => luuQr(don, luu));
-  const tt = el('p', 'cs-phu', don.cach === 'duyet_tay' ? `Đơn này được cộng lượt bằng tay sau khi thấy tiền về. Bạn đóng ${LA_TIEN_ICH ? 'bảng' : 'trang'} cũng được.` : `Đang chờ tiền về. Cộng lượt xong là báo ngay ở đây. Bạn đóng ${LA_TIEN_ICH ? 'bảng' : 'trang'} cũng không sao.`);
+  const tt = el('p', 'cs-phu', don.cach === 'duyet_tay' ? `Đơn này được cộng lượt bằng tay sau khi thấy tiền về. Bạn đóng ${NOI} cũng được.` : `Đang chờ tiền về. Cộng lượt xong là báo ngay ở đây. Bạn đóng ${NOI} cũng không sao.`); oTien = tt;
   const xem = nut('Kiểm tra ngay', 'cs-nut nho', async () => { xem.disabled = true; await kiemTra(don, tt); xem.disabled = false; });
   oNap.replaceChildren(el('div', 'cs-nap', el('h3', '', `Chuyển khoản ${tien(don.gia)} để nhận ${so(don.luot)} lượt`),
     el('div', 'cs-qr', anh, cham ? el('div', '', el('p', '', 'Lưu ảnh này lại, rồi trong ứng dụng ngân hàng chọn quét mã từ ảnh có sẵn.'), luu) : el('p', '', 'Mở ứng dụng ngân hàng trên điện thoại rồi quét mã này.')),
@@ -190,4 +195,4 @@ export function dungHopLuot(dongYTruoc) {
   hoiDongY = dongYTruoc; kho.addEventListener('doi', () => { if (hop.open) veMa(); });
 }
 // Khách quay lại sau khi đã chuyển tiền: kiểm tra ngay rồi theo dõi tiếp
-export function xemDonCu() { const d = donCho(); if (d && layMa()) { theoDoi(d); return kiemTra(d); } }
+export function xemDonCu() { const d = donCho(), tt = hop.open ? oTien : null; if (d && layMa()) { theoDoi(d, tt); return kiemTra(d, tt); } }

@@ -11,7 +11,7 @@
     vi: {
       navAbout: "Giới thiệu", navSkills: "Kỹ năng", navProducts: "Sản phẩm", productsTitle: "Sản phẩm tôi tự làm", navProjects: "Dự án", navRoadmap: "Lộ trình", navAch: "Thành tích", navContact: "Liên hệ",
       ctaProjects: "Xem dự án", ctaContact: "Liên hệ", ctaHandbook: "Tải cẩm nang",
-      noticeTag: "Sắp mở", navTools: "Công cụ AI", navSkillsFree: "Skill miễn phí", navAit: "AI Templates", noticeTitle: "Claristep", noticeText: "Chụp câu đang bí, AI chỉ cách làm",
+      noticeTag: "Mới", navTools: "Công cụ AI", navSkillsFree: "Skill miễn phí", navAit: "AI Templates", noticeTitle: "Claristep", noticeText: "Chụp câu đang bí, AI chỉ cách làm",
       heroLead: "Tôi tự xây dựng", heroLine2: "sản phẩm với AI.",
       projectsIntro: "Những thứ tôi đã làm và đang làm, từ cẩm nang đến ứng dụng.",
       quick: { camnang: ["Cẩm nang 1000 Prompt AI", "Tìm, chép một chạm, có PDF"], tools: ["Công cụ AI", "Ghi rõ miễn phí tới đâu"], mam: ["App Mâm", "Chụp món ăn, AI đếm calo"], ait: ["AI Templates", "2.000+ agent, skill, MCP cho Claude Code"], skills: ["Skill AI miễn phí", "77 skill cho Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Theo dõi và nhắn tin"], email: ["Gửi email", "Hẹn trao đổi, thực tập"] },
@@ -42,7 +42,7 @@
     en: {
       navAbout: "About", navSkills: "Skills", navProducts: "Products", productsTitle: "Made and run by me", navProjects: "Projects", navRoadmap: "Roadmap", navAch: "Achievements", navContact: "Contact",
       ctaProjects: "See projects", ctaContact: "Contact", ctaHandbook: "Get the handbook",
-      noticeTag: "Soon", navTools: "AI tools", navSkillsFree: "Free skills", navAit: "AI Templates", noticeTitle: "Claristep", noticeText: "Snap a question, AI shows the method",
+      noticeTag: "New", navTools: "AI tools", navSkillsFree: "Free skills", navAit: "AI Templates", noticeTitle: "Claristep", noticeText: "Snap a question, AI shows the method",
       heroLead: "I design and build", heroLine2: "products with AI.",
       projectsIntro: "What I have built and what I am building, from a handbook to an app.",
       quick: { camnang: ["1000 AI prompts handbook", "Search, one-tap copy, free PDF"], tools: ["AI tools", "What each free plan gives you"], mam: ["Mâm app", "Snap a meal, AI counts calories"], ait: ["AI Templates", "2,000+ agents, skills, MCPs for Claude Code"], skills: ["Free AI skills", "77 skills for Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Follow and message me"], email: ["Email me", "Internships and chats"] },
@@ -195,6 +195,13 @@
 
   /* ---------- 4. Dự án ---------- */
   /* Sản phẩm tôi tự làm: chữ bên trái, ảnh màn hình bên phải */
+  // Claristep đã mở chưa thì hỏi máy chủ của nó, để chữ trên trang chủ luôn khớp mà không phải đăng lại trang
+  let daMo = {};
+  function xemDaMo() {
+    const may = { "trungbuilds.id.vn": "https://claristep.trung926739.workers.dev", "localhost": "http://localhost:8788" }[location.hostname];
+    if (!may || !(C.products.products || []).some(p => (p.facts || []).some(f => f.khi))) return;
+    fetch(may + "/v1/cau-hinh").then(r => r.json()).then(ch => { daMo = { mo_cua: ch.mo_cua, nap: ch.mo_cua && ch.nap !== "lien_he" }; renderProducts(); }).catch(() => {});
+  }
   function renderProducts() {
     const ds = C.products.products || [];
     $("products").hidden = !ds.length;
@@ -204,7 +211,7 @@
           <p class="sp-ten"><img src="${esc(p.logo)}" width="52" height="52" alt="">${esc(p.name)}</p>
           <h3>${esc(tr(p.line))}</h3>
           <p class="sp-loi">${esc(tr(p.summary))}</p>
-          <dl class="pfacts">${(p.facts || []).map(f => `<div><dt>${esc(tr(f.k))}</dt><dd>${esc(tr(f.v))}</dd></div>`).join("")}</dl>
+          <dl class="pfacts">${(p.facts || []).map(f => `<div><dt>${esc(tr(f.k))}</dt><dd>${esc(tr(f.mo && daMo[f.khi] ? f.mo : f.v))}</dd></div>`).join("")}</dl>
           <div class="cta">${(p.links || []).map((l, i) => `<a class="btn ${i ? "sec" : "pri"}" href="${esc(l.url)}">${esc(tr(l.label))}</a>`).join("")}</div>
         </div>
         <img class="sp-anh" src="${esc(p.shot)}" width="390" height="770" alt="${esc(t("shotAlt"))} ${esc(p.name)}" loading="lazy">
@@ -487,7 +494,7 @@
   Promise.all(["profile", "skills", "projects", "products", "roadmap", "achievements"].map(load))
     .then(([profile, skills, projects, products, roadmap, achievements]) => {
       C = { profile, skills, projects, products, roadmap, achievements };
-      renderAll();
+      renderAll(); xemDaMo();
     })
     .catch(() => {
       const e = $("loadErr");
