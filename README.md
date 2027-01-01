@@ -255,6 +255,7 @@ python3 tools/build_ai_templates.py /tmp/cct
 
 ## Ủng hộ một ly cà phê và lượt xem
 
+- `content/ai-tools.json`: danh sách công cụ của trang `/cong-cu-ai/`. Có link giới thiệu riêng thì dán vào `gioi_thieu` của công cụ đó, trang tự ghi rõ đó là link giới thiệu. Sửa số liệu thì đổi luôn ngày `kiem_tra`.
 - `content/ung-ho.json`: nơi nhận tiền ủng hộ. Điền tài khoản ngân hàng thì trang `/ung-ho/` hiện mã QR, điền tên PayPal.Me thì hiện nút PayPal. Để trống cả hai là tắt.
 - `js/vietqr.js`: tạo mã QR chuyển khoản ngay trên máy khách.
 - `js/dem.js`: đếm lượt xem trang và lượt bấm tải ứng dụng, không dùng cookie. Số liệu nằm ở trang quản trị của máy chủ Claristep.

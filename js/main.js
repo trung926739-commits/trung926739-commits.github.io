@@ -11,10 +11,10 @@
     vi: {
       navAbout: "Giới thiệu", navSkills: "Kỹ năng", navProducts: "Sản phẩm", productsTitle: "Sản phẩm tôi tự làm", navProjects: "Dự án", navRoadmap: "Lộ trình", navAch: "Thành tích", navContact: "Liên hệ",
       ctaProjects: "Xem dự án", ctaContact: "Liên hệ", ctaHandbook: "Tải cẩm nang",
-      noticeTag: "Sắp mở", navSkillsFree: "Skill miễn phí", navAit: "AI Templates", noticeTitle: "Claristep", noticeText: "Chụp câu đang bí, AI chỉ cách làm",
+      noticeTag: "Sắp mở", navTools: "Công cụ AI", navSkillsFree: "Skill miễn phí", navAit: "AI Templates", noticeTitle: "Claristep", noticeText: "Chụp câu đang bí, AI chỉ cách làm",
       heroLead: "Học [Điện tử – Viễn thông],", heroLine2: "làm sản phẩm với AI.",
       projectsIntro: "Những thứ tôi đã làm và đang làm, từ cẩm nang đến ứng dụng.",
-      quick: { camnang: ["Cẩm nang 1000 Prompt AI", "Tìm, chép một chạm, có PDF"], mam: ["App Mâm", "Chụp món ăn, AI đếm calo"], ait: ["AI Templates", "2.000+ agent, skill, MCP cho Claude Code"], skills: ["Skill AI miễn phí", "77 skill cho Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Theo dõi và nhắn tin"], email: ["Gửi email", "Hẹn trao đổi, thực tập"] },
+      quick: { camnang: ["Cẩm nang 1000 Prompt AI", "Tìm, chép một chạm, có PDF"], tools: ["Công cụ AI", "Ghi rõ miễn phí tới đâu"], mam: ["App Mâm", "Chụp món ăn, AI đếm calo"], ait: ["AI Templates", "2.000+ agent, skill, MCP cho Claude Code"], skills: ["Skill AI miễn phí", "77 skill cho Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Theo dõi và nhắn tin"], email: ["Gửi email", "Hẹn trao đổi, thực tập"] },
       fSchool: "Trường", fProgram: "Ngành", fYears: "Khoá", fFocus: "Định hướng",
       aboutTitle: "Giới thiệu", interestsTitle: "Bài toán tôi quan tâm",
       skillsTitle: "Kỹ năng", projectsTitle: "Dự án", roadmapTitle: "Lộ trình 4 năm",
@@ -42,10 +42,10 @@
     en: {
       navAbout: "About", navSkills: "Skills", navProducts: "Products", productsTitle: "Made and run by me", navProjects: "Projects", navRoadmap: "Roadmap", navAch: "Achievements", navContact: "Contact",
       ctaProjects: "See projects", ctaContact: "Contact", ctaHandbook: "Get the handbook",
-      noticeTag: "Soon", navSkillsFree: "Free skills", navAit: "AI Templates", noticeTitle: "Claristep", noticeText: "Snap a question, AI shows the method",
+      noticeTag: "Soon", navTools: "AI tools", navSkillsFree: "Free skills", navAit: "AI Templates", noticeTitle: "Claristep", noticeText: "Snap a question, AI shows the method",
       heroLead: "Studying [electronics & telecom],", heroLine2: "building products with AI.",
       projectsIntro: "What I have built and what I am building, from a handbook to an app.",
-      quick: { camnang: ["1000 AI prompts handbook", "Search, one-tap copy, free PDF"], mam: ["Mâm app", "Snap a meal, AI counts calories"], ait: ["AI Templates", "2,000+ agents, skills, MCPs for Claude Code"], skills: ["Free AI skills", "77 skills for Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Follow and message me"], email: ["Email me", "Internships and chats"] },
+      quick: { camnang: ["1000 AI prompts handbook", "Search, one-tap copy, free PDF"], tools: ["AI tools", "What each free plan gives you"], mam: ["Mâm app", "Snap a meal, AI counts calories"], ait: ["AI Templates", "2,000+ agents, skills, MCPs for Claude Code"], skills: ["Free AI skills", "77 skills for Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Follow and message me"], email: ["Email me", "Internships and chats"] },
       fSchool: "School", fProgram: "Programme", fYears: "Class of", fFocus: "Focus",
       aboutTitle: "About", interestsTitle: "Problems I care about",
       skillsTitle: "Skills", projectsTitle: "Projects", roadmapTitle: "Four-year roadmap",
@@ -131,9 +131,10 @@
     renderQuick(); renderMarquee();
   }
 
-  /* Lối tắt dưới tiêu đề: 6 ô dẫn tới những thứ người xem hay tìm */
+  /* Lối tắt dưới tiêu đề: ô đầu nằm trọn một hàng, các ô sau xếp 3 cột */
   const QICON = {
     camnang: '<path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M9 7h6M9 11h4"/>',
+    tools: '<path d="M14.5 6.5a4 4 0 0 0-5.3 5.1L3.5 17.3a2.3 2.3 0 0 0 3.2 3.2l5.7-5.7a4 4 0 0 0 5.1-5.3l-2.6 2.6-2.9-.9-.9-2.9z"/>',
     mam: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M4 21l3-3M20 21l-3-3"/>',
     roadmap: '<path d="M4 18h4l3-12h2l3 12h4"/><path d="M9 12h6"/>',
     ait: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/>',
@@ -147,7 +148,7 @@
     const mamP = C.projects.projects.find(x => x.visual === "app") || {};
     const mam = mamP.demo, mamLogo = mamP.logo;
     const items = [
-      ["camnang", "camnang/"], ["mam", mam], ["ait", "ai-templates/"],
+      ["camnang", "camnang/"], ["tools", "cong-cu-ai/"], ["mam", mam], ["ait", "ai-templates/"],
       ["skills", "skills/"], ["facebook", p.facebook], ["email", p.email ? `mailto:${p.email}` : ""]
     ].filter(([, url]) => url);
     $("quick").innerHTML = items.map(([k, url]) => {

@@ -16,7 +16,7 @@
       none: "Không có prompt nào khớp.", noneTip: "Thử từ khoá ngắn hơn hoặc chọn tất cả chủ đề.", q: "Tìm: email, SQL, phỏng vấn, số 512…", err: "Không tải được danh sách prompt. Hãy tải lại trang.", other: "Xem bản tiếng Anh", close: "Xem cả 1000 prompt" },
     en: { copy: "Copy prompt", done: "Copied ✓", fail: "Copy failed", all: "All 20 topics", allSec: "All", found: n => n === 1 ? "1 prompt" : `${n} prompts`, more: n => `Show more (${n} left)`,
       none: "No prompt matches.", noneTip: "Try a shorter keyword or choose all topics.", q: "Search: email, SQL, interview, 512…", err: "Could not load the prompts. Please reload.", other: "Show the Vietnamese version", close: "See all 1000 prompts",
-      page: { about: "About", projects: "Projects", skills: "Free skills", book: "Handbook", contact: "Contact", h1: "1000 AI prompts, ready to copy.", tagline: "Every prompt comes in Vietnamese and English. Copy it, paste it into Claude, ChatGPT or Gemini, then replace the [square brackets] with your own details.",
+      page: { about: "About", projects: "Projects", tools: "AI tools", skills: "Free skills", book: "Handbook", contact: "Contact", h1: "1000 AI prompts, ready to copy.", tagline: "Every prompt comes in Vietnamese and English. Copy it, paste it into Claude, ChatGPT or Gemini, then replace the [square brackets] with your own details.",
         dl: "Download the PDF (9 MB)", skillsBtn: "See 77 free skills", chapter: "Topic", note: "AI can be wrong. For health, legal and money matters, check an official source. Never paste passwords, bank details or ID numbers into an AI. This 1000-prompt edition was compiled with AI.", home: "Back to home" } }
   };
   UI.vi.page = {};

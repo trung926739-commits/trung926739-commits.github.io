@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Công cụ AI miễn phí · Nguyễn Minh Trung</title>
+  <meta name="description" content="Danh sách công cụ AI xếp theo việc cần làm: viết, học, ảnh, video, giọng nói, lập trình, tự động hoá. Ghi rõ bản miễn phí cho bạn những gì và vướng ở đâu.">
+  <meta name="theme-color" content="#050a12">
+  <link rel="canonical" href="https://trungbuilds.id.vn/cong-cu-ai/">
+  <link rel="icon" type="image/png" sizes="48x48" href="../img/favicon.png">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trungbuilds.id.vn/cong-cu-ai/">
+  <meta property="og:title" content="Công cụ AI, miễn phí tới đâu">
+  <meta property="og:description" content="Xếp theo việc cần làm. Mỗi công cụ ghi rõ bản miễn phí cho bạn những gì và vướng ở đâu.">
+  <meta property="og:image" content="https://trungbuilds.id.vn/img/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=42">
+</head>
+<body class="skills-page">
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <nav aria-label="Chính">
+    <div class="wrap">
+      <a class="brand" href="../"><img class="mono" src="../img/logo.png" width="34" height="34" alt=""><span id="brandName">Nguyễn Minh Trung</span></a>
+      <ul class="menu" id="menu">
+        <li><a href="../#about">Giới thiệu</a></li>
+        <li><a href="../#projects">Dự án</a></li>
+        <li><a href="./" aria-current="page">Công cụ AI</a></li>
+        <li><a href="../skills/">Skill miễn phí</a></li>
+        <li><a href="../ai-templates/">AI Templates</a></li>
+        <li><a href="../camnang/">Cẩm nang</a></li>
+      </ul>
+      <div class="tools">
+        <a class="btn pri sm navcta" href="../#contact">Liên hệ</a>
+        <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="sk-hero">
+    <div class="wrap">
+      <h1>Công cụ AI, miễn phí tới đâu.</h1>
+      <p class="tagline">Chọn việc bạn cần làm, xem công cụ nào hợp. Mỗi thẻ ghi bản miễn phí cho bạn những gì và vướng ở đâu, theo thông tin chính thức của từng hãng.</p>
+    </div>
+  </header>
+
+  <main class="band sk-main">
+    <div class="wrap">
+      <div class="sk-tools">
+        <label class="sk-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="ccQ" type="search" placeholder="Tìm: slide, phụ đề, làm web, giọng Việt…" aria-label="Tìm công cụ"></label>
+        <div class="sk-row" role="group" aria-label="Việc cần làm">
+          <span class="sk-lab">Cần làm</span><div class="chips2" id="ccNhom"></div>
+        </div>
+        <div class="sk-row" role="group" aria-label="Chi phí">
+          <span class="sk-lab">Chi phí</span><div class="chips2" id="ccGia"></div>
+        </div>
+      </div>
+      <p class="sk-count" id="ccDem" aria-live="polite"></p>
+      <div id="ccDs"></div>
+      <p class="sk-note">Số liệu kiểm tra ngày <span id="ccNgay"></span>. Các hãng đổi gói thường xuyên, nên bấm "Xem nguồn" để đọc bản mới nhất trước khi trả tiền. <span id="ccGioiThieu">Đường dẫn trong trang là trang chính thức, không phải link giới thiệu.</span></p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap"><span>© 2026 Nguyễn Minh Trung · TP. Hồ Chí Minh</span><a href="../">Về trang chủ</a></div>
+  </footer>
+
+  <script src="../js/bg.js?v=40"></script>
+  <script src="../js/cong-cu.js?v=1"></script>
+  <script defer src="../js/ung-ho-nut.js?v=40"></script>
+</body>
+</html>
