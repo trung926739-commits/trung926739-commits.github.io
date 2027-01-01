@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ủng hộ mình một ly cà phê · Nguyễn Minh Trung</title>
+  <meta name="description" content="Nếu những gì mình làm giúp được bạn, bạn có thể ủng hộ mình một ly cà phê bằng chuyển khoản. Số tiền tuỳ bạn.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://trungbuilds.id.vn/ung-ho/">
+  <link rel="icon" type="image/png" sizes="48x48" href="../img/favicon.png">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trungbuilds.id.vn/ung-ho/">
+  <meta property="og:title" content="Ủng hộ mình một ly cà phê">
+  <meta property="og:description" content="Nếu những gì mình làm giúp được bạn, bạn có thể ủng hộ mình một ly cà phê bằng chuyển khoản. Số tiền tuỳ bạn.">
+  <meta property="og:image" content="https://trungbuilds.id.vn/img/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lexend:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=30">
+  <link rel="stylesheet" href="../css/ung-ho.css?v=1">
+</head>
+<body class="skills-page">
+
+  <nav aria-label="Chính">
+    <div class="wrap">
+      <a class="brand" href="../"><img class="mono" src="../img/logo.png" width="34" height="34" alt=""><span id="brandName">Nguyễn Minh Trung</span></a>
+      <ul class="menu" id="menu">
+        <li><a href="../#about">Giới thiệu</a></li>
+        <li><a href="../#projects">Dự án</a></li>
+        <li><a href="../skills/">Skill miễn phí</a></li>
+        <li><a href="../ai-templates/">AI Templates</a></li>
+        <li><a href="../camnang/">Cẩm nang</a></li>
+      </ul>
+      <div class="tools">
+        <a class="btn pri sm navcta" href="../#contact">Liên hệ</a>
+        <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap uh">
+    <div class="uh-loi">
+      <h1>Ủng hộ mình một ly cà phê</h1>
+      <p class="uh-dan">Cẩm nang, skill và các công cụ trên trang này mình làm và chia sẻ miễn phí. Nếu có thứ gì giúp được bạn, một ly cà phê là lời cảm ơn rất vui với mình.</p>
+      <p>Bao nhiêu cũng quý, và không ủng hộ thì bạn vẫn dùng mọi thứ như bình thường.</p>
+      <div id="chua-mo" class="uh-chua" hidden><p>Phần chuyển khoản chưa mở. Bạn có thể nhắn cho mình ở <a href="../#contact">mục Liên hệ</a>.</p></div>
+      <noscript><p class="uh-chua">Trang này cần JavaScript để hiện số tài khoản và mã QR.</p></noscript>
+    </div>
+    <section class="uh-the" id="mo" aria-label="Chuyển khoản ủng hộ" hidden>
+      <fieldset><legend>Bạn muốn ủng hộ bao nhiêu?</legend><div class="uh-muc" id="muc"></div>
+        <div id="o-khac" hidden><label for="khac">Số tiền, đồng</label><input id="khac" inputmode="numeric" autocomplete="off" placeholder="Ví dụ: 30.000" aria-describedby="khac-loi"><p id="khac-loi" class="uh-loi-o" role="alert" hidden>Nhập từ 1.000đ đến 50.000.000đ.</p></div>
+      </fieldset>
+      <div class="uh-qr" id="o-qr"><canvas id="qr" role="img"></canvas>
+        <div><p>Mở app ngân hàng, chọn quét mã QR. Đang xem trên điện thoại thì lưu ảnh rồi chọn ảnh đó trong app.</p><button type="button" class="btn sec sm" id="luu">Lưu ảnh mã QR</button></div>
+      </div>
+      <dl>
+        <div><dt>Ngân hàng</dt><dd id="ngan-hang"></dd></div>
+        <div><dt>Số tài khoản</dt><dd><b id="so-tk"></b><button type="button" class="uh-chep" id="chep-so">Chép</button></dd></div>
+        <div><dt>Chủ tài khoản</dt><dd id="chu-tk"></dd></div>
+        <div><dt>Số tiền</dt><dd id="so-tien" aria-live="polite"></dd></div>
+        <div><dt>Nội dung</dt><dd><span id="loi-nhan"></span><button type="button" class="uh-chep" id="chep-loi">Chép</button></dd></div>
+      </dl>
+      <p class="uh-nho">Trước khi bấm chuyển, bạn kiểm tra tên chủ tài khoản trong app có khớp ở trên không. Tiền ủng hộ là quà tặng, không đổi thành lượt dùng Claristep.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap"><span>© 2027 Nguyễn Minh Trung · TP. Hồ Chí Minh</span><a href="../">Về trang chủ</a></div>
+  </footer>
+
+  <script type="module" src="../js/ung-ho.js?v=1"></script>
+</body>
+</html>

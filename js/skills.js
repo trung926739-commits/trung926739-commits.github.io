@@ -134,3 +134,6 @@
     })
     .catch(() => { $("skGrid").innerHTML = '<p class="loaderr">Không tải được danh sách skill. Hãy tải lại trang.</p>'; });
 })();
+
+/* Đếm lượt xem trang, xem js/dem.js */
+document.head.append(Object.assign(document.createElement('script'), { src: '/js/dem.js' }));

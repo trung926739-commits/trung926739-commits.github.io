@@ -60,7 +60,8 @@
       <li>Số lượt nằm trong tài khoản Google bạn đăng nhập, hoặc trong một mã riêng. Đăng nhập cùng tài khoản trên máy nào cũng thấy cùng số lượt. Ai có mã đều dùng được số lượt trong mã đó, nên hãy giữ kín.</li>
       <li>Mỗi câu tốn 1 lượt ở chế độ Nhanh, 2 lượt ở chế độ Chuyên sâu. Số lượt ghi trên nút trước khi bạn gửi. Lượt đã nạp không hết hạn.</li>
       <li>Lượt được trả lại khi máy chủ hoặc AI bị lỗi. Khi ảnh mờ, không có câu hỏi, không phải bài học, hoặc ảnh chụp một câu mà lại có nhiều câu, lượt cũng được trả lại, tối đa 10 lần mỗi ngày.</li>
-      <li>Lượt dùng thử chỉ để làm quen, tặng một lần, không đổi thành tiền. Số khách được tặng mỗi ngày có hạn.</li>
+      <li>Lượt dùng thử chỉ để làm quen, mỗi tài khoản được tặng một lần, không đổi thành tiền. Số khách được tặng mỗi ngày có hạn.</li>
+      <li>Mỗi mạng (địa chỉ IP) chỉ một tài khoản được tặng lượt trong 90 ngày. Không được lập nhiều tài khoản để lấy thêm lượt tặng. Tài khoản khác trên cùng mạng, như người nhà hay bạn cùng phòng, vẫn đăng nhập và nạp lượt bình thường.</li>
       <li>Mất mã đã nạp tiền thì gửi biên lai chuyển khoản có nội dung CLARI để được cấp mã mới. Mã dùng thử thì không khôi phục được.</li>
     </ul>
 
@@ -103,7 +104,7 @@
     <p><b>Claristep</b> phải cộng đủ lượt đã bán, trả lời khiếu nại đúng hạn, giữ an toàn dữ liệu của bạn, và cung cấp thông tin cho cơ quan nhà nước khi pháp luật yêu cầu. Claristep được khoá mã vi phạm và đổi giá các gói sẽ bán sau này. Gói bạn đã nạp giữ nguyên số lượt.</p>
 
     <h2 id="du-lieu">Claristep giữ những gì</h2>
-    <p>Claristep không hỏi tên hay số điện thoại của bạn, và không gắn công cụ quảng cáo hay theo dõi. Dữ liệu dưới đây chỉ dùng để giải bài, tính lượt và chặn lạm dụng.</p>
+    <p>Claristep không hỏi tên hay số điện thoại của bạn, không gắn quảng cáo và không theo dõi bạn qua các trang khác. Dữ liệu dưới đây chỉ dùng để giải bài, tính lượt và chặn lạm dụng.</p>
     <dl class="cs-du-lieu">
       <div><dt>Ảnh và chữ bạn gửi</dt><dd>Được chuyển thẳng tới Anthropic để giải. Claristep không lưu lại. Khi bạn dùng nút nổi, đó là ảnh cả màn hình lúc bạn bấm.</dd></div>
       <div><dt>Tài khoản Google, nếu bạn đăng nhập</dt><dd>Google cho Claristep biết email và số hiệu tài khoản, không cho đọc thư, danh bạ hay tệp. Máy chủ chỉ lưu số hiệu ở dạng đã mã hoá một chiều để lần sau nhận ra bạn. Email chỉ nằm trên máy bạn, để bạn biết đang dùng tài khoản nào.</dd></div>
@@ -111,7 +112,8 @@
       <div><dt>Mã của bạn</dt><dd>Máy chủ chỉ lưu dạng đã mã hoá một chiều và vài ký tự cuối để hỗ trợ khi cần. Claristep không xem lại được mã đầy đủ. Mã đầy đủ nằm trong trình duyệt, tiện ích hoặc ứng dụng trên máy bạn, và được gửi kèm mỗi lần hỏi để tính lượt. Khi bạn đăng nhập Google, mỗi máy có một khoá riêng được giữ theo cách này, và bị xoá khi bạn đăng xuất.</dd></div>
       <div><dt>Số lượt và lịch sử cộng, trừ</dt><dd>Giữ cho tới khi bạn xin xoá, để tính đúng số lượt. Lịch sử ghi thời điểm, chế độ và kết quả của mỗi lần hỏi, không ghi nội dung câu hỏi.</dd></div>
       <div><dt>Đơn nạp</dt><dd>Mã đơn, gói, số tiền, thời điểm và mã giao dịch. Không lưu tên hay số tài khoản của người chuyển. Đơn đã trả tiền được giữ làm chứng từ. Đơn chưa trả tiền tự xoá sau 30 ngày.</dd></div>
-      <div><dt>Địa chỉ mạng (IP)</dt><dd>Đổi thành một chuỗi khác nhau mỗi ngày để hạn chế lấy lượt dùng thử hàng loạt. Tự xoá sau vài ngày.</dd></div>
+      <div><dt>Địa chỉ mạng (IP)</dt><dd>Được mã hoá một chiều trước khi lưu. Khi một tài khoản nhận lượt tặng, chuỗi của mạng đó được giữ 90 ngày để không tặng lần nữa, không ghi kèm là tài khoản nào. Chuỗi dùng để chặn gọi quá nhiều thì đổi mỗi ngày và tự xoá sau vài ngày.</dd></div>
+      <div><dt>Lượt truy cập</dt><dd>Các trang trên trungbuilds.id.vn và ứng dụng Android được đếm lượt mở, lượt bấm tải và số khách mỗi ngày. Không dùng cookie. Để không đếm một người hai lần, địa chỉ mạng và loại trình duyệt được đổi thành một chuỗi khác nhau mỗi ngày, xoá sau hai ngày. Sau đó chỉ còn con số tổng.</dd></div>
       <div><dt>Sổ lỗi sai</dt><dd>Chỉ nằm trên máy bạn, trong trình duyệt hoặc trong ứng dụng. Claristep không nhận bản nào. Xoá dữ liệu trình duyệt hoặc gỡ ứng dụng là mất sổ. Trên trang web, hãy xuất sổ ra tệp nếu cần giữ.</dd></div>
     </dl>
     <p>Dữ liệu đi qua kết nối đã mã hoá (HTTPS). Chỉ người vận hành xem được trang quản trị, và trang đó không hiện nội dung câu hỏi.</p>

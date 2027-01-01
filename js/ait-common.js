@@ -98,3 +98,6 @@
 
   window.AIT = { ICON, TYPES, CAT, SEC, nf, esc, icon, catVi, dateVi, short, copy };
 })();
+
+/* Đếm lượt xem trang, xem js/dem.js */
+document.head.append(Object.assign(document.createElement('script'), { src: '/js/dem.js' }));

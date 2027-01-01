@@ -59,6 +59,7 @@ export function loiChao(r) {
   if (r.noi) chu.push('Lượt trong mã của bạn đã được gắn vào tài khoản này.');
   chu.push(`Bạn còn ${so(r.luot)} lượt.`);
   if (r.het_suat) chu.push('Hôm nay đã hết suất tặng lượt dùng thử, bạn đăng nhập lại vào ngày khác để nhận.');
+  if (r.trung_mang) chu.push('Mỗi mạng chỉ một tài khoản được tặng lượt, và mạng hoặc máy này đã có tài khoản khác nhận. Bạn nạp lượt để dùng tài khoản này.');
   if (r.maCu) chu.push(`Mã ${r.maCu} còn ${so(r.luot_ma_cu)} lượt và không gộp vào tài khoản này, hãy chép lại nếu còn cần.`);
   return { chu: chu.join(' '), nut: r.maCu ? [nut('Chép mã cũ', 'cs-nut phu nho', e => chep(r.maCu, e.currentTarget))] : [] };
 }

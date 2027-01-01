@@ -1,0 +1,8 @@
+{
+  "_ghi_chu": "Tài khoản nhận tiền ủng hộ, hiện công khai ở trang /ung-ho/. Điền đủ ba dòng đầu thì trang mở và nút ủng hộ tự hiện ở các trang. Để trống so_tai_khoan là tắt. ngan_hang ghi tên quen thuộc, ví dụ: Vietcombank, MBBank, Techcombank, BIDV, VietinBank, Agribank, ACB, TPBank, VPBank, MoMo. chu_tai_khoan viết hoa không dấu như trong app ngân hàng. loi_nhan là nội dung chuyển khoản, không dấu, tối đa 25 ký tự.",
+  "ngan_hang": "",
+  "so_tai_khoan": "",
+  "chu_tai_khoan": "",
+  "loi_nhan": "Ung ho trungbuilds",
+  "muc": [20000, 50000, 100000]
+}

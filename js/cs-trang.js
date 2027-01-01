@@ -1,4 +1,5 @@
 // Trang Claristep: nhận câu hỏi, gửi đi giải, hiện lời giải.
+import './dem.js';
 import { LINK_TIEN_ICH, LINK_ANDROID } from './cs-may-chu.js';
 import { layLoiGiai, chuanHoaMa } from './cs-api.js';
 import { docAnh, xoayAnh, catAnh } from './cs-anh.js';
@@ -86,7 +87,7 @@ kho.addEventListener('doi', veNutLuot); kho.addEventListener('nap-xong', e => ba
 function theoCauHinh(ch) {
   for (const x of document.querySelectorAll('.cs-gg')) x.hidden = !ch.google;
   for (const x of document.querySelectorAll('.cs-khong-gg')) x.hidden = ch.google;
-  for (const x of document.querySelectorAll('[data-tang]')) x.textContent = ch.google ? `Lần đầu đăng nhập Google được tặng ${so(ch.luot_thu)} lượt.` : `Mã mới có sẵn ${so(ch.luot_thu)} lượt dùng thử.`;
+  for (const x of document.querySelectorAll('[data-tang]')) x.textContent = ch.google ? `Lần đầu đăng nhập Google được tặng ${so(ch.luot_thu)} lượt, mỗi mạng một tài khoản.` : `Mã mới có sẵn ${so(ch.luot_thu)} lượt dùng thử, mỗi mạng một mã.`;
   $('hd-chua-nap').hidden = ch.nap !== 'lien_he';
   if (!ch.mo_cua) bao('Claristep chưa mở cửa nên chưa giải được câu nào. Bạn vẫn xem thử và đọc hướng dẫn được ở bên dưới.');
 }

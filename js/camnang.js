@@ -113,3 +113,6 @@
     })
     .catch(() => { $("list").innerHTML = `<p class="loaderr">${t().err}</p>`; });
 })();
+
+/* Đếm lượt xem trang, xem js/dem.js */
+document.head.append(Object.assign(document.createElement('script'), { src: '/js/dem.js' }));

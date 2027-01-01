@@ -35,3 +35,6 @@
   const burger = document.getElementById("burger"), menu = document.getElementById("menu");
   if (burger) burger.onclick = () => { const o = menu.classList.toggle("open"); burger.setAttribute("aria-expanded", o); };
 })();
+
+/* Đếm lượt xem trang, xem js/dem.js */
+document.head.append(Object.assign(document.createElement('script'), { src: '/js/dem.js' }));

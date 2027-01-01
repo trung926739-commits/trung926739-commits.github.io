@@ -35,6 +35,7 @@
       achTypes: { competition: "Cuộc thi", certificate: "Chứng chỉ", internship: "Thực tập", activity: "Hoạt động" },
       sendMail: "Gửi email", copyMail: "Chép địa chỉ email", copied: "Đã chép địa chỉ email.", copyFail: "Không chép được, bạn hãy bôi đen địa chỉ email để chép.",
       cv: "Tải CV (PDF)", cvSoon: "CV đang được chuẩn bị", todo: "Chưa cập nhật",
+      tip: "Ủng hộ mình một ly cà phê", tipLead: "Thấy những gì tôi làm có ích?",
       toTop: "Lên đầu trang ↑", menuOpen: "Mở menu",
       theme: { auto: "Giao diện: tự động theo máy", light: "Giao diện: sáng", dark: "Giao diện: tối" },
       loadErr: "Không đọc được file trong thư mục content/. Hãy chạy trang qua một server nhỏ, ví dụ: python -m http.server, rồi mở http://localhost:8000"
@@ -66,6 +67,7 @@
       achTypes: { competition: "Competition", certificate: "Certificate", internship: "Internship", activity: "Activity" },
       sendMail: "Send an email", copyMail: "Copy email address", copied: "Email address copied.", copyFail: "Couldn't copy. Please select the email address to copy it.",
       cv: "Download CV (PDF)", cvSoon: "CV in preparation", todo: "Not yet added",
+      tip: "Buy me a coffee", tipLead: "Found my work useful?",
       toTop: "Back to top ↑", menuOpen: "Open menu",
       theme: { auto: "Theme: follow device", light: "Theme: light", dark: "Theme: dark" },
       loadErr: "Could not read the files in content/. Run the site through a small server, e.g. python -m http.server, then open http://localhost:8000"
@@ -494,3 +496,6 @@
       e.hidden = false;
     });
 }
+
+/* Đếm lượt xem trang, xem js/dem.js */
+document.head.append(Object.assign(document.createElement('script'), { src: '/js/dem.js' }));

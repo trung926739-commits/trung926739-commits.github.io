@@ -1,5 +1,5 @@
 // Nói chuyện với máy chủ Claristep. Dùng chung cho trang web và tiện ích trình duyệt.
-import { MAY_CHU } from './cs-may-chu.js';
+import { MAY_CHU, LA_TIEN_ICH, APP } from './cs-may-chu.js';
 
 export class LoiCS extends Error {
   constructor(o, http = 0) { super(o.thong_bao); this.http = http; Object.assign(this, o); }
@@ -21,7 +21,8 @@ async function goi(duong, { ma, than, cho = 20000, method } = {}) {
   return j;
 }
 
-export const layCauHinh = () => goi('/v1/cau-hinh', { cho: 10000 });
+// tu: máy chủ cần biết lời gọi này từ đâu để đếm lượt mở ứng dụng
+export const layCauHinh = () => goi('/v1/cau-hinh?tu=' + (APP ? 'app' : LA_TIEN_ICH ? 'ti' : 'web'), { cho: 10000 });
 export const nhanMaThu = () => goi('/v1/dung-thu', { method: 'POST' });
 export const xemTaiKhoan = ma => goi('/v1/tai-khoan', { ma });
 export const taoDon = (goiId, ma) => goi('/v1/don', { ma, than: { goi: goiId } });

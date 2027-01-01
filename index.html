@@ -25,7 +25,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lexend:wght@600&display=swap" rel="stylesheet">
   <!-- ?v=20 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
        (ở cả 2 chỗ) để trình duyệt của người xem tải file mới thay vì dùng bản cũ -->
-  <link rel="stylesheet" href="css/style.css?v=31">
+  <link rel="stylesheet" href="css/style.css?v=32">
 </head>
 <body>
   <!-- Thanh thông báo trên cùng: chữ do JS điền theo ngôn ngữ -->
@@ -141,6 +141,7 @@
         <h2 data-ui="contactTitle">Liên hệ</h2>
         <p class="clead" data-ui="contactIntro"></p>
         <div class="cta" id="contactCta"></div>
+        <p class="uh-nut" data-ung-ho hidden><span data-ui="tipLead">Thấy những gì tôi làm có ích?</span><a class="btn sec" href="ung-ho/" data-ui="tip">Ủng hộ mình một ly cà phê</a></p>
         <p class="copied" id="copied" aria-live="polite"></p>
       </div>
       <div class="links" id="links"></div>
@@ -148,11 +149,12 @@
   </section>
 
   <footer>
-    <div class="wrap"><span id="copyright"></span><a href="#top" data-ui="toTop">Lên đầu trang ↑</a></div>
+    <div class="wrap"><span id="copyright"></span><a href="ung-ho/" data-ui="tip" data-ung-ho hidden>Ủng hộ mình một ly cà phê</a><a href="#top" data-ui="toTop">Lên đầu trang ↑</a></div>
   </footer>
 
   <p class="loaderr" id="loadErr" hidden></p>
 
-  <script src="js/main.js?v=31"></script>
+  <script src="js/main.js?v=32"></script>
+  <script defer src="js/ung-ho-nut.js"></script>
 </body>
 </html>
