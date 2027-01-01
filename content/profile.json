@@ -25,12 +25,12 @@
   "about": {
     "vi": [
       "Tôi là sinh viên năm nhất ngành Kỹ thuật Điện tử - Viễn thông tại PTIT, tự xây dựng các sản phẩm AI bên cạnh việc học.",
-      "Các sản phẩm của tôi gồm Mâm, ứng dụng ghi calo từ ảnh bữa ăn (đang phát triển); Claristep, công cụ AI hướng dẫn cách giải bài; và cẩm nang 1000 prompt AI song ngữ (đã phát hành). Ở mỗi sản phẩm, tôi đi trọn quy trình từ ý tưởng, giao diện đến triển khai.",
+      "Các sản phẩm của tôi gồm Mâm, ứng dụng ghi calo từ ảnh bữa ăn; Claristep, công cụ AI hướng dẫn cách giải bài; và cẩm nang 1000 prompt AI song ngữ. Ở mỗi sản phẩm, tôi đi trọn quy trình từ ý tưởng, giao diện đến triển khai.",
       "Tôi đang học Python cùng các môn nền tảng của ngành, và sẵn sàng trao đổi về cơ hội thực tập hoặc làm bán thời gian."
     ],
     "en": [
       "I am a first-year Electronics and Telecommunications Engineering student at PTIT, building my own AI products alongside my studies.",
-      "My products are Mâm, an app that logs calories from meal photos (in development); Claristep, an AI tool that explains how to solve a question; and a bilingual handbook of 1000 AI prompts (released). With each one I go through the full process, from idea and interface to deployment.",
+      "My products are Mâm, an app that logs calories from meal photos; Claristep, an AI tool that explains how to solve a question; and a bilingual handbook of 1000 AI prompts. With each one I go through the full process, from idea and interface to deployment.",
       "I am currently learning Python and the core engineering courses, and I am open to internships and part-time roles."
     ]
   },

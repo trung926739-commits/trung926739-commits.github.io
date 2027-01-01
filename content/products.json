@@ -1,5 +1,5 @@
 {
-  "_ghi_chu": "Sản phẩm tôi tự làm, hiện ở dải tím ngay dưới đầu trang chủ. Nút đầu trong links là nút chính. Để mảng products rỗng thì cả mục tự ẩn. Dòng có \"khi\" tự đổi sang chữ ở \"mo\" khi máy chủ Claristep báo đã mở: \"mo_cua\" là giải được bài, \"nap\" là nạp được lượt. status: launched hiện nhãn \"Đã ra mắt\" cạnh tên.",
+  "_ghi_chu": "Sản phẩm tôi tự làm, hiện ở dải tím ngay dưới đầu trang chủ. Nút đầu trong links là nút chính. Để mảng products rỗng thì cả mục tự ẩn. Dòng có \"khi\" tự đổi sang chữ ở \"mo\" khi máy chủ Claristep báo đã mở: \"mo_cua\" là giải được bài, \"nap\" là nạp được lượt. status: launched hiện nhãn \"Đã ra mắt\" cạnh tên. links có \"tai\": true là nút tải file, tự ẩn trên iPhone; label_iphone là chữ nút trên iPhone. cai là cách cài cho android và iphone. problem, data, method, result hiện trong mục Chi tiết kỹ thuật.",
   "products": [
     {
       "name": "Claristep",
@@ -67,6 +67,106 @@
       ],
       "logo": "img/claristep/icon-192.png",
       "shot": "img/claristep/man-hinh.jpg"
+    },
+    {
+      "name": "Mâm",
+      "status": "launched",
+      "line": {
+        "vi": "Chụp bữa ăn, AI đếm calo",
+        "en": "Snap a meal, AI counts the calories"
+      },
+      "summary": {
+        "vi": "Theo dõi đạm, tinh bột, béo, nước uống và cân nặng. Có trợ lý AI gợi ý thực đơn, thử thách hằng ngày và “mâm cơm” đầy dần theo bữa.",
+        "en": "Track protein, carbs, fat, water and weight. Includes an AI assistant for meal ideas, daily challenges and a rice tray that fills up as you eat."
+      },
+      "facts": [
+        {
+          "k": {
+            "vi": "Dùng trên",
+            "en": "Works on"
+          },
+          "v": {
+            "vi": "Android, iPhone (bản web), máy tính",
+            "en": "Android, iPhone (web version), desktop"
+          }
+        },
+        {
+          "k": {
+            "vi": "Món ăn",
+            "en": "Dishes"
+          },
+          "v": {
+            "vi": "Hơn 13.600 món Việt và quốc tế",
+            "en": "Over 13,600 Vietnamese and international dishes"
+          }
+        },
+        {
+          "k": {
+            "vi": "Dữ liệu",
+            "en": "Data"
+          },
+          "v": {
+            "vi": "Đối chiếu USDA và Viện Dinh dưỡng",
+            "en": "Checked against USDA and Vietnam's National Institute of Nutrition"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "vi": "Dùng thử Mâm",
+            "en": "Try Mâm"
+          },
+          "url": "https://mam-calo.web.app/#today",
+          "label_iphone": {
+            "vi": "Mở Mâm để cài trên iPhone",
+            "en": "Open Mâm to install on iPhone"
+          }
+        },
+        {
+          "label": {
+            "vi": "Tải cho Android",
+            "en": "Download for Android"
+          },
+          "url": "tai/mam-8.4.3.apk",
+          "tai": true
+        },
+        {
+          "label": {
+            "vi": "Mã nguồn phần tính calo",
+            "en": "Calorie maths source"
+          },
+          "url": "https://github.com/trung926739-commits/mam-calo-core"
+        }
+      ],
+      "cai": {
+        "android": {
+          "vi": "Android 8 trở lên: mở file vừa tải, bật “Cho phép từ nguồn này” rồi bấm Cài đặt.",
+          "en": "Android 8 or later: open the downloaded file, turn on “Allow from this source”, then tap Install."
+        },
+        "iphone": {
+          "vi": "iPhone, iPad: mở Mâm bằng Safari, bấm Chia sẻ rồi chọn Thêm vào Màn hình chính. File APK không cài được trên iPhone.",
+          "en": "iPhone, iPad: open Mâm in Safari, tap Share, then Add to Home Screen. APK files cannot be installed on iPhone."
+        }
+      },
+      "logo": "img/mam-logo.svg",
+      "shot": "img/mam-screen.jpg",
+      "problem": {
+        "vi": "Ứng dụng đếm calo nước ngoài thiếu món Việt, phải tự nhập từng món và đoán khối lượng.",
+        "en": "Foreign calorie apps lack Vietnamese dishes, so you have to enter each dish and guess portion sizes."
+      },
+      "data": {
+        "vi": "Hơn 13.600 món Việt và quốc tế, mỗi món có calo, đạm, tinh bột, béo, đường, natri, chất xơ; đối chiếu USDA và Viện Dinh dưỡng.",
+        "en": "Over 13,600 Vietnamese and international dishes with calories, protein, carbs, fat, sugar, sodium and fibre, checked against USDA and Vietnam's National Institute of Nutrition."
+      },
+      "method": {
+        "vi": "Ảnh món ăn gửi qua máy chủ Cloudflare Workers tới Gemini để nhận diện món và khối lượng. Mục tiêu calo tính theo Mifflin–St Jeor nhân hệ số vận động, tuổi tự tăng theo ngày sinh, không xuống dưới 1.200 kcal (nữ) hoặc 1.500 kcal (nam). Web app cài được lên điện thoại (PWA), dữ liệu lưu ở Firebase.",
+        "en": "Meal photos go through a Cloudflare Workers server to Gemini, which identifies the dish and portion. The calorie target uses Mifflin–St Jeor times an activity factor, with age updated from the birth date and a floor of 1,200 kcal (women) or 1,500 kcal (men). It is an installable web app (PWA) with data in Firebase."
+      },
+      "result": {
+        "vi": "Bản web đang chạy thật tại mam-calo.web.app, bấm vào vòng calo để xem từng bước tính với số của chính mình. Phần tính toán được tách ra repo công khai mam-calo-core, có 17 bài test tự chạy trên GitHub Actions. Chưa có số liệu người dùng công khai.",
+        "en": "The web app is live at mam-calo.web.app; tap the calorie ring to see each step with your own numbers. The calculation code is public in the mam-calo-core repo, with 17 tests running on GitHub Actions. No public user numbers yet."
+      }
     }
   ]
 }

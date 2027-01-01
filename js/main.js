@@ -202,6 +202,17 @@
     if (!may || !(C.products.products || []).some(p => (p.facts || []).some(f => f.khi))) return;
     fetch(may + "/v1/cau-hinh").then(r => r.json()).then(ch => { daMo = { mo_cua: ch.mo_cua, nap: ch.mo_cua && ch.nap !== "lien_he" }; renderProducts(); }).catch(() => {});
   }
+  // iPhone không cài được APK: ẩn nút tải, đổi chữ nút mở. Máy tính thì hiện cách cài của cả hai loại máy.
+  const ua = navigator.userAgent, may = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? "iphone" : /Android/.test(ua) ? "android" : "";
+  const chiTiet = p => p.problem ? `<details>
+            <summary>${esc(t("details"))}</summary>
+            <div class="pdetail">
+              <p><b>${esc(t("pProblem"))}</b>${esc(tr(p.problem))}</p>
+              <p><b>${esc(t("pData"))}</b>${esc(tr(p.data))}</p>
+              <p><b>${esc(t("pMethod"))}</b>${esc(tr(p.method))}</p>
+              <p><b>${esc(t("pResult"))}</b>${tr(p.result) ? esc(tr(p.result)) : `<span class="todo">${esc(t("noResult"))}</span>`}</p>
+            </div>
+          </details>` : "";
   function renderProducts() {
     const ds = C.products.products || [];
     $("products").hidden = !ds.length;
@@ -212,7 +223,9 @@
           <h3>${esc(tr(p.line))}</h3>
           <p class="sp-loi">${esc(tr(p.summary))}</p>
           <dl class="pfacts">${(p.facts || []).map(f => `<div><dt>${esc(tr(f.k))}</dt><dd>${esc(tr(f.mo && daMo[f.khi] ? f.mo : f.v))}</dd></div>`).join("")}</dl>
-          <div class="cta">${(p.links || []).map((l, i) => `<a class="btn ${i ? "sec" : "pri"}" href="${esc(l.url)}">${esc(tr(l.label))}</a>`).join("")}</div>
+          <div class="cta">${(p.links || []).filter(l => !(l.tai && may === "iphone")).map((l, i) => `<a class="btn ${i ? "sec" : "pri"}" href="${esc(l.url)}"${l.tai ? " download" : /^https?:/.test(l.url) ? ` target="_blank" rel="noopener"` : ""}>${esc(tr(may === "iphone" && l.label_iphone || l.label))}</a>`).join("")}</div>
+          ${Object.entries(p.cai || {}).filter(([m]) => !may || m === may).map(([, c]) => `<p class="pcai">${esc(tr(c))}</p>`).join("")}
+          ${chiTiet(p)}
         </div>
         <img class="sp-anh" src="${esc(p.shot)}" width="390" height="770" alt="${esc(t("shotAlt"))} ${esc(p.name)}" loading="lazy">
       </article>`).join("");
@@ -222,8 +235,6 @@
     const link = (url, label) => url
       ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>`
       : `<span class="todo">${esc(label)}: ${esc(t("noLink"))}</span>`;
-    // iPhone không cài được APK: ẩn nút tải, đổi nút đầu thành nút mở để cài. Máy tính thì hiện đủ cả hai cách.
-    const ua = navigator.userAgent, may = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? "iphone" : /Android/.test(ua) ? "android" : "";
     $("projectList").innerHTML = C.projects.projects.map((p, i) => `
       <article class="proj">
         <div class="pvis${p.image ? " has-img" : ""}${p.logo ? " has-logo" : ""}${p.shot ? " has-shot" : ""}">${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy">` : ""}${p.shot ? `<img class="pshot" src="${esc(p.shot)}" alt="${esc(t("shotAlt"))} ${esc(tr(p.title).split(":")[0])}" loading="lazy">` : ""}${p.logo ? `<img class="plogo" src="${esc(p.logo)}" alt="Logo ${esc(tr(p.title).split(":")[0])}" loading="lazy">` : ""}<svg data-visual="${esc(p.visual || "")}" data-i="${i}" aria-hidden="true"></svg>${p.visual === "forecast" ? `<span class="cap">${esc(t("illus"))}</span>` : ""}</div>
@@ -233,17 +244,8 @@
           <p>${esc(tr(p.summary))}</p>
           <dl class="pfacts">${(p.facts || []).map(f => `<div><dt>${esc(tr(f.k))}</dt><dd>${esc(tr(f.v))}</dd></div>`).join("")}</dl>
           <div class="chips">${p.stack.map(s => `<span>${esc(s)}</span>`).join("")}</div>
-          <div class="plinks">${p.links ? p.links.filter(l => !(l.tai && may === "iphone")).map(l => l.tai ? `<a href="${esc(l.url)}" download>${esc(tr(l.label))} ↓</a>` : link(l.url, tr(may === "iphone" && l.label_iphone || l.label))).join("") : link(p.github, t("pCode")) + link(p.demo, t("pDemo"))}</div>
-          ${Object.entries(p.cai || {}).filter(([m]) => !may || m === may).map(([, c]) => `<p class="pcai">${esc(tr(c))}</p>`).join("")}
-          ${p.problem ? `<details>
-            <summary>${esc(t("details"))}</summary>
-            <div class="pdetail">
-              <p><b>${esc(t("pProblem"))}</b>${esc(tr(p.problem))}</p>
-              <p><b>${esc(t("pData"))}</b>${esc(tr(p.data))}</p>
-              <p><b>${esc(t("pMethod"))}</b>${esc(tr(p.method))}</p>
-              <p><b>${esc(t("pResult"))}</b>${tr(p.result) ? esc(tr(p.result)) : `<span class="todo">${esc(t("noResult"))}</span>`}</p>
-            </div>
-          </details>` : ""}
+          <div class="plinks">${p.links ? p.links.map(l => link(l.url, tr(l.label))).join("") : link(p.github, t("pCode")) + link(p.demo, t("pDemo"))}</div>
+          ${chiTiet(p)}
         </div>
       </article>`).join("");
     document.querySelectorAll(".pvis svg").forEach(s => visRO.observe(s));
