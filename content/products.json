@@ -1,0 +1,66 @@
+{
+  "_ghi_chu": "Sản phẩm tôi tự làm, hiện ở dải tím ngay dưới đầu trang chủ. Nút đầu trong links là nút chính. Để mảng products rỗng thì cả mục tự ẩn.",
+  "products": [
+    {
+      "name": "Claristep",
+      "line": {
+        "vi": "AI giải câu hỏi và chỉ cách làm",
+        "en": "An AI that solves a question and shows the method"
+      },
+      "summary": {
+        "vi": "Chụp, dán hoặc gõ một câu đang bí. Trên máy tính có nút nổi, bấm một lần là quét cả màn hình. AI trả đáp án, cách làm từng bước và lý do các câu còn lại sai.",
+        "en": "Photograph, paste or type a question you are stuck on. On desktop, a floating button scans the whole screen in one click. The AI returns the answer, the working step by step, and why the other options are wrong."
+      },
+      "facts": [
+        {
+          "k": {
+            "vi": "Dùng trên",
+            "en": "Works on"
+          },
+          "v": {
+            "vi": "iPhone, Android, máy tính",
+            "en": "iPhone, Android, desktop"
+          }
+        },
+        {
+          "k": {
+            "vi": "Dùng thử",
+            "en": "Free trial"
+          },
+          "v": {
+            "vi": "Chưa mở, đang hoàn thiện",
+            "en": "Not open yet, still being finished"
+          }
+        },
+        {
+          "k": {
+            "vi": "Nạp thêm",
+            "en": "Top up"
+          },
+          "v": {
+            "vi": "Chưa mở, trang có giá dự kiến",
+            "en": "Not open yet, planned prices are on the page"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "vi": "Xem Claristep",
+            "en": "See Claristep"
+          },
+          "url": "claristep/"
+        },
+        {
+          "label": {
+            "vi": "Bảng giá dự kiến",
+            "en": "Planned prices"
+          },
+          "url": "claristep/#gia"
+        }
+      ],
+      "logo": "img/claristep/icon-192.png",
+      "shot": "img/claristep/man-hinh.jpg"
+    }
+  ]
+}

@@ -9,7 +9,7 @@
   /* ---------- Chữ cố định của giao diện ---------- */
   const UI = {
     vi: {
-      navAbout: "Giới thiệu", navSkills: "Kỹ năng", navProjects: "Dự án", navRoadmap: "Lộ trình", navAch: "Thành tích", navContact: "Liên hệ",
+      navAbout: "Giới thiệu", navSkills: "Kỹ năng", navProducts: "Sản phẩm", productsTitle: "Sản phẩm tôi tự làm", navProjects: "Dự án", navRoadmap: "Lộ trình", navAch: "Thành tích", navContact: "Liên hệ",
       ctaProjects: "Xem dự án", ctaContact: "Liên hệ", ctaHandbook: "Tải cẩm nang",
       noticeTag: "Sắp mở", navSkillsFree: "Skill miễn phí", navAit: "AI Templates", noticeTitle: "Claristep", noticeText: "Chụp câu đang bí, AI chỉ cách làm",
       heroLead: "Học [Điện tử – Viễn thông],", heroLine2: "làm sản phẩm với AI.",
@@ -40,7 +40,7 @@
       loadErr: "Không đọc được file trong thư mục content/. Hãy chạy trang qua một server nhỏ, ví dụ: python -m http.server, rồi mở http://localhost:8000"
     },
     en: {
-      navAbout: "About", navSkills: "Skills", navProjects: "Projects", navRoadmap: "Roadmap", navAch: "Achievements", navContact: "Contact",
+      navAbout: "About", navSkills: "Skills", navProducts: "Products", productsTitle: "Made and run by me", navProjects: "Projects", navRoadmap: "Roadmap", navAch: "Achievements", navContact: "Contact",
       ctaProjects: "See projects", ctaContact: "Contact", ctaHandbook: "Get the handbook",
       noticeTag: "Soon", navSkillsFree: "Free skills", navAit: "AI Templates", noticeTitle: "Claristep", noticeText: "Snap a question, AI shows the method",
       heroLead: "Studying [electronics & telecom],", heroLine2: "building products with AI.",
@@ -195,6 +195,23 @@
   }
 
   /* ---------- 4. Dự án ---------- */
+  /* Sản phẩm tôi tự làm: chữ bên trái, ảnh màn hình bên phải */
+  function renderProducts() {
+    const ds = C.products.products || [];
+    $("products").hidden = !ds.length;
+    $("productList").innerHTML = ds.map(p => `
+      <article class="sp-o">
+        <div>
+          <p class="sp-ten"><img src="${esc(p.logo)}" width="52" height="52" alt="">${esc(p.name)}</p>
+          <h3>${esc(tr(p.line))}</h3>
+          <p class="sp-loi">${esc(tr(p.summary))}</p>
+          <dl class="pfacts">${(p.facts || []).map(f => `<div><dt>${esc(tr(f.k))}</dt><dd>${esc(tr(f.v))}</dd></div>`).join("")}</dl>
+          <div class="cta">${(p.links || []).map((l, i) => `<a class="btn ${i ? "sec" : "pri"}" href="${esc(l.url)}">${esc(tr(l.label))}</a>`).join("")}</div>
+        </div>
+        <img class="sp-anh" src="${esc(p.shot)}" width="390" height="770" alt="${esc(t("shotAlt"))} ${esc(p.name)}" loading="lazy">
+      </article>`).join("");
+  }
+
   function renderProjects() {
     const link = (url, label) => url
       ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>`
@@ -464,11 +481,11 @@
   /* ---------- Khởi động ---------- */
   function renderAll() {
     renderUI(); applyTheme(); renderHero(); renderAbout(); renderSkills();
-    renderProjects(); renderRoadmap(); renderAchievements(); renderContact();
+    renderProducts(); renderProjects(); renderRoadmap(); renderAchievements(); renderContact();
   }
-  Promise.all(["profile", "skills", "projects", "roadmap", "achievements"].map(load))
-    .then(([profile, skills, projects, roadmap, achievements]) => {
-      C = { profile, skills, projects, roadmap, achievements };
+  Promise.all(["profile", "skills", "projects", "products", "roadmap", "achievements"].map(load))
+    .then(([profile, skills, projects, products, roadmap, achievements]) => {
+      C = { profile, skills, projects, products, roadmap, achievements };
       renderAll();
     })
     .catch(() => {

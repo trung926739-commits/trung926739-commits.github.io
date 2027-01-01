@@ -18,6 +18,7 @@ content/            ← NỘI DUNG. Muốn cập nhật thông tin thì chỉ s�
   profile.json        Tên, trường, giới thiệu, email, GitHub, LinkedIn, CV
   skills.json         Kỹ năng theo 3 nhóm
   projects.json       Dự án
+  products.json       Sản phẩm tôi tự làm (dải tím dưới đầu trang chủ)
   roadmap.json        Lộ trình 4 năm
   achievements.json   Thành tích, chứng chỉ, thực tập
 ```

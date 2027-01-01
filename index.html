@@ -25,7 +25,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lexend:wght@600&display=swap" rel="stylesheet">
   <!-- ?v=20 là số phiên bản: mỗi lần sửa style.css hoặc main.js thì tăng số này lên
        (ở cả 2 chỗ) để trình duyệt của người xem tải file mới thay vì dùng bản cũ -->
-  <link rel="stylesheet" href="css/style.css?v=30">
+  <link rel="stylesheet" href="css/style.css?v=31">
 </head>
 <body>
   <!-- Thanh thông báo trên cùng: chữ do JS điền theo ngôn ngữ -->
@@ -36,6 +36,7 @@
       <a class="brand" href="#top"><img class="mono" id="mono" src="img/logo.png" width="34" height="34" alt=""><span id="brandName">Nguyễn Minh Trung</span></a>
       <ul class="menu" id="menu">
         <li><a href="#about" data-ui="navAbout">Giới thiệu</a></li>
+        <li><a href="#products" data-ui="navProducts">Sản phẩm</a></li>
         <li><a href="#projects" data-ui="navProjects">Dự án</a></li>
         <li><a href="#skills" data-ui="navSkills">Kỹ năng</a></li>
         <li><a href="#roadmap" data-ui="navRoadmap">Lộ trình</a></li>
@@ -78,6 +79,14 @@
   <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
 
   <main>
+    <!-- SẢN PHẨM TÔI TỰ LÀM: nội dung ở content/products.json -->
+    <section class="band sp" id="products" hidden>
+      <div class="wrap">
+        <h2 data-ui="productsTitle">Sản phẩm tôi tự làm</h2>
+        <div id="productList"></div>
+      </div>
+    </section>
+
     <!-- 2. GIỚI THIỆU -->
     <section class="band" id="about">
       <div class="wrap about">
@@ -144,6 +153,6 @@
 
   <p class="loaderr" id="loadErr" hidden></p>
 
-  <script src="js/main.js?v=30"></script>
+  <script src="js/main.js?v=31"></script>
 </body>
 </html>
