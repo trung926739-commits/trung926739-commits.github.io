@@ -19,18 +19,24 @@ a { color: var(--muc); text-underline-offset: 3px; }
 
 /* Nút */
 .cs-nut { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 10px 20px; border: 1.5px solid var(--muc); border-radius: 8px; background: var(--muc); color: #fff; font: 600 16px/1.3 var(--in); text-decoration: none; text-align: center; cursor: pointer; transition: background-color .15s; }
-.cs-nut:hover { background: var(--muc-dam); } .cs-nut.phu { background: #fff; color: var(--muc); } .cs-nut.phu:hover { background: var(--nen); }
-.cs-nut.nho { min-height: 42px; padding: 7px 14px; font-size: 15px; } .cs-nut:disabled { opacity: .5; cursor: default; }
+@media (hover: hover) { .cs-nut:hover { background: var(--muc-dam); } } .cs-nut.phu { background: #fff; color: var(--muc); } @media (hover: hover) { .cs-nut.phu:hover { background: var(--nen); } }
+.cs-nut.nho { min-height: 44px; padding: 7px 14px; font-size: 15px; } .cs-nut:disabled { opacity: .5; cursor: default; }
 label.cs-nut input { position: absolute; width: 1px; height: 1px; opacity: 0; } label.cs-nut:focus-within { outline: 3px solid #e39a00; outline-offset: 2px; }
 .cs-hang { display: flex; flex-wrap: wrap; gap: 10px; }
 kbd { font: 600 .88em/1.4 var(--in); padding: 2px 7px; border: 1px solid #a9a3c4; border-bottom-width: 2px; border-radius: 5px; background: #fff; white-space: nowrap; }
 .cs-ma-mau { font: 600 .92em/1.5 ui-monospace, Consolas, monospace; color: var(--muc); white-space: nowrap; }
 
+/* Chạm: bỏ chờ chạm đúp, lún nhẹ ngay khi ngón tay đặt xuống */
+button, a, summary, label, input { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.cs-nut:not(:disabled):active, .cs-google:not(:disabled):active, .cs-chon.bam button:active { transform: scale(.98); opacity: .88; }
+:is(.cs-goi-y, .cs-dung-ma, .cs-da-mua) > summary { padding: 9px 0; }
+#buoc-giai:has(.cs-giai:not(.hien)) #chep-giai { display: none; }   /* đang tự làm thì chưa cho chép đáp án */
+
 /* Đầu trang */
 .cs-dau { position: sticky; top: 0; z-index: 10; background: var(--giay); border-bottom: 1px solid var(--ke-dam); }
 .cs-dau .cs-khuon { display: flex; align-items: center; gap: 20px; min-height: 66px; }
 .cs-ten { display: flex; align-items: center; gap: 10px; color: var(--muc); text-decoration: none; font: 600 20px/1.3 var(--tay); letter-spacing: -.01em; white-space: nowrap; }
-.cs-dau nav { display: flex; gap: 22px; margin-left: 12px; } .cs-dau nav a { color: var(--chu); text-decoration: none; font-size: 15.5px; padding: 8px 0; } .cs-dau nav a:hover { color: var(--muc); text-decoration: underline; }
+.cs-dau nav { display: flex; gap: 22px; margin-left: 12px; } .cs-dau nav a { color: var(--chu); text-decoration: none; font-size: 15.5px; padding: 8px 0; } @media (hover: hover) { .cs-dau nav a:hover { color: var(--muc); text-decoration: underline; } }
 .cs-dau-nut { margin-left: auto; display: flex; gap: 8px; } .cs-dau-nut .cs-nut { white-space: nowrap; } #mo-luot { gap: 0; } .cs-xem-lai { margin-top: 12px; }
 .cs-dem { min-width: 22px; padding: 1px 6px; border-radius: 11px; background: var(--do); color: #fff; font-size: 13px; line-height: 20px; }
 
@@ -59,7 +65,7 @@ textarea, .cs-o { width: 100%; font: 400 17px/1.55 var(--in); color: var(--chu);
 .cs-khung { position: relative; display: block; width: fit-content; max-width: 100%; margin-inline: auto; overflow: hidden; touch-action: none; cursor: crosshair; user-select: none; -webkit-user-select: none; background: #ddd; line-height: 0; }
 .cs-khung canvas { display: block; max-width: 100%; max-height: min(58vh, 520px); width: auto; height: auto; }
 .cs-vung { position: absolute; border: 2px solid var(--do); box-shadow: 0 0 0 9999px rgb(31 26 56 / .5); cursor: move; } .cs-vung:focus-visible { outline: 3px solid #ffb300; outline-offset: 0; border-radius: 0; }
-.cs-vung span { position: absolute; width: 40px; height: 40px; transform: translate(-50%, -50%); } .cs-vung span::after { content: ""; position: absolute; inset: 13px; background: #fff; border: 2px solid var(--do); border-radius: 3px; }
+.cs-vung span { position: absolute; width: 44px; height: 44px; transform: translate(-50%, -50%); } .cs-vung span::after { content: ""; position: absolute; inset: 15px; background: #fff; border: 2px solid var(--do); border-radius: 3px; }
 [data-keo=nw] { left: 0; top: 0; cursor: nwse-resize; } [data-keo=n] { left: 50%; top: 0; cursor: ns-resize; } [data-keo=ne] { left: 100%; top: 0; cursor: nesw-resize; } [data-keo=e] { left: 100%; top: 50%; cursor: ew-resize; } [data-keo=se] { left: 100%; top: 100%; cursor: nwse-resize; } [data-keo=s] { left: 50%; top: 100%; cursor: ns-resize; } [data-keo=sw] { left: 0; top: 100%; cursor: nesw-resize; } [data-keo=w] { left: 0; top: 50%; cursor: ew-resize; }
 
 #cho-anh { display: block; max-height: 260px; margin: 0 auto 16px; border: 1px solid var(--ke-dam); }
@@ -74,8 +80,8 @@ textarea, .cs-o { width: 100%; font: 400 17px/1.55 var(--in); color: var(--chu);
 .cs-chon .nhan { position: relative; flex: none; display: grid; place-items: center; width: 34px; height: 34px; font-weight: 600; } .cs-chon .dung .nhan, .cs-chon .dung .nd { font-weight: 700; }
 .cs-khoanh { position: absolute; inset: -4px -6px; width: calc(100% + 12px); height: calc(100% + 8px); fill: none; stroke: var(--do); stroke-width: 3; stroke-linecap: round; overflow: visible; } .cs-khoanh path { stroke-dasharray: 1; animation: cs-khoanh .7s .15s ease-out backwards; } @keyframes cs-khoanh { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 .cs-chon .ds { flex: none; padding: 4px 0 0 8px; } .cs-chon .ds.d { color: #11633f; } .cs-chon .ds.s { color: var(--do); } .cs-chon .ban { flex: none; padding-top: 5px; color: var(--do); font-size: 14.5px; }
-.cs-chon.bam li { padding: 0; } .cs-chon.bam button { display: flex; align-items: flex-start; gap: 10px; width: 100%; min-height: 50px; padding: 7px 12px 7px 8px; text-align: left; font: inherit; color: inherit; background: #fff; border: 1.5px solid #a9a3c4; border-radius: 8px; cursor: pointer; } .cs-chon.bam button:hover { border-color: var(--muc); background: #faf9ff; } .cs-chon.bam { gap: 8px; }
-.cs-chon.chon-nhieu li { flex-wrap: wrap; border-bottom: 1px solid var(--ke); padding: 8px 0; } .cs-ds { display: flex; gap: 6px; } .cs-ds button { min-width: 58px; min-height: 40px; font: 600 15px/1.2 var(--in); color: var(--muc); background: #fff; border: 1.5px solid var(--muc); border-radius: 7px; cursor: pointer; } .cs-ds button[aria-pressed=true] { background: var(--muc); color: #fff; }
+.cs-chon.bam li { padding: 0; } .cs-chon.bam button { display: flex; align-items: flex-start; gap: 10px; width: 100%; min-height: 50px; padding: 7px 12px 7px 8px; text-align: left; font: inherit; color: inherit; background: #fff; border: 1.5px solid #a9a3c4; border-radius: 8px; cursor: pointer; } @media (hover: hover) { .cs-chon.bam button:hover { border-color: var(--muc); background: #faf9ff; } } .cs-chon.bam { gap: 8px; }
+.cs-chon.chon-nhieu li { flex-wrap: wrap; border-bottom: 1px solid var(--ke); padding: 8px 0; } .cs-ds { display: flex; gap: 6px; } .cs-ds button { min-width: 58px; min-height: 44px; font: 600 15px/1.2 var(--in); color: var(--muc); background: #fff; border: 1.5px solid var(--muc); border-radius: 7px; cursor: pointer; } .cs-ds button[aria-pressed=true] { background: var(--muc); color: #fff; }
 .cs-dap { font: 700 21px/1.4 var(--in); color: var(--muc); } .cs-giai h4 { font: 600 17px/1.4 var(--in); margin-top: 18px; } .cs-giai h4 + * { margin-top: 6px; }
 .cs-buoc { padding-left: 1.5em; display: grid; gap: 6px; } .cs-buoc li::marker { color: var(--muc); font-weight: 600; }
 .cs-sai div { display: flex; gap: 10px; padding: 3px 0; } .cs-sai dt { flex: none; min-width: 20px; font-weight: 700; color: var(--do); }
@@ -83,7 +89,7 @@ textarea, .cs-o { width: 100%; font: 400 17px/1.55 var(--in); color: var(--chu);
 .cs-canh-bao { padding: 10px 14px; border-left: 4px solid var(--do); background: #fdeeee; } .cs-canh-bao.nhe { border-color: #c98a00; background: #fff6df; } .cs-luu-y { padding-left: 14px; border-left: 3px solid var(--ke-dam); color: var(--nhat); font-size: 15.5px; } .cs-ai { color: var(--nhat); font-size: 15px; }
 .cs-cham { font-weight: 700; font-size: 18px; } .cs-cham.d { color: #11633f; } .cs-cham.s { color: var(--do); } .cs-cham:focus { outline: none; } .cs-goi-y summary, .cs-da-mua summary { cursor: pointer; color: var(--muc); font-weight: 600; } .cs-tu { color: var(--nhat); } .cs-tu-cham { padding-top: 14px; border-top: 1px solid var(--ke-dam); display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 
-.cs-cau-khac { list-style: none; padding: 0; display: grid; gap: 6px; } .cs-cau-khac button { width: 100%; min-height: 44px; padding: 8px 12px; text-align: left; font: 400 15.5px/1.45 var(--in); color: var(--muc); background: #fff; border: 1.5px solid #a9a3c4; border-radius: 8px; cursor: pointer; } .cs-cau-khac button:hover { border-color: var(--muc); background: #faf9ff; }
+.cs-cau-khac { list-style: none; padding: 0; display: grid; gap: 6px; } .cs-cau-khac button { width: 100%; min-height: 44px; padding: 8px 12px; text-align: left; font: 400 15.5px/1.45 var(--in); color: var(--muc); background: #fff; border: 1.5px solid #a9a3c4; border-radius: 8px; cursor: pointer; } @media (hover: hover) { .cs-cau-khac button:hover { border-color: var(--muc); background: #faf9ff; } }
 
 /* Chọn cách giải */
 .cs-cd { border: 0; padding: 0; margin: 0 0 18px; min-width: 0; } .cs-cd-nhom { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
@@ -92,7 +98,7 @@ textarea, .cs-o { width: 100%; font: 400 17px/1.55 var(--in); color: var(--chu);
 .cs-cd-ta { margin-top: 8px; font-size: 15px; color: var(--nhat); }
 
 /* Đăng nhập bằng Google: nền, viền và chữ G theo mẫu của Google */
-.cs-google { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 48px; padding: 10px 18px; border: 1px solid #747775; border-radius: 8px; background: #fff; color: #1f1f1f; font: 500 16px/1.3 Roboto, var(--in); cursor: pointer; } .cs-google:hover { background: #f5f7fb; } .cs-google:disabled { opacity: .5; cursor: default; } .cs-google svg { flex: none; width: 20px; height: 20px; }
+.cs-google { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 48px; padding: 10px 18px; border: 1px solid #747775; border-radius: 8px; background: #fff; color: #1f1f1f; font: 500 16px/1.3 Roboto, var(--in); cursor: pointer; } @media (hover: hover) { .cs-google:hover { background: #f5f7fb; } } .cs-google:disabled { opacity: .5; cursor: default; } .cs-google svg { flex: none; width: 20px; height: 20px; }
 .cs-vao { margin-top: 4px; display: grid; gap: 12px; justify-items: start; } .cs-ma-cua + .cs-vao { margin-top: 18px; } .cs-email { font-weight: 600; overflow-wrap: anywhere; } .cs-dung-ma { margin-top: 18px; } .cs-dung-ma summary { cursor: pointer; color: var(--muc); font-weight: 600; } .cs-dung-ma .cs-nhap { margin-top: 12px; }
 
 /* Các phần bên dưới */
@@ -117,14 +123,14 @@ textarea, .cs-o { width: 100%; font: 400 17px/1.55 var(--in); color: var(--chu);
 /* Hộp thoại */
 dialog { width: min(560px, 100% - 24px); max-height: min(92dvh, 900px); border: 0; border-radius: 10px; padding: 24px; color: var(--chu); background: #fff; overflow: auto; overscroll-behavior: contain; } dialog.rong { width: min(760px, 100% - 24px); } dialog::backdrop { background: rgb(31 26 56 / .55); }
 dialog h2 { font: 600 22px/1.4 var(--in); } dialog ul { padding-left: 1.2em; display: grid; gap: 10px; margin: 14px 0; } dialog > .cs-hang { margin-top: 18px; }
-.cs-hop-dau { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; } .cs-dong { width: 44px; height: 44px; margin: -8px -10px -8px 0; border: 0; border-radius: 8px; background: none; color: var(--chu); font-size: 18px; cursor: pointer; } .cs-dong:hover { background: var(--nen); }
+.cs-hop-dau { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; } .cs-dong { width: 44px; height: 44px; margin: -8px -10px -8px 0; border: 0; border-radius: 8px; background: none; color: var(--chu); font-size: 18px; cursor: pointer; } @media (hover: hover) { .cs-dong:hover { background: var(--nen); } }
 .cs-ma-cua { padding: 16px; background: var(--nen); border-radius: 8px; display: grid; gap: 12px; } .cs-ma-cua code { font: 700 clamp(17px, 4.9vw, 22px)/1.4 ui-monospace, Consolas, monospace; color: var(--muc); overflow-wrap: anywhere; user-select: all; } .cs-con { font-size: 18px; } .cs-con b { font-size: 26px; color: var(--muc); }
 .cs-nhap { margin-top: 18px; display: grid; gap: 8px; } .cs-nhap label { font-weight: 600; } .cs-nhap .cs-hang > input { flex: 1 1 230px; }
 .cs-qr { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; } .cs-qr img, .cs-qr svg { width: 184px; height: 184px; background: #fff; padding: 8px; border: 1px solid var(--ke-dam); } .cs-qr p { flex: 1 1 200px; font-size: 15.5px; }
 .cs-nap { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--ke-dam); display: grid; gap: 12px; } .cs-nap h3 { font: 600 19px/1.4 var(--in); }
 .cs-da-mua ul { list-style: none; padding: 0; margin: 8px 0 0; } .cs-da-mua li { padding: 10px 0; border-top: 1px solid var(--ke); overflow-wrap: anywhere; }
 .cs-goi { display: grid; gap: 8px; border: 0; padding: 0; margin: 0; } .cs-goi label { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1.5px solid #a9a3c4; border-radius: 8px; cursor: pointer; } .cs-goi label:has(:checked) { border-color: var(--muc); box-shadow: inset 0 0 0 1px var(--muc); background: #faf9ff; } .cs-goi input { width: 20px; height: 20px; accent-color: var(--muc); margin: 0; } .cs-goi b { flex: 1; } .cs-goi small { font-size: 14.5px; font-weight: 400; color: var(--nhat); }
-.cs-ck { display: grid; gap: 0; } .cs-ck div { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--ke); } .cs-ck dt { flex: 0 0 112px; color: var(--nhat); font-size: 15px; } .cs-ck dd { flex: 1; font-weight: 600; overflow-wrap: anywhere; } .cs-ck button { flex: none; min-height: 40px; padding: 4px 12px; font: 600 14.5px/1.2 var(--in); color: var(--muc); background: #fff; border: 1.5px solid var(--muc); border-radius: 7px; cursor: pointer; }
+.cs-ck { display: grid; gap: 0; } .cs-ck div { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--ke); } .cs-ck dt { flex: 0 0 112px; color: var(--nhat); font-size: 15px; } .cs-ck dd { flex: 1; font-weight: 600; overflow-wrap: anywhere; } .cs-ck button { flex: none; min-height: 44px; padding: 4px 12px; font: 600 14.5px/1.2 var(--in); color: var(--muc); background: #fff; border: 1.5px solid var(--muc); border-radius: 7px; cursor: pointer; }
 .cs-so-mon { margin-top: 20px; font: 600 18px/1.4 var(--in); } .cs-so-ds { border-top: 1px solid var(--ke-dam); margin-top: 6px; } .cs-so-ds > details { border-bottom: 1px solid var(--ke-dam); } .cs-so-ds summary { padding: 12px 4px; cursor: pointer; } .cs-so-ds summary span { color: var(--nhat); font-size: 14.5px; } .cs-so-ds details > div { padding: 4px 4px 20px; display: grid; gap: 14px; }
 .cs-tien-do { color: var(--nhat); margin-bottom: 12px; } .cs-so-duoi { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--ke-dam); display: grid; gap: 10px; }
 
@@ -154,6 +160,8 @@ dialog h2 { font: 600 22px/1.4 var(--in); } dialog ul { padding-left: 1.2em; dis
   .cs-mp-san { padding: 14px 12px; min-height: 0; } .cs-mp-ghi { position: static; margin-top: 12px; } .mp-cua { height: 520px; } .mp-trang { padding-right: 22px; } .mp-noi.to { width: calc(100% - 28px); }
   .cs-cd label { flex-direction: column; align-items: center; gap: 0; line-height: 1.4; } .cs-hai-may article { grid-template-columns: minmax(0, 1fr); padding: 20px 18px; } .cs-hai-may em { top: 18px; } .cs-nhan-vo { padding: 24px 22px 22px; } .cs-nhan-vo dl { flex-basis: 100%; grid-template-columns: minmax(0, 1fr); } .cs-nhan-vo dt { line-height: 1.5; } .cs-phieu { padding: 20px 16px; } dialog { padding: 20px 16px; } .cs-ck div { flex-wrap: wrap; gap: 0 10px; } .cs-ck dt { flex: 1 0 100%; }
 }
+/* Trên điện thoại, lúc khách đang cắt ảnh, chờ hoặc đọc lời giải thì thanh ủng hộ thu lại còn hình ly, để không che chữ và nút */
+@media (max-width: 600px) { body:has(:is(#buoc-khung, #buoc-cho, #buoc-giai):not([hidden])) .uh-thanh { width: 46px; padding: 0; justify-content: center; } body:has(:is(#buoc-khung, #buoc-cho, #buoc-giai):not([hidden])) .uh-thanh span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 @media (max-width: 350px) { .cs-ten span { display: none; } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
 
@@ -164,7 +172,7 @@ dialog h2 { font: 600 22px/1.4 var(--in); } dialog ul { padding-left: 1.2em; dis
 /* Nút nổi trên máy tính: cửa sổ riêng, lúc thu nhỏ chỉ có một hàng nút */
 .n-than { overflow: hidden; background: #fff; font-size: 16px; } .n-goc { height: 100dvh; } .n-phim { position: fixed; width: 1px; height: 1px; opacity: 0; pointer-events: none; } .n-to { display: none; } .n-goc.to .n-vien { display: none; }
 .n-vien { height: 100%; display: grid; grid-template-columns: 42px minmax(0, 1fr) auto; align-items: center; gap: 8px; padding: 6px 8px; } .n-logo { width: 42px; height: 42px; padding: 0; border: 0; border-radius: 10px; background: none; cursor: pointer; } .n-logo img { display: block; width: 42px; height: 42px; }
-.n-quet { min-height: 44px; padding: 6px 8px; white-space: nowrap; } .n-quet.moi { background: var(--do); border-color: var(--do); } .n-cd { min-width: 78px; min-height: 44px; padding: 3px 8px; display: grid; justify-items: center; border: 1.5px solid #a9a3c4; border-radius: 8px; background: #fff; color: var(--muc); font: 400 13px/1.3 var(--in); cursor: pointer; } .n-cd:hover { border-color: var(--muc); background: #faf9ff; } .n-cd b { font-size: 13.5px; white-space: nowrap; }
+.n-quet { min-height: 44px; padding: 6px 8px; white-space: nowrap; } .n-quet.moi { background: var(--do); border-color: var(--do); } .n-cd { min-width: 78px; min-height: 44px; padding: 3px 8px; display: grid; justify-items: center; border: 1.5px solid #a9a3c4; border-radius: 8px; background: #fff; color: var(--muc); font: 400 13px/1.3 var(--in); cursor: pointer; } @media (hover: hover) { .n-cd:hover { border-color: var(--muc); background: #faf9ff; } } .n-cd b { font-size: 13.5px; white-space: nowrap; }
 .n-goc.to .n-to { height: 100%; display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; } .n-dau { display: flex; align-items: center; gap: 8px; padding: 10px 14px 8px; color: var(--muc); } .n-dau img { width: 28px; height: 28px; } .n-luot { margin-left: auto; font-size: 14.5px; color: var(--nhat); } .n-to .cs-cd { margin: 0 14px 10px; } .n-to .cs-cd label { min-height: 40px; padding: 6px 8px; font-size: 15px; }
 .n-noi { overflow: auto; padding: 12px 14px; border-top: 1px solid var(--ke-dam); } .n-noi .cs-giai { font-size: 15.5px; } .n-noi .cs-dap { font-size: 19px; } .n-anh { display: block; width: 100%; max-height: 190px; object-fit: contain; border: 1px solid var(--ke-dam); } .n-noi .cs-viet { margin-top: 18px; }
 .n-them { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--ke-dam); } .n-chan { display: flex; gap: 8px; padding: 10px 14px; border-top: 1px solid var(--ke-dam); } .n-chan .cs-nut { flex: 1 1 auto; }

@@ -63,7 +63,7 @@ function cauKhac(kq, khiChon) {
   return [el('h4', '', 'Câu khác trên màn hình'), ds];
 }
 
-// tuChon: hiện đề trước, khách chọn xong mới thấy đáp án. khiCham(dung) báo kết quả tự làm.
+// tuChon: hiện đề trước, khách chọn xong mới thấy đáp án. khiCham(dung) báo kết quả tự làm, trả về một phần tử thì nó được đặt ngay dưới dòng chấm.
 // khiChon(cau): khách muốn giải một câu khác trên cùng màn hình, chỉ có khi ảnh là cả màn hình.
 export function veLoiGiai(kq, { tuChon = false, khiCham, khiChon, anh, cauHoi = true } = {}) {
   const bai = el('article', 'cs-giai');
@@ -80,7 +80,7 @@ export function veLoiGiai(kq, { tuChon = false, khiCham, khiChon, anh, cauHoi = 
   };
   if (!tuChon) { hien(); return bai; }
 
-  const cham = (dung, chu, chon) => { hien(el('p', 'cs-cham ' + (dung ? 'd' : 's'), chu), chon); const h = bai.querySelector('.cs-cham'); h.tabIndex = -1; h.focus({ preventScroll: true }); khiCham?.(dung); };
+  const cham = (dung, chu, chon) => { hien(el('p', 'cs-cham ' + (dung ? 'd' : 's'), chu), chon); const h = bai.querySelector('.cs-cham'); h.tabIndex = -1; h.focus({ preventScroll: true }); const them = khiCham?.(dung); if (them) h.after(them); h.scrollIntoView({ block: 'center' }); };
   const goiY = kq.goi_y ? el('details', 'cs-goi-y', el('summary', '', 'Xem gợi ý'), el('p', '', kq.goi_y)) : null;
   const d = dauBai();
   if (!coLuaChon(kq)) {
@@ -88,7 +88,7 @@ export function veLoiGiai(kq, { tuChon = false, khiCham, khiChon, anh, cauHoi = 
     d.append(el('p', 'cs-tu', 'Làm ra giấy trước, rồi mở lời giải để so.'));
     bai.append(d, ...(goiY ? [goiY] : []), nut('Mở lời giải', 'cs-nut', () => {
       hien(); const h = el('div', 'cs-tu-cham', el('p', '', 'Bạn làm đúng không?'));
-      const xong = x => { h.replaceChildren(el('p', '', x ? 'Đã ghi: bạn làm đúng.' : 'Đã ghi: bạn làm sai.')); khiCham?.(x); };
+      const xong = x => { h.replaceChildren(el('p', '', x ? 'Đã ghi: bạn làm đúng.' : 'Đã ghi: bạn làm sai.')); const them = khiCham?.(x); if (them) h.append(them); };
       h.append(nut('Mình làm đúng', 'cs-nut phu', () => xong(true)), nut('Mình làm sai', 'cs-nut phu', () => xong(false))); if (khiCham) bai.append(h);
     }));
     return bai;

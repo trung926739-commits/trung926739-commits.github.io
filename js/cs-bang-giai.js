@@ -3,6 +3,7 @@
 import { el, nut, veLoiGiai } from './cs-the.js';
 import { cheDo, tuChon, hienBao } from './cs-kho.js';
 import { hoiCau, dienLoi } from './cs-hoi.js';
+import { chuCho } from './cs-loi.js';
 import * as soSai from './cs-so.js';
 
 // Giải kỹ lại đúng câu vừa giải, kể cả khi màn hình có nhiều câu
@@ -19,7 +20,7 @@ export function dungBangGiai({ than, chan, quet, thuNho, khiDoi, moTrang, khiLuu
   function ve() {
     clearInterval(dongHo); than.scrollTop = 0; if (!xem) return;
     if (xem.loai === 'cho') {
-      const giay = el('p', 'cs-phu'), dem = () => { giay.textContent = `Đã chờ ${Math.floor((Date.now() - xem.luc) / 1000)} giây.`; }; dem(); dongHo = setInterval(dem, 1000);
+      const giay = el('p', 'cs-phu'), dem = () => { giay.textContent = chuCho(xem.luc, xem.sau ? 'sau' : 'nhanh'); }; dem(); dongHo = setInterval(dem, 1000);
       const anh = el('img', 'n-anh'); anh.src = xem.anh; anh.alt = 'Màn hình vừa quét';
       than.replaceChildren(el('p', 'cs-to-ten', xem.sau ? 'Đang đọc đề và giải kỹ' : 'Đang đọc đề và giải'), anh, el('div', 'cs-viet', el('i'), el('i'), el('i'), el('i')), giay); chan.replaceChildren(thuGon());
     } else if (xem.loai === 'loi') {

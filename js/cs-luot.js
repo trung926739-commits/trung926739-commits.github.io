@@ -1,6 +1,5 @@
 // Hộp "Tài khoản và lượt": đăng nhập Google hoặc dùng mã, đưa mã sang máy khác, nạp lượt bằng chuyển khoản.
 import { el, nut } from './cs-the.js';
-import { renderSVG } from './cs-qr.js';
 import { xemTaiKhoan, taoDon, xemDon, cacDon, boKhoaMay, layCauHinh, chuanHoaMa } from './cs-api.js';
 import { diDangNhap, dangXuat, loiChao, nutGoogle } from './cs-dang-nhap.js';
 import { TRANG_WEB, LA_TIEN_ICH, APP } from './cs-may-chu.js';
@@ -29,8 +28,10 @@ function veMa() {
   } else if (ma) {
     const qr = el('div', 'cs-qr'); qr.hidden = true;
     const chepNut = nut('Chép mã', 'cs-nut nho', () => chep(ma, chepNut));
-    const qrNut = nut(APP ? 'Đưa mã sang máy khác' : 'Đưa mã sang điện thoại', 'cs-nut phu nho', () => {
+    const qrNut = nut(APP ? 'Đưa mã sang máy khác' : 'Đưa mã sang điện thoại', 'cs-nut phu nho', async () => {
       qr.hidden = !qr.hidden; qrNut.setAttribute('aria-expanded', String(!qr.hidden)); if (qr.childElementCount) return;
+      let renderSVG; try { ({ renderSVG } = await import('./cs-qr.js')); } catch { qr.hidden = true; qrNut.setAttribute('aria-expanded', 'false'); return baoHop('Chưa tải được phần vẽ mã QR. Kiểm tra mạng rồi bấm lại.', { loi: true }); }
+      if (qr.childElementCount) return;
       const svg = document.importNode(new DOMParser().parseFromString(renderSVG(`${TRANG_WEB}#ma=${ma}`, { border: 1 }), 'image/svg+xml').documentElement, true);
       svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'Mã QR mở Claristep kèm mã của bạn');
       qr.append(svg, el('p', '', 'Mở camera điện thoại, đưa vào hình này rồi chạm vào đường link vừa hiện. Đừng gửi hình này cho người khác, vì ai quét cũng dùng được lượt của bạn.'));

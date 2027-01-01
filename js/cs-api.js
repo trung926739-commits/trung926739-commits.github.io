@@ -4,18 +4,21 @@ import { MAY_CHU, LA_TIEN_ICH, APP } from './cs-may-chu.js';
 export class LoiCS extends Error {
   constructor(o, http = 0) { super(o.thong_bao); this.http = http; Object.assign(this, o); }
 }
+// Safari trước bản 16 chưa có AbortSignal.timeout
+const hetHan = ms => { if (AbortSignal.timeout) return AbortSignal.timeout(ms); const c = new AbortController(); setTimeout(() => c.abort(), ms); return c.signal; };
 const ngu = ms => new Promise(r => setTimeout(r, ms));
 
 async function goi(duong, { ma, than, cho = 20000, method } = {}) {
-  let r;
+  let r, chu, j = null;
   try {
     r = await fetch(MAY_CHU + duong, {
       method: method || (than ? 'POST' : 'GET'),
       headers: { ...(ma ? { authorization: 'Bearer ' + ma } : {}), ...(than ? { 'content-type': 'application/json' } : {}) },
-      body: than && JSON.stringify(than), signal: AbortSignal.timeout(cho)
+      body: than && JSON.stringify(than), signal: hetHan(cho)
     });
+    chu = await r.text();   // mạng rớt khi đang nhận dở cũng là mất mạng, để nơi gọi hỏi lại thay vì bỏ câu
   } catch { throw new LoiCS({ loi: 'mat_mang', thong_bao: 'Không kết nối được máy chủ Claristep. Kiểm tra mạng rồi thử lại.' }); }
-  const j = await r.json().catch(() => null);
+  try { j = JSON.parse(chu); } catch { /* báo bên dưới */ }
   if (!r.ok) throw new LoiCS(j?.thong_bao ? j : { loi: 'may_chu', thong_bao: 'Máy chủ Claristep gặp lỗi. Bạn thử lại sau ít phút.' }, r.status);
   if (!j) throw new LoiCS({ loi: 'may_chu', thong_bao: 'Máy chủ Claristep trả lời không đọc được. Bạn thử lại sau ít phút.' }, r.status);
   return j;
@@ -35,9 +38,9 @@ export const layLoiGiai = (id, ma) => goi('/v1/giai/' + id, { ma });
 // Gửi một câu. id do máy khách tạo: rớt mạng thì hỏi lại đúng id đó, nên không bao giờ bị trừ hai lần cho một câu.
 // quet: ảnh là cả màn hình. chon: câu khách chọn trong các câu đang hiện trên màn hình đó.
 export async function giaiCau({ ma, id, anh, chu, cheDo, quet, chon }) {
-  let r;
+  let r; const t0 = Date.now();
   try { r = await goi('/v1/giai', { ma, than: { id, che_do: cheDo, ...(anh ? { anh, ...(quet && { quet, chon }) } : { chu }) }, cho: 110000 }); }
-  catch (e) { if (e.loi !== 'mat_mang') throw e; r = { dang_cho: true, dut: true }; }
+  catch (e) { if (e.loi !== 'mat_mang' || (navigator.onLine === false && Date.now() - t0 < 1000)) throw e; r = { dang_cho: true, dut: true }; }
   for (let i = 0; r.dang_cho && i < 45; i++) {
     await ngu(i < 4 ? 1500 : 4000);
     try { r = await layLoiGiai(id, ma); }

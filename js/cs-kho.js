@@ -31,10 +31,10 @@ addEventListener('storage', e => {
 });
 
 export async function chep(chu, nut) {
-  const cu = nut.textContent;
+  const cu = nut.dataset.cu ??= nut.textContent;   // bấm hai lần liền thì vẫn nhớ đúng chữ ban đầu
   try { await (globalThis.csChep ? csChep(chu) : navigator.clipboard.writeText(chu)); nut.textContent = 'Đã chép'; }   // csChep: ứng dụng Android chép bằng phần máy
   catch { nut.textContent = 'Không chép được, hãy bôi đen để chép'; }
-  setTimeout(() => { nut.textContent = cu; }, 1800);
+  clearTimeout(nut.hen); nut.hen = setTimeout(() => { nut.textContent = cu; delete nut.dataset.cu; }, 1800);
 }
 export const so = n => new Intl.NumberFormat('vi-VN').format(n);
 export const tien = n => so(n) + 'đ';

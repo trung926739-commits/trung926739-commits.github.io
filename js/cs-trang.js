@@ -8,6 +8,7 @@ import { el, nut, veLoiGiai } from './cs-the.js';
 import * as soSai from './cs-so.js';
 import { kho, layMa, layLuot, tuChon, cheDo, cauVuaHoi, chep, so, hienBao } from './cs-kho.js';
 import { hoiCau, xemLai, choXong, dienLoi } from './cs-hoi.js';
+import { chuCho, chuLoiGiai } from './cs-loi.js';
 import { hoiDongY } from './cs-hop.js';
 import { moHopLuot, dungHopLuot, lamMoiLuot, xemDonCu, doiMa, nutLoi } from './cs-luot.js';
 import { dungCheDo } from './cs-che-do.js';
@@ -18,7 +19,7 @@ import { moSo, veDem } from './cs-so-trang.js';
 import { dungMoPhong } from './cs-mo-phong.js';
 
 const $ = id => document.getElementById(id), BUOC = ['chon', 'khung', 'cho', 'giai'], oBao = $('bao');
-let khung, anhGoc = null, dangGui = false, hienTai = null, urlAnh = null;
+let khung, lanMo = 0, anhGoc = null, dangGui = false, hienTai = null, urlAnh = null;
 const bao = (chu, o) => { hienBao(oBao, chu, o); oBao.scrollIntoView({ block: 'nearest' }); };
 function sang(buoc) { for (const b of BUOC) $('buoc-' + b).hidden = b !== buoc; $('dong-tu-chon').hidden = $('dong-che-do').hidden = buoc === 'cho' || buoc === 'giai'; oBao.hidden = true; }
 const veCongCu = () => $('cong-cu').scrollIntoView({ block: 'start' });
@@ -26,12 +27,14 @@ const veCongCu = () => $('cong-cu').scrollIntoView({ block: 'start' });
 // ---------- Đưa câu hỏi vào ----------
 async function nhanAnh(tep) {
   if (dangGui) return;
-  try { anhGoc = await docAnh(tep); sang('khung'); khung ||= new KhungChon($('cho-khung')); khung.dat(anhGoc); veCongCu(); }
-  catch (e) { bao(e.message, { loi: true }); }
+  const lan = ++lanMo, cham = setTimeout(() => bao('Đang mở ảnh…'), 300);   // ảnh chụp từ điện thoại có khi mất hơn một giây
+  try { const a = await docAnh(tep); if (lan !== lanMo || dangGui) return; anhGoc = a; sang('khung'); khung ||= new KhungChon($('cho-khung')); khung.dat(anhGoc); veCongCu(); }
+  catch (e) { if (lan === lanMo) { clearTimeout(cham); bao(e.message, { loi: true }); } } finally { clearTimeout(cham); }
 }
 for (const id of ['tep-chup', 'tep-anh']) $(id).addEventListener('change', e => { const f = e.target.files[0]; e.target.value = ''; if (f) nhanAnh(f); });
 document.addEventListener('paste', e => {
   if (document.querySelector('dialog[open]')) return;
+  if (e.target.closest?.('textarea, input') && e.clipboardData?.getData('text/plain').trim()) return;   // chép chữ từ Word, Excel thường kèm theo một ảnh, khách đang cần chữ
   const f = [...(e.clipboardData?.files || [])].find(x => x.type.startsWith('image/')); if (f) { e.preventDefault(); nhanAnh(f); }
 });
 const tha = $('cho-tha');
@@ -44,7 +47,7 @@ $('cau-moi').addEventListener('click', () => { anhGoc = null; $('o-chu').value =
 $('go-chu').addEventListener('submit', e => { e.preventDefault(); const chu = $('o-chu').value.trim(); if (chu.length < 3) { bao('Gõ câu hỏi vào ô trước, hoặc chọn ảnh có câu hỏi.', { loi: true }); return $('o-chu').focus(); } gui({ chu, cheDo: cheDo() }); });
 $('gui-anh').addEventListener('click', async () => {
   $('gui-anh').disabled = true;
-  try { const v = khung.diemAnh, a = await catAnh(anhGoc, v), nho = await catAnh(anhGoc, v, { canh: 1000, chatLuong: 0.72 }); await gui({ anh: a.b64, xem: nho.blob, cheDo: cheDo() }); }
+  try { const nguon = anhGoc, v = khung.diemAnh, a = await catAnh(nguon, v), nho = await catAnh(nguon, v, { canh: 1000, chatLuong: 0.72 }); if (nguon !== anhGoc) return; await gui({ anh: a.b64, xem: nho.blob, cheDo: cheDo() }); }
   catch (e) { bao(e.message, { loi: true }); } finally { $('gui-anh').disabled = false; }
 });
 dungCheDo($('dong-che-do')); $('tu-chon').checked = tuChon(); $('tu-chon').addEventListener('change', e => tuChon(e.target.checked));
@@ -57,7 +60,7 @@ async function gui(de) {
   try {
     urlAnh = de.xem ? URL.createObjectURL(de.xem) : null;
     sang('cho'); $('cho-chu').textContent = de.cheDo === 'sau' ? 'Đang đọc đề và giải kỹ từng bước' : 'Đang đọc đề và giải'; $('cho-anh').hidden = !urlAnh; if (urlAnh) $('cho-anh').src = urlAnh; veCongCu(); $('cho-chu').focus({ preventScroll: true });
-    const t0 = Date.now(), dem = () => { $('cho-giay').textContent = `Đã chờ ${Math.floor((Date.now() - t0) / 1000)} giây.`; }; dem(); dongHo = setInterval(dem, 1000);
+    const t0 = Date.now(), dem = () => { $('cho-giay').textContent = chuCho(t0, de.cheDo); }; dem(); dongHo = setInterval(dem, 1000);
     const { id, kq, maMoi } = await hoiCau(de); if (anhCu) URL.revokeObjectURL(anhCu);
     hienLoiGiai({ id, kq, anh: de.xem || null, de }, tuChon() && veBuoc !== 'giai');
     if (maMoi) bao(el('span', '', 'Mã Claristep của bạn là ', el('span', 'cs-ma-mau', maMoi), '. Mã này giữ số lượt dùng thử, hãy chép lại để không mất.'), { nut: [nut('Chép mã', 'cs-nut nho', e => chep(maMoi, e.currentTarget)), nut('Xem mã', 'cs-nut phu nho', () => moHopLuot())] });
@@ -69,7 +72,7 @@ async function gui(de) {
 
 async function hienLoiGiai(c, tuLam) {
   hienTai = c; sang('giai'); $('giai-ky').hidden = !(c.de && c.de.cheDo === 'nhanh'); const b = $('luu-so'), datLuu = da => { b.disabled = da; b.textContent = da ? 'Đã có trong sổ' : 'Lưu vào sổ lỗi sai'; }; datLuu(false);
-  $('cho-giai').replaceChildren(veLoiGiai(c.kq, { tuChon: tuLam, anh: c.anh && urlAnh, khiCham: dung => { if (!dung && !b.disabled) bao('Câu này nên lưu vào sổ để làm lại sau.', { nut: [nut('Lưu vào sổ lỗi sai', 'cs-nut nho', () => b.click())] }); } })); veCongCu();
+  $('cho-giai').replaceChildren(veLoiGiai(c.kq, { tuChon: tuLam, anh: c.anh && urlAnh, khiCham: dung => dung ? null : el('div', 'cs-hang', ...(b.disabled ? [] : [nut('Lưu vào sổ lỗi sai', 'cs-nut nho', async e => { const n = e.currentTarget; if (await luuCau()) { n.disabled = true; n.textContent = 'Đã lưu vào sổ'; } })]), nut('Làm lại câu này', 'cs-nut phu nho', () => hienLoiGiai(c, true))) })); veCongCu();
   datLuu(await soSai.co(c.id).catch(() => false));
 }
 async function luuCau() {
@@ -77,6 +80,7 @@ async function luuCau() {
   catch { bao('Trình duyệt này không cho lưu dữ liệu nên không lưu được vào sổ. Thử mở trang ngoài chế độ ẩn danh.', { loi: true }); return false; }
 }
 $('luu-so').addEventListener('click', luuCau);
+$('chep-giai').addEventListener('click', e => chep(chuLoiGiai(hienTai.kq), e.currentTarget));
 $('giai-ky').addEventListener('click', () => gui({ ...hienTai.de, cheDo: 'sau' }));
 
 // ---------- Tài khoản, lượt, sổ ----------
