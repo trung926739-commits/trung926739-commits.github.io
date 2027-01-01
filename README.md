@@ -225,7 +225,21 @@ Vì tên repository có dạng `tên-tài-khoản.github.io`, trang sẽ nằm n
 - `stars` là số sao GitHub của **repo** chứa skill, lấy từ `https://api.github.com/repos/<repo>` (trường `stargazers_count`).
   Khi cập nhật số sao, sửa luôn trường `updated` để trang hiện đúng ngày.
 - Thứ tự mặc định ("Gợi ý") là thứ tự trong file JSON.
-- Nền chuyển động dùng chung: `js/bg.js`.
+- Giao diện v3 (1/2027) nền trắng, không còn nền chuyển động. `js/bg.js` là của bản cũ, không trang nào tải nữa. Màu sửa ở `:root` trong `css/style.css`.
+
+## Claristep (`/claristep/`)
+
+Trang hỏi bài: khách chụp, dán hoặc gõ một câu, AI giải từng bước. Hai chế độ: Nhanh 1 lượt, Chuyên sâu 2 lượt. Trên Chrome và Edge máy tính có nút nổi quét cả màn hình. Trang tĩnh, không cần build.
+
+- **File**: trang `claristep/index.html`, điều khoản `claristep/dieu-khoan/index.html`, màu và kiểu chữ `css/claristep.css`, ảnh `img/claristep/`, mã `js/cs-*.js` (bắt đầu đọc từ `js/cs-trang.js`).
+- **Máy chủ** giải bài và giữ số lượt không nằm trong repo này. Địa chỉ của nó ghi ở `js/cs-may-chu.js` và ở dòng `Content-Security-Policy` trong `claristep/index.html`. Đổi địa chỉ thì sửa cả hai chỗ.
+- **Giá, gói nạp, số lượt dùng thử** nằm ở máy chủ, trang tự lấy về. Đừng ghi giá vào repo này.
+- **Tiện ích Chrome và Edge**: khi đã có trên Chrome Web Store, dán link vào `LINK_TIEN_ICH` trong `js/cs-may-chu.js`. Nút cài và hướng dẫn dùng tiện ích tự hiện ra.
+- **Ứng dụng Android**: khi đã có nơi tải, dán link vào `LINK_ANDROID` trong cùng file đó. Nút tải tự hiện ra.
+- Tiện ích và ứng dụng Android dùng chung các file `js/cs-*.js`, `css/claristep.css` và các hộp thoại trong `claristep/index.html`. Sửa những chỗ đó thì đóng gói lại cả hai.
+- **Đăng nhập Google** đi qua máy chủ, trang không tải mã nào của Google. Khi máy chủ chưa mở đăng nhập thì trang tự quay về cách dùng mã.
+- Thêm file `js/cs-*.js` mới thì thêm một dòng `modulepreload` trong `claristep/index.html` để trang tải nhanh.
+- **Không đổi tên các khoá `cs-...` trong localStorage.** Mã giữ số lượt khách đã mua nằm ở đó, đổi tên là khách mất mã.
 
 ## AI Templates (`/ai-templates/`)
 

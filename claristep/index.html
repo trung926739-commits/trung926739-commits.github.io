@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Claristep: hiểu bài trước ngày thi</title>
+  <meta name="description" content="Bấm nút nổi để quét câu hỏi trên màn hình, hoặc chụp và dán. AI giải từng bước, chỉ ra vì sao các câu còn lại sai, và giữ câu sai vào sổ để làm lại. Dùng trên máy tính, Android và iPhone.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob: data: https://qr.sepay.vn; connect-src 'self' https://claristep.trung926739.workers.dev http://localhost:8788 https://qr.sepay.vn; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#3e2a8f">
+  <link rel="canonical" href="https://trungbuilds.id.vn/claristep/">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="48x48" href="../img/claristep/icon-48.png">
+  <link rel="apple-touch-icon" href="../img/claristep/icon-180.png">
+  <meta name="apple-mobile-web-app-title" content="Claristep">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trungbuilds.id.vn/claristep/">
+  <meta property="og:title" content="Claristep: hiểu bài trước ngày thi">
+  <meta property="og:description" content="AI giải từng bước, chỉ ra vì sao các câu còn lại sai, và giữ câu sai vào sổ để làm lại.">
+  <meta property="og:image" content="https://trungbuilds.id.vn/img/claristep/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lexend:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/claristep.css?v=2">
+  <link rel="modulepreload" href="../js/cs-anh.js">
+  <link rel="modulepreload" href="../js/cs-api.js">
+  <link rel="modulepreload" href="../js/cs-bang-giai.js">
+  <link rel="modulepreload" href="../js/cs-che-do.js">
+  <link rel="modulepreload" href="../js/cs-dang-nhap.js">
+  <link rel="modulepreload" href="../js/cs-hoi.js">
+  <link rel="modulepreload" href="../js/cs-hop.js">
+  <link rel="modulepreload" href="../js/cs-kho.js">
+  <link rel="modulepreload" href="../js/cs-khung.js">
+  <link rel="modulepreload" href="../js/cs-luot.js">
+  <link rel="modulepreload" href="../js/cs-may-chu.js">
+  <link rel="modulepreload" href="../js/cs-mo-phong.js">
+  <link rel="modulepreload" href="../js/cs-muc-luot.js">
+  <link rel="modulepreload" href="../js/cs-noi.js">
+  <link rel="modulepreload" href="../js/cs-qr.js">
+  <link rel="modulepreload" href="../js/cs-so.js">
+  <link rel="modulepreload" href="../js/cs-so-trang.js">
+  <link rel="modulepreload" href="../js/cs-the.js">
+  <script type="module" src="../js/cs-trang.js?v=1"></script>
+  <script defer src="../js/cs-canh.js"></script>
+</head>
+<body>
+  <a class="cs-toi" href="#cong-cu">Tới chỗ hỏi bài</a>
+
+  <header class="cs-dau">
+    <div class="cs-khuon">
+      <a class="cs-ten" href="./"><img src="../img/claristep/icon-96.png" width="38" height="38" alt=""><span>Claristep</span></a>
+      <nav aria-label="Trong trang">
+        <a href="#mo-phong">Xem thử</a>
+        <a href="#cai">Tải về máy</a>
+        <a href="#huong-dan">Hướng dẫn</a>
+        <a href="#gia">Giá</a>
+      </nav>
+      <div class="cs-dau-nut">
+        <button type="button" class="cs-nut phu nho" id="mo-so">Sổ lỗi sai<span id="so-dem" class="cs-dem" hidden></span></button>
+        <button type="button" class="cs-nut nho" id="mo-luot">Tài khoản</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="cs-mo-dau">
+      <div class="cs-khuon">
+        <div class="cs-chao">
+          <h1>Hiểu bài<br>trước ngày thi</h1>
+          <p>Ôn nhanh hơn: gặp câu bí thì chụp lại, AI giải cho bạn hiểu để lần sau tự làm được. Dùng ngay trên trang này, không cần cài.</p>
+          <ul class="cs-duoc">
+            <li><b>Giải từng bước</b><span>, chỉ ra vì sao các câu còn lại sai</span></li>
+            <li><b>Sổ lỗi sai</b><span> giữ câu bạn cần làm lại trước ngày thi</span></li>
+            <li><b>Chuyên sâu</b><span> cho câu khó, kèm cách tự kiểm tra đáp án</span></li>
+            <li><b>Có trên iPhone</b><span>, Android và máy tính</span></li>
+          </ul>
+          <p class="cs-phu"><span data-tang>Lần đầu dùng được tặng lượt dùng thử.</span> Câu giải nhanh tốn 1 lượt, câu giải chuyên sâu tốn 2 lượt. Không dùng trong lúc thi hoặc kiểm tra.</p>
+        </div>
+
+        <div class="cs-to" id="cong-cu" tabindex="-1">
+          <noscript><p class="cs-bao loi">Claristep cần JavaScript để chạy. Hãy bật JavaScript rồi tải lại trang.</p></noscript>
+          <div id="bao" class="cs-bao" role="alert" hidden></div>
+
+          <div id="dong-che-do"></div>
+
+          <div id="buoc-chon">
+            <h2 class="cs-to-ten">Đưa câu hỏi vào đây</h2>
+            <div class="cs-tha" id="cho-tha">
+              <div class="cs-hang">
+                <label class="cs-nut cs-chi-cam-ung">Chụp ảnh<input type="file" accept="image/*" capture="environment" id="tep-chup"></label>
+                <label class="cs-nut" id="nhan-tep">Chọn ảnh có sẵn<input type="file" accept="image/*" id="tep-anh"></label>
+              </div>
+              <p class="cs-chi-chuot">Hoặc dán ảnh chụp màn hình bằng <kbd id="phim-dan">Ctrl + V</kbd>, hoặc kéo ảnh thả vào khung này.</p>
+            </div>
+            <p class="cs-goi-noi" data-can-noi hidden>Câu hỏi đang nằm ở trang hoặc ứng dụng khác? <button type="button" class="cs-nut phu nho" data-mo-noi>Mở nút nổi</button></p>
+            <form id="go-chu">
+              <label for="o-chu">Hoặc gõ câu hỏi, kèm cả các lựa chọn</label>
+              <textarea id="o-chu" rows="4" maxlength="4000" placeholder="Ví dụ: She has worked here ____ 2019. A. for  B. since  C. in  D. during"></textarea>
+              <button class="cs-nut" id="gui-chu">Xem lời giải</button>
+            </form>
+          </div>
+
+          <div id="buoc-khung" hidden>
+            <h2 class="cs-to-ten">Kéo khung lấy đúng một câu</h2>
+            <div id="cho-khung"></div>
+            <div class="cs-hang">
+              <button type="button" class="cs-nut" id="gui-anh">Xem lời giải</button>
+              <button type="button" class="cs-nut phu" id="xoay">Xoay ảnh</button>
+              <button type="button" class="cs-nut phu" id="anh-khac">Ảnh khác</button>
+            </div>
+          </div>
+
+          <div id="buoc-cho" hidden>
+            <h2 class="cs-to-ten" id="cho-chu" tabindex="-1">Đang đọc đề và giải</h2>
+            <img id="cho-anh" alt="Câu hỏi bạn vừa gửi" hidden>
+            <div class="cs-viet" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <p class="cs-phu"><span id="cho-giay">Đã chờ 0 giây.</span> Nếu phải rời trang, bạn mở lại trong 24 giờ là vẫn thấy lời giải.</p>
+          </div>
+
+          <div id="buoc-giai" hidden>
+            <div id="cho-giai" aria-live="polite"></div>
+            <div class="cs-hang">
+              <button type="button" class="cs-nut" id="luu-so">Lưu vào sổ lỗi sai</button>
+              <button type="button" class="cs-nut phu" id="giai-ky" hidden>Giải kỹ hơn, 2 lượt</button>
+              <button type="button" class="cs-nut phu" id="cau-moi">Hỏi câu khác</button>
+            </div>
+          </div>
+
+          <label class="cs-chon-o" id="dong-tu-chon"><input type="checkbox" id="tu-chon"> <span>Để mình tự làm trước, chọn xong mới hiện đáp án</span></label>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-phan" id="mo-phong" aria-labelledby="t-mo-phong">
+      <div class="cs-khuon">
+        <h2 id="t-mo-phong">Một câu được giải thế nào</h2>
+        <p class="cs-dan">Bấm chạy thử để xem trọn một câu, từ lúc đưa đề vào tới lúc có lời giải. Phần này không tốn lượt.</p>
+        <div id="san-khau"></div>
+      </div>
+    </section>
+
+    <section class="cs-phan nen" id="cai" aria-labelledby="t-cai">
+      <div class="cs-khuon">
+        <h2 id="t-cai">Tải về máy và nạp lượt</h2>
+        <p class="cs-dan"><span data-tang>Lần đầu dùng được tặng lượt dùng thử.</span> <span class="cs-gg">Máy tính và điện thoại đăng nhập cùng một tài khoản Google thì dùng chung số lượt.</span><span class="cs-khong-gg" hidden>Máy tính và điện thoại nhập cùng một mã thì dùng chung số lượt.</span></p>
+
+        <div class="cs-hai-may">
+          <article data-the="may-tinh">
+            <svg viewBox="0 0 48 40" aria-hidden="true"><path d="M8 5h32v22H8zM2 33h44"/><circle cx="33" cy="20" r="4"/></svg>
+            <div>
+              <h3>Máy tính</h3><em hidden>Máy bạn đang dùng</em>
+              <p>Nút nổi nằm trên mọi cửa sổ. Bấm một lần là quét cả màn hình và giải câu đang hiện.</p>
+              <div class="cs-hang" data-can-noi hidden><button type="button" class="cs-nut" data-mo-noi>Mở nút nổi</button><a class="cs-nut phu cs-co-ti" data-link-ti href="#cai" target="_blank" rel="noopener" hidden>Cài tiện ích Chrome</a></div>
+              <p class="cs-luu-y" data-khong-noi hidden></p>
+              <p class="cs-phu"><span data-can-noi hidden>Chạy trên Chrome và Edge, không cần cài gì. </span><a href="#cai-may-tinh">Xem từng bước</a></p>
+            </div>
+          </article>
+          <article data-the="android">
+            <svg viewBox="0 0 48 40" aria-hidden="true"><path d="M14 2h20v36H14zM24 6h.01"/><circle cx="29" cy="25" r="3.5"/></svg>
+            <div>
+              <h3>Điện thoại Android</h3><em hidden>Máy bạn đang dùng</em>
+              <p class="cs-chua-co-app">Cài bản web thành ứng dụng. Chụp màn hình câu hỏi, bấm Chia sẻ rồi chọn Claristep là có lời giải.</p>
+              <p class="cs-co-app" hidden>Ứng dụng có nút nổi trên mọi màn hình. Chạm một lần là quét cả màn hình và giải câu đang hiện.</p>
+              <div class="cs-hang"><a class="cs-nut cs-co-app" data-link-app href="#cai" target="_blank" rel="noopener" hidden>Tải ứng dụng</a><button type="button" class="cs-nut cs-chua-co-app" id="nut-cai">Cài bản web</button></div>
+              <p class="cs-phu"><span class="cs-chua-co-app">Ứng dụng có nút nổi đang được làm, chưa tải được. </span><a href="#cai-android">Xem từng bước</a></p>
+            </div>
+          </article>
+        </div>
+        <p class="cs-phu cs-ve-iphone">iPhone và iPad không cho ứng dụng đặt nút nổi lên ứng dụng khác. Bạn dùng bản web trên Màn hình chính, <a href="#cai-iphone">xem cách thêm</a>.</p>
+
+        <div class="cs-nhan-vo" id="tk-nhan" aria-live="polite"><dl><dt>Tài khoản nhận lượt</dt><dd>Đang xem…</dd></dl></div>
+
+        <div class="cs-nap-trang" id="gia">
+          <div>
+            <h3>Chọn gói lượt</h3>
+            <div id="bang-gia"><p>Đang tải bảng giá…</p></div>
+          </div>
+          <div class="cs-phieu" id="phieu" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-phan" id="huong-dan" aria-labelledby="t-huong-dan">
+      <div class="cs-khuon">
+        <h2 id="t-huong-dan">Hướng dẫn từng bước</h2>
+        <p class="cs-dan">Không cài vẫn dùng đủ mọi thứ trên trang này. Cài rồi thì mở nhanh hơn và đỡ mấy bước chọn ảnh.</p>
+        <div class="cs-may">
+          <details data-may="may-tinh" id="cai-may-tinh">
+            <summary>
+              <svg viewBox="0 0 48 40" aria-hidden="true"><path d="M8 5h32v22H8zM2 33h44"/></svg>
+              <span><b>Máy tính</b>Nút nổi quét cả màn hình, hoặc chụp rồi dán</span><em hidden>Máy bạn đang dùng</em>
+            </summary>
+            <div class="cs-may-trong">
+              <div>
+                <h3>Dùng nút nổi trên Chrome hoặc Edge</h3>
+                <p data-can-noi hidden><button type="button" class="cs-nut" data-mo-noi>Mở nút nổi</button></p>
+                <ol>
+                  <li>Bấm <b>Mở nút nổi</b>. Khi trình duyệt hỏi muốn chia sẻ gì, chọn <b>Toàn bộ màn hình</b>, chọn đúng màn hình rồi bấm <b>Chia sẻ</b>.</li>
+                  <li>Một cửa sổ nhỏ hiện ra và luôn nằm trên các cửa sổ khác. Kéo nó vào góc không che đề.</li>
+                  <li>Mở bài đang học ở bất cứ trang hay ứng dụng nào, rồi bấm <b>Quét</b>. Claristep chụp màn hình đúng lúc đó, tìm câu hỏi và hiện lời giải ngay trong cửa sổ nhỏ.</li>
+                  <li>Màn hình có nhiều câu thì Claristep giải câu nằm gần giữa nhất. Các câu còn lại hiện thành danh sách dưới lời giải, bấm câu nào giải câu đó.</li>
+                  <li>Bấm <b>Thu nhỏ</b> để quay lại nút nhỏ. Đóng cửa sổ nhỏ là trình duyệt ngừng chia sẻ màn hình.</li>
+                </ol>
+                <p class="cs-luu-y">Ảnh chỉ được chụp khi bạn bấm Quét, và chụp mọi thứ đang hiện. Đóng tin nhắn, tài khoản ngân hàng và giấy tờ trước khi bấm. Giữ trang Claristep mở ở phía sau, đóng trang là nút nổi đóng theo.</p>
+              </div>
+              <div class="cs-co-ti" hidden>
+                <h3>Cài tiện ích cho Chrome hoặc Edge</h3>
+                <p>Hợp với bài nằm trên trang web. Bạn khoanh đúng một câu, lời giải hiện trong bảng bên cạnh trang.</p>
+                <p><a class="cs-nut" id="link-tien-ich" data-link-ti href="#cai" target="_blank" rel="noopener">Mở trên Chrome Web Store</a></p>
+                <ol>
+                  <li>Trên Chrome, chọn <b>Thêm vào Chrome</b>, rồi <b>Thêm tiện ích</b>. Trên Edge, chọn <b>Tải phần mở rộng</b>, rồi <b>Thêm phần mở rộng</b>.</li>
+                  <li>Trên Chrome, bấm hình mảnh ghép ở góc phải trên cùng, rồi bấm hình ghim cạnh Claristep để nút luôn hiện ra.</li>
+                  <li class="cs-gg">Trong bảng Claristep, bấm <b>Tài khoản</b> rồi <b>Đăng nhập bằng Google</b>. Chọn đúng tài khoản bạn dùng trên trang này.</li>
+                  <li class="cs-khong-gg" hidden>Bạn đã có mã: bấm nút số lượt ở góc trên trang này, chọn <b>Chép mã</b>. Trong bảng Claristep, bấm <b>Tài khoản</b>, dán mã rồi bấm <b>Dùng mã này</b>. Chưa có mã thì bỏ qua bước này.</li>
+                  <li>Ở trang có câu hỏi, bấm nút Claristep hoặc <kbd>Alt + B</kbd>, kéo khung quanh câu đó rồi bấm <b>Xem lời giải</b>.</li>
+                </ol>
+                <p class="cs-luu-y">Máy của trường hoặc công ty có thể chặn cài tiện ích. Khi đó bạn dùng cách bên dưới.</p>
+              </div>
+              <div>
+                <h3>Chụp đúng một câu rồi dán</h3>
+                <ol>
+                  <li>Mở trang có câu hỏi, chụp đúng vùng cần hỏi. Trên Windows bấm <kbd>Windows + Shift + S</kbd> rồi kéo chuột. Trên máy Mac bấm <kbd>Control + Shift + Command + 4</kbd>.</li>
+                  <li>Quay lại trang này, bấm <kbd>Ctrl + V</kbd> trên Windows hoặc <kbd>Command + V</kbd> trên máy Mac. Ảnh tự hiện ra.</li>
+                  <li>Kéo khung cho gọn quanh câu hỏi, rồi bấm <b>Xem lời giải</b>.</li>
+                </ol>
+              </div>
+              <p class="cs-luu-y cs-chua-co-ti">Tiện ích Claristep cho Chrome và Edge chưa mở cài đặt. Khi có trên Chrome Web Store, nút cài sẽ hiện ở đây.</p>
+            </div>
+          </details>
+
+          <details data-may="iphone" id="cai-iphone">
+            <summary>
+              <svg viewBox="0 0 48 40" aria-hidden="true"><path d="M15 2h18v36H15zM21 33h6"/></svg>
+              <span><b>iPhone, iPad</b>Thêm vào Màn hình chính bằng Safari</span><em hidden>Máy bạn đang dùng</em>
+            </summary>
+            <div class="cs-may-trong">
+              <ol>
+                <li>Mở trang này bằng <b>Safari</b>.</li>
+                <li>Chạm nút <b>Chia sẻ</b>, hình ô vuông có mũi tên chỉ lên. Không thấy nút đó thì chạm nút menu ở thanh địa chỉ, rồi chọn Chia sẻ.</li>
+                <li>Cuộn xuống, chọn <b>Thêm vào Màn hình chính</b>. Không thấy mục này thì cuộn tới cuối, chọn <b>Sửa tác vụ</b> để thêm nó vào.</li>
+                <li>Bật <b>Mở dưới dạng ứng dụng web</b>, rồi chạm <b>Thêm</b>.</li>
+                <li>Mở Claristep từ Màn hình chính. <span class="cs-gg">Chưa thấy số lượt thì bấm <b>Tài khoản</b> và đăng nhập lại một lần.</span><span class="cs-khong-gg" hidden>Nếu số lượt chưa đúng, dán lại mã của bạn một lần.</span></li>
+              </ol>
+              <h3>Hỏi một câu đang hiện trên màn hình</h3>
+              <ol>
+                <li>Chụp màn hình câu hỏi.</li>
+                <li>Mở Claristep, chạm <b>Chọn ảnh có sẵn</b>, lấy ảnh vừa chụp.</li>
+                <li>Kéo khung quanh câu đó, chạm <b>Xem lời giải</b>.</li>
+              </ol>
+              <p class="cs-luu-y">Nên thêm vào Màn hình chính thay vì chỉ dùng trong Safari. Safari có thể tự xoá dữ liệu của một trang khi bạn dùng Safari 7 ngày mà không mở lại trang đó, gồm cả số lượt dùng bằng mã và sổ lỗi sai. Ứng dụng trên Màn hình chính được tính riêng.</p>
+            </div>
+          </details>
+
+          <details data-may="android" id="cai-android">
+            <summary>
+              <svg viewBox="0 0 48 40" aria-hidden="true"><path d="M14 2h20v36H14zM24 6h.01"/></svg>
+              <span><b>Android</b><i class="cs-chua-co-app">Cài thành ứng dụng bằng Chrome</i><i class="cs-co-app" hidden>Tải ứng dụng có nút nổi, hoặc dùng bản web</i></span><em hidden>Máy bạn đang dùng</em>
+            </summary>
+            <div class="cs-may-trong">
+              <div class="cs-co-app" hidden>
+                <h3>Ứng dụng có nút nổi</h3>
+                <ol>
+                  <li>Mở trang này trên điện thoại, chạm <b>Tải ứng dụng</b>. Cần Android 8 trở lên.</li>
+                  <li>Mở tệp vừa tải. Máy hỏi về nguồn cài đặt thì chạm <b>Cài đặt</b>, bật <b>Cho phép từ nguồn này</b> cho Chrome, rồi quay lại chạm <b>Cài đặt</b>.</li>
+                  <li>Play Protect có thể báo chưa biết ứng dụng này, vì nó chưa có trên Google Play. Chỉ cài tệp tải từ trungbuilds.id.vn.</li>
+                  <li>Mở Claristep, làm theo ba bước: đăng nhập, cho phép hiện trên ứng dụng khác, rồi <b>Bật nút nổi</b>.</li>
+                  <li>Cài xong, tắt lại quyền <b>Cho phép từ nguồn này</b> của Chrome.</li>
+                </ol>
+                <a class="cs-nut" data-link-app href="#cai">Tải ứng dụng</a>
+                <h3>Không muốn cài tệp: dùng bản web</h3>
+              </div>
+              <ol>
+                <li>Mở trang này bằng <b>Chrome</b>.</li>
+                <li>Chạm nút ba chấm cạnh thanh địa chỉ, chọn <b>Cài đặt và tạo lối tắt</b>, rồi <b>Cài đặt</b>.</li>
+                <li>Mở Claristep từ màn hình chính một lần. Tài khoản và số lượt của bạn đã có sẵn trong đó.</li>
+              </ol>
+              <h3>Hỏi một câu đang hiện trên màn hình</h3>
+              <ol>
+                <li>Chụp màn hình câu hỏi.</li>
+                <li>Chạm <b>Chia sẻ</b> ngay trên ảnh vừa chụp, chọn <b>Claristep</b>.</li>
+                <li>Kéo khung quanh câu đó, chạm <b>Xem lời giải</b>.</li>
+              </ol>
+              <p class="cs-luu-y">Không thấy Claristep trong bảng chia sẻ? Mở Claristep, chạm Chọn ảnh có sẵn rồi lấy ảnh vừa chụp, kết quả như nhau.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="cs-mot-ma" id="mot-ma">
+          <h3>Dùng chung lượt trên nhiều máy</h3>
+          <p class="cs-gg">Ở mỗi máy, bấm <b>Tài khoản</b> rồi đăng nhập cùng một tài khoản Google. Nạp ở máy nào thì các máy kia cũng thấy ngay. Claristep chỉ nhận email và số hiệu tài khoản từ Google, không đọc được thư hay tệp của bạn.</p>
+          <p>Lượt cũng dùng được bằng mã có dạng <span class="cs-ma-mau">CS-XXXX-XXXX-XXXX-XXXX</span>, không cần tài khoản nào:</p>
+          <ol>
+            <li>Trên máy đang dùng mã, bấm nút số lượt ở góc trên của trang.</li>
+            <li>Chọn <b>Đưa mã sang điện thoại</b>, rồi dùng camera điện thoại quét hình vừa hiện ra. Muốn đưa sang máy tính thì chọn <b>Chép mã</b> và tự gửi cho mình.</li>
+            <li>Ở máy mới, bấm <b>Tài khoản</b>, <span class="cs-gg">mở dòng <b>Không dùng Google, mình đã có mã</b>, </span>dán mã vào ô rồi bấm <b>Dùng mã này</b>.</li>
+          </ol>
+          <p class="cs-luu-y">Hãy lưu mã ở chỗ dễ tìm. Ai có mã đều dùng được số lượt của bạn, nên đừng đăng lên mạng.</p>
+        </div>
+
+        <h3 class="cs-muc-con">Từng việc khi dùng</h3>
+        <div class="cs-hoi">
+          <details open>
+            <summary>Lần đầu dùng Claristep</summary>
+            <ol>
+              <li>Chụp, dán hoặc gõ câu hỏi ở đầu trang, rồi bấm <b>Xem lời giải</b>.</li>
+              <li>Đọc ba điều cần biết và bấm <b>Đồng ý</b>.</li>
+              <li class="cs-gg">Bấm <b>Đăng nhập bằng Google</b> và chọn tài khoản. Bạn được tặng lượt dùng thử, và câu vừa hỏi được gửi đi luôn.</li>
+              <li class="cs-khong-gg" hidden>Claristep cấp cho bạn một mã có sẵn lượt dùng thử. Chép mã vào Ghi chú hoặc tin nhắn cho chính mình, vì mã dùng thử mà mất thì không lấy lại được.</li>
+              <li>Chờ lời giải hiện ra. Số lượt còn lại nằm ở góc trên của trang.</li>
+            </ol>
+          </details>
+          <details>
+            <summary>Khi nào chọn Nhanh, khi nào chọn Chuyên sâu</summary>
+            <ul>
+              <li><b>Nhanh, 1 lượt:</b> câu nhận biết, thông hiểu, từ vựng, ngữ pháp, tính một hai bước. Có đáp án, cách làm ngắn và lý do các câu khác sai.</li>
+              <li><b>Chuyên sâu, 2 lượt:</b> câu vận dụng, nhiều ý, hoặc câu bạn muốn hiểu tận gốc. AI nghĩ lâu hơn, nêu tên công thức và vì sao dùng được, kèm một cách để bạn tự kiểm tra lại đáp án.</li>
+            </ul>
+            <p>Giải nhanh xong mà vẫn chưa hiểu, bấm <b>Giải kỹ hơn</b> dưới lời giải. Lần giải đó tính thêm 2 lượt. Chế độ bạn chọn được giữ cho các câu sau.</p>
+          </details>
+          <details>
+            <summary>Chụp thế nào để AI đọc đúng đề</summary>
+            <ul>
+              <li><b>Mỗi ảnh một câu.</b> Đề có đoạn văn, bảng số hay hình vẽ đi kèm thì lấy cả phần đó.</li>
+              <li><b>Lấy trọn các lựa chọn</b> A, B, C, D. Thiếu một câu là AI không so được.</li>
+              <li><b>Đưa máy lại gần</b> để nhìn rõ số mũ, chỉ số dưới và dấu trừ. Đây là chỗ AI hay đọc nhầm nhất khi ảnh mờ.</li>
+              <li><b>Đủ sáng</b>, không để bóng tay che chữ. Trang giấy cong thì ép phẳng lại.</li>
+              <li><b>Chữ nằm ngang.</b> Ảnh bị nghiêng 90 độ thì bấm Xoay ảnh trước khi gửi.</li>
+            </ul>
+          </details>
+          <details class="cs-co-ti" hidden>
+            <summary>Khoanh câu hỏi bằng tiện ích trên máy tính</summary>
+            <ol>
+              <li>Bấm nút Claristep trên thanh công cụ hoặc <kbd>Alt + B</kbd>. Bảng Claristep mở ra bên cạnh, còn trang đang đọc tối đi một chút.</li>
+              <li>Giữ chuột và kéo khung quanh đúng một câu, lấy đủ đề và các lựa chọn. Thả chuột ra là xong. Muốn thôi thì bấm <kbd>Esc</kbd>.</li>
+              <li>Xem lại ảnh trong bảng rồi bấm <b>Xem lời giải</b>. Kéo lệch thì bấm <b>Khoanh lại</b>. Chưa gửi thì chưa tốn lượt.</li>
+              <li>Muốn hỏi tiếp trên trang đó thì bấm <b>Khoanh câu khác</b>. Sang trang khác thì bấm lại nút Claristep trên thanh công cụ, vì trình duyệt chỉ cho chụp trang bạn vừa bấm.</li>
+            </ol>
+            <ul>
+              <li><b>Câu dài hơn màn hình:</b> thu nhỏ trang bằng <kbd>Ctrl + -</kbd> rồi kéo khung.</li>
+              <li><b>Không tiện kéo chuột:</b> bấm <kbd>Enter</kbd> để lấy cả phần đang thấy, rồi cắt trong bảng.</li>
+              <li><b>PDF mở từ máy bạn:</b> mở phần cài đặt tiện ích, vào Claristep và bật <b>Cho phép truy cập vào các URL của tệp</b>. Trên Edge mục này tên là <b>Cho phép truy nhập vào URL tệp</b>. Chỉ cần làm một lần.</li>
+            </ul>
+          </details>
+          <details>
+            <summary>Đọc lời giải</summary>
+            <ul>
+              <li><b>Đáp án</b> được khoanh đỏ ngay trong đề.</li>
+              <li><b>Cách làm</b> đi từng bước. Vướng bước nào, bạn dò lại đúng bước đó trong vở.</li>
+              <li><b>Vì sao câu khác sai</b> chỉ ra chỗ dễ nhầm của từng lựa chọn.</li>
+              <li><b>Tự kiểm tra lại</b> chỉ có ở chế độ Chuyên sâu, là một cách để bạn thử lại đáp án.</li>
+              <li><b>Cần nhớ</b> là công thức hoặc quy tắc của câu đó.</li>
+              <li>Có dòng <b>AI không chắc về câu này</b> thì hãy đối chiếu với sách hoặc hỏi thầy cô.</li>
+            </ul>
+            <p>So phần đề AI chép lại với đề gốc trước khi tin đáp án. Đọc sai đề thì giải cũng sai.</p>
+          </details>
+          <details>
+            <summary>Tự làm trước, rồi mới xem đáp án</summary>
+            <p>Đánh dấu ô <b>Để mình tự làm trước</b> dưới khung hỏi bài. Claristep hiện lại đề và một gợi ý. Bạn chọn xong, trang mới chấm và mở lời giải. Bạn làm sai thì nên bấm <b>Lưu vào sổ lỗi sai</b>.</p>
+          </details>
+          <details>
+            <summary>Ôn lại bằng sổ lỗi sai</summary>
+            <ol>
+              <li>Dưới mỗi lời giải, bấm <b>Lưu vào sổ lỗi sai</b>.</li>
+              <li>Mở <b>Sổ lỗi sai</b> ở góc trên. Các câu được xếp theo môn.</li>
+              <li>Bấm <b>Làm lại</b>. Bạn làm từng câu như mới, không tốn lượt. Đúng hai lần liền thì câu đó được đánh dấu đã nhớ.</li>
+            </ol>
+            <p>Sổ nằm trong trình duyệt của máy bạn, Claristep không giữ bản nào. Muốn mang sang máy khác hoặc cất phòng khi mất, bấm <b>Xuất sổ</b> để lấy một tệp, rồi <b>Nhập sổ</b> ở máy kia.</p>
+          </details>
+          <details>
+            <summary>Nạp thêm lượt</summary>
+            <p class="cs-canh-bao nhe" id="hd-chua-nap" hidden>Phần nạp chưa mở. Khi mở, bạn làm theo các bước dưới đây.</p>
+            <ol>
+              <li>Chọn gói ở <a href="#gia">mục nạp lượt</a>, xem lại phiếu rồi bấm <b>Tạo mã QR</b>.<span class="cs-gg"> Chưa đăng nhập thì trang mời bạn đăng nhập Google trước, rồi tạo mã luôn.</span></li>
+              <li>Mở ứng dụng ngân hàng và quét mã QR. Đang dùng điện thoại thì bấm <b>Lưu ảnh QR</b>, rồi trong ứng dụng ngân hàng chọn quét từ ảnh có sẵn.</li>
+              <li>Giữ nguyên số tiền và nội dung chuyển khoản bắt đầu bằng <b>CLARI</b>. Nội dung này cho biết tiền của ai.</li>
+              <li>Tiền tới là lượt được cộng vào tài khoản hoặc mã của bạn. Bạn đóng trang cũng không sao.</li>
+            </ol>
+            <p>Muốn xem lại đã nạp gói nào, ngày nào, mở nút số lượt rồi bấm <b>Xem các lần nạp trước</b> ở cuối hộp.</p>
+          </details>
+          <details>
+            <summary>Khi nào được trả lại lượt</summary>
+            <ul>
+              <li><b>Luôn trả lại</b> khi AI quá tải, máy chủ lỗi hoặc câu bị gián đoạn giữa chừng.</li>
+              <li><b>Trả lại, tối đa 10 lần mỗi ngày</b> khi màn hình hoặc ảnh không có câu hỏi, ảnh mờ, có nhiều câu, hoặc không phải bài học.</li>
+              <li><b>Không tự trả lại</b> khi đã có lời giải, kể cả khi lời giải sai, vì máy không tự biết được. Gặp lời giải sai, bạn nhắn cho Claristep kèm ảnh câu hỏi.</li>
+            </ul>
+          </details>
+          <details>
+            <summary>Trục trặc thường gặp</summary>
+            <dl>
+              <dt>Đã chuyển khoản mà chưa thấy lượt</dt>
+              <dd>Mở lại nút số lượt để trang kiểm tra đơn. Nếu nội dung chuyển khoản thiếu mã CLARI hoặc thiếu tiền, bạn gửi ảnh biên lai cho Claristep để được cộng tay.</dd>
+              <dt class="cs-gg">Đăng nhập rồi mà không thấy lượt đã nạp</dt>
+              <dd class="cs-gg">Có thể bạn vừa chọn một tài khoản Google khác. Bấm nút số lượt để xem email đang dùng, đăng xuất rồi chọn lại đúng tài khoản.</dd>
+              <dt>Nút nổi báo đã ngừng chia sẻ màn hình</dt>
+              <dd>Trình duyệt ngừng chia sẻ khi bạn bấm Dừng chia sẻ hoặc khoá máy. Bấm Quét lần nữa và chọn lại Toàn bộ màn hình.</dd>
+              <dt>Nút nổi đọc nhầm hoặc nói chữ nhỏ quá</dt>
+              <dd>Phóng to trang đang đọc bằng <kbd>Ctrl + +</kbd>, để câu cần hỏi nằm giữa màn hình rồi quét lại. Máy có hai màn hình thì chọn đúng màn hình có bài.</dd>
+              <dt>Mất mã</dt>
+              <dd>Mã đã nạp tiền: gửi cho Claristep nội dung chuyển khoản CLARI trong biên lai để được cấp mã mới, số lượt giữ nguyên. Mã dùng thử thì không lấy lại được.</dd>
+              <dt>Mở từ Màn hình chính iPhone lại thấy chưa có lượt</dt>
+              <dd>Ứng dụng trên Màn hình chính giữ dữ liệu riêng với Safari. <span class="cs-gg">Đăng nhập lại</span><span class="cs-khong-gg" hidden>Dán lại mã</span> một lần là xong.</dd>
+              <dt>Dán ảnh không được</dt>
+              <dd>Bấm vào vùng trống của trang rồi dán lại. Vẫn không được thì lưu ảnh thành tệp và bấm Chọn ảnh có sẵn.</dd>
+              <dt class="cs-co-ti" hidden>Bấm Alt + B mà tiện ích không chạy</dt>
+              <dd class="cs-co-ti" hidden>Có thể phím này đang thuộc tiện ích khác. Mở <span class="cs-ma-mau">chrome://extensions/shortcuts</span> để đổi, hoặc bấm nút Claristep trên thanh công cụ.</dd>
+              <dt>Báo không kết nối được máy chủ</dt>
+              <dd>Kiểm tra mạng, tắt VPN nếu đang bật, rồi gửi lại. Câu chưa gửi tới nơi thì chưa bị trừ lượt.</dd>
+            </dl>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="cs-chan">
+    <div class="cs-khuon">
+      <p>Claristep là công cụ học tập của <a href="../">Nguyễn Minh Trung</a>. Lời giải do AI viết và có thể sai.</p>
+      <p>Cần giúp: <a href="mailto:trungbuilds@gmail.com?subject=Claristep">trungbuilds@gmail.com</a></p>
+      <p><a href="dieu-khoan/">Điều khoản và quyền riêng tư</a></p>
+    </div>
+  </footer>
+
+  <dialog id="hop-dong-y" aria-labelledby="t-dong-y">
+    <h2 id="t-dong-y">Ba điều cần biết trước</h2>
+    <ul>
+      <li><b>Bạn đang hỏi AI, không phải người.</b> Lời giải có thể sai, nên hãy đọc cách làm và kiểm tra lại.</li>
+      <li><b>Không dùng khi đang thi hoặc kiểm tra.</b> Claristep để học và ôn bài.</li>
+      <li><b>Bạn từ 16 tuổi trở lên</b>, hoặc cha mẹ đã đồng ý cho bạn dùng.</li>
+    </ul>
+    <p class="cs-phu">Ảnh và câu hỏi được gửi tới Claude, AI của Anthropic, để giải. Đừng chụp kèm tên, số điện thoại hay mặt người. Nút nổi chụp cả màn hình mỗi lần bạn bấm, nên hãy đóng những thứ riêng tư trước. <a href="dieu-khoan/" target="_blank" rel="noopener">Đọc điều khoản</a></p>
+    <div class="cs-hang"><button type="button" class="cs-nut" id="dong-y">Đồng ý</button><button type="button" class="cs-nut phu" data-dong>Để sau</button></div>
+  </dialog>
+
+  <dialog id="hop-luot" aria-labelledby="t-luot">
+    <div class="cs-hop-dau"><h2 id="t-luot">Tài khoản và lượt</h2><button type="button" class="cs-dong" data-dong aria-label="Đóng">✕</button></div>
+    <div id="luot-bao" class="cs-bao" role="alert" hidden></div>
+    <div id="luot-ma"></div>
+    <div id="luot-nap"></div>
+  </dialog>
+
+  <dialog id="hop-so" class="rong" aria-labelledby="t-so">
+    <div class="cs-hop-dau"><h2 id="t-so">Sổ lỗi sai</h2><button type="button" class="cs-dong" data-dong aria-label="Đóng">✕</button></div>
+    <div id="so-bao" class="cs-bao" role="alert" hidden></div>
+    <div id="so-trong"></div>
+  </dialog>
+</body>
+</html>
