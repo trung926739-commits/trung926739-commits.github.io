@@ -1,6 +1,7 @@
 // Trang Claristep: nhận câu hỏi, gửi đi giải, hiện lời giải.
 import './dem.js';
 import { LINK_TIEN_ICH, LINK_ANDROID } from './cs-may-chu.js';
+import { canhBan } from './cs-ban.js';
 import { layLoiGiai, chuanHoaMa } from './cs-api.js';
 import { docAnh, xoayAnh, catAnh } from './cs-anh.js';
 import { KhungChon } from './cs-khung.js';
@@ -113,6 +114,7 @@ $('nut-cai').addEventListener('click', async () => { if (moiCai) { await moiCai.
 for (const x of document.querySelectorAll('[data-can-noi]')) x.hidden = !coNoi;
 if (!coNoi) { const x = document.querySelector('[data-khong-noi]'); x.hidden = false; x.textContent = may === 'may-tinh' ? 'Trình duyệt này chưa mở được nút nổi. Hãy mở trang này bằng Chrome hoặc Edge.' : 'Mở trang này bằng Chrome hoặc Edge trên máy tính để dùng nút nổi: trungbuilds.id.vn/claristep'; }
 for (const b of document.querySelectorAll('[data-mo-noi]')) b.addEventListener('click', () => moNoi({ bao }));
+canhBan('ban.json');
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 const trongApp = /Zalo/i.test(ua) ? 'Zalo' : /FBAN|FBAV|FB_IAB|Messenger/i.test(ua) ? 'Facebook' : /Instagram/i.test(ua) ? 'Instagram' : /TikTok|musical_ly|BytedanceWebview/i.test(ua) ? 'TikTok' : null;
 

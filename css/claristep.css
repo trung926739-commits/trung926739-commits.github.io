@@ -176,3 +176,8 @@ dialog h2 { font: 600 22px/1.4 var(--in); } dialog ul { padding-left: 1.2em; dis
 .n-goc.to .n-to { height: 100%; display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; } .n-dau { display: flex; align-items: center; gap: 8px; padding: 10px 14px 8px; color: var(--muc); } .n-dau img { width: 28px; height: 28px; } .n-luot { margin-left: auto; font-size: 14.5px; color: var(--nhat); } .n-to .cs-cd { margin: 0 14px 10px; } .n-to .cs-cd label { min-height: 40px; padding: 6px 8px; font-size: 15px; }
 .n-noi { overflow: auto; padding: 12px 14px; border-top: 1px solid var(--ke-dam); } .n-noi .cs-giai { font-size: 15.5px; } .n-noi .cs-dap { font-size: 19px; } .n-anh { display: block; width: 100%; max-height: 190px; object-fit: contain; border: 1px solid var(--ke-dam); } .n-noi .cs-viet { margin-top: 18px; }
 .n-them { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--ke-dam); } .n-chan { display: flex; gap: 8px; padding: 10px 14px; border-top: 1px solid var(--ke-dam); } .n-chan .cs-nut { flex: 1 1 auto; }
+/* Báo có bản mới */
+.cs-ban { position: fixed; z-index: 60; left: 12px; right: 12px; top: calc(12px + env(safe-area-inset-top)); max-width: 520px; margin: 0 auto; display: flex; align-items: center; gap: 8px; padding: 8px 8px 8px 16px; border-radius: 14px; background: var(--chu); color: #fff; font: 600 14px/1.4 var(--in); box-shadow: 0 10px 30px rgba(31, 26, 56, .28); }
+.cs-ban span { flex: 1; }
+.cs-ban button { min-width: 44px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 10px; background: none; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.cs-ban button:first-of-type { background: #fff; color: var(--muc); }
