@@ -87,11 +87,10 @@ nav .wrap { display: flex; align-items: center; justify-content: space-between; 
 .hero .cta { justify-content: center; }
 
 /* Lối tắt dạng bảng điều khiển */
-.quick { margin-top: clamp(44px, 6vw, 64px); width: 100%; max-width: 880px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line2); border-radius: var(--r); background: rgba(10, 21, 34, .78); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); overflow: hidden; text-align: left; }
+.quick { margin-top: clamp(44px, 6vw, 64px); width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line2); border-radius: var(--r); background: rgba(10, 21, 34, .78); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); overflow: hidden; text-align: left; }
 .quick a { display: flex; gap: 14px; align-items: flex-start; padding: 20px 22px; text-decoration: none; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background-color .15s; }
-.quick a:first-child { grid-column: 1 / -1; }
-.quick a:nth-child(3n+1) { border-right: 0; }
-.quick a:nth-last-child(-n+3) { border-bottom: 0; }
+.quick a:nth-child(4n) { border-right: 0; }
+.quick a:nth-last-child(-n+4) { border-bottom: 0; }
 .quick a:hover { background: var(--panel2); }
 .quick a:hover b { color: var(--signal); }
 .qi { flex: none; width: 36px; height: 36px; border-radius: 9px; display: grid; place-items: center; background: rgba(95, 212, 245, .1); color: var(--signal); }
@@ -267,9 +266,8 @@ footer a:hover { color: var(--text); }
   .about, .cols { grid-template-columns: minmax(0, 1fr); }
   .portrait { position: static; max-width: 280px; }
   .quick { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .quick a:nth-child(3n+1) { border-right: 1px solid var(--line); }
-  .quick a:nth-child(2n+1) { border-right: 0; }
-  .quick a:nth-last-child(-n+3) { border-bottom: 1px solid var(--line); }
+  .quick a:nth-child(2n) { border-right: 0; }
+  .quick a:nth-last-child(-n+4) { border-bottom: 1px solid var(--line); }
   .quick a:nth-last-child(-n+2) { border-bottom: 0; }
   .gdetail { grid-template-columns: minmax(0, 1fr); }
 }

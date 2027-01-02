@@ -14,7 +14,7 @@
       noticeTag: "Mới", navTools: "Công cụ AI", navSkillsFree: "Skill miễn phí", navAit: "AI Templates", noticeTitle: "Claristep", noticeText: "Chụp câu đang bí, AI chỉ cách làm",
       heroLead: "Tôi tự xây dựng", heroLine2: "sản phẩm với AI.",
       projectsIntro: "Những thứ tôi đã làm và đang làm, từ cẩm nang đến ứng dụng.",
-      quick: { camnang: ["Cẩm nang 1000 Prompt AI", "Tìm, chép một chạm, có PDF"], tools: ["Công cụ AI", "Ghi rõ miễn phí tới đâu"], mam: ["App Mâm", "Chụp món ăn, AI đếm calo"], ait: ["AI Templates", "2.000+ agent, skill, MCP cho Claude Code"], skills: ["Skill AI miễn phí", "77 skill cho Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Theo dõi và nhắn tin"], email: ["Gửi email", "Hẹn trao đổi, thực tập"] },
+      quick: { camnang: ["Cẩm nang 1000 Prompt AI", "Tìm, chép một chạm, có PDF"], tools: ["Công cụ AI", "Ghi rõ miễn phí tới đâu"], mam: ["App Mâm", "Chụp món ăn, AI đếm calo"], ait: ["AI Templates", "2.000+ agent, skill, MCP cho Claude Code"], skills: ["Skill AI miễn phí", "77 skill cho Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Theo dõi và nhắn tin"], tiktok: ["TikTok", "Video ngắn về AI"], email: ["Gửi email", "Hẹn trao đổi, thực tập"] },
       fSchool: "Trường", fProgram: "Ngành", fYears: "Khoá", fFocus: "Định hướng",
       aboutTitle: "Giới thiệu", interestsTitle: "Bài toán tôi quan tâm",
       skillsTitle: "Kỹ năng", projectsTitle: "Dự án", roadmapTitle: "Lộ trình 4 năm",
@@ -45,7 +45,7 @@
       noticeTag: "New", navTools: "AI tools", navSkillsFree: "Free skills", navAit: "AI Templates", noticeTitle: "Claristep", noticeText: "Snap a question, AI shows the method",
       heroLead: "I design and build", heroLine2: "products with AI.",
       projectsIntro: "What I have built and what I am building, from a handbook to an app.",
-      quick: { camnang: ["1000 AI prompts handbook", "Search, one-tap copy, free PDF"], tools: ["AI tools", "What each free plan gives you"], mam: ["Mâm app", "Snap a meal, AI counts calories"], ait: ["AI Templates", "2,000+ agents, skills, MCPs for Claude Code"], skills: ["Free AI skills", "77 skills for Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Follow and message me"], email: ["Email me", "Internships and chats"] },
+      quick: { camnang: ["1000 AI prompts handbook", "Search, one-tap copy, free PDF"], tools: ["AI tools", "What each free plan gives you"], mam: ["Mâm app", "Snap a meal, AI counts calories"], ait: ["AI Templates", "2,000+ agents, skills, MCPs for Claude Code"], skills: ["Free AI skills", "77 skills for Claude, ChatGPT, Gemini"], facebook: ["Facebook", "Follow and message me"], tiktok: ["TikTok", "Short videos about AI"], email: ["Email me", "Internships and chats"] },
       fSchool: "School", fProgram: "Programme", fYears: "Class of", fFocus: "Focus",
       aboutTitle: "About", interestsTitle: "Problems I care about",
       skillsTitle: "Skills", projectsTitle: "Projects", roadmapTitle: "Four-year roadmap",
@@ -139,15 +139,16 @@
     skills: '<path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/>',
     github: '<path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.4 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/>',
     facebook: '<path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z"/>',
+    tiktok: '<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.3 3 2.2 4.9 5 5.1"/>',
     email: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'
   };
   function renderQuick() {
     const p = C.profile, Q = t("quick");
-    const mamP = C.projects.projects.find(x => x.visual === "app") || {};
-    const mam = mamP.demo, mamLogo = mamP.logo;
+    const mamP = C.products.products.find(x => x.name === "Mâm") || {};
+    const mam = (mamP.links || [{}])[0].url, mamLogo = mamP.logo;
     const items = [
       ["camnang", "camnang/"], ["tools", "cong-cu-ai/"], ["mam", mam], ["ait", "ai-templates/"],
-      ["skills", "skills/"], ["facebook", p.facebook], ["email", p.email ? `mailto:${p.email}` : ""]
+      ["skills", "skills/"], ["facebook", p.facebook], ["tiktok", p.tiktok], ["email", p.email ? `mailto:${p.email}` : ""]
     ].filter(([, url]) => url);
     $("quick").innerHTML = items.map(([k, url]) => {
       const ext = /^https?:/.test(url);
@@ -435,6 +436,7 @@
     $("links").innerHTML =
       (p.email ? `<div><b>Email</b><span>${esc(p.email)}</span></div>` : row("Email", "", "")) +
       row("Facebook", p.facebook || "", (p.facebook || "").replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")) +
+      row("TikTok", p.tiktok || "", (p.tiktok || "").replace(/^https?:\/\/(www\.)?/, "")) +
       row("Instagram", p.instagram || "", (p.instagram || "").replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")) +
       row("GitHub", p.github, p.github.replace(/^https?:\/\//, "")) +
       row("LinkedIn", p.linkedin, p.linkedin.replace(/^https?:\/\//, ""));
