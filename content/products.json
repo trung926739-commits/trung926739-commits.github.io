@@ -126,8 +126,8 @@
             "en": "Updated"
           },
           "v": {
-            "vi": "02/01/2027: bản web bấm nhạy, tìm món và mở app nhanh hơn",
-            "en": "2 Jan 2027: the web version responds to taps faster, with quicker search and startup"
+            "vi": "02/01/2027: bấm nhạy, tìm món và mở app nhanh hơn",
+            "en": "2 Jan 2027: responds to taps faster, with quicker search and startup"
           }
         }
       ],
@@ -148,7 +148,7 @@
             "vi": "Tải APK cho Android",
             "en": "Download APK for Android"
           },
-          "url": "tai/mam-8.4.3.apk",
+          "url": "tai/mam-8.5.0.apk",
           "tai": true
         },
         {
